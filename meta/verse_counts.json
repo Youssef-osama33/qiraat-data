@@ -5,8 +5,12 @@
     {
       "surah_id": 1,
       "totals": {
-        "kufi": 7, "madani_1": 7, "madani_2": 7,
-        "makki": 7, "basri": 7, "shami": 7
+        "kufi": 7,
+        "madani_1": 7,
+        "madani_2": 7,
+        "makki": 7,
+        "basri": 7,
+        "shami": 7
       },
       "differences": [
         {
@@ -17,7 +21,7 @@
         },
         {
           "loc": "1:7:4",
-          "phrase": "عَلَيۡهِمۡ",
+          "phrase": "عَلَيۡهِمۡ (الأولى)",
           "counted_by": ["madani_1", "madani_2", "basri", "shami"],
           "omitted_by": ["kufi", "makki"]
         }
