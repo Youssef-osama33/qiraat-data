@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "riwaya_id": "warsh",
+  "riwaya_id": "warsh_azraq",
   "source_poem": "shatibiyyah",
   "entries": [
     {
@@ -18,10 +18,30 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 107,
-        "bayt_text": "وَمَالِكِ يَوْمِ الدِّينِ رَاوِيهِ نَاصِرٌ"
+        "bayt_text": "وَمَالِكِ يَوْمِ الدِّينِ رَاوِيهِ نَاصِرٌ"
       },
-      "status": "verified",
-      "reviewer_notes": ""
+      "status": "reviewed",
+      "reviewer_notes": "قرأ عاصم والكسائي بالألف وقرأ نافع بحذفها (مَلِكِ)"
+    },
+    {
+      "loc": "1:6:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلصِّرَٰطَ",
+      "variants": [
+        {
+          "text": "ٱلصِّرَٰطَ",
+          "condition": "always",
+          "usul_tags": ["ra_tafkhim_istila"]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تفخيم الراء لوقوع حرف استعلاء (الطاء) بعدها رغم سبقها بكسر"
     },
     {
       "loc": "1:7:1",
@@ -32,16 +52,16 @@
         {
           "text": "صِرَٰطَ",
           "condition": "always",
-          "usul_tags": ["ra_tarqeeq_excluded_istila"]
+          "usul_tags": ["ra_tafkhim_istila"]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 351,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "الراء مفخمة للوقف/الاستعلاء بعد الكسر"
+      "reviewer_notes": "تفخيم الراء لوقوع حرف استعلاء (الطاء) بعدها رغم سبقها بكسر"
     }
   ]
 }
