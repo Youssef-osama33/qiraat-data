@@ -144,3 +144,11 @@ Contributions are welcome from both **software engineers** and **Qira'at special
 1. **`qiraat-data`** *(this repo)* — Verified JSON data foundation (`Base + Diffs`).
 2. **`qiraat-engine`** *(upcoming)* — Deterministic Shatibiyyah/Durrah rule compiler, Wujuh generator, mixing detector, and GraphQL API.
 3. **Qaf Platform** *(upcoming)* — Interactive Quran memorization and Qira'at *Jam'* (جمع القراءات) application.
+---
+
+## License
+
+This repository is dual-licensed — see [`LICENSE`](LICENSE) for full details:
+* **Code** (`scripts/`, `tests/`, `.github/`, `schemas/`): [MIT License](https://opensource.org/licenses/MIT)
+* **Structured Data** (`meta/`, `diffs/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+* **Base Quranic Text** (`text/hafs_base.json`): Public domain (digital Uthmani encoding attributed to KFGQPC)
