@@ -1,1 +1,27 @@
-
+{
+  "schema_version": "1.0.0",
+  "schools": ["kufi", "madani_1", "madani_2", "makki", "basri", "shami"],
+  "surahs": [
+    {
+      "surah_id": 1,
+      "totals": {
+        "kufi": 7, "madani_1": 7, "madani_2": 7,
+        "makki": 7, "basri": 7, "shami": 7
+      },
+      "differences": [
+        {
+          "loc": "1:1:4",
+          "phrase": "ٱلرَّحِيمِ (البسملة)",
+          "counted_by": ["kufi", "makki"],
+          "omitted_by": ["madani_1", "madani_2", "basri", "shami"]
+        },
+        {
+          "loc": "1:7:4",
+          "phrase": "عَلَيۡهِمۡ",
+          "counted_by": ["madani_1", "madani_2", "basri", "shami"],
+          "omitted_by": ["kufi", "makki"]
+        }
+      ]
+    }
+  ]
+}
