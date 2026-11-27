@@ -1,1 +1,47 @@
-
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "warsh",
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "1:4:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مَٰلِكِ",
+      "variants": [
+        {
+          "text": "مَلِكِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 107,
+        "bayt_text": "وَمَالِكِ يَوْمِ الدِّينِ رَاوِيهِ نَاصِرٌ"
+      },
+      "status": "verified",
+      "reviewer_notes": ""
+    },
+    {
+      "loc": "1:7:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "صِرَٰطَ",
+      "variants": [
+        {
+          "text": "صِرَٰطَ",
+          "condition": "always",
+          "usul_tags": ["ra_tarqeeq_excluded_istila"]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 351,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "الراء مفخمة للوقف/الاستعلاء بعد الكسر"
+    }
+  ]
+}
