@@ -11,19 +11,19 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-OUTPUT_PATH = ROOT / "text" / "hafs_base.json"
+OUTPUT_DIR = ROOT / "text" / "hafs_base"
 
 API_BASE = "https://api.quran.com/api/v4"
 SURAH_IDS = [1, *range(78, 115)]  # الفاتحة + جزء عمّ (38 سورة)
+SOURCE_LABEL = "KFGQPC Uthmanic Hafs (via Quran.com API v4)"
 
-# التشكيل وعلامات الضبط (تُزال من النسخة الإملائية للبحث فقط — ولا تُلمس في العثماني)
 TASHKEEL_RE = re.compile(r"[\u0640\u064b-\u065f\u0670\u06d6-\u06ed]")
 INVISIBLE_MARKS_RE = re.compile(r"[\u200b\u200e\u200f\ufeff\u00a0]")
 
 
 def fetch_json(url: str, retries: int = 3) -> dict[str, Any]:
     headers = {
-        "User-Agent": "qiraat-data-builder/1.0 (+https://github.com/Youssef-osama33/qiraat-data)",
+        "User-Agent": "qiraat-data-builder/1.1 (+https://github.com/Youssef-osama33/qiraat-data)",
         "Accept": "application/json",
     }
     for attempt in range(1, retries + 1):
@@ -39,7 +39,6 @@ def fetch_json(url: str, retries: int = 3) -> dict[str, Any]:
 
 
 def clean_uthmani(text: str) -> str:
-    # إزالة رمز ربع الحزب الزخرفي (۞) والعلامات الخفية فقط مع الحفاظ التام على الرسم العثماني
     cleaned = text.replace("\u06de", "")
     cleaned = INVISIBLE_MARKS_RE.sub("", cleaned)
     return cleaned.strip()
@@ -48,7 +47,7 @@ def clean_uthmani(text: str) -> str:
 def clean_imlaei(text: str) -> str:
     cleaned = clean_uthmani(text)
     cleaned = TASHKEEL_RE.sub("", cleaned)
-    cleaned = cleaned.replace("\u0671", "ا")  # ألف الوصل -> ألف عادية للبحث
+    cleaned = cleaned.replace("\u0671", "ا")
     return cleaned.strip()
 
 
@@ -97,41 +96,66 @@ def fetch_surah(surah_id: int) -> dict[str, Any]:
             break
         page = int(next_page)
 
-    return {"surah_id": surah_id, "name_ar": name_ar, "ayahs": ayahs}
+    return {
+        "schema_version": "1.1.0",
+        "source": SOURCE_LABEL,
+        "surah_id": surah_id,
+        "name_ar": name_ar,
+        "ayahs": ayahs,
+    }
 
 
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
-    surahs: list[dict[str, Any]] = []
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    index_entries: list[dict[str, Any]] = []
     total_ayahs = 0
     total_words = 0
 
     for surah_id in SURAH_IDS:
         surah = fetch_surah(surah_id)
-        surahs.append(surah)
+        filename = f"{surah_id:03d}.json"
+        target = OUTPUT_DIR / filename
+
+        serialized = json.dumps(surah, ensure_ascii=False, indent=2) + "\n"
+        target.write_text(serialized, encoding="utf-8")
+
         s_ayahs = len(surah["ayahs"])
         s_words = sum(len(a["words"]) for a in surah["ayahs"])
+        digest = hashlib.sha256(serialized.encode("utf-8")).hexdigest()
+
         total_ayahs += s_ayahs
         total_words += s_words
-        print(f"Fetched Surah {surah_id:03d} ({surah['name_ar']}): {s_ayahs} ayahs, {s_words} words")
+        index_entries.append(
+            {
+                "surah_id": surah_id,
+                "name_ar": surah["name_ar"],
+                "file": filename,
+                "ayah_count": s_ayahs,
+                "word_count": s_words,
+                "sha256": digest,
+            }
+        )
+        print(f"Saved text/hafs_base/{filename} ({surah['name_ar']}): {s_ayahs} ayahs, {s_words} words")
         time.sleep(0.15)
 
-    payload = {
-        "schema_version": "1.0.0",
-        "source": "KFGQPC Uthmanic Hafs (via Quran.com API v4)",
+    index_payload = {
+        "schema_version": "1.1.0",
+        "source": SOURCE_LABEL,
         "scope": ["1", "78-114"],
-        "surahs": surahs,
+        "surah_count": len(index_entries),
+        "total_ayahs": total_ayahs,
+        "total_words": total_words,
+        "surahs": index_entries,
     }
+    (OUTPUT_DIR / "index.json").write_text(
+        json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
-    serialized = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    OUTPUT_PATH.write_text(serialized, encoding="utf-8")
-
-    digest = hashlib.sha256(serialized.encode("utf-8")).hexdigest()
-    print(f"\nSaved {OUTPUT_PATH.relative_to(ROOT)}")
-    print(f"Totals: {len(surahs)} surahs | {total_ayahs} ayahs | {total_words} words")
-    print(f"SHA-256: {digest}")
+    print(f"\nDone: {len(index_entries)} surah files | {total_ayahs} ayahs | {total_words} words")
     return 0
 
 
