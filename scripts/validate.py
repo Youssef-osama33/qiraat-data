@@ -77,6 +77,8 @@ class SurahVerseCount(BaseModel):
     surah_id: int = Field(ge=1, le=114)
     totals: dict[str, int]
     differences: list[VerseCountDiff]
+    status: Literal["draft", "reviewed", "verified"] = "draft"
+    source: str = ""
 
 
 class VerseCountsFile(BaseModel):
@@ -163,6 +165,10 @@ def validate_all() -> list[str]:
         try:
             base = BaseTextFile.model_validate(base_raw)
             for surah in base.surahs:
+                if surah.surah_id in loaded_surahs:
+                    errors.append(
+                        f"[text/hafs_base.json] Duplicate surah_id: {surah.surah_id}"
+                    )
                 loaded_surahs.add(surah.surah_id)
                 for ayah in surah.ayahs:
                     for idx, word in enumerate(ayah.words, start=1):
@@ -190,30 +196,80 @@ def validate_all() -> list[str]:
         try:
             vc = VerseCountsFile.model_validate(vc_raw)
             schools_set = set(vc.schools)
+            seen_vc_surahs: set[int] = set()
+
             for surah_vc in vc.surahs:
-                if set(surah_vc.totals.keys()) != schools_set:
+                if surah_vc.surah_id in seen_vc_surahs:
+                    errors.append(
+                        f"[meta/verse_counts.json] Duplicate surah_id: {surah_vc.surah_id}"
+                    )
+                seen_vc_surahs.add(surah_vc.surah_id)
+
+                if surah_vc.status == "verified" and not surah_vc.source.strip():
+                    errors.append(
+                        f"[meta/verse_counts.json] Surah {surah_vc.surah_id} is 'verified' but missing 'source'"
+                    )
+
+                totals_valid = set(surah_vc.totals.keys()) == schools_set
+                if not totals_valid:
                     errors.append(
                         f"[meta/verse_counts.json] Surah {surah_vc.surah_id} totals keys do not match schools list"
                     )
+
+                seen_diff_locs: set[str] = set()
+                diffs_valid = True
                 for diff in surah_vc.differences:
                     if not LOC_PATTERN.match(diff.loc):
                         errors.append(
                             f"[meta/verse_counts.json] Invalid loc format: {diff.loc}"
                         )
+                        diffs_valid = False
                     elif surah_vc.surah_id in loaded_surahs and diff.loc not in word_map:
                         errors.append(
                             f"[meta/verse_counts.json] Loc {diff.loc} not found in hafs_base.json"
                         )
+
+                    if diff.loc in seen_diff_locs:
+                        errors.append(
+                            f"[meta/verse_counts.json] Duplicate diff loc {diff.loc} in surah {surah_vc.surah_id}"
+                        )
+                        diffs_valid = False
+                    seen_diff_locs.add(diff.loc)
+
                     counted = set(diff.counted_by)
                     omitted = set(diff.omitted_by)
                     if counted & omitted:
                         errors.append(
                             f"[meta/verse_counts.json] Overlap between counted_by and omitted_by at {diff.loc}"
                         )
+                        diffs_valid = False
                     if (counted | omitted) != schools_set:
                         errors.append(
                             f"[meta/verse_counts.json] Schools mismatch at {diff.loc}"
                         )
+                        diffs_valid = False
+
+                # Mathematical reconciliation against Kufi baseline
+                if totals_valid and diffs_valid and "kufi" in surah_vc.totals:
+                    kufi_total = surah_vc.totals["kufi"]
+                    for school in sorted(schools_set):
+                        added = sum(
+                            1
+                            for d in surah_vc.differences
+                            if school in d.counted_by and "kufi" in d.omitted_by
+                        )
+                        removed = sum(
+                            1
+                            for d in surah_vc.differences
+                            if "kufi" in d.counted_by and school in d.omitted_by
+                        )
+                        expected_total = kufi_total + added - removed
+                        if surah_vc.totals[school] != expected_total:
+                            errors.append(
+                                f"[meta/verse_counts.json] Surah {surah_vc.surah_id} math mismatch for '{school}': "
+                                f"totals has {surah_vc.totals[school]}, expected {expected_total} "
+                                f"(kufi={kufi_total} +{added} -{removed})"
+                            )
         except ValidationError as exc:
             errors.append(f"[meta/verse_counts.json] Schema error:\n{exc}")
 
