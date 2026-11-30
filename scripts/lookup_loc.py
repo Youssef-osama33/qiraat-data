@@ -26,23 +26,32 @@ def parse_surah_ids(raw: str) -> list[int]:
     return ids
 
 
-def print_surah(surah_id: int, ayah_filter: int | None = None) -> bool:
+def print_surah(
+    surah_id: int, ayah_filter: int | None = None, verbose: bool = False
+) -> bool:
     path = BASE_DIR / f"{surah_id:03d}.json"
     if not path.exists():
         print(f"[MISSING] text/hafs_base/{surah_id:03d}.json not found.")
         return False
 
     data = json.loads(path.read_text(encoding="utf-8"))
-    print(f"=== Surah {surah_id:03d}: {data['name_ar']} (Kufi ayahs: {len(data['ayahs'])}) ===")
+    print(f"=== {surah_id:03d} {data['name_ar']} (kufi={len(data['ayahs'])}) ===")
 
     matched = False
     for ayah in data["ayahs"]:
         if ayah_filter is not None and ayah["ayah_kufi"] != ayah_filter:
             continue
         matched = True
-        print(f"--- Ayah {ayah['ayah_kufi']} ---")
-        for word in ayah["words"]:
-            print(f"{word['loc']}  |  {word['uthmani']}")
+        if verbose:
+            print(f"--- Ayah {ayah['ayah_kufi']} ---")
+            for word in ayah["words"]:
+                print(f"{word['loc']}  |  {word['uthmani']}")
+        else:
+            tokens = " | ".join(
+                f"[{w['w']}] {w['uthmani']}" for w in ayah["words"]
+            )
+            print(f"{surah_id}:{ayah['ayah_kufi']} => {tokens}")
+
     if ayah_filter is not None and not matched:
         print(f"(No ayah {ayah_filter} in surah {surah_id})")
     print()
@@ -66,12 +75,17 @@ def main() -> int:
         default=None,
         help="Optional Kufi ayah number filter",
     )
+    parser.add_argument(
+        "--verbose",
+        action="store_true",
+        help="Print one word per line instead of compact ayah lines",
+    )
     args = parser.parse_args()
 
     surah_ids = parse_surah_ids(args.surahs)
     ok = True
     for sid in surah_ids:
-        if not print_surah(sid, args.ayah):
+        if not print_surah(sid, args.ayah, args.verbose):
             ok = False
     return 0 if ok else 1
 
