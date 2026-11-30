@@ -31,7 +31,13 @@ jobs:
           AYAH_INPUT: ${{ inputs.ayah }}
         run: |
           if [ -n "$AYAH_INPUT" ]; then
-            python scripts/lookup_loc.py "$SURAHS_INPUT" --ayah "$AYAH_INPUT"
+            python scripts/lookup_loc.py "$SURAHS_INPUT" --ayah "$AYAH_INPUT" > lookup_out.txt
           else
-            python scripts/lookup_loc.py "$SURAHS_INPUT"
+            python scripts/lookup_loc.py "$SURAHS_INPUT" > lookup_out.txt
           fi
+          cat lookup_out.txt
+          {
+            echo '```text'
+            cat lookup_out.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
