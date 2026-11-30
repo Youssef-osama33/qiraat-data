@@ -1,7 +1,13 @@
-name: Build Hafs Base Text
+name: Build Base & Compile Riwayat
 
 on:
   workflow_dispatch:
+    inputs:
+      skip_fetch_base:
+        description: "Skip fetching hafs_base from API (only compile rendered/ and export schemas)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -21,21 +27,29 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Build text/hafs_base.json (Al-Fatihah + Juz Amma)
+      - name: Build text/hafs_base/ (Al-Fatihah + Juz Amma)
+        if: ${{ !inputs.skip_fetch_base }}
         run: python scripts/build_base.py
+
+      - name: Compile rendered/ per-surah Riwayat files
+        run: python scripts/compile_riwayat.py
 
       - name: Export JSON Schemas
         run: python -c "from scripts.validate import export_schemas; export_schemas()"
+
+      - name: Remove legacy single-file layout if present
+        run: |
+          git rm -f --ignore-unmatch text/hafs_base.json diffs/qaloon.json diffs/warsh_azraq.json schemas/base_text.schema.json
 
       - name: Commit generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add text/hafs_base.json schemas/
+          git add text/hafs_base/ rendered/ schemas/
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "data: generate hafs_base.json (Al-Fatihah + Juz Amma) and export schemas"
+            git commit -m "data: build per-surah hafs_base, compile rendered riwayat, and export schemas"
             git push
           fi
 
