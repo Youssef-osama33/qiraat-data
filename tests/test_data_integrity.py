@@ -14,21 +14,38 @@ def test_all_data_passes_validation() -> None:
     assert errors == [], "Validation errors found:\n" + "\n".join(errors)
 
 
+def test_hafs_base_covers_fatihah_and_juz_amma() -> None:
+    index = json.loads(
+        (ROOT / "text" / "hafs_base" / "index.json").read_text(encoding="utf-8")
+    )
+    assert index["surah_count"] == 38
+    assert index["total_ayahs"] == 571
+    surah_ids = [s["surah_id"] for s in index["surahs"]]
+    assert surah_ids == [1, *range(78, 115)]
+
+
 def test_fatihah_word_and_ayah_counts() -> None:
-    base = json.loads((ROOT / "text" / "hafs_base.json").read_text(encoding="utf-8"))
-    fatihah = next(s for s in base["surahs"] if s["surah_id"] == 1)
+    fatihah = json.loads(
+        (ROOT / "text" / "hafs_base" / "001.json").read_text(encoding="utf-8")
+    )
     assert len(fatihah["ayahs"]) == 7
     total_words = sum(len(a["words"]) for a in fatihah["ayahs"])
     assert total_words == 29
 
 
-def test_warsh_fatihah_malik_diff() -> None:
+def test_rendered_warsh_and_qaloon_fatihah() -> None:
     warsh = json.loads(
-        (ROOT / "diffs" / "warsh_azraq.json").read_text(encoding="utf-8")
+        (ROOT / "rendered" / "warsh_azraq" / "001.json").read_text(encoding="utf-8")
     )
-    entry = next(e for e in warsh["entries"] if e["loc"] == "1:4:1")
-    assert entry["op"] == "replace"
-    assert entry["variants"][0]["text"] == "مَلِكِ"
+    ayah4 = next(a for a in warsh["ayahs"] if a["ayah_kufi"] == 4)
+    assert ayah4["words"][0]["text"] == "مَلِكِ"
+    assert ayah4["text_uthmani"].startswith("مَلِكِ ")
+
+    qaloon = json.loads(
+        (ROOT / "rendered" / "qaloon" / "001.json").read_text(encoding="utf-8")
+    )
+    ayah7 = next(a for a in qaloon["ayahs"] if a["ayah_kufi"] == 7)
+    assert "meem_jam_silah" in ayah7["words"][3]["usul_tags"]
 
 
 def test_narrators_registry_complete() -> None:
