@@ -2,20 +2,6 @@
   "schema_version": "1.0.0",
   "riwayat": [
     {
-      "id": "hafs_asim",
-      "qari_id": "asim",
-      "qari_ar": "عاصم الكوفي",
-      "rawi_ar": "حفص بن سليمان",
-      "source_poem": "shatibiyyah",
-      "verse_count_school": "kufi",
-      "usul_profile": {
-        "basmalah_between_surahs": ["basmalah"],
-        "mad_munfasil": [4, 5],
-        "mad_badal": [2],
-        "meem_jam_before_hamz": ["sukoon"]
-      }
-    },
-    {
       "id": "qaloon",
       "qari_id": "nafi",
       "qari_ar": "نافع المدني",
@@ -24,8 +10,10 @@
       "verse_count_school": "madani_1",
       "usul_profile": {
         "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
         "mad_munfasil": [2, 4],
         "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon", "silah"],
         "meem_jam_before_hamz": ["sukoon", "silah_2", "silah_4"]
       }
     },
@@ -38,9 +26,299 @@
       "verse_count_school": "madani_2",
       "usul_profile": {
         "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [6],
         "mad_munfasil": [6],
         "mad_badal": [2, 4, 6],
+        "meem_jam_before_mutaharrik": ["sukoon"],
         "meem_jam_before_hamz": ["silah_6"]
+      }
+    },
+    {
+      "id": "bazzi",
+      "qari_id": "ibn_kathir",
+      "qari_ar": "ابن كثير المكي",
+      "rawi_ar": "البزي",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "makki",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["silah"],
+        "meem_jam_before_hamz": ["silah_2"]
+      }
+    },
+    {
+      "id": "qunbul",
+      "qari_id": "ibn_kathir",
+      "qari_ar": "ابن كثير المكي",
+      "rawi_ar": "قنبل",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "makki",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["silah"],
+        "meem_jam_before_hamz": ["silah_2"]
+      }
+    },
+    {
+      "id": "duri_abu_amr",
+      "qari_id": "abu_amr",
+      "qari_ar": "أبو عمرو البصري",
+      "rawi_ar": "الدوري عن أبي عمرو",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "basri",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2, 4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "susi",
+      "qari_id": "abu_amr",
+      "qari_ar": "أبو عمرو البصري",
+      "rawi_ar": "السوسي",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "basri",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "hisham",
+      "qari_id": "ibn_amir",
+      "qari_ar": "ابن عامر الشامي",
+      "rawi_ar": "هشام",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "shami",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "ibn_dhakwan",
+      "qari_id": "ibn_amir",
+      "qari_ar": "ابن عامر الشامي",
+      "rawi_ar": "ابن ذكوان",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "shami",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "shubah",
+      "qari_id": "asim",
+      "qari_ar": "عاصم الكوفي",
+      "rawi_ar": "شعبة",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4, 5],
+        "mad_munfasil": [4, 5],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "hafs_asim",
+      "qari_id": "asim",
+      "qari_ar": "عاصم الكوفي",
+      "rawi_ar": "حفص بن سليمان",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4, 5],
+        "mad_munfasil": [4, 5],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "khalaf_hamzah",
+      "qari_id": "hamzah",
+      "qari_ar": "حمزة الكوفي",
+      "rawi_ar": "خلف عن حمزة",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["wasl"],
+        "mad_muttasil": [6],
+        "mad_munfasil": [6],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "khallad",
+      "qari_id": "hamzah",
+      "qari_ar": "حمزة الكوفي",
+      "rawi_ar": "خلاد",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["wasl"],
+        "mad_muttasil": [6],
+        "mad_munfasil": [6],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "abu_harith",
+      "qari_id": "kisai",
+      "qari_ar": "الكسائي الكوفي",
+      "rawi_ar": "أبو الحارث",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "duri_kisai",
+      "qari_id": "kisai",
+      "qari_ar": "الكسائي الكوفي",
+      "rawi_ar": "الدوري عن الكسائي",
+      "source_poem": "shatibiyyah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "ibn_wardan",
+      "qari_id": "abu_jafar",
+      "qari_ar": "أبو جعفر المدني",
+      "rawi_ar": "ابن وردان",
+      "source_poem": "durrah",
+      "verse_count_school": "madani_2",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["silah"],
+        "meem_jam_before_hamz": ["silah_2"]
+      }
+    },
+    {
+      "id": "ibn_jammaz",
+      "qari_id": "abu_jafar",
+      "qari_ar": "أبو جعفر المدني",
+      "rawi_ar": "ابن جماز",
+      "source_poem": "durrah",
+      "verse_count_school": "madani_2",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["silah"],
+        "meem_jam_before_hamz": ["silah_2"]
+      }
+    },
+    {
+      "id": "ruways",
+      "qari_id": "yaqub",
+      "qari_ar": "يعقوب الحضرمي",
+      "rawi_ar": "رويس",
+      "source_poem": "durrah",
+      "verse_count_school": "basri",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "rawh",
+      "qari_id": "yaqub",
+      "qari_ar": "يعقوب الحضرمي",
+      "rawi_ar": "روح",
+      "source_poem": "durrah",
+      "verse_count_school": "basri",
+      "usul_profile": {
+        "basmalah_between_surahs": ["basmalah", "sakt", "wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [2],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "ishaq",
+      "qari_id": "khalaf_ashir",
+      "qari_ar": "خلف العاشر",
+      "rawi_ar": "إسحاق الوراق",
+      "source_poem": "durrah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
+      }
+    },
+    {
+      "id": "idris",
+      "qari_id": "khalaf_ashir",
+      "qari_ar": "خلف العاشر",
+      "rawi_ar": "إدريس الحداد",
+      "source_poem": "durrah",
+      "verse_count_school": "kufi",
+      "usul_profile": {
+        "basmalah_between_surahs": ["wasl"],
+        "mad_muttasil": [4],
+        "mad_munfasil": [4],
+        "mad_badal": [2],
+        "meem_jam_before_mutaharrik": ["sukoon"],
+        "meem_jam_before_hamz": ["sukoon"]
       }
     }
   ]
