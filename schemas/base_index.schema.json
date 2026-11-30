@@ -1,0 +1,98 @@
+{
+  "$defs": {
+    "BaseIndexEntry": {
+      "properties": {
+        "surah_id": {
+          "maximum": 114,
+          "minimum": 1,
+          "title": "Surah Id",
+          "type": "integer"
+        },
+        "name_ar": {
+          "title": "Name Ar",
+          "type": "string"
+        },
+        "file": {
+          "title": "File",
+          "type": "string"
+        },
+        "ayah_count": {
+          "minimum": 1,
+          "title": "Ayah Count",
+          "type": "integer"
+        },
+        "word_count": {
+          "minimum": 1,
+          "title": "Word Count",
+          "type": "integer"
+        },
+        "sha256": {
+          "maxLength": 64,
+          "minLength": 64,
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "surah_id",
+        "name_ar",
+        "file",
+        "ayah_count",
+        "word_count",
+        "sha256"
+      ],
+      "title": "BaseIndexEntry",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "scope": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Scope",
+      "type": "array"
+    },
+    "surah_count": {
+      "minimum": 1,
+      "title": "Surah Count",
+      "type": "integer"
+    },
+    "total_ayahs": {
+      "minimum": 1,
+      "title": "Total Ayahs",
+      "type": "integer"
+    },
+    "total_words": {
+      "minimum": 1,
+      "title": "Total Words",
+      "type": "integer"
+    },
+    "surahs": {
+      "items": {
+        "$ref": "#/$defs/BaseIndexEntry"
+      },
+      "title": "Surahs",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "scope",
+    "surah_count",
+    "total_ayahs",
+    "total_words",
+    "surahs"
+  ],
+  "title": "BaseIndexFile",
+  "type": "object"
+}

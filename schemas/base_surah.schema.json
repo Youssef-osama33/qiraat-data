@@ -22,34 +22,6 @@
       "title": "AyahBase",
       "type": "object"
     },
-    "SurahBase": {
-      "properties": {
-        "surah_id": {
-          "maximum": 114,
-          "minimum": 1,
-          "title": "Surah Id",
-          "type": "integer"
-        },
-        "name_ar": {
-          "title": "Name Ar",
-          "type": "string"
-        },
-        "ayahs": {
-          "items": {
-            "$ref": "#/$defs/AyahBase"
-          },
-          "title": "Ayahs",
-          "type": "array"
-        }
-      },
-      "required": [
-        "surah_id",
-        "name_ar",
-        "ayahs"
-      ],
-      "title": "SurahBase",
-      "type": "object"
-    },
     "WordEntry": {
       "properties": {
         "w": {
@@ -91,27 +63,31 @@
       "title": "Source",
       "type": "string"
     },
-    "scope": {
-      "items": {
-        "type": "string"
-      },
-      "title": "Scope",
-      "type": "array"
+    "surah_id": {
+      "maximum": 114,
+      "minimum": 1,
+      "title": "Surah Id",
+      "type": "integer"
     },
-    "surahs": {
+    "name_ar": {
+      "title": "Name Ar",
+      "type": "string"
+    },
+    "ayahs": {
       "items": {
-        "$ref": "#/$defs/SurahBase"
+        "$ref": "#/$defs/AyahBase"
       },
-      "title": "Surahs",
+      "title": "Ayahs",
       "type": "array"
     }
   },
   "required": [
     "schema_version",
     "source",
-    "scope",
-    "surahs"
+    "surah_id",
+    "name_ar",
+    "ayahs"
   ],
-  "title": "BaseTextFile",
+  "title": "BaseSurahFile",
   "type": "object"
 }

@@ -137,6 +137,12 @@
       "title": "Riwaya Id",
       "type": "string"
     },
+    "surah_id": {
+      "maximum": 114,
+      "minimum": 1,
+      "title": "Surah Id",
+      "type": "integer"
+    },
     "source_poem": {
       "enum": [
         "shatibiyyah",
@@ -156,9 +162,10 @@
   "required": [
     "schema_version",
     "riwaya_id",
+    "surah_id",
     "source_poem",
     "entries"
   ],
-  "title": "RiwayaDiffFile",
+  "title": "RiwayaSurahDiffFile",
   "type": "object"
 }

@@ -1,0 +1,226 @@
+{
+  "$defs": {
+    "RenderedAyah": {
+      "properties": {
+        "ayah_kufi": {
+          "minimum": 1,
+          "title": "Ayah Kufi",
+          "type": "integer"
+        },
+        "text_uthmani": {
+          "minLength": 1,
+          "title": "Text Uthmani",
+          "type": "string"
+        },
+        "words": {
+          "items": {
+            "$ref": "#/$defs/RenderedWord"
+          },
+          "title": "Words",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ayah_kufi",
+        "text_uthmani",
+        "words"
+      ],
+      "title": "RenderedAyah",
+      "type": "object"
+    },
+    "RenderedVariantMeta": {
+      "properties": {
+        "category": {
+          "enum": [
+            "farsh",
+            "usul"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "op": {
+          "enum": [
+            "replace",
+            "insert",
+            "delete",
+            "feature_only"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "condition": {
+          "default": "always",
+          "title": "Condition",
+          "type": "string"
+        },
+        "usul_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Usul Tags",
+          "type": "array"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "reviewed",
+            "verified"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "category",
+        "op",
+        "text",
+        "status"
+      ],
+      "title": "RenderedVariantMeta",
+      "type": "object"
+    },
+    "RenderedWord": {
+      "properties": {
+        "w": {
+          "minimum": 1,
+          "title": "W",
+          "type": "integer"
+        },
+        "loc": {
+          "title": "Loc",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "imlaei_base": {
+          "minLength": 1,
+          "title": "Imlaei Base",
+          "type": "string"
+        },
+        "diff_applied": {
+          "title": "Diff Applied",
+          "type": "boolean"
+        },
+        "deleted": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Deleted"
+        },
+        "inserted_after": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inserted After"
+        },
+        "usul_tags": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Usul Tags"
+        },
+        "variants": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/RenderedVariantMeta"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Variants"
+        }
+      },
+      "required": [
+        "w",
+        "loc",
+        "text",
+        "imlaei_base",
+        "diff_applied"
+      ],
+      "title": "RenderedWord",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "riwaya_id": {
+      "title": "Riwaya Id",
+      "type": "string"
+    },
+    "source_poem": {
+      "enum": [
+        "shatibiyyah",
+        "durrah"
+      ],
+      "title": "Source Poem",
+      "type": "string"
+    },
+    "surah_id": {
+      "maximum": 114,
+      "minimum": 1,
+      "title": "Surah Id",
+      "type": "integer"
+    },
+    "name_ar": {
+      "title": "Name Ar",
+      "type": "string"
+    },
+    "ayahs": {
+      "items": {
+        "$ref": "#/$defs/RenderedAyah"
+      },
+      "title": "Ayahs",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "riwaya_id",
+    "source_poem",
+    "surah_id",
+    "name_ar",
+    "ayahs"
+  ],
+  "title": "RenderedSurahFile",
+  "type": "object"
+}
