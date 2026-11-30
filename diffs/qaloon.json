@@ -7,7 +7,7 @@
       "loc": "1:4:1",
       "op": "replace",
       "category": "farsh",
-      "base_text": "مَٰلِكِ",
+      "base_text": "مَـٰلِكِ",
       "variants": [
         {
           "text": "مَلِكِ",
@@ -27,15 +27,15 @@
       "loc": "1:7:4",
       "op": "feature_only",
       "category": "usul",
-      "base_text": "عَلَيۡهِمۡ",
+      "base_text": "عَلَيْهِمْ",
       "variants": [
         {
-          "text": "عَلَيۡهِمۡ",
+          "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": ["meem_jam_sukoon"]
         },
         {
-          "text": "عَلَيۡهِمُۥ",
+          "text": "عَلَيْهِمُۥ",
           "condition": "wasl_only",
           "usul_tags": ["meem_jam_silah"]
         }
@@ -52,15 +52,15 @@
       "loc": "1:7:7",
       "op": "feature_only",
       "category": "usul",
-      "base_text": "عَلَيۡهِمۡ",
+      "base_text": "عَلَيْهِمْ",
       "variants": [
         {
-          "text": "عَلَيۡهِمۡ",
+          "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": ["meem_jam_sukoon"]
         },
         {
-          "text": "عَلَيۡهِمُۥ",
+          "text": "عَلَيْهِمُۥ",
           "condition": "wasl_only",
           "usul_tags": ["meem_jam_silah"]
         }
