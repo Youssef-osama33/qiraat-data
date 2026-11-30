@@ -1,1 +1,117 @@
-
+{
+  "$defs": {
+    "AyahBase": {
+      "properties": {
+        "ayah_kufi": {
+          "minimum": 1,
+          "title": "Ayah Kufi",
+          "type": "integer"
+        },
+        "words": {
+          "items": {
+            "$ref": "#/$defs/WordEntry"
+          },
+          "title": "Words",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ayah_kufi",
+        "words"
+      ],
+      "title": "AyahBase",
+      "type": "object"
+    },
+    "SurahBase": {
+      "properties": {
+        "surah_id": {
+          "maximum": 114,
+          "minimum": 1,
+          "title": "Surah Id",
+          "type": "integer"
+        },
+        "name_ar": {
+          "title": "Name Ar",
+          "type": "string"
+        },
+        "ayahs": {
+          "items": {
+            "$ref": "#/$defs/AyahBase"
+          },
+          "title": "Ayahs",
+          "type": "array"
+        }
+      },
+      "required": [
+        "surah_id",
+        "name_ar",
+        "ayahs"
+      ],
+      "title": "SurahBase",
+      "type": "object"
+    },
+    "WordEntry": {
+      "properties": {
+        "w": {
+          "minimum": 1,
+          "title": "W",
+          "type": "integer"
+        },
+        "loc": {
+          "title": "Loc",
+          "type": "string"
+        },
+        "uthmani": {
+          "minLength": 1,
+          "title": "Uthmani",
+          "type": "string"
+        },
+        "imlaei": {
+          "minLength": 1,
+          "title": "Imlaei",
+          "type": "string"
+        }
+      },
+      "required": [
+        "w",
+        "loc",
+        "uthmani",
+        "imlaei"
+      ],
+      "title": "WordEntry",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "scope": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Scope",
+      "type": "array"
+    },
+    "surahs": {
+      "items": {
+        "$ref": "#/$defs/SurahBase"
+      },
+      "title": "Surahs",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "scope",
+    "surahs"
+  ],
+  "title": "BaseTextFile",
+  "type": "object"
+}

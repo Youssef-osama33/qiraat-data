@@ -1,1 +1,111 @@
-
+{
+  "$defs": {
+    "SurahVerseCount": {
+      "properties": {
+        "surah_id": {
+          "maximum": 114,
+          "minimum": 1,
+          "title": "Surah Id",
+          "type": "integer"
+        },
+        "totals": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "title": "Totals",
+          "type": "object"
+        },
+        "differences": {
+          "items": {
+            "$ref": "#/$defs/VerseCountDiff"
+          },
+          "title": "Differences",
+          "type": "array"
+        },
+        "status": {
+          "default": "draft",
+          "enum": [
+            "draft",
+            "reviewed",
+            "verified"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "source": {
+          "default": "",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "surah_id",
+        "totals",
+        "differences"
+      ],
+      "title": "SurahVerseCount",
+      "type": "object"
+    },
+    "VerseCountDiff": {
+      "properties": {
+        "loc": {
+          "title": "Loc",
+          "type": "string"
+        },
+        "phrase": {
+          "title": "Phrase",
+          "type": "string"
+        },
+        "counted_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Counted By",
+          "type": "array"
+        },
+        "omitted_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Omitted By",
+          "type": "array"
+        }
+      },
+      "required": [
+        "loc",
+        "phrase",
+        "counted_by",
+        "omitted_by"
+      ],
+      "title": "VerseCountDiff",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "schools": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Schools",
+      "type": "array"
+    },
+    "surahs": {
+      "items": {
+        "$ref": "#/$defs/SurahVerseCount"
+      },
+      "title": "Surahs",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "schools",
+    "surahs"
+  ],
+  "title": "VerseCountsFile",
+  "type": "object"
+}

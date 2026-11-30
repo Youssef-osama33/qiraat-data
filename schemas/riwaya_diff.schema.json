@@ -1,1 +1,164 @@
-
+{
+  "$defs": {
+    "DiffEntry": {
+      "properties": {
+        "loc": {
+          "title": "Loc",
+          "type": "string"
+        },
+        "op": {
+          "enum": [
+            "replace",
+            "insert",
+            "delete",
+            "feature_only"
+          ],
+          "title": "Op",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "farsh",
+            "usul"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "base_text": {
+          "minLength": 1,
+          "title": "Base Text",
+          "type": "string"
+        },
+        "variants": {
+          "items": {
+            "$ref": "#/$defs/DiffVariant"
+          },
+          "minItems": 1,
+          "title": "Variants",
+          "type": "array"
+        },
+        "evidence": {
+          "$ref": "#/$defs/Evidence"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "reviewed",
+            "verified"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reviewer_notes": {
+          "default": "",
+          "title": "Reviewer Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "loc",
+        "op",
+        "category",
+        "base_text",
+        "variants",
+        "evidence",
+        "status"
+      ],
+      "title": "DiffEntry",
+      "type": "object"
+    },
+    "DiffVariant": {
+      "properties": {
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "condition": {
+          "default": "always",
+          "title": "Condition",
+          "type": "string"
+        },
+        "usul_tags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Usul Tags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "DiffVariant",
+      "type": "object"
+    },
+    "Evidence": {
+      "properties": {
+        "poem": {
+          "enum": [
+            "shatibiyyah",
+            "durrah"
+          ],
+          "title": "Poem",
+          "type": "string"
+        },
+        "bayt_number": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bayt Number"
+        },
+        "bayt_text": {
+          "default": "",
+          "title": "Bayt Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "poem"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "riwaya_id": {
+      "title": "Riwaya Id",
+      "type": "string"
+    },
+    "source_poem": {
+      "enum": [
+        "shatibiyyah",
+        "durrah"
+      ],
+      "title": "Source Poem",
+      "type": "string"
+    },
+    "entries": {
+      "items": {
+        "$ref": "#/$defs/DiffEntry"
+      },
+      "title": "Entries",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "riwaya_id",
+    "source_poem",
+    "entries"
+  ],
+  "title": "RiwayaDiffFile",
+  "type": "object"
+}

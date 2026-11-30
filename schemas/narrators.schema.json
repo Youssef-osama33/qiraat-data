@@ -1,1 +1,95 @@
-
+{
+  "$defs": {
+    "RiwayaMeta": {
+      "properties": {
+        "id": {
+          "minLength": 2,
+          "title": "Id",
+          "type": "string"
+        },
+        "qari_id": {
+          "minLength": 2,
+          "title": "Qari Id",
+          "type": "string"
+        },
+        "qari_ar": {
+          "minLength": 2,
+          "title": "Qari Ar",
+          "type": "string"
+        },
+        "rawi_ar": {
+          "minLength": 2,
+          "title": "Rawi Ar",
+          "type": "string"
+        },
+        "source_poem": {
+          "enum": [
+            "shatibiyyah",
+            "durrah"
+          ],
+          "title": "Source Poem",
+          "type": "string"
+        },
+        "verse_count_school": {
+          "enum": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "title": "Verse Count School",
+          "type": "string"
+        },
+        "usul_profile": {
+          "additionalProperties": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array"
+          },
+          "title": "Usul Profile",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "qari_id",
+        "qari_ar",
+        "rawi_ar",
+        "source_poem",
+        "verse_count_school",
+        "usul_profile"
+      ],
+      "title": "RiwayaMeta",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "riwayat": {
+      "items": {
+        "$ref": "#/$defs/RiwayaMeta"
+      },
+      "title": "Riwayat",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "riwayat"
+  ],
+  "title": "NarratorsFile",
+  "type": "object"
+}
