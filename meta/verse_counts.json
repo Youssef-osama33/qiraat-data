@@ -58,22 +58,28 @@
     },
     {
       "surah_id": 80,
-      "status": "draft",
-      "source": "الفرائد الحسان للقاضي (بانتظار مراجعة الموضعين الإضافيين المذكورين للدمشقي وأبي جعفر في كتب العدد)",
-      "totals": { "kufi": 42, "madani_1": 42, "madani_2": 42, "makki": 42, "basri": 41, "shami": 41 },
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (ص 70) والبيان للداني (ص 264): الشامي = الدمشقي؛ وانفرد أبو جعفر يزيد بترك عدّ (إلى طعامه 80:24:4) بخلاف المعتمد عن المدنيين",
+      "totals": { "kufi": 42, "madani_1": 42, "madani_2": 42, "makki": 42, "basri": 41, "shami": 40 },
       "differences": [
         {
           "loc": "80:32:3",
           "phrase": "وَلِأَنْعَـٰمِكُمْ",
           "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
           "omitted_by": ["basri", "shami"]
+        },
+        {
+          "loc": "80:33:3",
+          "phrase": "ٱلصَّآخَّةُ",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki", "basri"],
+          "omitted_by": ["shami"]
         }
       ]
     },
     {
       "surah_id": 81,
-      "status": "draft",
-      "source": "الفرائد الحسان وإتحاف فضلاء البشر (بانتظار استخراج إحداثي فأين تذهبون التي تركها أبو جعفر)",
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (ص 32، 71) والبيان للداني (ص 265): اتفقت المدارس الست على 29 آية، وانفرد أبو جعفر يزيد بترك عدّ (فأين تذهبون 81:26:2) بخلاف شيبة والمعتمد في المدنيين",
       "totals": { "kufi": 29, "madani_1": 29, "madani_2": 29, "makki": 29, "basri": 29, "shami": 29 },
       "differences": []
     },
@@ -120,10 +126,17 @@
     },
     {
       "surah_id": 86,
-      "status": "draft",
-      "source": "الفرائد الحسان وإتحاف فضلاء البشر (بانتظار استخراج إحداثي يكيدون كيدا التي تركها المدني الأول)",
-      "totals": { "kufi": 17, "madani_1": 17, "madani_2": 17, "makki": 17, "basri": 17, "shami": 17 },
-      "differences": []
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (ص 71) والبيان للداني (ص 270): ترك المدني الأول وحده عدّ (إنهم يكيدون كيدا)",
+      "totals": { "kufi": 17, "madani_1": 16, "madani_2": 17, "makki": 17, "basri": 17, "shami": 17 },
+      "differences": [
+        {
+          "loc": "86:15:3",
+          "phrase": "كَيْدًۭا (إِنَّهُمْ يَكِيدُونَ كَيْدًۭا)",
+          "counted_by": ["kufi", "madani_2", "makki", "basri", "shami"],
+          "omitted_by": ["madani_1"]
+        }
+      ]
     },
     {
       "surah_id": 87,
