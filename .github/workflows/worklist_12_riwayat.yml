@@ -2,6 +2,12 @@ name: Build 12-Riwayat Verified Worklist
 
 on:
   workflow_dispatch:
+    inputs:
+      surahs:
+        description: "Surah range or list (e.g. 100-106, 90-99, 78-89)"
+        required: true
+        default: "100-106"
+        type: string
 
 jobs:
   worklist:
@@ -16,8 +22,10 @@ jobs:
           python-version: "3.12"
 
       - name: Run 12-riwayat worklist sanitizer
+        env:
+          SURAHS: ${{ github.event.inputs.surahs }}
         run: |
-          python scripts/build_12_riwayat_worklist.py > worklist_12.txt
+          python scripts/build_12_riwayat_worklist.py --surahs "$SURAHS" > worklist_12.txt
           cat worklist_12.txt
           {
             echo '```text'
