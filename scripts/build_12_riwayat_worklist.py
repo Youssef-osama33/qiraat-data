@@ -15,7 +15,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = ROOT / "text" / "hafs_base"
 DIFFS_DIR = ROOT / "diffs"
-USER_AGENT = "qiraat-data-worklist/0.3 (+https://github.com/Youssef-osama33/qiraat-data)"
+USER_AGENT = "qiraat-data-worklist/0.3.1 (+https://github.com/Youssef-osama33/qiraat-data)"
 
 MISSING_12_MAP: dict[int, str] = {
     7: "hisham",
@@ -39,7 +39,6 @@ PUNCT_RE = re.compile(r"[^\u0621-\u064a\u0671\s]")
 
 
 def parse_surah_spec(spec: str) -> list[int]:
-    """يحلّل نطاقاً مثل '100-106' أو '90-95,97' إلى قائمة مرتّبة من أرقام السور."""
     result: set[int] = set()
     for part in spec.split(","):
         part = part.strip()
@@ -99,9 +98,10 @@ def match_phrase_in_ayah(
     if not raw_tokens or ayah_num not in surah_ayahs:
         return None, "empty_or_missing_ayah"
 
+    # نافذة البحث: الآية الحالية + أول 5 كلمات من الآية التالية (للعبارات العابرة كـ فك رقبة أو إطعام)
     window = list(surah_ayahs[ayah_num])
     if (ayah_num + 1) in surah_ayahs:
-        window.extend(surah_ayahs[ayah_num + 1][:2])
+        window.extend(surah_ayahs[ayah_num + 1][:5])
 
     p_keys = [uthmani_fuzzy_key(t) for t in raw_tokens]
     w_keys = [uthmani_fuzzy_key(w["uthmani"]) for w in window]
@@ -142,8 +142,8 @@ def main() -> int:
     )
     parser.add_argument(
         "--surahs",
-        default="100-106",
-        help="Surah range/list, e.g. '100-106' or '90-99' (default: 100-106).",
+        default="090-092",
+        help="Surah range/list, e.g. '090-092' or '086-089'.",
     )
     args = parser.parse_args()
 
@@ -170,7 +170,8 @@ def main() -> int:
 
     q_doc = fetch_gz_json("https://quranpedia.net/dumps/qiraat.json.gz")
     verified_queue: dict[int, list[dict[str, Any]]] = defaultdict(list)
-    rejected_count = 0
+    rejected_details: list[dict[str, Any]] = []
+    skipped_101_6 = 0
 
     for item in q_doc["data"]:
         sid = item.get("surah")
@@ -208,7 +209,17 @@ def main() -> int:
                 ayah_word, base_ayahs[sid], ayah
             )
             if matched_words is None:
-                rejected_count += 1
+                if sid == 101 and ayah == 6:
+                    skipped_101_6 += 1
+                else:
+                    rejected_details.append(
+                        {
+                            "ref": f"{sid}:{ayah}",
+                            "ayah_word": ayah_word,
+                            "reason": match_mode,
+                            "variants": variants_for_12,
+                        }
+                    )
                 continue
 
             verified_queue[sid].append(
@@ -220,7 +231,10 @@ def main() -> int:
                 }
             )
 
-    print(f"=== Worklist ({args.surahs}) | surahs={len(target_surahs)} | rejected_contaminated={rejected_count} ===")
+    print(
+        f"=== Worklist ({args.surahs}) | surahs={len(target_surahs)} "
+        f"| rejected={len(rejected_details)} (skipped_101_6={skipped_101_6}) ==="
+    )
     bazzi_dir = DIFFS_DIR / "bazzi"
 
     for sid in target_surahs:
@@ -237,6 +251,13 @@ def main() -> int:
             loc_str = "+".join(row["locs"])
             print(f"  [{loc_str}] base='{row['base_uthmani']}' ({row['match_mode']})")
             for q_text, r_list in row["variants"]:
+                print(f"    -> {', '.join(r_list)} :: {q_text}")
+
+    if rejected_details:
+        print(f"\n=== Rejected Blocks Audit ({len(rejected_details)}) ===")
+        for item in rejected_details[:15]:
+            print(f"  [REJECTED {item['ref']}] phrase='{item['ayah_word']}' ({item['reason']})")
+            for q_text, r_list in item["variants"]:
                 print(f"    -> {', '.join(r_list)} :: {q_text}")
 
     return 0
