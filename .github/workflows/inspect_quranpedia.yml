@@ -1,0 +1,26 @@
+name: Inspect Quranpedia Dumps
+
+on:
+  workflow_dispatch:
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe Quranpedia Dumps & Schema
+        run: |
+          python scripts/inspect_quranpedia.py > quranpedia_probe.txt
+          cat quranpedia_probe.txt
+          {
+            echo '```text'
+            cat quranpedia_probe.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
