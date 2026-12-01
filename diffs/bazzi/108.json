@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "bazzi",
+  "surah_id": 108,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "108:1:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "إِنَّآ",
+      "variants": [
+        {
+          "text": "إِنَّا",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-5); pending Shatibiyyah verification."
+    }
+  ]
+}

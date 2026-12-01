@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "bazzi",
+  "surah_id": 99,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "99:6:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَعْمَـٰلَهُمْ",
+      "variants": [
+        {
+          "text": "أَعْمَٰلَهُمُۥ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-5); pending Shatibiyyah verification."
+    }
+  ]
+}

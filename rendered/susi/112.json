@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.2.0",
+  "riwaya_id": "susi",
+  "source_poem": "shatibiyyah",
+  "verse_count_school": "basri",
+  "surah_id": 112,
+  "name_ar": "الإخلاص",
+  "ayah_count": 4,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "kufi_ayahs": [
+        1
+      ],
+      "text_uthmani": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "112:1:1",
+          "text": "قُلْ",
+          "imlaei_base": "قل",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "112:1:2",
+          "text": "هُوَ",
+          "imlaei_base": "هو",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "112:1:3",
+          "text": "ٱللَّهُ",
+          "imlaei_base": "الله",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "112:1:4",
+          "text": "أَحَدٌ",
+          "imlaei_base": "أحد",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 2,
+      "kufi_ayahs": [
+        2
+      ],
+      "text_uthmani": "ٱللَّهُ ٱلصَّمَدُ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "112:2:1",
+          "text": "ٱللَّهُ",
+          "imlaei_base": "الله",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "112:2:2",
+          "text": "ٱلصَّمَدُ",
+          "imlaei_base": "الصمد",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 3,
+      "kufi_ayahs": [
+        3
+      ],
+      "text_uthmani": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "112:3:1",
+          "text": "لَمْ",
+          "imlaei_base": "لم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "112:3:2",
+          "text": "يَلِدْ",
+          "imlaei_base": "يلد",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "112:3:3",
+          "text": "وَلَمْ",
+          "imlaei_base": "ولم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "112:3:4",
+          "text": "يُولَدْ",
+          "imlaei_base": "يولد",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 4,
+      "kufi_ayahs": [
+        4
+      ],
+      "text_uthmani": "وَلَمْ يَكُن لَّهُۥ كُفُؤًا أَحَدٌۢ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "112:4:1",
+          "text": "وَلَمْ",
+          "imlaei_base": "ولم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "112:4:2",
+          "text": "يَكُن",
+          "imlaei_base": "يكن",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "112:4:3",
+          "text": "لَّهُۥ",
+          "imlaei_base": "له",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "112:4:4",
+          "text": "كُفُؤًا",
+          "imlaei_base": "كفوا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "كُفُؤًا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "112:4:5",
+          "text": "أَحَدٌۢ",
+          "imlaei_base": "أحد",
+          "diff_applied": false
+        }
+      ]
+    }
+  ]
+}
