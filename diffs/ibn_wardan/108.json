@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ibn_wardan",
+  "surah_id": 108,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "108:1:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "إِنَّآ",
+      "variants": [
+        {
+          "text": "إِنَّا",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "قصر المد المنفصل (حركتان). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "108:3:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "شَانِئَكَ",
+      "variants": [
+        {
+          "text": "شَانِيَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إبدال الهمزة المفتوحة بعد كسر ياءً مفتوحة (شَانِيَكَ) لأبي جعفر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

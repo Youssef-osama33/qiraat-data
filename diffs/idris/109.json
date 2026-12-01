@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "idris",
+  "surah_id": 109,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "109:6:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَلِىَ",
+      "variants": [
+        {
+          "text": "وَلِىْ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إسكان ياء الإضافة في (وَلِىْ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
