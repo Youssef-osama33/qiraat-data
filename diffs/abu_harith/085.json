@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "abu_harith",
+  "surah_id": 85,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "85:15:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْمَجِيدُ",
+      "variants": [
+        {
+          "text": "ٱلْمَجِيدِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "كسر الدال نعتاً للعرش (ٱلْمَجِيدِ) لحمزة والكسائي وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "85:17:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَتَىٰكَ",
+      "variants": [
+        {
+          "text": "أَتَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف اليائية في (أَتَىٰكَ) لحمزة والكسائي وخلف العاشر (استدراكاً على qiraat.json.gz). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

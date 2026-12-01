@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 83,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "83:14:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بَلْ ۜ",
+      "variants": [
+        {
+          "text": "بَل",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام اللام في الراء بدون سكت (بَل رَّانَ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "83:14:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "رَانَ",
+      "variants": [
+        {
+          "text": "رَّانَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام اللام في الراء بدون سكت مع فتح الألف في (رَّانَ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "83:31:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَكِهِينَ",
+      "variants": [
+        {
+          "text": "فَـٰكِهِينَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بألف بعد الفاء (فَـٰكِهِينَ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "83:36:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "هَلْ",
+      "variants": [
+        {
+          "text": "هَلْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام لام (هَلْ) في الثاء (هَل ثُّوِّبَ) لهشام وحمزة والكسائي. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

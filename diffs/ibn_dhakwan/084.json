@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ibn_dhakwan",
+  "surah_id": 84,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "84:12:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَيَصْلَىٰ",
+      "variants": [
+        {
+          "text": "وَيُصَلَّىٰ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بضم الياء وفتح الصاد وتشديد اللام (وَيُصَلَّىٰ) لابن عامر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

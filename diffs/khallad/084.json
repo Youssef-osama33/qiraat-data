@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "khallad",
+  "surah_id": 84,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "84:12:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَيَصْلَىٰ",
+      "variants": [
+        {
+          "text": "وَيَصْلَىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف وترقيق اللام في (وَيَصْلَىٰ) لحمزة وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "84:15:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "بَلَىٰٓ",
+      "variants": [
+        {
+          "text": "بَلَىٰٓ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف في (بَلَىٰٓ) لحمزة والكسائي وخلف العاشر (استدراكاً على qiraat.json.gz). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "84:19:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لَتَرْكَبُنَّ",
+      "variants": [
+        {
+          "text": "لَتَرْكَبَنَّ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الباء (لَتَرْكَبَنَّ) لحمزة والكسائي وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "84:21:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمُ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_meem_damm_before_sakin"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ضم الهاء والميم وصلاً قبل الساكن (عَلَيْهُمُ ٱلْقُرْءَانُ) لحمزة والكسائي ويعقوب وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
