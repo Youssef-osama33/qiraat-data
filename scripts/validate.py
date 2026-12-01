@@ -18,7 +18,6 @@ from scripts.compile_riwayat import compile_surah
 LOC_PATTERN = re.compile(r"^\d+:\d+:\d+$")
 SURAH_FILE_PATTERN = re.compile(r"^\d{3}\.json$")
 
-# حروف خفية تتسرب من النسخ واللصق وتكسر العرض والمقارنة
 FORBIDDEN_CHARS: dict[str, str] = {
     "\u200b": "ZERO WIDTH SPACE (U+200B)",
     "\ufeff": "BYTE ORDER MARK / BOM (U+FEFF)",
@@ -26,6 +25,8 @@ FORBIDDEN_CHARS: dict[str, str] = {
     "\u200f": "RIGHT-TO-LEFT MARK (U+200F)",
     "\u00a0": "NO-BREAK SPACE (U+00A0)",
 }
+
+SchoolLiteral = Literal["kufi", "madani_1", "madani_2", "makki", "basri", "shami"]
 
 
 # ---------------- Pydantic Models ---------------- #
@@ -37,9 +38,7 @@ class RiwayaMeta(BaseModel):
     qari_ar: str = Field(min_length=2)
     rawi_ar: str = Field(min_length=2)
     source_poem: Literal["shatibiyyah", "durrah"]
-    verse_count_school: Literal[
-        "kufi", "madani_1", "madani_2", "makki", "basri", "shami"
-    ]
+    verse_count_school: SchoolLiteral
     usul_profile: dict[str, list[str | int]]
 
 
@@ -160,8 +159,15 @@ class RenderedWord(BaseModel):
     variants: Optional[list[RenderedVariantMeta]] = None
 
 
-class RenderedAyah(BaseModel):
+class RenderedBasmalah(BaseModel):
     ayah_kufi: int = Field(ge=1)
+    text_uthmani: str = Field(min_length=1)
+    words: list[RenderedWord]
+
+
+class RenderedAyah(BaseModel):
+    ayah_number: int = Field(ge=1)
+    kufi_ayahs: list[int] = Field(min_length=1)
     text_uthmani: str = Field(min_length=1)
     words: list[RenderedWord]
 
@@ -170,8 +176,11 @@ class RenderedSurahFile(BaseModel):
     schema_version: str
     riwaya_id: str
     source_poem: Literal["shatibiyyah", "durrah"]
+    verse_count_school: SchoolLiteral
     surah_id: int = Field(ge=1, le=114)
     name_ar: str
+    ayah_count: int = Field(ge=1)
+    basmalah: Optional[RenderedBasmalah] = None
     ayahs: list[RenderedAyah]
 
 
@@ -282,7 +291,6 @@ def validate_all() -> list[str]:
                         errors.append(f"[{rel}] Duplicate loc: {word.loc}")
                     word_map[word.loc] = word.uthmani
 
-        # Validate text/hafs_base/index.json against actual surah files
         index_raw = load_json(base_dir / "index.json", errors)
         if index_raw is not None:
             try:
@@ -309,6 +317,7 @@ def validate_all() -> list[str]:
     # 3. Validate meta/verse_counts.json
     vc_path = ROOT / "meta" / "verse_counts.json"
     vc_raw = load_json(vc_path, errors)
+    vc_map: dict[int, dict] = {}
     if vc_raw is not None:
         try:
             vc = VerseCountsFile.model_validate(vc_raw)
@@ -321,6 +330,7 @@ def validate_all() -> list[str]:
                         f"[meta/verse_counts.json] Duplicate surah_id: {surah_vc.surah_id}"
                     )
                 seen_vc_surahs.add(surah_vc.surah_id)
+                vc_map[surah_vc.surah_id] = surah_vc.model_dump()
 
                 if surah_vc.status == "verified" and not surah_vc.source.strip():
                     errors.append(
@@ -473,7 +483,13 @@ def validate_all() -> list[str]:
                         )
 
                 # Verify compiled rendered/{riwaya_id}/{surah:03d}.json exists and matches
-                if diff_doc.surah_id in base_surahs_raw:
+                if diff_doc.surah_id in base_surahs_raw and riwaya_id in riwayat_map:
+                    if diff_doc.surah_id not in vc_map:
+                        errors.append(
+                            f"[{rel}] Missing surah {diff_doc.surah_id} in meta/verse_counts.json"
+                        )
+                        continue
+
                     rendered_file = rendered_dir / riwaya_id / expected_name
                     rendered_raw = load_json(rendered_file, errors)
                     if rendered_raw is not None:
@@ -483,12 +499,17 @@ def validate_all() -> list[str]:
                         except ValidationError as exc:
                             errors.append(f"[{r_rel}] Schema error:\n{exc}")
                         else:
+                            school = riwayat_map[riwaya_id].verse_count_school
                             expected_rendered = compile_surah(
-                                base_surahs_raw[diff_doc.surah_id], diff_raw
+                                base_surahs_raw[diff_doc.surah_id],
+                                diff_raw,
+                                school,
+                                vc_map[diff_doc.surah_id],
                             )
                             if rendered_raw != expected_rendered:
                                 errors.append(
-                                    f"[{r_rel}] Out of sync with text/hafs_base + diffs; run scripts/compile_riwayat.py"
+                                    f"[{r_rel}] Out of sync with text/hafs_base + diffs + verse_counts; "
+                                    f"run scripts/compile_riwayat.py"
                                 )
 
     return errors
