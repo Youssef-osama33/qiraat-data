@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 80,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "80:4:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَتَنفَعَهُ",
+      "variants": [
+        {
+          "text": "فَتَنفَعُهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "رفع العين (فَتَنفَعُهُ ٱلذِّكْرَىٰ) بخلاف عاصم. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "80:25:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "اَنَّا",
+      "variants": [
+        {
+          "text": "إِنَّا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "كسر الهمزة (إِنَّا صَبَبْنَا) لابن عامر وأبي جعفر وروح. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

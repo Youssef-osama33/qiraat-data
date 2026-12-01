@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 78,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "78:19:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَفُتِحَتِ",
+      "variants": [
+        {
+          "text": "وَفُتِّحَتِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تشديد التاء الأولى (وَفُتِّحَتِ) لابن عامر وأبي جعفر ويعقوب. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "78:25:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَغَسَّاقًۭا",
+      "variants": [
+        {
+          "text": "وَغَسَاقًۭا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تخفيف السين (وَغَسَاقًۭا) لابن عامر وأبي جعفر ويعقوب. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

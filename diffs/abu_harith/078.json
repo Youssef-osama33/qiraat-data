@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "abu_harith",
+  "surah_id": 78,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "78:20:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَكَانَتْ",
+      "variants": [
+        {
+          "text": "فَكَانَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام تاء التأنيث في السين (فَكَانَتْ سَرَابًۭا) لحمزة والكسائي وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "78:35:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "كِذَّٰبًۭا",
+      "variants": [
+        {
+          "text": "كِذَٰبًۭا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تخفيف الذال (وَلَا كِذَٰبًۭا) للكسائي. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "78:37:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلرَّحْمَـٰنِ ۖ",
+      "variants": [
+        {
+          "text": "ٱلرَّحْمَـٰنُ ۖ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "رفع النون (ٱلرَّحْمَـٰنُ) لحمزة والكسائي وأبي جعفر وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

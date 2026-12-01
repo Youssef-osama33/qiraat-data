@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "idris",
+  "surah_id": 81,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "81:10:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نُشِرَتْ",
+      "variants": [
+        {
+          "text": "نُشِّرَتْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تشديد الشين (نُشِّرَتْ) لحمزة والكسائي وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "81:12:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سُعِّرَتْ",
+      "variants": [
+        {
+          "text": "سُعِرَتْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تخفيف العين (سُعِرَتْ) لهشام وحمزة والكسائي وروح وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "81:23:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَءَاهُ",
+      "variants": [
+        {
+          "text": "رَءَاهُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والهمزة في (رَءَاهُ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "81:28:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف في (شَآءَ) ومدها 4 حركات. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 79,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "79:10:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَءِنَّا",
+      "variants": [
+        {
+          "text": "أَاءِنَّا",
+          "condition": "always",
+          "usul_tags": [
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدخال ألف بين الهمزتين مع تحقيقهما (أَاءِنَّا) لهشام. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "79:11:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَءِذَا",
+      "variants": [
+        {
+          "text": "إِذَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإخبار بهمزة واحدة مكسورة (إِذَا) لابن عامر والكسائي ويعقوب. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "79:27:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ءَأَنتُمْ",
+      "variants": [
+        {
+          "text": "ءَاأَنتُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "idkhal",
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدخال ألف بين الهمزتين مع وجهي التحقيق والتسهيل (ءَاأَنتُمْ) لهشام. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
