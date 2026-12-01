@@ -236,7 +236,7 @@ def main() -> int:
     print("  With entries:", ", ".join(summary_pairs))
     print(f"  Zero entries ({len(zero_surahs)}): {', '.join(zero_surahs) or 'NONE'}")
 
-        print("\n=== 4. Batch 2 Worklist: Surahs 100-111, 113-114 ===")
+    print("\n=== 4. Batch 2 Worklist: Surahs 100-111, 113-114 ===")
     batch2_surahs = [s for s in range(100, 115) if s != 112]
     bazzi_dir = ROOT / "diffs" / "bazzi"
 
