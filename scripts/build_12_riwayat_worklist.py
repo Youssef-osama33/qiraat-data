@@ -132,7 +132,7 @@ def main() -> int:
 
     for sid in scope_surahs:
         s_doc = json.loads((BASE_DIR / f"{sid:03d}.json").read_text(encoding="utf-8"))
-        base_ayahs[sid] = {a["ayah_number"]: a["words"] for a in s_doc["ayahs"]}
+         base_ayahs[sid] = {a["ayah_number"]: a["words"] for a in s_doc["ayahs"]}
 
     q_doc = fetch_gz_json("https://quranpedia.net/dumps/qiraat.json.gz")
 
