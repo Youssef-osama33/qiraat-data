@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,41 +8,122 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
+    /* خطوط المصحف من fonts.quran.ws */
+    @font-face {
+      font-family: "DigitalKhatt";
+      src: url("https://fonts.quran.ws/assets/fonts/digital-khatt-v2.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "surah-name-v4-color";
+      src: url("https://fonts.quran.ws/assets/fonts/surah-name-v4-color.ttf") format("truetype");
+      font-display: swap;
+    }
+
+    /* الوضع النهاري (الوايت مود — افتراضي بطابع المصحف الورقي) */
+    :root,
+    [data-theme="light"] {
+      --bg: #f6f4ee;
+      --surface: #ffffff;
+      --surface-paper: #fffdf8;
+      --surface-2: #f3efe6;
+      --surface-3: #e9e3d5;
+      --border: #dfd8c8;
+      --text: #181c24;
+      --muted: #5c6678;
+      --pill-bg: #ffffff;
+      --hover-word: rgba(24, 28, 36, 0.05);
+      --selected-outline: #181c24;
+      --code-bg: #141923;
+      --code-text: #a7f3d0;
+      --card-shadow: 0 4px 20px rgba(24, 28, 36, 0.05);
+
+      /* ألوان دلالية عالية التباين على الخلفية البيضاء */
+      --c-farsh: #c81e1e;
+      --c-farsh-bg: rgba(200, 30, 30, 0.10);
+      --c-farsh-text: #9b1c1c;
+
+      --c-imalah: #047857;
+      --c-imalah-bg: rgba(4, 120, 87, 0.11);
+      --c-imalah-text: #065f46;
+
+      --c-taqlil: #4d7c0f;
+      --c-taqlil-bg: rgba(77, 124, 15, 0.12);
+      --c-taqlil-text: #3f6212;
+
+      --c-sakt: #7e22ce;
+      --c-sakt-bg: rgba(126, 34, 206, 0.11);
+      --c-sakt-text: #6b21a8;
+
+      --c-ishmam: #be185d;
+      --c-ishmam-bg: rgba(190, 24, 93, 0.11);
+      --c-ishmam-text: #9d174d;
+
+      --c-idgham: #1d4ed8;
+      --c-idgham-bg: rgba(29, 78, 216, 0.10);
+      --c-idgham-text: #1e40af;
+
+      --c-hamz: #0e7490;
+      --c-hamz-bg: rgba(14, 116, 144, 0.11);
+      --c-hamz-text: #155e75;
+
+      --c-usul: #b45309;
+      --c-usul-bg: rgba(180, 83, 9, 0.11);
+      --c-usul-text: #92400e;
+
+      --mushaf-font: "DigitalKhatt", "Amiri Quran", serif;
+      --mushaf-size: 2.1rem;
+    }
+
+    /* الوضع الليلي */
+    [data-theme="dark"] {
       --bg: #090c12;
       --surface: #111622;
+      --surface-paper: #121826;
       --surface-2: #171e2e;
       --surface-3: #1e273b;
       --border: #263147;
       --text: #edf2f9;
       --muted: #93a3bc;
+      --pill-bg: rgba(9, 12, 18, 0.92);
+      --hover-word: rgba(255, 255, 255, 0.06);
+      --selected-outline: #ffffff;
+      --code-bg: #090c12;
+      --code-text: #a7f3d0;
+      --card-shadow: none;
 
-      /* ألوان دلالية حسب أبواب القراءات */
       --c-farsh: #f87171;
       --c-farsh-bg: rgba(248, 113, 113, 0.14);
+      --c-farsh-text: #fecaca;
 
       --c-imalah: #34d399;
       --c-imalah-bg: rgba(52, 211, 153, 0.14);
+      --c-imalah-text: #a7f3d0;
 
       --c-taqlil: #a3e635;
       --c-taqlil-bg: rgba(163, 230, 53, 0.14);
+      --c-taqlil-text: #d9f99d;
 
       --c-sakt: #c084fc;
       --c-sakt-bg: rgba(192, 132, 252, 0.16);
+      --c-sakt-text: #e9d5ff;
 
       --c-ishmam: #f472b6;
       --c-ishmam-bg: rgba(244, 114, 182, 0.15);
+      --c-ishmam-text: #fbcfe8;
 
       --c-idgham: #60a5fa;
       --c-idgham-bg: rgba(96, 165, 250, 0.15);
+      --c-idgham-text: #bfdbfe;
 
       --c-hamz: #22d3ee;
       --c-hamz-bg: rgba(34, 211, 238, 0.14);
+      --c-hamz-text: #a5f3fc;
 
       --c-usul: #fbbf24;
       --c-usul-bg: rgba(251, 191, 36, 0.14);
-
-      --mushaf-size: 2.05rem;
+      --c-usul-text: #fde68a;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -53,6 +134,7 @@
       font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
       line-height: 1.65;
       min-height: 100vh;
+      transition: background 0.2s, color 0.2s;
     }
 
     .container {
@@ -61,7 +143,6 @@
       padding: 1rem 1rem 4.5rem;
     }
 
-    /* Header */
     header {
       display: flex;
       flex-wrap: wrap;
@@ -105,16 +186,16 @@
 
     .badge strong { color: var(--text); }
 
-    /* Controls */
     .controls {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
       gap: 0.75rem;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 0.95rem;
       margin-bottom: 0.85rem;
+      box-shadow: var(--card-shadow);
     }
 
     .field {
@@ -163,7 +244,7 @@
     }
 
     button.primary {
-      background: rgba(52, 211, 153, 0.16);
+      background: var(--c-imalah-bg);
       border-color: var(--c-imalah);
       color: var(--c-imalah);
       font-weight: 600;
@@ -175,7 +256,6 @@
       color: var(--c-farsh);
     }
 
-    /* Toolbar & Rule Filter Chips */
     .toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -202,6 +282,7 @@
       padding: 0.6rem 0.75rem;
       margin-bottom: 1rem;
       align-items: center;
+      box-shadow: var(--card-shadow);
     }
 
     .rule-chip {
@@ -221,7 +302,7 @@
     .rule-chip .count {
       font-size: 0.72rem;
       color: var(--muted);
-      background: var(--bg);
+      background: var(--surface);
       padding: 0.04rem 0.42rem;
       border-radius: 999px;
     }
@@ -236,7 +317,6 @@
       flex-shrink: 0;
     }
 
-    /* Mushaf Panels */
     .grid-panels {
       display: grid;
       grid-template-columns: 1fr;
@@ -249,14 +329,15 @@
 
     @media (max-width: 860px) {
       .grid-panels.compare { grid-template-columns: 1fr; }
-      :root { --mushaf-size: 1.7rem; }
+      :root, [data-theme="light"], [data-theme="dark"] { --mushaf-size: 1.75rem; }
     }
 
     .mushaf-card {
-      background: var(--surface);
+      background: var(--surface-paper);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.2rem 1.3rem 1.4rem;
+      border-radius: 16px;
+      padding: 1.25rem 1.4rem 1.6rem;
+      box-shadow: var(--card-shadow);
     }
 
     .card-meta {
@@ -271,7 +352,7 @@
     }
 
     .card-meta h2 {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       font-weight: 700;
     }
 
@@ -281,21 +362,51 @@
       gap: 0.4rem;
     }
 
+    /* إطار وترويسة اسم السورة بخط surah-name-v4-color */
+    .surah-banner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0.25rem auto 1rem;
+      padding: 0.45rem 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-2);
+      max-width: 440px;
+      text-align: center;
+    }
+
+    .surah-calligraphy {
+      font-family: "surah-name-v4-color", var(--mushaf-font);
+      font-size: 2.35rem;
+      line-height: 1.35;
+      color: var(--text);
+      font-feature-settings: "liga" 1, "clig" 1;
+    }
+
+    .surah-fallback {
+      font-family: var(--mushaf-font);
+      font-size: 1.75rem;
+      line-height: 1.5;
+      color: var(--c-usul);
+    }
+
     .basmalah {
       text-align: center;
-      font-family: "Amiri Quran", serif;
-      font-size: calc(var(--mushaf-size) * 0.9);
+      font-family: var(--mushaf-font);
+      font-size: calc(var(--mushaf-size) * 0.92);
       color: var(--c-usul);
-      margin: 0.25rem 0 1.25rem;
+      margin: 0.15rem 0 1.25rem;
     }
 
     .mushaf-text {
-      font-family: "Amiri Quran", serif;
+      font-family: var(--mushaf-font);
       font-size: var(--mushaf-size);
       line-height: 2.85;
       text-align: justify;
       text-justify: inter-word;
       word-spacing: 0.14em;
+      direction: rtl;
     }
 
     .mode-plain .mushaf-text,
@@ -303,7 +414,6 @@
       line-height: 2.35;
     }
 
-    /* Word & Ruby Annotations (preserves Arabic cursive ligatures) */
     ruby.q-word {
       ruby-position: over;
       ruby-align: center;
@@ -314,12 +424,10 @@
       transition: background 0.15s, outline 0.15s;
     }
 
-    ruby.q-word:hover {
-      background: rgba(255, 255, 255, 0.06);
-    }
+    ruby.q-word:hover { background: var(--hover-word); }
 
     ruby.q-word.selected {
-      outline: 2px solid #ffffff;
+      outline: 2px solid var(--selected-outline);
       outline-offset: 2px;
     }
 
@@ -350,16 +458,15 @@
 
     .rt-pill {
       display: inline-block;
-      padding: 0.05rem 0.34rem;
+      padding: 0.04rem 0.34rem;
       border-radius: 5px;
       font-size: 0.62rem;
       font-weight: 700;
       border: 1px solid currentColor;
-      background: rgba(9, 12, 18, 0.9);
+      background: var(--pill-bg);
       line-height: 1.25;
     }
 
-    /* Display Modes */
     .mode-plain ruby.q-word {
       background: transparent !important;
       color: inherit !important;
@@ -370,15 +477,14 @@
       display: none;
     }
 
-    /* Group coloring on words */
-    ruby.q-word.g-farsh  { background: var(--c-farsh-bg);  color: #fecaca; border-bottom: 2px solid var(--c-farsh); }
-    ruby.q-word.g-imalah { background: var(--c-imalah-bg); color: #a7f3d0; border-bottom: 2px solid var(--c-imalah); }
-    ruby.q-word.g-taqlil { background: var(--c-taqlil-bg); color: #d9f99d; border-bottom: 2px dashed var(--c-taqlil); }
-    ruby.q-word.g-sakt   { background: var(--c-sakt-bg);   color: #e9d5ff; border-bottom: 2px solid var(--c-sakt); }
-    ruby.q-word.g-ishmam { background: var(--c-ishmam-bg); color: #fbcfe8; border-bottom: 2px solid var(--c-ishmam); }
-    ruby.q-word.g-idgham { background: var(--c-idgham-bg); color: #bfdbfe; border-bottom: 2px dashed var(--c-idgham); }
-    ruby.q-word.g-hamz   { background: var(--c-hamz-bg);   color: #a5f3fc; border-bottom: 2px dotted var(--c-hamz); }
-    ruby.q-word.g-usul   { background: var(--c-usul-bg);   color: #fde68a; border-bottom: 2px dashed var(--c-usul); }
+    ruby.q-word.g-farsh  { background: var(--c-farsh-bg);  color: var(--c-farsh-text);  border-bottom: 2px solid var(--c-farsh); }
+    ruby.q-word.g-imalah { background: var(--c-imalah-bg); color: var(--c-imalah-text); border-bottom: 2px solid var(--c-imalah); }
+    ruby.q-word.g-taqlil { background: var(--c-taqlil-bg); color: var(--c-taqlil-text); border-bottom: 2px dashed var(--c-taqlil); }
+    ruby.q-word.g-sakt   { background: var(--c-sakt-bg);   color: var(--c-sakt-text);   border-bottom: 2px solid var(--c-sakt); }
+    ruby.q-word.g-ishmam { background: var(--c-ishmam-bg); color: var(--c-ishmam-text); border-bottom: 2px solid var(--c-ishmam); }
+    ruby.q-word.g-idgham { background: var(--c-idgham-bg); color: var(--c-idgham-text); border-bottom: 2px dashed var(--c-idgham); }
+    ruby.q-word.g-hamz   { background: var(--c-hamz-bg);   color: var(--c-hamz-text);   border-bottom: 2px dotted var(--c-hamz); }
+    ruby.q-word.g-usul   { background: var(--c-usul-bg);   color: var(--c-usul-text);   border-bottom: 2px dashed var(--c-usul); }
 
     ruby.q-word.has-queued::after {
       content: "✎";
@@ -391,21 +497,21 @@
 
     .ayah-end {
       display: inline-block;
-      font-family: "Amiri Quran", serif;
-      font-size: 0.76em;
+      font-family: var(--mushaf-font);
+      font-size: 0.78em;
       color: var(--c-usul);
       margin: 0 0.16em 0 0.34em;
       user-select: none;
     }
 
-    /* Inspector / Audit Drawer */
     .inspector {
       margin-top: 1.1rem;
       background: var(--surface);
-      border: 1px solid var(--c-usul);
+      border: 1.5px solid var(--c-usul);
       border-radius: 14px;
       padding: 1.1rem 1.25rem;
       display: none;
+      box-shadow: var(--card-shadow);
     }
 
     .inspector.open { display: block; }
@@ -422,8 +528,8 @@
     }
 
     .inspector-word {
-      font-family: "Amiri Quran", serif;
-      font-size: 1.9rem;
+      font-family: var(--mushaf-font);
+      font-size: 1.95rem;
       color: var(--c-usul);
     }
 
@@ -450,12 +556,11 @@
       font-size: 0.74rem;
       padding: 0.12rem 0.5rem;
       border-radius: 6px;
-      background: var(--bg);
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--muted);
     }
 
-    /* Quick Audit Form */
     .audit-form {
       margin-top: 0.9rem;
       padding: 0.9rem;
@@ -477,7 +582,6 @@
       margin-bottom: 0.65rem;
     }
 
-    /* 20-Riwayat Matrix inside Inspector */
     .matrix-wrap {
       margin-top: 0.9rem;
       overflow-x: auto;
@@ -487,7 +591,6 @@
       padding: 0.7rem;
     }
 
-    /* Grouped Mushaf Footnote Boxes (حاشية الصفحة بالأبواب) */
     .footnotes-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -501,6 +604,7 @@
       border-right: 4px solid var(--box-color, var(--c-usul));
       border-radius: 12px;
       padding: 0.85rem 1rem;
+      box-shadow: var(--card-shadow);
     }
 
     .footnote-box h3 {
@@ -533,12 +637,11 @@
     .fn-chip:hover { border-color: var(--box-color, var(--c-usul)); }
 
     .fn-chip .q-mini {
-      font-family: "Amiri Quran", serif;
-      font-size: 1.15rem;
+      font-family: var(--mushaf-font);
+      font-size: 1.2rem;
       color: var(--text);
     }
 
-    /* Tables & Audit Queue */
     .card-section {
       margin-top: 1.15rem;
       background: var(--surface);
@@ -546,6 +649,7 @@
       border-radius: 14px;
       padding: 1rem 1.2rem;
       overflow-x: auto;
+      box-shadow: var(--card-shadow);
     }
 
     .section-head {
@@ -580,8 +684,8 @@
     tbody tr:hover { background: var(--surface-2); }
 
     .quran-cell {
-      font-family: "Amiri Quran", serif;
-      font-size: 1.32rem;
+      font-family: var(--mushaf-font);
+      font-size: 1.38rem;
       white-space: nowrap;
     }
 
@@ -592,8 +696,8 @@
       font-size: 0.78rem;
       direction: ltr;
       text-align: left;
-      background: var(--bg);
-      color: #a7f3d0;
+      background: var(--code-bg);
+      color: var(--code-text);
       margin-top: 0.65rem;
     }
 
@@ -631,11 +735,12 @@
     <header>
       <div class="brand">
         <h1>مصحف القراءات العشر — qiraat-data</h1>
-        <p>عرض تفاعلي ملوّن بوسوم الإمالة والتقليل والسكت والإشمام والإدغام والفرش + أداة مراجعة وتدقيق</p>
+        <p>عرض تفاعلي بخط المصحف الرقمي ووسوم الإمالة والتقليل والسكت والإشمام والإدغام والفرش</p>
       </div>
       <div class="header-actions">
         <span class="badge">التغطية: <strong>20 رواية × 38 سورة</strong></span>
-        <button id="copyShareUrlBtn" type="button">نسخ رابط الصفحة</button>
+        <button id="themeToggleBtn" type="button">الوضع الليلي</button>
+        <button id="copyShareUrlBtn" type="button">نسخ الرابط</button>
       </div>
     </header>
 
@@ -657,6 +762,14 @@
       <div class="field hidden" id="riwaya2Wrap">
         <label for="riwaya2Select">الرواية الثانية (للمقارنة)</label>
         <select id="riwaya2Select"></select>
+      </div>
+
+      <div class="field">
+        <label for="fontSelect">خط المصحف</label>
+        <select id="fontSelect">
+          <option value="digitalkhatt">DigitalKhatt (خط المصحف الرقمي)</option>
+          <option value="amiri">Amiri Quran (أميري قرآن)</option>
+        </select>
       </div>
     </section>
 
@@ -728,6 +841,12 @@
   <script>
     const RAW_FALLBACK = "https://raw.githubusercontent.com/Youssef-osama33/qiraat-data/main/";
     const QUEUE_STORAGE_KEY = "qiraat_data_audit_queue_v1";
+    const PREFS_STORAGE_KEY = "qiraat_data_ui_prefs_v1";
+
+    const FONT_STACKS = {
+      digitalkhatt: '"DigitalKhatt", "Amiri Quran", serif',
+      amiri: '"Amiri Quran", serif'
+    };
 
     const SURAHS = [
       [1, "الفاتحة"], [78, "النبأ"], [79, "النازعات"], [80, "عبس"], [81, "التكوير"],
@@ -829,17 +948,24 @@
       { value: "farsh_fix", label: "فرش / تصحيح نص الكلمة (replace)", op: "replace", cat: "farsh", tag: "" }
     ];
 
+    const savedPrefs = (() => {
+      try { return JSON.parse(localStorage.getItem(PREFS_STORAGE_KEY) || "{}"); }
+      catch { return {}; }
+    })();
+
     const state = {
       surahId: 83,
       riwaya1: "khalaf_hamzah",
       riwaya2: "hafs",
       compare: false,
-      displayMode: "badges", // badges | colors | plain
+      displayMode: "badges",
       auditMode: false,
       tableFilter: "all",
-      fontSize: 2.05,
+      fontSize: 2.1,
+      theme: savedPrefs.theme === "dark" ? "dark" : "light",
+      fontKey: FONT_STACKS[savedPrefs.fontKey] ? savedPrefs.fontKey : "digitalkhatt",
       hiddenGroups: new Set(),
-      activeLoc: null
+      surahNameFontReady: false
     };
 
     const jsonCache = new Map();
@@ -853,6 +979,47 @@
       return String(s ?? "")
         .replace(/&/g, "&amp;").replace(/</g, "&lt;")
         .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem(PREFS_STORAGE_KEY, JSON.stringify({
+          theme: state.theme,
+          fontKey: state.fontKey
+        }));
+      } catch {}
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      const btn = document.getElementById("themeToggleBtn");
+      if (btn) btn.textContent = state.theme === "light" ? "الوضع الليلي" : "الوضع النهاري (أبيض)";
+    }
+
+    function applyFont() {
+      document.documentElement.style.setProperty("--mushaf-font", FONT_STACKS[state.fontKey]);
+    }
+
+    async function probeSurahNameFont() {
+      if (!document.fonts || !document.fonts.load) return;
+      try {
+        const loaded = await document.fonts.load('2rem "surah-name-v4-color"');
+        if (loaded && loaded.length > 0 && document.fonts.check('2rem "surah-name-v4-color"')) {
+          state.surahNameFontReady = true;
+          updateSurahBanners();
+        }
+      } catch {}
+    }
+
+    function updateSurahBanners() {
+      document.querySelectorAll(".surah-banner[data-surah-id]").forEach(el => {
+        const sid = Number(el.dataset.surahId);
+        if (state.surahNameFontReady) {
+          el.innerHTML = `<span class="surah-calligraphy" aria-label="سورة ${escapeHtml(getSurahName(sid))}">surah${pad3(sid)}</span>`;
+        } else {
+          el.innerHTML = `<span class="surah-fallback">سورة ${escapeHtml(getSurahName(sid))}</span>`;
+        }
+      });
     }
 
     function showToast(msg) {
@@ -885,17 +1052,9 @@
       return f ? f[1] : String(id);
     }
 
-    function getWordText(w) {
-      return w.text ?? w.uthmani ?? w.rendered_text ?? w.word ?? "";
-    }
-
-    function getWordLoc(w) {
-      return w.loc || w.base_loc || "";
-    }
-
-    function getAyahNumber(a, idx) {
-      return a.ayah_number ?? a.number ?? a.ayah ?? (idx + 1);
-    }
+    function getWordText(w) { return w.text ?? w.uthmani ?? w.rendered_text ?? w.word ?? ""; }
+    function getWordLoc(w) { return w.loc || w.base_loc || ""; }
+    function getAyahNumber(a, idx) { return a.ayah_number ?? a.number ?? a.ayah ?? (idx + 1); }
 
     async function fetchJson(relPath) {
       if (jsonCache.has(relPath)) return jsonCache.get(relPath);
@@ -954,7 +1113,6 @@
       return map;
     }
 
-    // كشف كل الأحكام الظاهرة على الكلمة من (usul_tags + reviewer_notes + علامات الضبط العثماني)
     function classifyWordSignals(riwayaId, wordText, entries) {
       const signals = [];
       const seenKeys = new Set();
@@ -972,7 +1130,6 @@
         });
       };
 
-      // 1. من ملف diffs
       for (const e of entries || []) {
         const allTags = [];
         for (const v of e.variants || []) {
@@ -980,12 +1137,8 @@
         }
 
         if (e.category === "farsh") addSignal("farsh");
+        for (const t of allTags) addSignal(t);
 
-        for (const t of allTags) {
-          addSignal(t);
-        }
-
-        // استنتاج ذكي من الملاحظات للروايات السبع التي قد تخلو من usul_tags
         const note = e.reviewer_notes || "";
         if (allTags.length === 0 && note) {
           if (/إمالة/.test(note)) addSignal("imalah");
@@ -1006,16 +1159,12 @@
         }
       }
 
-      // 2. كشف علامات الضبط العثماني مباشرة في النص (يفيد حفص والروايات الرقمية السبع)
-      if (wordText.includes("\u06dc")) addSignal("sakt");           // ۜ علامة السكت
-      if (wordText.includes("\u06ec")) addSignal("tashil");         // ◌۬ نقطة التسهيل
-      if (wordText.includes("\u06eb")) addSignal("ishmam");         // ◌۫ معين الإشمام
+      if (wordText.includes("\u06dc")) addSignal("sakt");
+      if (wordText.includes("\u06ec")) addSignal("tashil");
+      if (wordText.includes("\u06eb")) addSignal("ishmam");
       if (wordText.includes("\u065c") || wordText.includes("\u06ea")) {
-        // ◌ٜ / ◌۪ نقطة الإمالة أو التقليل في المصاحف العثمانية
         const hasImalahOrTaqlil = signals.some(s => s.group === "imalah" || s.group === "taqlil");
-        if (!hasImalahOrTaqlil) {
-          addSignal(riwayaId === "warsh_azraq" ? "taqlil" : "imalah");
-        }
+        if (!hasImalahOrTaqlil) addSignal(riwayaId === "warsh_azraq" ? "taqlil" : "imalah");
       }
 
       return signals;
@@ -1079,17 +1228,22 @@
           .map(q => q.entry.loc)
       );
 
+      const bannerContent = state.surahNameFontReady
+        ? `<span class="surah-calligraphy" aria-label="سورة ${escapeHtml(getSurahName(surahId))}">surah${pad3(surahId)}</span>`
+        : `<span class="surah-fallback">سورة ${escapeHtml(getSurahName(surahId))}</span>`;
+
       const card = document.createElement("article");
       card.className = "mushaf-card";
       card.innerHTML = `
         <div class="card-meta">
-          <h2>سورة ${getSurahName(surahId)} — ${meta.name}</h2>
+          <h2>${escapeHtml(meta.name)}</h2>
           <div class="meta-pills">
-            <span class="badge">المصدر: <strong>${meta.poem}</strong></span>
-            <span class="badge">العدّ: <strong>${schoolAr} (${toArabicDigits(ayahs.length)} آية)</strong></span>
+            <span class="badge">المصدر: <strong>${escapeHtml(meta.poem)}</strong></span>
+            <span class="badge">العدّ: <strong>${escapeHtml(schoolAr)} (${toArabicDigits(ayahs.length)} آية)</strong></span>
             ${riwayaId !== "hafs" ? `<span class="badge">المدخلات: <strong>${entries.length}</strong></span>` : ""}
           </div>
         </div>
+        <div class="surah-banner" data-surah-id="${Number(surahId)}">${bannerContent}</div>
         ${Number(surahId) !== 1 ? `<div class="basmalah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>` : ""}
         <div class="mushaf-text"></div>
       `;
@@ -1107,7 +1261,6 @@
             const hits = loc ? (diffsByLoc.get(loc) || []) : [];
             const signals = classifyWordSignals(riwayaId, wText, hits);
 
-            // إحصاء الأبواب وتجميع الحاشية للوحة الأولى
             const countedForWord = new Set();
             signals.forEach(sig => {
               if (!countedForWord.has(sig.group)) {
@@ -1147,7 +1300,6 @@
             ruby.addEventListener("click", () => {
               document.querySelectorAll("ruby.q-word.selected").forEach(el => el.classList.remove("selected"));
               ruby.classList.add("selected");
-              state.activeLoc = loc;
               openInspector({ riwayaId, surahId, loc, wordText: wText, hits, signals });
             });
 
@@ -1343,9 +1495,7 @@
         <div id="matrix20Container"></div>
       `;
 
-      document.getElementById("closeInspectorBtn").addEventListener("click", () => {
-        box.classList.remove("open");
-      });
+      document.getElementById("closeInspectorBtn").addEventListener("click", () => box.classList.remove("open"));
 
       const enableBtn = document.getElementById("enableAuditHereBtn");
       if (enableBtn) {
@@ -1407,8 +1557,7 @@
         });
 
         document.getElementById("copySingleJsonBtn").addEventListener("click", async () => {
-          const entry = buildEntryFromForm();
-          await copyText(JSON.stringify(entry, null, 2));
+          await copyText(JSON.stringify(buildEntryFromForm(), null, 2));
           showToast("تم نسخ JSON الكلمة");
         });
       }
@@ -1439,7 +1588,7 @@
             : `<span style="color:var(--muted);font-size:0.78rem;">موافق لحفص</span>`;
           const note = item.hits.map(h => h.reviewer_notes).filter(Boolean).join(" | ");
           return `
-            <tr style="${isDiff ? "background:rgba(251,191,36,0.06);" : ""}">
+            <tr style="${isDiff ? "background:var(--c-usul-bg);" : ""}">
               <td><strong>${escapeHtml(item.meta.name)}</strong></td>
               <td class="quran-cell">${escapeHtml(item.word)}</td>
               <td>${tagsHtml}</td>
@@ -1453,12 +1602,7 @@
             <h4 style="margin-bottom:0.55rem;font-size:0.88rem;">مقارنة الموضع <code>${escapeHtml(loc)}</code> في الـ 20 رواية</h4>
             <table>
               <thead>
-                <tr>
-                  <th>الرواية</th>
-                  <th>الكلمة</th>
-                  <th>الأحكام</th>
-                  <th>التفاصيل</th>
-                </tr>
+                <tr><th>الرواية</th><th>الكلمة</th><th>الأحكام</th><th>التفاصيل</th></tr>
               </thead>
               <tbody>${rows}</tbody>
             </table>
@@ -1614,10 +1758,14 @@
 
     function initUI() {
       readUrlState();
+      applyTheme();
+      applyFont();
+      probeSurahNameFont();
 
       const surahSel = document.getElementById("surahSelect");
       const r1Sel = document.getElementById("riwayaSelect");
       const r2Sel = document.getElementById("riwaya2Select");
+      const fontSel = document.getElementById("fontSelect");
 
       SURAHS.forEach(([id, name]) => {
         const opt = document.createElement("option");
@@ -1637,6 +1785,19 @@
       surahSel.value = state.surahId;
       r1Sel.value = state.riwaya1;
       r2Sel.value = state.riwaya2;
+      fontSel.value = state.fontKey;
+
+      fontSel.addEventListener("change", e => {
+        state.fontKey = e.target.value;
+        applyFont();
+        savePrefs();
+      });
+
+      document.getElementById("themeToggleBtn").addEventListener("click", () => {
+        state.theme = state.theme === "light" ? "dark" : "light";
+        applyTheme();
+        savePrefs();
+      });
 
       const setSurahByOffset = delta => {
         const idx = SURAHS.findIndex(s => s[0] === state.surahId);
@@ -1703,7 +1864,7 @@
       });
 
       document.getElementById("fontUpBtn").addEventListener("click", () => {
-        state.fontSize = Math.min(3.3, +(state.fontSize + 0.2).toFixed(2));
+        state.fontSize = Math.min(3.4, +(state.fontSize + 0.2).toFixed(2));
         document.documentElement.style.setProperty("--mushaf-size", `${state.fontSize}rem`);
       });
 
