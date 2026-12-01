@@ -37,13 +37,13 @@ EXT_B_WASL_RE = re.compile(r"[\u0870-\u087f][\u06ec\u065c]?")
 DURI_WASL_RE = re.compile(r"((?:^|[وفبكل][\u064e-\u0650]?))ا[\u064e-\u0650]?[\u06ec\u06ea]")
 # فتحة على ألف الوصل قبل اللام في الدوري (مثل كَاَلْفَرَاشِ -> كَٱلْفَرَاشِ)
 DURI_AL_WASL_RE = re.compile(r"((?:^|[وفبكل][\u064e-\u0650]?))ا[\u064e-\u0650](?=ل)")
-# هيكل الكلمات التي يسقط فيها الخط المغربي الشدّة على اللام رسماً فقط
+# هيكل الكلمات التي يسقط فيها الخط المغربي الفتحة والشدّة على اللام رسماً فقط
 MAGHRIBI_LAM_SKELETONS = {
     "الله", "والله", "فالله", "بالله", "تالله", "لله", "ولله", "فلله",
     "الذي", "والذي", "فالذي", "كالذي", "بالذي", "للذي",
     "الذين", "والذين", "فالذين", "بالذين", "للذين",
     "التي", "والتي", "فالتي", "بالتي", "للتي",
-    "اليل", "واليل", "فاليل", "باليل", "الليل", "والليل",
+    "اليل", "واليل", "فاليل", "باليل", "الليل", "والليل", "بالليل", "كالليل",
 }
 # حركات وتشكيل عام لاستخراج الهيكل الساكن للمحاذاة
 HARAKAT_RE = re.compile(
@@ -113,26 +113,27 @@ def strict_compare_key(word: str, context_base: str = "") -> str:
             s = s.replace("\u0656", "\u0650\u06e6")
     # توحيد همزة الوصل مع الألف العارية
     s = s.replace("ٱ", "ا")
-    # إزالة التطويل وعلامات الإقلاب والصفر المستدير والسكون
+    # إزالة التطويل وعلامات الإقلاب الطرفية والصفر المستدير والسكون
     s = s.replace("\u0640", "")
-    s = s.replace("\u06e2", "").replace("\u06ed", "")
+    s = s.replace("\u06e2", "")
+    # الإبقاء على U+06ED إن سبق الألف المقصورة (علامة تقليل في خط الدوري) وإزالته إن كان إقلاباً
+    s = re.sub(r"\u06ed(?!ى)", "", s)
     s = s.replace("\u06df", "").replace("\u06e0", "")
     s = s.replace("\u0652", "")
     return s
 
 
 def is_orthographic_noise(base_uthmani: str, rw_tok: str) -> bool:
-    """استبعاد الفروق الخطية الصرفة (مثل سقوط شدّة اللام في الخط المغربي على لله والذين)."""
+    """استبعاد الفروق الخطية الصرفة (مثل سقوط فتحة وشدّة اللام في الخط المغربي على لله والذين)."""
     b_clean = clean_display_word(base_uthmani)
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(rw_tok, b_clean)
     if b_key == r_key:
         return True
-    # في NFC تأتي الحركة (فتحة/كسرة/ضمة) قبل الشدّة، لذا نطابق ل + حركة اختيارية + شدّة
     if skeleton_key(b_clean) in MAGHRIBI_LAM_SKELETONS:
-        b_no_lam_shadda = re.sub(r"ل([\u064e-\u0650]?)\u0651", r"ل\1", b_key)
-        r_no_lam_shadda = re.sub(r"ل([\u064e-\u0650]?)\u0651", r"ل\1", r_key)
-        if b_no_lam_shadda == r_no_lam_shadda:
+        b_norm = re.sub(r"ل[\u064e\u0651]+(?=[لهذتي])", "ل", b_key)
+        r_norm = re.sub(r"ل[\u064e\u0651]+(?=[لهذتي])", "ل", r_key)
+        if b_norm == r_norm:
             return True
     return False
 
@@ -153,11 +154,24 @@ def classify_entry(
     if b_key.endswith("م") and r_key in (b_key + "\u064f\u06e5", b_key + "\u064fو"):
         return "usul", ["meem_jam_silah"]
 
-    # 3. الإمالة أو التقليل (نقطة U+065C أو دائرة U+06EA)
-    if ("\u065c" in r_key and "\u065c" not in b_key) or (
+    # 3. الإمالة والتقليل حسب اصطلاح كل مصحف من مصاحف مجمع الملك فهد
+    if riwaya_id == "duri_abu_amr":
+        if "\u06ea" in r_key and "\u06ea" not in b_key:
+            return "usul", ["imalah"]
+        if "\u06edى" in r_key and "\u06edى" not in b_key:
+            return "usul", ["taqlil"]
+    elif riwaya_id == "susi":
+        if "\u065c" in r_key and "\u065c" not in b_key:
+            return "usul", ["imalah"]
+        if "\u06ea" in r_key and "\u06ea" not in b_key:
+            return "usul", ["taqlil"]
+    elif riwaya_id == "warsh_azraq":
+        if "\u065c" in r_key and "\u065c" not in b_key:
+            return "usul", ["taqlil"]
+    elif ("\u065c" in r_key and "\u065c" not in b_key) or (
         "\u06ea" in r_key and "\u06ea" not in b_key
     ):
-        return "usul", ["taqlil" if riwaya_id == "warsh_azraq" else "imalah"]
+        return "usul", ["imalah"]
 
     return "farsh", []
 
@@ -190,6 +204,12 @@ def tokenize_surah_text(mushaf_data: dict[str, Any], surah_id: int) -> list[str]
             t = clean_display_word(raw)
             if t:
                 tokens.append(t)
+
+    # إزالة البسملة المدرجة خطأً في مطلع آية 1 لغير الفاتحة في المصدر (مثل سورة القدر 97 في قنبل)
+    if surah_id != 1 and len(tokens) >= 4:
+        if [skeleton_key(t) for t in tokens[:4]] == ["بسم", "الله", "الرحمن", "الرحيم"]:
+            tokens = tokens[4:]
+
     return tokens
 
 
@@ -227,6 +247,8 @@ def extract_surah_diffs(
     ) -> None:
         base_text = base_word["uthmani"]
         variant_text = finalize_variant_text(base_text, raw_variant) if op == "replace" else raw_variant
+        if not variant_text:
+            return
         if op == "replace":
             if unicodedata.normalize("NFC", variant_text) == unicodedata.normalize("NFC", base_text):
                 return
@@ -369,7 +391,6 @@ def main() -> int:
         usul_count = 0
         total_warnings: list[str] = []
         rare_chars: Counter[str] = Counter()
-        rare_samples: dict[str, list[str]] = {}
         non_replace: list[str] = []
         samples: dict[int, list[dict[str, Any]]] = {}
 
@@ -394,10 +415,7 @@ def main() -> int:
                 for ch in vtxt:
                     cp = ord(ch)
                     if cp not in range(0x0621, 0x0656) and cp not in (0x0670, 0x0671, 0x06E5, 0x06E6):
-                        tag = f"U+{cp:04X}"
-                        rare_chars[tag] += 1
-                        if tag in ("U+0020", "U+06ED", "U+06EA") and len(rare_samples.get(tag, [])) < 3:
-                            rare_samples.setdefault(tag, []).append(f"{e['loc']}({e['base_text']}->{vtxt})")
+                        rare_chars[f"U+{cp:04X}"] += 1
 
             total_warnings.extend(warns)
             if sid in (1, 101):
@@ -437,8 +455,6 @@ def main() -> int:
             print(f"  s{sid:03d} ({len(s_entries)}): {preview or 'NONE'}")
         if non_replace:
             print(f"  non_replace({len(non_replace)}): {', '.join(non_replace[:4])}")
-        for tag, exs in rare_samples.items():
-            print(f"  sample[{tag}]: {', '.join(exs)}")
 
     if args.write:
         print(f"\nDone: wrote {written_count} file(s), preserved {skipped_existing} existing file(s).")
