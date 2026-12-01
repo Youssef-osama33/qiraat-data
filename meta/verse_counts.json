@@ -175,6 +175,77 @@
       "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
       "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 5, "shami": 5 },
       "differences": []
+    },
+        {
+      "surah_id": 97,
+      "status": "reviewed",
+      "source": "إتحاف فضلاء البشر للدمياطي، والفرائد الحسان للقاضي",
+      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 6, "basri": 5, "shami": 6 },
+      "differences": [
+        {
+          "loc": "97:3:2",
+          "phrase": "لَيْلَةُ ٱلْقَدْرِ (الثالثة)",
+          "counted_by": ["makki", "shami"],
+          "omitted_by": ["kufi", "madani_1", "madani_2", "basri"]
+        }
+      ]
+    },
+    {
+      "surah_id": 106,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي، وفنون الأفنان لابن الجوزي (الشامي = الدمشقي)",
+      "totals": { "kufi": 4, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 4, "shami": 4 },
+      "differences": [
+        {
+          "loc": "106:4:4",
+          "phrase": "جُوعٍۢ",
+          "counted_by": ["madani_1", "madani_2", "makki"],
+          "omitted_by": ["kufi", "basri", "shami"]
+        }
+      ]
+    },
+    {
+      "surah_id": 107,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (الشامي = الدمشقي؛ وخالفه الحمصي فعدّها)",
+      "totals": { "kufi": 7, "madani_1": 6, "madani_2": 6, "makki": 6, "basri": 7, "shami": 6 },
+      "differences": [
+        {
+          "loc": "107:6:3",
+          "phrase": "يُرَآءُونَ",
+          "counted_by": ["kufi", "basri"],
+          "omitted_by": ["madani_1", "madani_2", "makki", "shami"]
+        }
+      ]
+    },
+    {
+      "surah_id": 112,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي، والقول الوجيز للمخللاتي",
+      "totals": { "kufi": 4, "madani_1": 4, "madani_2": 4, "makki": 5, "basri": 4, "shami": 5 },
+      "differences": [
+        {
+          "loc": "112:3:2",
+          "phrase": "يَلِدْ",
+          "counted_by": ["makki", "shami"],
+          "omitted_by": ["kufi", "madani_1", "madani_2", "basri"]
+        }
+      ]
+    },
+    {
+      "surah_id": 114,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي، والبيان في عدّ آي القرآن للداني",
+      "totals": { "kufi": 6, "madani_1": 6, "madani_2": 6, "makki": 7, "basri": 6, "shami": 7 },
+      "differences": [
+        {
+          "loc": "114:4:3",
+          "phrase": "ٱلْوَسْوَاسِ",
+          "counted_by": ["makki", "shami"],
+          "omitted_by": ["kufi", "madani_1", "madani_2", "basri"]
+        }
+      ]
     }
+
   ]
 }
