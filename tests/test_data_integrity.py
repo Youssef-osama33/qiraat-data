@@ -1,12 +1,29 @@
+from __future__ import annotations
+
 from collections import Counter
 import json
+import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scripts.validate import validate_all
+from scripts.compile_riwayat import compile_surah
+from scripts.validate import (
+    BaseIndexFile,
+    BaseSurahFile,
+    NarratorsFile,
+    RenderedSurahFile,
+    RiwayaSurahDiffFile,
+    VerseCountsFile,
+    validate_all,
+)
+
+
+def _nfc(text: str) -> str:
+    return unicodedata.normalize("NFC", text)
 
 
 def test_all_data_passes_validation() -> None:
@@ -14,14 +31,42 @@ def test_all_data_passes_validation() -> None:
     assert errors == [], "Validation errors found:\n" + "\n".join(errors)
 
 
-def test_hafs_base_covers_fatihah_and_juz_amma() -> None:
-    index = json.loads(
-        (ROOT / "text" / "hafs_base" / "index.json").read_text(encoding="utf-8")
-    )
+def test_hafs_base_structure_continuity_and_totals() -> None:
+    base_dir = ROOT / "text" / "hafs_base"
+    index = json.loads((base_dir / "index.json").read_text(encoding="utf-8"))
+
     assert index["surah_count"] == 38
     assert index["total_ayahs"] == 571
     surah_ids = [s["surah_id"] for s in index["surahs"]]
     assert surah_ids == [1, *range(78, 115)]
+
+    actual_total_ayahs = 0
+    actual_total_words = 0
+
+    for entry in index["surahs"]:
+        sid = entry["surah_id"]
+        surah = json.loads((base_dir / entry["file"]).read_text(encoding="utf-8"))
+        ayah_nums = [a["ayah_kufi"] for a in surah["ayahs"]]
+        assert ayah_nums == list(range(1, len(ayah_nums) + 1)), (
+            f"Non-contiguous ayah numbers in surah {sid}"
+        )
+
+        word_count = 0
+        for ayah in surah["ayahs"]:
+            assert len(ayah["words"]) >= 1, f"Empty ayah {sid}:{ayah['ayah_kufi']}"
+            for w in ayah["words"]:
+                assert w["uthmani"] == w["uthmani"].strip(), f"Edge whitespace at {w['loc']}"
+                assert w["imlaei"] == w["imlaei"].strip(), f"Edge whitespace in imlaei at {w['loc']}"
+                assert "  " not in w["uthmani"], f"Double space at {w['loc']}"
+                word_count += 1
+
+        assert len(surah["ayahs"]) == entry["ayah_count"]
+        assert word_count == entry["word_count"]
+        actual_total_ayahs += len(surah["ayahs"])
+        actual_total_words += word_count
+
+    assert actual_total_ayahs == index["total_ayahs"]
+    assert actual_total_words == index["total_words"]
 
 
 def test_fatihah_word_and_ayah_counts() -> None:
@@ -33,19 +78,204 @@ def test_fatihah_word_and_ayah_counts() -> None:
     assert total_words == 29
 
 
-def test_rendered_warsh_and_qaloon_fatihah() -> None:
+def test_verse_counts_invariants_and_kufi_boundary_law() -> None:
+    base_dir = ROOT / "text" / "hafs_base"
+    index = json.loads((base_dir / "index.json").read_text(encoding="utf-8"))
+    vc = json.loads((ROOT / "meta" / "verse_counts.json").read_text(encoding="utf-8"))
+    narrators = json.loads((ROOT / "meta" / "narrators.json").read_text(encoding="utf-8"))
+
+    # 1. Coverage & strict ascending order
+    base_kufi = {s["surah_id"]: s["ayah_count"] for s in index["surahs"]}
+    vc_ids = [s["surah_id"] for s in vc["surahs"]]
+    assert vc_ids == sorted(vc_ids), "meta/verse_counts.json surahs must be sorted ascending"
+    vc_kufi = {s["surah_id"]: s["totals"]["kufi"] for s in vc["surahs"]}
+    assert vc_kufi == base_kufi
+
+    # 2. Every narrator's verse_count_school must exist in verse_counts.json
+    schools = set(vc["schools"])
+    for r in narrators["riwayat"]:
+        assert r["verse_count_school"] in schools, (
+            f"Unknown school '{r['verse_count_school']}' for narrator '{r['id']}'"
+        )
+
+    # 3. Per-surah semantic & Kufi boundary checks
+    for surah_vc in vc["surahs"]:
+        sid = surah_vc["surah_id"]
+        if surah_vc["status"] in ("reviewed", "verified"):
+            assert surah_vc.get("source", "").strip(), f"Surah {sid} missing source citation"
+
+        if not surah_vc["differences"]:
+            assert len(set(surah_vc["totals"].values())) == 1, (
+                f"Surah {sid} has differing totals but no differences listed"
+            )
+            continue
+
+        base_surah = json.loads((base_dir / f"{sid:03d}.json").read_text(encoding="utf-8"))
+        loc_meta: dict[str, tuple[str, bool]] = {}
+        for ayah in base_surah["ayahs"]:
+            last_w = len(ayah["words"])
+            for w in ayah["words"]:
+                loc_meta[w["loc"]] = (w["uthmani"], w["w"] == last_w)
+
+        for diff in surah_vc["differences"]:
+            loc = diff["loc"]
+            assert loc.startswith(f"{sid}:"), f"Cross-surah loc {loc} inside surah {sid}"
+            assert diff["counted_by"] and diff["omitted_by"], (
+                f"Trivial non-differing entry at {loc}"
+            )
+            assert loc in loc_meta, f"Missing loc {loc} in text/hafs_base/{sid:03d}.json"
+
+            uthmani_token, is_kufi_ayah_end = loc_meta[loc]
+            assert _nfc(uthmani_token) in _nfc(diff["phrase"]), (
+                f"Phrase '{diff['phrase']}' does not contain base token '{uthmani_token}' at {loc}"
+            )
+            # قانون الفاصلة الكوفية: المعدود عند الكوفي لازم يكون آخر كلمة في آيته، والمتروك لازم وسط آية
+            kufi_counts_it = "kufi" in diff["counted_by"]
+            assert kufi_counts_it == is_kufi_ayah_end, (
+                f"Kufi boundary violation at {loc}: kufi_counts={kufi_counts_it} "
+                f"but is_kufi_ayah_end={is_kufi_ayah_end}"
+            )
+
+
+def test_diffs_quality_and_evidence_policy() -> None:
+    diffs_dir = ROOT / "diffs"
+    for diff_file in sorted(diffs_dir.glob("*/*.json")):
+        doc = json.loads(diff_file.read_text(encoding="utf-8"))
+        rel = diff_file.relative_to(ROOT)
+
+        for entry in doc["entries"]:
+            op = entry["op"]
+            variants = entry["variants"]
+            if op == "replace":
+                assert _nfc(variants[0]["text"]) != _nfc(entry["base_text"]), (
+                    f"[{rel}] No-op replace at {entry['loc']}; use feature_only if text is unchanged"
+                )
+            elif op == "feature_only":
+                has_tags = any(v.get("usul_tags") for v in variants)
+                assert has_tags, f"[{rel}] feature_only entry without usul_tags at {entry['loc']}"
+
+            if entry["status"] in ("reviewed", "verified"):
+                assert entry["evidence"].get("bayt_text", "").strip(), (
+                    f"[{rel}] Reviewed entry missing evidence.bayt_text at {entry['loc']}"
+                )
+                assert entry.get("reviewer_notes", "").strip(), (
+                    f"[{rel}] Reviewed entry missing reviewer_notes at {entry['loc']}"
+                )
+
+
+def test_rendered_mirror_and_no_orphans() -> None:
+    diffs_dir = ROOT / "diffs"
+    rendered_dir = ROOT / "rendered"
+
+    diff_pairs = {
+        (p.parent.name, p.name) for p in diffs_dir.glob("*/*.json")
+    }
+    rendered_pairs = {
+        (p.parent.name, p.name)
+        for p in rendered_dir.glob("*/*.json")
+    }
+    assert rendered_pairs == diff_pairs, (
+        f"Mismatch between diffs/ and rendered/: "
+        f"missing={diff_pairs - rendered_pairs}, orphans={rendered_pairs - diff_pairs}"
+    )
+
+    rendered_index = json.loads((rendered_dir / "index.json").read_text(encoding="utf-8"))
+    expected_map: dict[str, list[int]] = {}
+    for riwaya_id, filename in sorted(rendered_pairs):
+        expected_map.setdefault(riwaya_id, []).append(int(filename.removesuffix(".json")))
+    assert rendered_index["riwayat"] == expected_map
+
+    # Spot checks on compiled Al-Fatihah text
     warsh = json.loads(
-        (ROOT / "rendered" / "warsh_azraq" / "001.json").read_text(encoding="utf-8")
+        (rendered_dir / "warsh_azraq" / "001.json").read_text(encoding="utf-8")
     )
     ayah4 = next(a for a in warsh["ayahs"] if a["ayah_kufi"] == 4)
     assert ayah4["words"][0]["text"] == "مَلِكِ"
     assert ayah4["text_uthmani"].startswith("مَلِكِ ")
 
     qaloon = json.loads(
-        (ROOT / "rendered" / "qaloon" / "001.json").read_text(encoding="utf-8")
+        (rendered_dir / "qaloon" / "001.json").read_text(encoding="utf-8")
     )
     ayah7 = next(a for a in qaloon["ayahs"] if a["ayah_kufi"] == 7)
     assert "meem_jam_silah" in ayah7["words"][3]["usul_tags"]
+
+
+def test_exported_schemas_match_pydantic_models() -> None:
+    schemas_dir = ROOT / "schemas"
+    expected = {
+        "narrators.schema.json": NarratorsFile,
+        "base_surah.schema.json": BaseSurahFile,
+        "base_index.schema.json": BaseIndexFile,
+        "verse_counts.schema.json": VerseCountsFile,
+        "riwaya_diff.schema.json": RiwayaSurahDiffFile,
+        "rendered_surah.schema.json": RenderedSurahFile,
+    }
+    for filename, model in expected.items():
+        path = schemas_dir / filename
+        assert path.exists(), f"Missing exported schema: schemas/{filename}"
+        actual = json.loads(path.read_text(encoding="utf-8"))
+        assert actual == model.model_json_schema(), (
+            f"schemas/{filename} is out of sync with Pydantic model; re-run export_schemas()"
+        )
+
+
+def test_compile_surah_operations_unit() -> None:
+    dummy_base = {
+        "surah_id": 1,
+        "name_ar": "تجريبية",
+        "ayahs": [
+            {
+                "ayah_kufi": 1,
+                "words": [
+                    {"w": 1, "loc": "1:1:1", "uthmani": "أ", "imlaei": "ا"},
+                    {"w": 2, "loc": "1:1:2", "uthmani": "ب", "imlaei": "ب"},
+                    {"w": 3, "loc": "1:1:3", "uthmani": "ج", "imlaei": "ج"},
+                    {"w": 4, "loc": "1:1:4", "uthmani": "د", "imlaei": "د"},
+                ],
+            }
+        ],
+    }
+    dummy_diff = {
+        "riwaya_id": "test_riwaya",
+        "source_poem": "shatibiyyah",
+        "entries": [
+            {
+                "loc": "1:1:1",
+                "op": "replace",
+                "category": "farsh",
+                "status": "reviewed",
+                "variants": [{"text": "أَ", "condition": "always", "usul_tags": []}],
+            },
+            {
+                "loc": "1:1:2",
+                "op": "delete",
+                "category": "farsh",
+                "status": "reviewed",
+                "variants": [{"text": "ب", "condition": "always", "usul_tags": []}],
+            },
+            {
+                "loc": "1:1:3",
+                "op": "insert",
+                "category": "farsh",
+                "status": "reviewed",
+                "variants": [{"text": "ج2", "condition": "always", "usul_tags": []}],
+            },
+            {
+                "loc": "1:1:4",
+                "op": "feature_only",
+                "category": "usul",
+                "status": "draft",
+                "variants": [{"text": "د", "condition": "always", "usul_tags": ["imalah"]}],
+            },
+        ],
+    }
+    out = compile_surah(dummy_base, dummy_diff)
+    ayah = out["ayahs"][0]
+    assert ayah["text_uthmani"] == "أَ ج ج2 د"
+    assert ayah["words"][0]["text"] == "أَ"
+    assert ayah["words"][1]["deleted"] is True
+    assert ayah["words"][2]["inserted_after"] == ["ج2"]
+    assert ayah["words"][3]["usul_tags"] == ["imalah"]
 
 
 def test_narrators_registry_complete() -> None:
@@ -55,6 +285,10 @@ def test_narrators_registry_complete() -> None:
     assert len(riwayat) == 20
     assert sum(1 for r in riwayat if r["source_poem"] == "shatibiyyah") == 14
     assert sum(1 for r in riwayat if r["source_poem"] == "durrah") == 6
+
+    ids = [r["id"] for r in riwayat]
+    assert len(set(ids)) == 20
+    assert all(re.fullmatch(r"[a-z0-9_]+", rid) for rid in ids)
 
     qari_counts = Counter(r["qari_id"] for r in riwayat)
     assert len(qari_counts) == 10
