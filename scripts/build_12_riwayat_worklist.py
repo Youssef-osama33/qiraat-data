@@ -62,7 +62,7 @@ def uthmani_fuzzy_key(word: str) -> str:
     )
     if len(s) <= 1:
         return s
-    # حذف الألف والياء الوسطية لتوحيد (مالك/ملك، الصراط/الصرط، أدراك/أدريك، السماوات/السموت)
+    # حذف الألف الوسطية لتوحيد (مالك/ملك، الصراط/الصرط، أدراك/أدريك، السماوات/السموت)
     head = s[0]
     tail = s[1:].replace("ا", "")
     return head + tail
@@ -79,7 +79,7 @@ def match_phrase_in_ayah(
     surah_ayahs: dict[int, list[dict[str, Any]]],
     ayah_num: int,
 ) -> tuple[list[dict[str, Any]] | None, str]:
-    """يطابق العبارة ضد كلمات الآية (مع أول كلمة من الآية التالية لحالات الإدغام العابر كالرحيم مالك)."""
+    """يطابق العبارة ضد كلمات الآية (مع أول كلمتين من الآية التالية لحالات الإدغام العابر كالرحيم مالك)."""
     raw_tokens = [t for t in phrase.strip().split() if uthmani_fuzzy_key(t)]
     if not raw_tokens or ayah_num not in surah_ayahs:
         return None, "empty_or_missing_ayah"
@@ -132,7 +132,16 @@ def main() -> int:
 
     for sid in scope_surahs:
         s_doc = json.loads((BASE_DIR / f"{sid:03d}.json").read_text(encoding="utf-8"))
-         base_ayahs[sid] = {a["ayah_number"]: a["words"] for a in s_doc["ayahs"]}
+        base_ayahs[sid] = {
+            int(
+                a.get("ayah_number")
+                or a.get("ayah")
+                or a.get("number")
+                or a["words"][0]["loc"].split(":")[1]
+            ): a["words"]
+            for a in s_doc["ayahs"]
+            if a.get("words")
+        }
 
     q_doc = fetch_gz_json("https://quranpedia.net/dumps/qiraat.json.gz")
 
@@ -218,7 +227,11 @@ def main() -> int:
         print(f"  {rid_name:<15} : {riwaya_clean_counts[rid_name]} entries")
 
     print("\n=== 3. Surahs with Verified Entries (38-surah map) ===")
-    summary_pairs = [f"s{sid:03d}:{surah_valid_counts[sid]}" for sid in scope_surahs if surah_valid_counts[sid] > 0]
+    summary_pairs = [
+        f"s{sid:03d}:{surah_valid_counts[sid]}"
+        for sid in scope_surahs
+        if surah_valid_counts[sid] > 0
+    ]
     zero_surahs = [f"{sid:03d}" for sid in scope_surahs if surah_valid_counts[sid] == 0]
     print("  With entries:", ", ".join(summary_pairs))
     print(f"  Zero entries ({len(zero_surahs)}): {', '.join(zero_surahs) or 'NONE'}")
