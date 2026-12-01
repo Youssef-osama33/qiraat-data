@@ -107,6 +107,20 @@
       "differences": []
     },
     {
+      "surah_id": 97,
+      "status": "reviewed",
+      "source": "إتحاف فضلاء البشر للدمياطي، والفرائد الحسان للقاضي",
+      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 6, "basri": 5, "shami": 6 },
+      "differences": [
+        {
+          "loc": "97:3:2",
+          "phrase": "لَيْلَةُ ٱلْقَدْرِ (الثالثة)",
+          "counted_by": ["makki", "shami"],
+          "omitted_by": ["kufi", "madani_1", "madani_2", "basri"]
+        }
+      ]
+    },
+    {
       "surah_id": 100,
       "status": "draft",
       "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
@@ -121,7 +135,6 @@
       "differences": []
     },
     {
-          {
       "surah_id": 103,
       "status": "reviewed",
       "source": "الفرائد الحسان للقاضي (وَالْعَصْرِ دَعْ لِلثَّانِ عَكْسُ الْحَقِّ)",
@@ -140,8 +153,6 @@
           "omitted_by": ["kufi", "madani_1", "makki", "basri", "shami"]
         }
       ]
-    }
-
     },
     {
       "surah_id": 104,
@@ -156,55 +167,6 @@
       "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
       "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 5, "shami": 5 },
       "differences": []
-    },
-    {
-      "surah_id": 108,
-      "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
-      "totals": { "kufi": 3, "madani_1": 3, "madani_2": 3, "makki": 3, "basri": 3, "shami": 3 },
-      "differences": []
-    },
-    {
-      "surah_id": 109,
-      "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
-      "totals": { "kufi": 6, "madani_1": 6, "madani_2": 6, "makki": 6, "basri": 6, "shami": 6 },
-      "differences": []
-    },
-    {
-      "surah_id": 110,
-      "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
-      "totals": { "kufi": 3, "madani_1": 3, "madani_2": 3, "makki": 3, "basri": 3, "shami": 3 },
-      "differences": []
-    },
-    {
-      "surah_id": 111,
-      "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
-      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 5, "shami": 5 },
-      "differences": []
-    },
-    {
-      "surah_id": 113,
-      "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
-      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 5, "shami": 5 },
-      "differences": []
-    },
-        {
-      "surah_id": 97,
-      "status": "reviewed",
-      "source": "إتحاف فضلاء البشر للدمياطي، والفرائد الحسان للقاضي",
-      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 6, "basri": 5, "shami": 6 },
-      "differences": [
-        {
-          "loc": "97:3:2",
-          "phrase": "لَيْلَةُ ٱلْقَدْرِ (الثالثة)",
-          "counted_by": ["makki", "shami"],
-          "omitted_by": ["kufi", "madani_1", "madani_2", "basri"]
-        }
-      ]
     },
     {
       "surah_id": 106,
@@ -235,6 +197,34 @@
       ]
     },
     {
+      "surah_id": 108,
+      "status": "draft",
+      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "totals": { "kufi": 3, "madani_1": 3, "madani_2": 3, "makki": 3, "basri": 3, "shami": 3 },
+      "differences": []
+    },
+    {
+      "surah_id": 109,
+      "status": "draft",
+      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "totals": { "kufi": 6, "madani_1": 6, "madani_2": 6, "makki": 6, "basri": 6, "shami": 6 },
+      "differences": []
+    },
+    {
+      "surah_id": 110,
+      "status": "draft",
+      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "totals": { "kufi": 3, "madani_1": 3, "madani_2": 3, "makki": 3, "basri": 3, "shami": 3 },
+      "differences": []
+    },
+    {
+      "surah_id": 111,
+      "status": "draft",
+      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 5, "shami": 5 },
+      "differences": []
+    },
+    {
       "surah_id": 112,
       "status": "reviewed",
       "source": "الفرائد الحسان للقاضي، والقول الوجيز للمخللاتي",
@@ -247,6 +237,13 @@
           "omitted_by": ["kufi", "madani_1", "madani_2", "basri"]
         }
       ]
+    },
+    {
+      "surah_id": 113,
+      "status": "draft",
+      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "totals": { "kufi": 5, "madani_1": 5, "madani_2": 5, "makki": 5, "basri": 5, "shami": 5 },
+      "differences": []
     },
     {
       "surah_id": 114,
@@ -262,6 +259,5 @@
         }
       ]
     }
-
   ]
 }
