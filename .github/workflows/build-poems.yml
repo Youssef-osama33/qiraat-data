@@ -1,0 +1,35 @@
+name: Build Poems
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check inputs and build poems
+        run: |
+          test -f meta/poems/raw/shatibiyyah.txt
+          test -f meta/poems/raw/durrah.txt
+          python scripts/build_poems.py
+
+      - name: Upload generated JSON
+        uses: actions/upload-artifact@v4
+        with:
+          name: poem-json
+          path: |
+            meta/poems/shatibiyyah.json
+            meta/poems/durrah.json
+          if-no-files-found: error
