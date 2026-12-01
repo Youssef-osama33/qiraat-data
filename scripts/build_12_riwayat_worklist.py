@@ -1,18 +1,20 @@
 from __future__ import annotations
 
+import argparse
 import gzip
 import json
 import re
 import sys
 import unicodedata
 import urllib.request
-from collections import Counter, defaultdict
+from collections import defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = ROOT / "text" / "hafs_base"
+DIFFS_DIR = ROOT / "diffs"
 USER_AGENT = "qiraat-data-worklist/0.3 (+https://github.com/Youssef-osama33/qiraat-data)"
 
 MISSING_12_MAP: dict[int, str] = {
@@ -36,6 +38,24 @@ HARAKAT_RE = re.compile(
 PUNCT_RE = re.compile(r"[^\u0621-\u064a\u0671\s]")
 
 
+def parse_surah_spec(spec: str) -> list[int]:
+    """يحلّل نطاقاً مثل '100-106' أو '90-95,97' إلى قائمة مرتّبة من أرقام السور."""
+    result: set[int] = set()
+    for part in spec.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if "-" in part:
+            start_s, end_s = part.split("-", 1)
+            start, end = int(start_s.strip()), int(end_s.strip())
+            if start > end:
+                start, end = end, start
+            result.update(range(start, end + 1))
+        else:
+            result.add(int(part))
+    return sorted(result)
+
+
 def fetch_gz_json(url: str) -> dict[str, Any]:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=45) as resp:
@@ -43,7 +63,6 @@ def fetch_gz_json(url: str) -> dict[str, Any]:
 
 
 def uthmani_fuzzy_key(word: str) -> str:
-    """مفتاح مطابقة بين الإملائي (qiraat.json.gz) والعثماني (hafs_base) بحذف الألفات الوسطية والتشكيل."""
     s = unicodedata.normalize("NFC", word)
     s = HARAKAT_RE.sub("", s)
     s = PUNCT_RE.sub("", s).strip()
@@ -62,10 +81,7 @@ def uthmani_fuzzy_key(word: str) -> str:
     )
     if len(s) <= 1:
         return s
-    # حذف الألف الوسطية لتوحيد (مالك/ملك، الصراط/الصرط، أدراك/أدريك، السماوات/السموت)
-    head = s[0]
-    tail = s[1:].replace("ا", "")
-    return head + tail
+    return s[0] + s[1:].replace("ا", "")
 
 
 def strip_alef_ya(key: str) -> str:
@@ -79,12 +95,10 @@ def match_phrase_in_ayah(
     surah_ayahs: dict[int, list[dict[str, Any]]],
     ayah_num: int,
 ) -> tuple[list[dict[str, Any]] | None, str]:
-    """يطابق العبارة ضد كلمات الآية (مع أول كلمتين من الآية التالية لحالات الإدغام العابر كالرحيم مالك)."""
     raw_tokens = [t for t in phrase.strip().split() if uthmani_fuzzy_key(t)]
     if not raw_tokens or ayah_num not in surah_ayahs:
         return None, "empty_or_missing_ayah"
 
-    # نافذة البحث: كلمات الآية الحالية + أول كلمتين من الآية التالية (للإدغام أو الوصل)
     window = list(surah_ayahs[ayah_num])
     if (ayah_num + 1) in surah_ayahs:
         window.extend(surah_ayahs[ayah_num + 1][:2])
@@ -93,19 +107,16 @@ def match_phrase_in_ayah(
     w_keys = [uthmani_fuzzy_key(w["uthmani"]) for w in window]
     n = len(p_keys)
 
-    # 1. مطابقة دقيقة بالمفتاح العثماني-الإملائي
     for i in range(len(window) - n + 1):
         if w_keys[i : i + n] == p_keys:
             return window[i : i + n], "exact"
 
-    # 2. مطابقة مرنة بحذف حروف العلة الوسطية (مثل أَدْرَاكَ vs أَدْرَىٰكَ، صَلَاة vs صَلَوٰة)
     p_cons = [strip_alef_ya(k) for k in p_keys]
     w_cons = [strip_alef_ya(k) for k in w_keys]
     for i in range(len(window) - n + 1):
         if w_cons[i : i + n] == p_cons and all(len(c) >= 2 for c in p_cons):
             return window[i : i + n], "consonant"
 
-    # 3. مطابقة تشابه عالية (>= 0.80) على مستوى النافذة لاكتشاف فروق رسم طفيفة مع منع التلوّث
     p_joined = " ".join(p_keys)
     best_ratio = 0.0
     best_slice: list[dict[str, Any]] | None = None
@@ -126,11 +137,25 @@ def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
-    index = json.loads((BASE_DIR / "index.json").read_text(encoding="utf-8"))
-    scope_surahs = [s["surah_id"] for s in index["surahs"]]
-    base_ayahs: dict[int, dict[int, list[dict[str, Any]]]] = {}
+    parser = argparse.ArgumentParser(
+        description="Print sanitized 12-riwayat worklist for a target surah range."
+    )
+    parser.add_argument(
+        "--surahs",
+        default="100-106",
+        help="Surah range/list, e.g. '100-106' or '90-99' (default: 100-106).",
+    )
+    args = parser.parse_args()
 
-    for sid in scope_surahs:
+    index = json.loads((BASE_DIR / "index.json").read_text(encoding="utf-8"))
+    available = {s["surah_id"] for s in index["surahs"]}
+    target_surahs = [sid for sid in parse_surah_spec(args.surahs) if sid in available]
+    if not target_surahs:
+        print(f"No valid in-scope surahs matched '{args.surahs}'.")
+        return 1
+
+    base_ayahs: dict[int, dict[int, list[dict[str, Any]]]] = {}
+    for sid in target_surahs:
         s_doc = json.loads((BASE_DIR / f"{sid:03d}.json").read_text(encoding="utf-8"))
         base_ayahs[sid] = {
             int(
@@ -144,12 +169,8 @@ def main() -> int:
         }
 
     q_doc = fetch_gz_json("https://quranpedia.net/dumps/qiraat.json.gz")
-
-    valid_blocks = 0
-    rejected_blocks: list[str] = []
-    riwaya_clean_counts: Counter[str] = Counter()
-    surah_valid_counts: Counter[int] = Counter()
     verified_queue: dict[int, list[dict[str, Any]]] = defaultdict(list)
+    rejected_count = 0
 
     for item in q_doc["data"]:
         sid = item.get("surah")
@@ -159,17 +180,12 @@ def main() -> int:
 
         for block in item.get("qiraat", []):
             ayah_word = (block.get("ayah_word") or "").strip()
-
-            # استخراج قراءة حفص (rawi=10) واستبعاد الموافِق لحفص
             hafs_texts: set[str] = set()
             variants_for_12: list[tuple[str, list[str]]] = []
 
             for q in block.get("qiraat", []):
                 q_text = (q.get("qiraa_text") or "").strip()
-                rawi_ids = [
-                    (rw.get("rawi") or {}).get("id")
-                    for rw in q.get("rewayat", [])
-                ]
+                rawi_ids = [(rw.get("rawi") or {}).get("id") for rw in q.get("rewayat", [])]
                 if 10 in rawi_ids:
                     hafs_texts.add(q_text)
 
@@ -192,65 +208,31 @@ def main() -> int:
                 ayah_word, base_ayahs[sid], ayah
             )
             if matched_words is None:
-                rejected_blocks.append(f"{sid}:{ayah} [{ayah_word}] ({match_mode})")
+                rejected_count += 1
                 continue
-
-            valid_blocks += 1
-            surah_valid_counts[sid] += 1
-            locs = [w["loc"] for w in matched_words]
-            base_uthmani = " ".join(w["uthmani"] for w in matched_words)
-
-            for _, r_list in variants_for_12:
-                for rid_name in r_list:
-                    riwaya_clean_counts[rid_name] += 1
 
             verified_queue[sid].append(
                 {
-                    "locs": locs,
-                    "base_uthmani": base_uthmani,
-                    "ayah_word": ayah_word,
+                    "locs": [w["loc"] for w in matched_words],
+                    "base_uthmani": " ".join(w["uthmani"] for w in matched_words),
                     "match_mode": match_mode,
                     "variants": variants_for_12,
                 }
             )
 
-    print("=== 1. Sanitization Summary (12 Missing Riwayat, 38 Surahs) ===")
-    print(f"Valid matched blocks : {valid_blocks}")
-    print(f"Rejected/contaminated: {len(rejected_blocks)}")
-    if rejected_blocks:
-        print("Rejected samples (up to 10):")
-        for r in rejected_blocks[:10]:
-            print(f"  - {r}")
+    print(f"=== Worklist ({args.surahs}) | surahs={len(target_surahs)} | rejected_contaminated={rejected_count} ===")
+    bazzi_dir = DIFFS_DIR / "bazzi"
 
-    print("\n=== 2. Clean Verified Divergence Count per Missing Riwaya ===")
-    for _, rid_name in sorted(MISSING_12_MAP.items()):
-        print(f"  {rid_name:<15} : {riwaya_clean_counts[rid_name]} entries")
-
-    print("\n=== 3. Surahs with Verified Entries (38-surah map) ===")
-    summary_pairs = [
-        f"s{sid:03d}:{surah_valid_counts[sid]}"
-        for sid in scope_surahs
-        if surah_valid_counts[sid] > 0
-    ]
-    zero_surahs = [f"{sid:03d}" for sid in scope_surahs if surah_valid_counts[sid] == 0]
-    print("  With entries:", ", ".join(summary_pairs))
-    print(f"  Zero entries ({len(zero_surahs)}): {', '.join(zero_surahs) or 'NONE'}")
-
-    print("\n=== 4. Batch 2 Worklist: Surahs 100-111, 113-114 ===")
-    batch2_surahs = [s for s in range(100, 115) if s != 112]
-    bazzi_dir = ROOT / "diffs" / "bazzi"
-
-    for sid in batch2_surahs:
+    for sid in target_surahs:
         rows = verified_queue.get(sid, [])
         bazzi_doc = json.loads((bazzi_dir / f"{sid:03d}.json").read_text(encoding="utf-8"))
-        meem_locs = [
-            f"{e['loc']}({e['base_text']}->{e['variants'][0]['text']})"
-            for e in bazzi_doc["entries"]
-            if "meem_jam_silah" in e["variants"][0].get("usul_tags", [])
-        ]
-        print(f"\n--- Surah {sid:03d} | qiraat_blocks={len(rows)} | abu_jafar_meem={len(meem_locs)} ---")
-        if meem_locs:
-            print(f"  [meem_jam_silah] {', '.join(meem_locs)}")
+        meem_count = sum(
+            1 for e in bazzi_doc["entries"] if "meem_jam_silah" in e["variants"][0].get("usul_tags", [])
+        )
+        qasr_count = sum(
+            1 for e in bazzi_doc["entries"] if "madd_munfasil_qasr" in e["variants"][0].get("usul_tags", [])
+        )
+        print(f"\n--- Surah {sid:03d} | blocks={len(rows)} | bazzi_usul(meem={meem_count}, qasr={qasr_count}) ---")
         for row in rows:
             loc_str = "+".join(row["locs"])
             print(f"  [{loc_str}] base='{row['base_uthmani']}' ({row['match_mode']})")
