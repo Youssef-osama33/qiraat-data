@@ -1,0 +1,73 @@
+name: Extract Quranpedia Draft Diffs
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run (audit only) or write (generate drafts, compile & commit)"
+        required: true
+        default: "dry-run"
+        type: choice
+        options:
+          - dry-run
+          - write
+      riwayat:
+        description: "Comma-separated riwaya IDs or 'all'"
+        required: false
+        default: "all"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run extractor
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          RIWAYAT: ${{ github.event.inputs.riwayat }}
+        run: |
+          if [ "$MODE" = "write" ]; then
+            python scripts/extract_quranpedia_diffs.py --riwayat "$RIWAYAT" --write > extract_report.txt
+          else
+            python scripts/extract_quranpedia_diffs.py --riwayat "$RIWAYAT" > extract_report.txt
+          fi
+          cat extract_report.txt
+          {
+            echo '```text'
+            cat extract_report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Compile & Validate (write mode only)
+        if: ${{ github.event.inputs.mode == 'write' }}
+        run: |
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+
+      - name: Commit generated drafts & rendered files
+        if: ${{ github.event.inputs.mode == 'write' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add diffs/ rendered/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Extract draft diffs from Quranpedia dumps (${{ github.event.inputs.riwayat }})"
+            git push
+          fi
