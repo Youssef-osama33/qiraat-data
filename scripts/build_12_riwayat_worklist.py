@@ -236,13 +236,24 @@ def main() -> int:
     print("  With entries:", ", ".join(summary_pairs))
     print(f"  Zero entries ({len(zero_surahs)}): {', '.join(zero_surahs) or 'NONE'}")
 
-    print("\n=== 4. Full Verified Worklist: Surah 001 (Al-Fatihah) & Surahs 112-114 ===")
-    for sid in (1, 112, 113, 114):
+        print("\n=== 4. Batch 2 Worklist: Surahs 100-111, 113-114 ===")
+    batch2_surahs = [s for s in range(100, 115) if s != 112]
+    bazzi_dir = ROOT / "diffs" / "bazzi"
+
+    for sid in batch2_surahs:
         rows = verified_queue.get(sid, [])
-        print(f"\n--- Surah {sid:03d} ({len(rows)} blocks) ---")
+        bazzi_doc = json.loads((bazzi_dir / f"{sid:03d}.json").read_text(encoding="utf-8"))
+        meem_locs = [
+            f"{e['loc']}({e['base_text']}->{e['variants'][0]['text']})"
+            for e in bazzi_doc["entries"]
+            if "meem_jam_silah" in e["variants"][0].get("usul_tags", [])
+        ]
+        print(f"\n--- Surah {sid:03d} | qiraat_blocks={len(rows)} | abu_jafar_meem={len(meem_locs)} ---")
+        if meem_locs:
+            print(f"  [meem_jam_silah] {', '.join(meem_locs)}")
         for row in rows:
             loc_str = "+".join(row["locs"])
-            print(f"  [{loc_str}] base='{row['base_uthmani']}' (mode={row['match_mode']})")
+            print(f"  [{loc_str}] base='{row['base_uthmani']}' ({row['match_mode']})")
             for q_text, r_list in row["variants"]:
                 print(f"    -> {', '.join(r_list)} :: {q_text}")
 
