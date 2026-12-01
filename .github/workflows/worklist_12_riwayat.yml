@@ -1,0 +1,26 @@
+name: Build 12-Riwayat Verified Worklist
+
+on:
+  workflow_dispatch:
+
+jobs:
+  worklist:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 12-riwayat worklist sanitizer
+        run: |
+          python scripts/build_12_riwayat_worklist.py > worklist_12.txt
+          cat worklist_12.txt
+          {
+            echo '```text'
+            cat worklist_12.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
