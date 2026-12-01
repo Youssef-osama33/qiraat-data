@@ -15,7 +15,8 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = ROOT / "text" / "hafs_base"
 DIFFS_DIR = ROOT / "diffs"
-USER_AGENT = "qiraat-data-extractor/0.2 (+https://github.com/Youssef-osama33/qiraat-data)"
+USER_AGENT = "qiraat-data-extractor/0.2.1 (+https://github.com/Youssef-osama33/qiraat-data)"
+AUTO_NOTE_MARKER = "Auto-extracted draft from Quranpedia"
 
 RIWAYA_MUSHAF_MAP: dict[str, int] = {
     "warsh_azraq": 4,
@@ -68,11 +69,10 @@ def clean_display_word(word: str) -> str:
     s = EXT_B_WASL_RE.sub("ٱ", s)
     s = DURI_WASL_RE.sub(r"\1ٱ", s)
     s = DURI_AL_WASL_RE.sub(r"\1ٱ", s)
-    # تنوين مفتوح/متتابع في خطوط مجمع الملك فهد -> تنوين قياسي
+    # التنوين المتتابع في خطوط مجمع الملك فهد (U+08F0..F2، وU+0657 فتح، وU+065E ضم) -> تنوين قياسي
     s = s.replace("\u08f0", "\u064b").replace("\u08f1", "\u064c").replace("\u08f2", "\u064d")
-    s = s.replace("\u065e", "\u064c")  # ٞ -> ٌ
-    # الضمة المقلوبة (صلة هاء الضمير في الدوري وقنبل) -> ضمة + واو صلة قياسية
-    s = re.sub(r"\u064f?\u0657", "\u064f\u06e5", s)
+    s = s.replace("\u0657", "\u064b")  # تنوين فتح متتابع في مصحفي الدوري وقنبل
+    s = s.replace("\u065e", "\u064c")  # تنوين ضم متتابع في مصحفي الدوري وقنبل
     # ياء أردية -> ألف مقصورة، وياء متبوعة بألف خنجرية في الخط المغربي -> ىٰ
     s = s.replace("\u06d2", "ى")
     s = s.replace("ي\u0670", "ى\u0670")
@@ -103,20 +103,23 @@ def skeleton_key(word: str) -> str:
 def strict_compare_key(word: str, context_base: str = "") -> str:
     """مفتاح مقارنة يعزل فروق الخط الصرفة مع الحفاظ على فروق القراءة."""
     s = clean_display_word(word)
-    # فكّ آ الناتجة عن NFC إلى (ا + مدّ) لتوحيد التعامل مع المدّ المنفصل والمتصل
-    s = s.replace("\u0622", "ا\u0653")
     # توحيد رمز الكسرتين/الصلة المتتابع U+0656 حسب سياق الكلمة الأصلية
     if "\u0656" in s:
         if "\u064d" in context_base:
             s = s.replace("\u0656", "\u064d")
         elif "\u06e6" in context_base:
             s = s.replace("\u0656", "\u0650\u06e6")
+    # توحيد موضع تنوين الفتح في الخط المغربي (مِهَٰداً -> مِهَٰدًا، حَبّاً -> حَبًّا) ثم إعادة ترتيب NFC
+    s = s.replace("ا\u064b", "\u064bا").replace("ى\u064b", "\u064bى")
+    s = unicodedata.normalize("NFC", s)
+    # فكّ آ الناتجة عن NFC إلى (ا + مدّ) لتوحيد التعامل مع المدّ المنفصل والمتصل
+    s = s.replace("\u0622", "ا\u0653")
     # توحيد همزة الوصل مع الألف العارية
     s = s.replace("ٱ", "ا")
     # إزالة التطويل وعلامات الإقلاب الطرفية والصفر المستدير والسكون
     s = s.replace("\u0640", "")
     s = s.replace("\u06e2", "")
-    # الإبقاء على U+06ED إن سبق الألف المقصورة (علامة تقليل في خط الدوري) وإزالته إن كان إقلاباً
+    # الإبقاء على U+06ED إن سبق الألف المقصورة (علامة تقليل في خط الدوري) وإزالته إن كان إقلاباً/متتابعاً
     s = re.sub(r"\u06ed(?!ى)", "", s)
     s = s.replace("\u06df", "").replace("\u06e0", "")
     s = s.replace("\u0652", "")
@@ -124,7 +127,7 @@ def strict_compare_key(word: str, context_base: str = "") -> str:
 
 
 def is_orthographic_noise(base_uthmani: str, rw_tok: str) -> bool:
-    """استبعاد الفروق الخطية الصرفة (مثل سقوط فتحة وشدّة اللام في الخط المغربي على لله والذين)."""
+    """استبعاد الفروق الخطية الصرفة (تطابق مفتاح المقارنة أو سقوط فتحة وشدّة اللام في الخط المغربي)."""
     b_clean = clean_display_word(base_uthmani)
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(rw_tok, b_clean)
@@ -143,18 +146,34 @@ def classify_entry(
 ) -> tuple[str, list[str]]:
     """تصنيف أولي تلقائي بين الأصول الواضحة والفرش (يبقى status=draft للمراجعة)."""
     b_clean = clean_display_word(base_uthmani)
+    r_clean = clean_display_word(rw_tok)
     b_key = strict_compare_key(b_clean, b_clean)
-    r_key = strict_compare_key(rw_tok, b_clean)
+    r_key = strict_compare_key(r_clean, b_clean)
 
     # 1. قصر المد المنفصل أو صلة كبرى (حذف علامة المدّ في آخر الكلمة فقط)
     if b_key.endswith("\u0653") and b_key[:-1] == r_key:
         return "usul", ["madd_munfasil_qasr"]
 
-    # 2. صلة ميم الجمع (عَلَيْهِمْ -> عَلَيْهِمُۥ)
-    if b_key.endswith("م") and r_key in (b_key + "\u064f\u06e5", b_key + "\u064fو"):
+    # 2. صلة ميم الجمع (الصغرى والكبرى قبل الهمز مثل عَلَيْهِمُۥ ووَخَلَقْنَٰكُمُۥٓ)
+    if b_key.endswith("م") and r_key in (
+        b_key + "\u064f\u06e5",
+        b_key + "\u064f\u06e5\u0653",
+        b_key + "\u064fو",
+        b_key + "\u064fو\u0653",
+    ):
         return "usul", ["meem_jam_silah"]
 
-    # 3. الإمالة والتقليل حسب اصطلاح كل مصحف من مصاحف مجمع الملك فهد
+    # 3. النقل في ورش (مثل ٱلْأَرْضَ -> ٱلَارْضَ، ٱلْإِنسَٰنِ -> ٱلِانسَٰنِ)
+    if riwaya_id == "warsh_azraq":
+        if re.search(r"ل\u0652?[أإ]", b_clean) and not re.search(r"[أإ]", r_clean):
+            return "usul", ["naql"]
+
+    # 4. إبدال الهمز الساكن (ورش والسوسي مثل يُؤْمِنُونَ -> يُومِنُونَ، مَأْكُولٍ -> مَاكُولٍ)
+    if riwaya_id in ("warsh_azraq", "susi"):
+        if re.search(r"[أؤئ]\u0652", b_clean) and not re.search(r"[أؤئ]", r_clean):
+            return "usul", ["ibdal"]
+
+    # 5. الإمالة والتقليل حسب اصطلاح كل مصحف من مصاحف مجمع الملك فهد
     if riwaya_id == "duri_abu_amr":
         if "\u06ea" in r_key and "\u06ea" not in b_key:
             return "usul", ["imalah"]
@@ -182,6 +201,22 @@ def finalize_variant_text(base_uthmani: str, rw_tok: str) -> str:
     if "\u0656" in s and "\u064d" in base_uthmani:
         s = s.replace("\u0656", "\u064d")
     return unicodedata.normalize("NFC", s)
+
+
+def is_auto_draft_file(path: Path) -> bool:
+    """يتحقق أن الملف مسودة مولّدة آلياً بالكامل لحماية الملفات المحررة يدوياً أو المراجَعة."""
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    entries = doc.get("entries", [])
+    if not entries:
+        return True
+    return all(
+        e.get("status") == "draft"
+        and AUTO_NOTE_MARKER in (e.get("reviewer_notes") or "")
+        for e in entries
+    )
 
 
 def tokenize_surah_text(mushaf_data: dict[str, Any], surah_id: int) -> list[str]:
@@ -238,7 +273,7 @@ def extract_surah_diffs(
     seen_keys: set[tuple[str, str]] = set()
     warnings: list[str] = []
     note = (
-        f"Auto-extracted draft from Quranpedia (https://quranpedia.net, "
+        f"{AUTO_NOTE_MARKER} (https://quranpedia.net, "
         f"dump {dump_version}, mushafs-{mushaf_id}); pending Shatibiyyah verification."
     )
 
@@ -348,9 +383,9 @@ def main() -> int:
         help="Write generated draft JSON files to diffs/ (default is dry-run).",
     )
     parser.add_argument(
-        "--overwrite",
+        "--overwrite-drafts",
         action="store_true",
-        help="Overwrite existing files in diffs/ (default: preserve existing files).",
+        help="Safely overwrite existing auto-extracted draft files while preserving curated/reviewed files.",
     )
     args = parser.parse_args()
 
@@ -373,7 +408,8 @@ def main() -> int:
 
     manifest = fetch_json("https://quranpedia.net/dumps/manifest.json")
     dump_version = str(manifest.get("version", "unknown"))
-    print(f"Quranpedia dump version: {dump_version} | mode: {'WRITE' if args.write else 'DRY-RUN'}")
+    mode_label = "WRITE" + (" (overwrite-drafts)" if args.overwrite_drafts else "") if args.write else "DRY-RUN"
+    print(f"Quranpedia dump version: {dump_version} | mode: {mode_label}")
 
     qp_hafs = fetch_json("https://quranpedia.net/dumps/mushafs-1.json.gz")["data"]
     qp_hafs_tokens_by_surah = {
@@ -381,7 +417,7 @@ def main() -> int:
     }
 
     written_count = 0
-    skipped_existing = 0
+    preserved_count = 0
 
     for riwaya_id in selected:
         mid = RIWAYA_MUSHAF_MAP[riwaya_id]
@@ -391,7 +427,6 @@ def main() -> int:
         usul_count = 0
         total_warnings: list[str] = []
         rare_chars: Counter[str] = Counter()
-        non_replace: list[str] = []
         samples: dict[int, list[dict[str, Any]]] = {}
 
         for sid in surah_ids:
@@ -409,25 +444,23 @@ def main() -> int:
                     usul_count += 1
                 else:
                     farsh_count += 1
-                vtxt = e["variants"][0]["text"]
-                if e["op"] != "replace":
-                    non_replace.append(f"{e['loc']}:{e['op']}({e['base_text']}->{vtxt})")
-                for ch in vtxt:
+                for ch in e["variants"][0]["text"]:
                     cp = ord(ch)
                     if cp not in range(0x0621, 0x0656) and cp not in (0x0670, 0x0671, 0x06E5, 0x06E6):
                         rare_chars[f"U+{cp:04X}"] += 1
 
             total_warnings.extend(warns)
-            if sid in (1, 101):
+            if sid in (1, 78):
                 samples[sid] = entries
 
             if args.write:
                 out_dir = DIFFS_DIR / riwaya_id
                 out_dir.mkdir(parents=True, exist_ok=True)
                 out_file = out_dir / f"{sid:03d}.json"
-                if out_file.exists() and not args.overwrite:
-                    skipped_existing += 1
-                    continue
+                if out_file.exists():
+                    if not (args.overwrite_drafts and is_auto_draft_file(out_file)):
+                        preserved_count += 1
+                        continue
                 payload = {
                     "schema_version": "1.0.0",
                     "riwaya_id": riwaya_id,
@@ -446,18 +479,16 @@ def main() -> int:
         print(
             f"\n=== {riwaya_id} (mushafs-{mid}) | total={total} (farsh={farsh_count}, usul={usul_count}) | warnings={len(total_warnings)} | rare=[{top_rare}] ==="
         )
-        for sid in (1, 101):
+        for sid in (1, 78):
             s_entries = samples.get(sid, [])
             preview = ", ".join(
                 f"{e['loc']}[{e['category'][0]}]({e['base_text']}->{e['variants'][0]['text']})"
                 for e in s_entries[:6]
             )
             print(f"  s{sid:03d} ({len(s_entries)}): {preview or 'NONE'}")
-        if non_replace:
-            print(f"  non_replace({len(non_replace)}): {', '.join(non_replace[:4])}")
 
     if args.write:
-        print(f"\nDone: wrote {written_count} file(s), preserved {skipped_existing} existing file(s).")
+        print(f"\nDone: wrote {written_count} file(s), preserved {preserved_count} curated/existing file(s).")
     return 0
 
 
