@@ -121,11 +121,27 @@
       "differences": []
     },
     {
+          {
       "surah_id": 103,
-      "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (وَالْعَصْرِ دَعْ لِلثَّانِ عَكْسُ الْحَقِّ)",
       "totals": { "kufi": 3, "madani_1": 3, "madani_2": 3, "makki": 3, "basri": 3, "shami": 3 },
-      "differences": []
+      "differences": [
+        {
+          "loc": "103:1:1",
+          "phrase": "وَٱلْعَصْرِ",
+          "counted_by": ["kufi", "madani_1", "makki", "basri", "shami"],
+          "omitted_by": ["madani_2"]
+        },
+        {
+          "loc": "103:3:7",
+          "phrase": "بِٱلْحَقِّ",
+          "counted_by": ["madani_2"],
+          "omitted_by": ["kufi", "madani_1", "makki", "basri", "shami"]
+        }
+      ]
+    }
+
     },
     {
       "surah_id": 104,
