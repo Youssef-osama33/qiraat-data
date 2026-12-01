@@ -9,19 +9,40 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b0e14;
-      --surface: #121722;
-      --surface-2: #192030;
-      --border: #252e42;
-      --text: #e8edf5;
-      --muted: #93a1b8;
-      --gold: #e0b354;
-      --gold-bg: rgba(224, 179, 84, 0.14);
-      --teal: #38bdf8;
-      --teal-bg: rgba(56, 189, 248, 0.13);
-      --emerald: #34d399;
-      --danger: #f87171;
-      --mushaf-size: 2rem;
+      --bg: #090c12;
+      --surface: #111622;
+      --surface-2: #171e2e;
+      --surface-3: #1e273b;
+      --border: #263147;
+      --text: #edf2f9;
+      --muted: #93a3bc;
+
+      /* ألوان دلالية حسب أبواب القراءات */
+      --c-farsh: #f87171;
+      --c-farsh-bg: rgba(248, 113, 113, 0.14);
+
+      --c-imalah: #34d399;
+      --c-imalah-bg: rgba(52, 211, 153, 0.14);
+
+      --c-taqlil: #a3e635;
+      --c-taqlil-bg: rgba(163, 230, 53, 0.14);
+
+      --c-sakt: #c084fc;
+      --c-sakt-bg: rgba(192, 132, 252, 0.16);
+
+      --c-ishmam: #f472b6;
+      --c-ishmam-bg: rgba(244, 114, 182, 0.15);
+
+      --c-idgham: #60a5fa;
+      --c-idgham-bg: rgba(96, 165, 250, 0.15);
+
+      --c-hamz: #22d3ee;
+      --c-hamz-bg: rgba(34, 211, 238, 0.14);
+
+      --c-usul: #fbbf24;
+      --c-usul-bg: rgba(251, 191, 36, 0.14);
+
+      --mushaf-size: 2.05rem;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -30,25 +51,26 @@
       background: var(--bg);
       color: var(--text);
       font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
     }
 
     .container {
-      max-width: 1120px;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 1.25rem 1rem 4rem;
+      padding: 1rem 1rem 4.5rem;
     }
 
+    /* Header */
     header {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
-      padding-bottom: 1rem;
+      padding-bottom: 0.9rem;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1rem;
     }
 
     .brand h1 {
@@ -62,13 +84,20 @@
       color: var(--muted);
     }
 
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
     .badge {
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.25rem 0.65rem;
+      padding: 0.24rem 0.62rem;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       background: var(--surface-2);
       border: 1px solid var(--border);
       color: var(--muted);
@@ -76,88 +105,138 @@
 
     .badge strong { color: var(--text); }
 
+    /* Controls */
     .controls {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
       gap: 0.75rem;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1rem;
-      margin-bottom: 1rem;
+      padding: 0.95rem;
+      margin-bottom: 0.85rem;
     }
 
     .field {
       display: flex;
       flex-direction: column;
-      gap: 0.35rem;
+      gap: 0.3rem;
     }
 
     .field label {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       color: var(--muted);
       font-weight: 500;
     }
 
-    select, button {
+    .surah-nav {
+      display: flex;
+      gap: 0.35rem;
+    }
+
+    .surah-nav select { flex: 1; min-width: 0; }
+
+    select, button, input, textarea {
       background: var(--surface-2);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 0.55rem 0.75rem;
+      padding: 0.5rem 0.72rem;
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       outline: none;
-      transition: border-color 0.15s, background 0.15s;
+      transition: border-color 0.15s, background 0.15s, transform 0.1s;
     }
 
-    select:focus, button:hover {
-      border-color: var(--gold);
-      cursor: pointer;
+    select:focus, input:focus, textarea:focus, button:hover {
+      border-color: var(--c-usul);
     }
 
+    button { cursor: pointer; white-space: nowrap; }
+    button:active { transform: scale(0.98); }
+
+    button.active {
+      background: var(--c-usul-bg);
+      border-color: var(--c-usul);
+      color: var(--c-usul);
+      font-weight: 600;
+    }
+
+    button.primary {
+      background: rgba(52, 211, 153, 0.16);
+      border-color: var(--c-imalah);
+      color: var(--c-imalah);
+      font-weight: 600;
+    }
+
+    button.danger {
+      background: var(--c-farsh-bg);
+      border-color: var(--c-farsh);
+      color: var(--c-farsh);
+    }
+
+    /* Toolbar & Rule Filter Chips */
     .toolbar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
+      gap: 0.65rem;
+      margin-bottom: 0.8rem;
     }
 
     .btn-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem;
+      gap: 0.45rem;
       align-items: center;
     }
 
-    button.active {
-      background: var(--gold-bg);
-      border-color: var(--gold);
-      color: var(--gold);
-      font-weight: 600;
-    }
-
-    .legend {
+    .legend-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.75rem;
-      font-size: 0.8rem;
-      color: var(--muted);
+      gap: 0.45rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.6rem 0.75rem;
+      margin-bottom: 1rem;
+      align-items: center;
     }
+
+    .rule-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.28rem 0.62rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .rule-chip .count {
+      font-size: 0.72rem;
+      color: var(--muted);
+      background: var(--bg);
+      padding: 0.04rem 0.42rem;
+      border-radius: 999px;
+    }
+
+    .rule-chip.off { opacity: 0.38; text-decoration: line-through; }
 
     .dot {
       display: inline-block;
       width: 9px;
       height: 9px;
       border-radius: 50%;
-      margin-left: 0.35rem;
+      flex-shrink: 0;
     }
 
-    .dot-farsh { background: var(--gold); }
-    .dot-usul { background: var(--teal); }
-
+    /* Mushaf Panels */
     .grid-panels {
       display: grid;
       grid-template-columns: 1fr;
@@ -168,16 +247,16 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 860px) {
       .grid-panels.compare { grid-template-columns: 1fr; }
-      :root { --mushaf-size: 1.65rem; }
+      :root { --mushaf-size: 1.7rem; }
     }
 
     .mushaf-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 1.25rem 1.35rem;
+      padding: 1.2rem 1.3rem 1.4rem;
     }
 
     .card-meta {
@@ -186,8 +265,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.5rem;
-      padding-bottom: 0.85rem;
-      margin-bottom: 1rem;
+      padding-bottom: 0.8rem;
+      margin-bottom: 0.9rem;
       border-bottom: 1px solid var(--border);
     }
 
@@ -205,68 +284,127 @@
     .basmalah {
       text-align: center;
       font-family: "Amiri Quran", serif;
-      font-size: calc(var(--mushaf-size) * 0.92);
-      color: var(--gold);
-      margin: 0.25rem 0 1.1rem;
+      font-size: calc(var(--mushaf-size) * 0.9);
+      color: var(--c-usul);
+      margin: 0.25rem 0 1.25rem;
     }
 
     .mushaf-text {
       font-family: "Amiri Quran", serif;
       font-size: var(--mushaf-size);
-      line-height: 2.35;
+      line-height: 2.85;
       text-align: justify;
       text-justify: inter-word;
-      word-spacing: 0.12em;
+      word-spacing: 0.14em;
     }
 
-    .word {
-      display: inline;
-      padding: 0 0.12em;
-      border-radius: 6px;
-      transition: background 0.15s;
+    .mode-plain .mushaf-text,
+    .mode-colors .mushaf-text {
+      line-height: 2.35;
     }
 
-    .highlights-on .word.diff-farsh {
-      background: var(--gold-bg);
-      color: #fde68a;
-      border-bottom: 2px solid var(--gold);
+    /* Word & Ruby Annotations (preserves Arabic cursive ligatures) */
+    ruby.q-word {
+      ruby-position: over;
+      ruby-align: center;
+      display: inline-ruby;
+      padding: 0.04em 0.14em;
+      border-radius: 7px;
       cursor: pointer;
+      transition: background 0.15s, outline 0.15s;
     }
 
-    .highlights-on .word.diff-usul {
-      background: var(--teal-bg);
-      color: #bae6fd;
-      border-bottom: 2px dashed var(--teal);
-      cursor: pointer;
+    ruby.q-word:hover {
+      background: rgba(255, 255, 255, 0.06);
     }
 
-    .highlights-on .word.diff-both {
-      background: linear-gradient(135deg, var(--gold-bg), var(--teal-bg));
-      color: #fef08a;
-      border-bottom: 2px solid var(--gold);
-      cursor: pointer;
-    }
-
-    .word.pulse {
-      outline: 2px solid var(--emerald);
+    ruby.q-word.selected {
+      outline: 2px solid #ffffff;
       outline-offset: 2px;
+    }
+
+    ruby.q-word.pulse {
+      outline: 2px solid var(--c-imalah);
+      outline-offset: 3px;
+      background: var(--c-imalah-bg) !important;
+    }
+
+    ruby.q-word rt {
+      font-family: "IBM Plex Sans Arabic", sans-serif;
+      font-size: 0.64rem;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: 0;
+      word-spacing: 0;
+      user-select: none;
+      padding-bottom: 2px;
+    }
+
+    .rt-badges {
+      display: inline-flex;
+      gap: 2px;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+    }
+
+    .rt-pill {
+      display: inline-block;
+      padding: 0.05rem 0.34rem;
+      border-radius: 5px;
+      font-size: 0.62rem;
+      font-weight: 700;
+      border: 1px solid currentColor;
+      background: rgba(9, 12, 18, 0.9);
+      line-height: 1.25;
+    }
+
+    /* Display Modes */
+    .mode-plain ruby.q-word {
+      background: transparent !important;
+      color: inherit !important;
+      border-bottom: none !important;
+    }
+    .mode-plain ruby.q-word rt,
+    .mode-colors ruby.q-word rt {
+      display: none;
+    }
+
+    /* Group coloring on words */
+    ruby.q-word.g-farsh  { background: var(--c-farsh-bg);  color: #fecaca; border-bottom: 2px solid var(--c-farsh); }
+    ruby.q-word.g-imalah { background: var(--c-imalah-bg); color: #a7f3d0; border-bottom: 2px solid var(--c-imalah); }
+    ruby.q-word.g-taqlil { background: var(--c-taqlil-bg); color: #d9f99d; border-bottom: 2px dashed var(--c-taqlil); }
+    ruby.q-word.g-sakt   { background: var(--c-sakt-bg);   color: #e9d5ff; border-bottom: 2px solid var(--c-sakt); }
+    ruby.q-word.g-ishmam { background: var(--c-ishmam-bg); color: #fbcfe8; border-bottom: 2px solid var(--c-ishmam); }
+    ruby.q-word.g-idgham { background: var(--c-idgham-bg); color: #bfdbfe; border-bottom: 2px dashed var(--c-idgham); }
+    ruby.q-word.g-hamz   { background: var(--c-hamz-bg);   color: #a5f3fc; border-bottom: 2px dotted var(--c-hamz); }
+    ruby.q-word.g-usul   { background: var(--c-usul-bg);   color: #fde68a; border-bottom: 2px dashed var(--c-usul); }
+
+    ruby.q-word.has-queued::after {
+      content: "✎";
+      font-family: "IBM Plex Sans Arabic", sans-serif;
+      font-size: 0.65rem;
+      color: var(--c-usul);
+      vertical-align: super;
+      margin-right: 2px;
     }
 
     .ayah-end {
       display: inline-block;
       font-family: "Amiri Quran", serif;
-      font-size: 0.78em;
-      color: var(--gold);
-      margin: 0 0.2em 0 0.35em;
+      font-size: 0.76em;
+      color: var(--c-usul);
+      margin: 0 0.16em 0 0.34em;
       user-select: none;
     }
 
+    /* Inspector / Audit Drawer */
     .inspector {
-      margin-top: 1.25rem;
+      margin-top: 1.1rem;
       background: var(--surface);
-      border: 1px solid var(--gold);
-      border-radius: 12px;
-      padding: 1rem 1.2rem;
+      border: 1px solid var(--c-usul);
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem;
       display: none;
     }
 
@@ -274,37 +412,42 @@
 
     .inspector-head {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 0.75rem;
-      gap: 0.5rem;
+      gap: 0.6rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 0.85rem;
     }
 
     .inspector-word {
       font-family: "Amiri Quran", serif;
-      font-size: 1.7rem;
-      color: var(--gold);
+      font-size: 1.9rem;
+      color: var(--c-usul);
     }
 
     .diff-entry {
-      padding: 0.75rem;
+      padding: 0.75rem 0.85rem;
       background: var(--surface-2);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      margin-top: 0.5rem;
+      border-radius: 10px;
+      margin-top: 0.55rem;
       font-size: 0.88rem;
     }
 
     .diff-entry .row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem 1.25rem;
+      align-items: center;
+      gap: 0.45rem 1rem;
       margin-bottom: 0.35rem;
     }
 
     .tag {
-      display: inline-block;
-      font-size: 0.75rem;
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.74rem;
       padding: 0.12rem 0.5rem;
       border-radius: 6px;
       background: var(--bg);
@@ -312,11 +455,92 @@
       color: var(--muted);
     }
 
-    .tag.farsh { border-color: var(--gold); color: var(--gold); }
-    .tag.usul { border-color: var(--teal); color: var(--teal); }
+    /* Quick Audit Form */
+    .audit-form {
+      margin-top: 0.9rem;
+      padding: 0.9rem;
+      background: var(--surface-2);
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+    }
 
-    .table-card {
-      margin-top: 1.25rem;
+    .audit-form h4 {
+      font-size: 0.9rem;
+      margin-bottom: 0.65rem;
+      color: var(--c-imalah);
+    }
+
+    .audit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.6rem;
+      margin-bottom: 0.65rem;
+    }
+
+    /* 20-Riwayat Matrix inside Inspector */
+    .matrix-wrap {
+      margin-top: 0.9rem;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-2);
+      padding: 0.7rem;
+    }
+
+    /* Grouped Mushaf Footnote Boxes (حاشية الصفحة بالأبواب) */
+    .footnotes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1.1rem;
+    }
+
+    .footnote-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--box-color, var(--c-usul));
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+    }
+
+    .footnote-box h3 {
+      font-size: 0.9rem;
+      color: var(--box-color, var(--c-usul));
+      margin-bottom: 0.6rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footnote-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .fn-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .fn-chip:hover { border-color: var(--box-color, var(--c-usul)); }
+
+    .fn-chip .q-mini {
+      font-family: "Amiri Quran", serif;
+      font-size: 1.15rem;
+      color: var(--text);
+    }
+
+    /* Tables & Audit Queue */
+    .card-section {
+      margin-top: 1.15rem;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
@@ -324,7 +548,7 @@
       overflow-x: auto;
     }
 
-    .table-head {
+    .section-head {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -336,12 +560,12 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
     }
 
     th, td {
       text-align: right;
-      padding: 0.6rem 0.65rem;
+      padding: 0.55rem 0.6rem;
       border-bottom: 1px solid var(--border);
       vertical-align: top;
     }
@@ -349,7 +573,7 @@
     th {
       color: var(--muted);
       font-weight: 600;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
     }
 
     tbody tr { cursor: pointer; }
@@ -357,8 +581,20 @@
 
     .quran-cell {
       font-family: "Amiri Quran", serif;
-      font-size: 1.3rem;
+      font-size: 1.32rem;
       white-space: nowrap;
+    }
+
+    .code-preview {
+      width: 100%;
+      min-height: 130px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.78rem;
+      direction: ltr;
+      text-align: left;
+      background: var(--bg);
+      color: #a7f3d0;
+      margin-top: 0.65rem;
     }
 
     .status-msg {
@@ -368,9 +604,26 @@
       font-size: 0.95rem;
     }
 
-    .status-msg.error { color: var(--danger); }
-
+    .status-msg.error { color: var(--c-farsh); }
     .hidden { display: none !important; }
+
+    .toast {
+      position: fixed;
+      bottom: 1.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--surface-3);
+      border: 1px solid var(--c-imalah);
+      color: var(--text);
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      z-index: 99;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .toast.show { opacity: 1; }
   </style>
 </head>
 <body>
@@ -378,20 +631,29 @@
     <header>
       <div class="brand">
         <h1>مصحف القراءات العشر — qiraat-data</h1>
-        <p>عرض تفاعلي لنص المصحف المجمّع (20 رواية × الفاتحة وجزء عمّ) بعدّ الآي للمدارس الست</p>
+        <p>عرض تفاعلي ملوّن بوسوم الإمالة والتقليل والسكت والإشمام والإدغام والفرش + أداة مراجعة وتدقيق</p>
       </div>
-      <div class="badge">الإصدار <strong>v0.3.0-alpha</strong></div>
+      <div class="header-actions">
+        <span class="badge">التغطية: <strong>20 رواية × 38 سورة</strong></span>
+        <button id="copyShareUrlBtn" type="button">نسخ رابط الصفحة</button>
+      </div>
     </header>
 
     <section class="controls">
       <div class="field">
         <label for="surahSelect">السورة (38 سورة)</label>
-        <select id="surahSelect"></select>
+        <div class="surah-nav">
+          <button id="prevSurahBtn" type="button" title="السورة السابقة">‹</button>
+          <select id="surahSelect"></select>
+          <button id="nextSurahBtn" type="button" title="السورة التالية">›</button>
+        </div>
       </div>
+
       <div class="field">
         <label for="riwayaSelect">الرواية الأولى</label>
         <select id="riwayaSelect"></select>
       </div>
+
       <div class="field hidden" id="riwaya2Wrap">
         <label for="riwaya2Select">الرواية الثانية (للمقارنة)</label>
         <select id="riwaya2Select"></select>
@@ -400,18 +662,21 @@
 
     <div class="toolbar">
       <div class="btn-group">
+        <button id="modeBadgesBtn" class="active" type="button">وسوم فوق الكلمات</button>
+        <button id="modeColorsBtn" type="button">تلوين فقط</button>
+        <button id="modePlainBtn" type="button">نص مجرد</button>
+      </div>
+      <div class="btn-group">
         <button id="toggleCompareBtn" type="button">مقارنة روايتين</button>
-        <button id="toggleHighlightsBtn" class="active" type="button">تمييز الفروق</button>
+        <button id="toggleAuditBtn" type="button">وضع المراجعة والتدقيق</button>
         <button id="fontDownBtn" type="button" title="تصغير الخط">A-</button>
         <button id="fontUpBtn" type="button" title="تكبير الخط">A+</button>
       </div>
-      <div class="legend">
-        <span><i class="dot dot-farsh"></i>فرش حروف (اضغط للتفاصيل)</span>
-        <span><i class="dot dot-usul"></i>أصول مطّردة (اضغط للتفاصيل)</span>
-      </div>
     </div>
 
-    <main id="panels" class="grid-panels highlights-on">
+    <div id="legendBar" class="legend-bar" aria-label="تصفية أبواب القراءات"></div>
+
+    <main id="panels" class="grid-panels mode-badges">
       <div class="mushaf-card">
         <div class="status-msg">جارٍ تحميل نص السورة...</div>
       </div>
@@ -419,9 +684,24 @@
 
     <section id="inspector" class="inspector" aria-live="polite"></section>
 
-    <section id="diffTableWrap" class="table-card hidden">
-      <div class="table-head">
-        <h3 id="diffTableTitle">فروق السورة عن حفص</h3>
+    <section id="footnotesGrid" class="footnotes-grid hidden"></section>
+
+    <section id="auditQueueWrap" class="card-section hidden">
+      <div class="section-head">
+        <h3 id="auditQueueTitle">سلة ملاحظات وتعديلات المراجعة (0)</h3>
+        <div class="btn-group">
+          <button id="copyQueueJsonBtn" class="primary" type="button">نسخ التعديلات JSON</button>
+          <button id="copyQueueReportBtn" type="button">نسخ تقرير المراجعة النصي</button>
+          <button id="clearQueueBtn" class="danger" type="button">مسح السلة</button>
+        </div>
+      </div>
+      <div id="auditQueueList"></div>
+      <textarea id="auditJsonPreview" class="code-preview" readonly></textarea>
+    </section>
+
+    <section id="diffTableWrap" class="card-section hidden">
+      <div class="section-head">
+        <h3 id="diffTableTitle">جدول فروق السورة</h3>
         <div class="btn-group">
           <button type="button" class="filter-btn active" data-filter="all">الكل</button>
           <button type="button" class="filter-btn" data-filter="farsh">فرش فقط</button>
@@ -434,8 +714,8 @@
             <th>الموضع</th>
             <th>حفص (الأصل)</th>
             <th>الرواية</th>
-            <th>النوع</th>
-            <th>التفاصيل</th>
+            <th>الأحكام الظاهرة</th>
+            <th>التفاصيل والشاهد</th>
           </tr>
         </thead>
         <tbody id="diffTableBody"></tbody>
@@ -443,8 +723,11 @@
     </section>
   </div>
 
+  <div id="toast" class="toast"></div>
+
   <script>
     const RAW_FALLBACK = "https://raw.githubusercontent.com/Youssef-osama33/qiraat-data/main/";
+    const QUEUE_STORAGE_KEY = "qiraat_data_audit_queue_v1";
 
     const SURAHS = [
       [1, "الفاتحة"], [78, "النبأ"], [79, "النازعات"], [80, "عبس"], [81, "التكوير"],
@@ -481,52 +764,137 @@
     ];
 
     const SCHOOL_LABELS = {
-      kufi: "كوفي",
-      basri: "بصري",
-      makki: "مكي",
-      madani_1: "مدني أول",
-      madani_2: "مدني ثاني",
-      shami: "شامي"
+      kufi: "كوفي", basri: "بصري", makki: "مكي",
+      madani_1: "مدني أول", madani_2: "مدني ثاني", shami: "شامي"
     };
 
-    const USUL_LABELS = {
-      imalah: "إمالة كبرى",
-      taqlil: "تقليل",
-      meem_jam_silah: "صلة ميم الجمع",
-      madd_munfasil_qasr: "قصر المنفصل",
-      ibdal: "إبدال الهمز",
-      tashil: "تسهيل الهمز",
-      idkhal: "إدخال ألف",
-      ikhfa_ghayn_kha: "إخفاء عند الغين والخاء",
-      idgham_mutaqaribayn: "إدغام",
-      idgham_bila_ghunnah: "إدغام بلا غنة",
-      ishmam_sad_zay: "إشمام الصاد زاياً",
-      ishmam_kasrah_damm: "إشمام الكسرة ضماً",
-      ha_damir_damm: "ضم هاء الضمير",
-      ha_meem_damm_before_sakin: "ضم الهاء والميم قبل الساكن",
-      meem_kasr_before_sakin: "كسر الميم قبل الساكن",
-      ya_zawaid_ithbat: "إثبات الياء الزائدة",
-      ya_idafah_fath: "فتح ياء الإضافة"
+    const GROUPS = [
+      { key: "farsh",  title: "فرش الحروف",        color: "var(--c-farsh)" },
+      { key: "imalah", title: "إمالة كبرى",         color: "var(--c-imalah)" },
+      { key: "taqlil", title: "تقليل",              color: "var(--c-taqlil)" },
+      { key: "sakt",   title: "سكت",                color: "var(--c-sakt)" },
+      { key: "ishmam", title: "إشمام وروم",         color: "var(--c-ishmam)" },
+      { key: "idgham", title: "إدغام (كبير/صغير)",  color: "var(--c-idgham)" },
+      { key: "hamz",   title: "الهمز ووقف حمزة",    color: "var(--c-hamz)" },
+      { key: "usul",   title: "صلة وقصر وأصول",     color: "var(--c-usul)" }
+    ];
+
+    const GROUP_PRIORITY = ["farsh", "sakt", "ishmam", "imalah", "taqlil", "idgham", "hamz", "usul"];
+
+    const TAG_CATALOG = {
+      farsh: { label: "فرش", short: "فرش", group: "farsh" },
+      imalah: { label: "إمالة كبرى", short: "إمالة", group: "imalah" },
+      taqlil: { label: "تقليل", short: "تقليل", group: "taqlil" },
+      sakt: { label: "سكت", short: "سكت", group: "sakt" },
+      sakt_al: { label: "سكت على (ال)", short: "سكت", group: "sakt" },
+      sakt_shay: { label: "سكت على (شيء)", short: "سكت", group: "sakt" },
+      sakt_mafsul: { label: "سكت الساكن المفصول", short: "سكت", group: "sakt" },
+      ishmam: { label: "إشمام", short: "إشمام", group: "ishmam" },
+      ishmam_sad_zay: { label: "إشمام الصاد زاياً", short: "إشمام", group: "ishmam" },
+      ishmam_kasrah_damm: { label: "إشمام الكسرة ضماً", short: "إشمام", group: "ishmam" },
+      ishmam_waqf: { label: "إشمام وقفاً", short: "إشمام", group: "ishmam" },
+      idgham_kabir: { label: "إدغام كبير", short: "إدغام كبير", group: "idgham" },
+      idgham_mutaqaribayn: { label: "إدغام متقاربين", short: "إدغام", group: "idgham" },
+      idgham_bila_ghunnah: { label: "إدغام بلا غنة", short: "بلا غنة", group: "idgham" },
+      ibdal: { label: "إبدال الهمز", short: "إبدال", group: "hamz" },
+      tashil: { label: "تسهيل الهمز", short: "تسهيل", group: "hamz" },
+      idkhal: { label: "إدخال ألف", short: "إدخال", group: "hamz" },
+      naql: { label: "نقل حركة الهمز", short: "نقل", group: "hamz" },
+      waqf_hamzah: { label: "وقف حمزة", short: "وقف حمزة", group: "hamz" },
+      meem_jam_silah: { label: "صلة ميم الجمع", short: "صلة", group: "usul" },
+      madd_munfasil_qasr: { label: "قصر المنفصل", short: "قصر", group: "usul" },
+      ikhfa_ghayn_kha: { label: "إخفاء عند غ/خ", short: "إخفاء", group: "usul" },
+      ha_damir_damm: { label: "ضم هاء الضمير", short: "ضم هاء", group: "usul" },
+      ha_meem_damm_before_sakin: { label: "ضم الهاء والميم", short: "ضم هاء وميم", group: "usul" },
+      meem_kasr_before_sakin: { label: "كسر الميم قبل ساكن", short: "كسر ميم", group: "usul" },
+      ya_zawaid_ithbat: { label: "إثبات ياء زائدة", short: "ياء زائدة", group: "usul" },
+      ya_idafah_fath: { label: "فتح ياء الإضافة", short: "ياء إضافة", group: "usul" },
+      usul_generic: { label: "أصل مطّرد", short: "أصل", group: "usul" }
     };
+
+    const AUDIT_PRESETS = [
+      { value: "idgham_kabir", label: "إدغام كبير (feature_only)", op: "feature_only", cat: "usul", tag: "idgham_kabir" },
+      { value: "sakt_al", label: "سكت على ال (feature_only)", op: "feature_only", cat: "usul", tag: "sakt_al" },
+      { value: "sakt_mafsul", label: "سكت الساكن المفصول (feature_only)", op: "feature_only", cat: "usul", tag: "sakt_mafsul" },
+      { value: "sakt", label: "سكت مطلق (feature_only)", op: "feature_only", cat: "usul", tag: "sakt" },
+      { value: "imalah", label: "إمالة كبرى (feature_only)", op: "feature_only", cat: "usul", tag: "imalah" },
+      { value: "taqlil", label: "تقليل (feature_only)", op: "feature_only", cat: "usul", tag: "taqlil" },
+      { value: "ishmam_kasrah_damm", label: "إشمام الكسرة ضماً (feature_only)", op: "feature_only", cat: "usul", tag: "ishmam_kasrah_damm" },
+      { value: "ishmam_sad_zay", label: "إشمام الصاد زاياً (feature_only)", op: "feature_only", cat: "usul", tag: "ishmam_sad_zay" },
+      { value: "waqf_hamzah", label: "وقف حمزة (feature_only)", op: "feature_only", cat: "usul", tag: "waqf_hamzah" },
+      { value: "tashil", label: "تسهيل الهمز (feature_only)", op: "feature_only", cat: "usul", tag: "tashil" },
+      { value: "naql", label: "نقل حركة الهمز (replace)", op: "replace", cat: "usul", tag: "naql" },
+      { value: "ibdal", label: "إبدال الهمز (replace)", op: "replace", cat: "usul", tag: "ibdal" },
+      { value: "meem_jam_silah", label: "صلة ميم الجمع (replace)", op: "replace", cat: "usul", tag: "meem_jam_silah" },
+      { value: "farsh_fix", label: "فرش / تصحيح نص الكلمة (replace)", op: "replace", cat: "farsh", tag: "" }
+    ];
 
     const state = {
-      surahId: 89,
-      riwaya1: "warsh_azraq",
+      surahId: 83,
+      riwaya1: "khalaf_hamzah",
       riwaya2: "hafs",
       compare: false,
-      highlights: true,
-      filter: "all",
-      fontSize: 2.0
+      displayMode: "badges", // badges | colors | plain
+      auditMode: false,
+      tableFilter: "all",
+      fontSize: 2.05,
+      hiddenGroups: new Set(),
+      activeLoc: null
     };
 
     const jsonCache = new Map();
+    let auditQueue = loadAuditQueue();
+    let currentHafsMap = new Map();
+    let currentPrimaryBundle = null;
 
-    function pad3(n) {
-      return String(n).padStart(3, "0");
+    function pad3(n) { return String(n).padStart(3, "0"); }
+    function toArabicDigits(n) { return String(n).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[Number(d)]); }
+    function escapeHtml(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
 
-    function toArabicDigits(num) {
-      return String(num).replace(/\d/g, d => "٠١٢٣٤٥٦٧٨٩"[Number(d)]);
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove("show"), 2000);
+    }
+
+    function loadAuditQueue() {
+      try {
+        const raw = localStorage.getItem(QUEUE_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveAuditQueue() {
+      try { localStorage.setItem(QUEUE_STORAGE_KEY, JSON.stringify(auditQueue)); } catch {}
+    }
+
+    function getRiwayaMeta(id) {
+      return RIWAYAT.find(r => r.id === id) || { id, name: id, poem: "", school: "kufi" };
+    }
+
+    function getSurahName(id) {
+      const f = SURAHS.find(s => s[0] === Number(id));
+      return f ? f[1] : String(id);
+    }
+
+    function getWordText(w) {
+      return w.text ?? w.uthmani ?? w.rendered_text ?? w.word ?? "";
+    }
+
+    function getWordLoc(w) {
+      return w.loc || w.base_loc || "";
+    }
+
+    function getAyahNumber(a, idx) {
+      return a.ayah_number ?? a.number ?? a.ayah ?? (idx + 1);
     }
 
     async function fetchJson(relPath) {
@@ -539,7 +907,7 @@
       for (const url of urls) {
         try {
           const res = await fetch(url);
-          if (!res.ok) throw new Error(`HTTP ${res.status} for ${relPath}`);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
           const data = await res.json();
           jsonCache.set(relPath, data);
           return data;
@@ -566,30 +934,130 @@
       return { surahDoc, diffDoc };
     }
 
-    function getRiwayaMeta(id) {
-      return RIWAYAT.find(r => r.id === id) || { id, name: id, poem: "", school: "kufi" };
-    }
-
-    function getSurahName(id) {
-      const found = SURAHS.find(s => s[0] === Number(id));
-      return found ? found[1] : String(id);
-    }
-
-    function getWordText(w) {
-      return w.text ?? w.uthmani ?? w.rendered_text ?? w.word ?? "";
-    }
-
-    function getAyahNumber(a, idx) {
-      return a.ayah_number ?? a.number ?? a.ayah ?? (idx + 1);
+    function buildWordMap(surahDoc) {
+      const map = new Map();
+      for (const a of surahDoc.ayahs || []) {
+        for (const w of a.words || []) {
+          const loc = getWordLoc(w);
+          if (loc) map.set(loc, getWordText(w));
+        }
+      }
+      return map;
     }
 
     function indexDiffsByLoc(entries) {
       const map = new Map();
-      for (const entry of entries || []) {
-        if (!map.has(entry.loc)) map.set(entry.loc, []);
-        map.get(entry.loc).push(entry);
+      for (const e of entries || []) {
+        if (!map.has(e.loc)) map.set(e.loc, []);
+        map.get(e.loc).push(e);
       }
       return map;
+    }
+
+    // كشف كل الأحكام الظاهرة على الكلمة من (usul_tags + reviewer_notes + علامات الضبط العثماني)
+    function classifyWordSignals(riwayaId, wordText, entries) {
+      const signals = [];
+      const seenKeys = new Set();
+
+      const addSignal = (tagKey, customShort) => {
+        const def = TAG_CATALOG[tagKey] || { label: tagKey, short: customShort || tagKey, group: "usul" };
+        const uniq = `${def.group}:${def.short}`;
+        if (seenKeys.has(uniq)) return;
+        seenKeys.add(uniq);
+        signals.push({
+          tagKey,
+          label: def.label,
+          short: customShort || def.short,
+          group: def.group
+        });
+      };
+
+      // 1. من ملف diffs
+      for (const e of entries || []) {
+        const allTags = [];
+        for (const v of e.variants || []) {
+          for (const t of v.usul_tags || []) allTags.push(t);
+        }
+
+        if (e.category === "farsh") addSignal("farsh");
+
+        for (const t of allTags) {
+          addSignal(t);
+        }
+
+        // استنتاج ذكي من الملاحظات للروايات السبع التي قد تخلو من usul_tags
+        const note = e.reviewer_notes || "";
+        if (allTags.length === 0 && note) {
+          if (/إمالة/.test(note)) addSignal("imalah");
+          if (/تقليل/.test(note)) addSignal("taqlil");
+          if (/سكت/.test(note)) addSignal("sakt");
+          if (/إشمام/.test(note)) addSignal("ishmam");
+          if (/إدغام\s*كبير/.test(note)) addSignal("idgham_kabir");
+          else if (/إدغام/.test(note)) addSignal("idgham_mutaqaribayn");
+          if (/تسهيل/.test(note)) addSignal("tashil");
+          if (/إبدال/.test(note)) addSignal("ibdal");
+          if (/نقل/.test(note)) addSignal("naql");
+          if (/صلة/.test(note)) addSignal("meem_jam_silah");
+          if (/قصر/.test(note)) addSignal("madd_munfasil_qasr");
+        }
+
+        if (e.category === "usul" && signals.every(s => s.group === "farsh")) {
+          addSignal("usul_generic");
+        }
+      }
+
+      // 2. كشف علامات الضبط العثماني مباشرة في النص (يفيد حفص والروايات الرقمية السبع)
+      if (wordText.includes("\u06dc")) addSignal("sakt");           // ۜ علامة السكت
+      if (wordText.includes("\u06ec")) addSignal("tashil");         // ◌۬ نقطة التسهيل
+      if (wordText.includes("\u06eb")) addSignal("ishmam");         // ◌۫ معين الإشمام
+      if (wordText.includes("\u065c") || wordText.includes("\u06ea")) {
+        // ◌ٜ / ◌۪ نقطة الإمالة أو التقليل في المصاحف العثمانية
+        const hasImalahOrTaqlil = signals.some(s => s.group === "imalah" || s.group === "taqlil");
+        if (!hasImalahOrTaqlil) {
+          addSignal(riwayaId === "warsh_azraq" ? "taqlil" : "imalah");
+        }
+      }
+
+      return signals;
+    }
+
+    function pickPrimaryGroup(signals) {
+      const visible = signals.filter(s => !state.hiddenGroups.has(s.group));
+      if (visible.length === 0) return null;
+      for (const g of GROUP_PRIORITY) {
+        if (visible.some(s => s.group === g)) return g;
+      }
+      return visible[0].group;
+    }
+
+    function getGroupColor(groupKey) {
+      const g = GROUPS.find(x => x.key === groupKey);
+      return g ? g.color : "var(--c-usul)";
+    }
+
+    function syncUrl() {
+      const params = new URLSearchParams();
+      params.set("surah", String(state.surahId));
+      params.set("r1", state.riwaya1);
+      if (state.compare) {
+        params.set("compare", "1");
+        params.set("r2", state.riwaya2);
+      }
+      if (state.displayMode !== "badges") params.set("mode", state.displayMode);
+      history.replaceState(null, "", `?${params.toString()}`);
+    }
+
+    function readUrlState() {
+      const params = new URLSearchParams(location.search);
+      const s = Number(params.get("surah"));
+      if (SURAHS.some(x => x[0] === s)) state.surahId = s;
+      const r1 = params.get("r1");
+      if (RIWAYAT.some(r => r.id === r1)) state.riwaya1 = r1;
+      const r2 = params.get("r2");
+      if (RIWAYAT.some(r => r.id === r2)) state.riwaya2 = r2;
+      if (params.get("compare") === "1") state.compare = true;
+      const m = params.get("mode");
+      if (["badges", "colors", "plain"].includes(m)) state.displayMode = m;
     }
 
     function buildMushafCard(riwayaId, surahId, bundle, panelIndex) {
@@ -601,19 +1069,25 @@
       const schoolKey = surahDoc.verse_counting_school || surahDoc.school || meta.school;
       const schoolAr = SCHOOL_LABELS[schoolKey] || schoolKey;
 
-      const farshCount = entries.filter(e => e.category === "farsh").length;
-      const usulCount = entries.filter(e => e.category === "usul").length;
+      const groupCounts = {};
+      const footnoteBuckets = {};
+      GROUPS.forEach(g => { groupCounts[g.key] = 0; footnoteBuckets[g.key] = []; });
+
+      const queuedLocs = new Set(
+        auditQueue
+          .filter(q => q.riwaya_id === riwayaId && q.surah_id === Number(surahId))
+          .map(q => q.entry.loc)
+      );
 
       const card = document.createElement("article");
       card.className = "mushaf-card";
-
       card.innerHTML = `
         <div class="card-meta">
           <h2>سورة ${getSurahName(surahId)} — ${meta.name}</h2>
           <div class="meta-pills">
             <span class="badge">المصدر: <strong>${meta.poem}</strong></span>
             <span class="badge">العدّ: <strong>${schoolAr} (${toArabicDigits(ayahs.length)} آية)</strong></span>
-            ${riwayaId !== "hafs" ? `<span class="badge">فروق: <strong>${farshCount} فرش · ${usulCount} أصول</strong></span>` : ""}
+            ${riwayaId !== "hafs" ? `<span class="badge">المدخلات: <strong>${entries.length}</strong></span>` : ""}
           </div>
         </div>
         ${Number(surahId) !== 1 ? `<div class="basmalah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>` : ""}
@@ -628,29 +1102,60 @@
 
         if (words) {
           words.forEach(w => {
-            const span = document.createElement("span");
-            span.className = "word";
-            span.textContent = getWordText(w);
-            if (w.loc) span.dataset.loc = `${panelIndex}:${w.loc}`;
+            const loc = getWordLoc(w);
+            const wText = getWordText(w);
+            const hits = loc ? (diffsByLoc.get(loc) || []) : [];
+            const signals = classifyWordSignals(riwayaId, wText, hits);
 
-            const hits = w.loc ? diffsByLoc.get(w.loc) : null;
-            if (hits && hits.length > 0) {
-              const hasFarsh = hits.some(h => h.category === "farsh");
-              const hasUsul = hits.some(h => h.category === "usul");
-              if (hasFarsh && hasUsul) span.classList.add("diff-both");
-              else if (hasFarsh) span.classList.add("diff-farsh");
-              else span.classList.add("diff-usul");
+            // إحصاء الأبواب وتجميع الحاشية للوحة الأولى
+            const countedForWord = new Set();
+            signals.forEach(sig => {
+              if (!countedForWord.has(sig.group)) {
+                countedForWord.add(sig.group);
+                groupCounts[sig.group] = (groupCounts[sig.group] || 0) + 1;
+                footnoteBuckets[sig.group].push({ loc, wordText: wText, signal: sig, hits });
+              }
+            });
 
-              span.title = hits.map(h => h.reviewer_notes || h.category).join(" | ");
-              span.addEventListener("click", () => showInspector(meta.name, getWordText(w), w.loc, hits));
+            const visibleSignals = signals.filter(s => !state.hiddenGroups.has(s.group));
+            const primaryGroup = pickPrimaryGroup(signals);
+
+            const ruby = document.createElement("ruby");
+            ruby.className = "q-word";
+            if (primaryGroup) ruby.classList.add(`g-${primaryGroup}`);
+            if (loc && queuedLocs.has(loc)) ruby.classList.add("has-queued");
+            if (loc) ruby.dataset.loc = `${panelIndex}:${loc}`;
+
+            ruby.appendChild(document.createTextNode(wText));
+
+            if (visibleSignals.length > 0) {
+              const rt = document.createElement("rt");
+              const wrap = document.createElement("span");
+              wrap.className = "rt-badges";
+              visibleSignals.slice(0, 2).forEach(sig => {
+                const pill = document.createElement("span");
+                pill.className = "rt-pill";
+                pill.style.color = getGroupColor(sig.group);
+                pill.textContent = sig.short;
+                wrap.appendChild(pill);
+              });
+              rt.appendChild(wrap);
+              ruby.appendChild(rt);
+              ruby.title = signals.map(s => s.label).join(" + ");
             }
 
-            textEl.appendChild(span);
+            ruby.addEventListener("click", () => {
+              document.querySelectorAll("ruby.q-word.selected").forEach(el => el.classList.remove("selected"));
+              ruby.classList.add("selected");
+              state.activeLoc = loc;
+              openInspector({ riwayaId, surahId, loc, wordText: wText, hits, signals });
+            });
+
+            textEl.appendChild(ruby);
             textEl.appendChild(document.createTextNode(" "));
           });
         } else {
-          const raw = ayah.text ?? ayah.uthmani ?? "";
-          textEl.appendChild(document.createTextNode(raw + " "));
+          textEl.appendChild(document.createTextNode((ayah.text ?? ayah.uthmani ?? "") + " "));
         }
 
         const endMark = document.createElement("span");
@@ -660,50 +1165,354 @@
         textEl.appendChild(document.createTextNode(" "));
       });
 
-      return card;
+      return { card, groupCounts, footnoteBuckets };
     }
 
-    function showInspector(riwayaName, wordText, loc, entries) {
+    function renderLegendBar(groupCounts) {
+      const bar = document.getElementById("legendBar");
+      bar.innerHTML = `<span style="font-size:0.78rem;color:var(--muted);margin-left:0.25rem;">أبواب السورة (اضغط للتصفية):</span>`;
+
+      GROUPS.forEach(g => {
+        const count = groupCounts[g.key] || 0;
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = `rule-chip${state.hiddenGroups.has(g.key) ? " off" : ""}`;
+        chip.innerHTML = `<i class="dot" style="background:${g.color}"></i><span>${g.title}</span><span class="count">${count}</span>`;
+        chip.addEventListener("click", () => {
+          if (state.hiddenGroups.has(g.key)) state.hiddenGroups.delete(g.key);
+          else state.hiddenGroups.add(g.key);
+          render();
+        });
+        bar.appendChild(chip);
+      });
+    }
+
+    function renderFootnotes(riwayaId, footnoteBuckets) {
+      const grid = document.getElementById("footnotesGrid");
+      grid.innerHTML = "";
+      let totalBoxes = 0;
+
+      GROUPS.forEach(g => {
+        if (state.hiddenGroups.has(g.key)) return;
+        const items = footnoteBuckets[g.key] || [];
+        if (items.length === 0) return;
+
+        totalBoxes++;
+        const box = document.createElement("div");
+        box.className = "footnote-box";
+        box.style.setProperty("--box-color", g.color);
+        box.innerHTML = `
+          <h3><span>${g.title}</span><span class="badge"><strong>${items.length}</strong></span></h3>
+          <div class="footnote-items"></div>
+        `;
+
+        const list = box.querySelector(".footnote-items");
+        items.forEach(item => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "fn-chip";
+          btn.innerHTML = `<span class="q-mini">${escapeHtml(item.wordText)}</span><span class="tag">${escapeHtml(item.loc)}</span>`;
+          btn.addEventListener("click", () => {
+            focusWord(0, item.loc);
+            openInspector({
+              riwayaId,
+              surahId: state.surahId,
+              loc: item.loc,
+              wordText: item.wordText,
+              hits: item.hits,
+              signals: classifyWordSignals(riwayaId, item.wordText, item.hits)
+            });
+          });
+          list.appendChild(btn);
+        });
+
+        grid.appendChild(box);
+      });
+
+      grid.classList.toggle("hidden", totalBoxes === 0);
+    }
+
+    function focusWord(panelIndex, loc) {
+      const target = document.querySelector(`[data-loc="${panelIndex}:${loc}"]`);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+        target.classList.add("pulse");
+        setTimeout(() => target.classList.remove("pulse"), 1400);
+      }
+    }
+
+    function openInspector({ riwayaId, surahId, loc, wordText, hits, signals }) {
       const box = document.getElementById("inspector");
+      const meta = getRiwayaMeta(riwayaId);
+      const hafsWord = currentHafsMap.get(loc) || wordText;
       box.classList.add("open");
 
-      const itemsHtml = entries.map(e => {
-        const variant = (e.variants && e.variants[0]) || {};
-        const tags = (variant.usul_tags || []).map(t => `<span class="tag usul">${USUL_LABELS[t] || t}</span>`).join(" ");
-        const catLabel = e.category === "farsh" ? "فرش" : "أصول";
-        const opLabel = e.op === "replace" ? "تغيير لفظي/رسمي" : "حكم أدائي";
-        return `
-          <div class="diff-entry">
-            <div class="row">
-              <span class="tag ${e.category}">${catLabel}</span>
-              <span class="tag">${opLabel}</span>
-              <span class="tag">الحالة: ${e.status || "draft"}</span>
-              ${tags}
+      const badgesHtml = signals.length
+        ? signals.map(s => `<span class="tag" style="border-color:${getGroupColor(s.group)};color:${getGroupColor(s.group)}">${escapeHtml(s.label)}</span>`).join(" ")
+        : `<span class="tag">موافقة لحفص (لا يوجد مدخل diff مسجّل بعد)</span>`;
+
+      const entriesHtml = hits.length
+        ? hits.map(e => {
+            const variantsHtml = (e.variants || []).map(v => {
+              const tags = (v.usul_tags || []).map(t => `<span class="tag">${escapeHtml((TAG_CATALOG[t] && TAG_CATALOG[t].label) || t)}</span>`).join(" ");
+              const cond = v.condition && v.condition !== "always" ? `<span class="tag">الحال: ${escapeHtml(v.condition)}</span>` : "";
+              return `
+                <div class="row">
+                  <span><strong>النص:</strong> <span class="quran-cell">${escapeHtml(v.text || wordText)}</span></span>
+                  ${cond} ${tags}
+                </div>
+              `;
+            }).join("");
+
+            const ev = e.evidence || {};
+            const baytHtml = ev.bayt_text || ev.bayt_number
+              ? `<p style="color:var(--c-usul);margin-top:0.3rem;">الشاهد (${escapeHtml(ev.poem || "")}${ev.bayt_number ? ` — بيت ${ev.bayt_number}` : ""}): ${escapeHtml(ev.bayt_text || "")}</p>`
+              : "";
+
+            return `
+              <div class="diff-entry">
+                <div class="row">
+                  <span class="tag" style="border-color:${e.category === "farsh" ? "var(--c-farsh)" : "var(--c-usul)"};color:${e.category === "farsh" ? "var(--c-farsh)" : "var(--c-usul)"}">${e.category === "farsh" ? "فرش" : "أصول"}</span>
+                  <span class="tag">${e.op === "replace" ? "تغيير نصي (replace)" : "حكم أدائي (feature_only)"}</span>
+                  <span class="tag">الحالة: ${escapeHtml(e.status || "draft")}</span>
+                </div>
+                <div class="row">
+                  <span><strong>حفص (الأصل):</strong> <span class="quran-cell">${escapeHtml(e.base_text || hafsWord)}</span></span>
+                </div>
+                ${variantsHtml}
+                ${baytHtml}
+                ${e.reviewer_notes ? `<p style="color:var(--muted);margin-top:0.3rem;">${escapeHtml(e.reviewer_notes)}</p>` : ""}
+              </div>
+            `;
+          }).join("")
+        : `<div class="diff-entry"><div class="row"><span><strong>حفص (الأصل):</strong> <span class="quran-cell">${escapeHtml(hafsWord)}</span></span><span><strong>${escapeHtml(meta.name)}:</strong> <span class="quran-cell">${escapeHtml(wordText)}</span></span></div></div>`;
+
+      const presetOpts = AUDIT_PRESETS.map(p => `<option value="${p.value}">${p.label}</option>`).join("");
+
+      const auditFormHtml = state.auditMode ? `
+        <div class="audit-form">
+          <h4>إضافة حكم ناقص أو تصحيح لهذه الكلمة (${escapeHtml(meta.name)} — ${escapeHtml(loc)})</h4>
+          <div class="audit-grid">
+            <div class="field">
+              <label for="auditPreset">نوع الحكم / التصحيح</label>
+              <select id="auditPreset">${presetOpts}</select>
             </div>
-            <div class="row">
-              <span><strong>حفص:</strong> <span class="quran-cell">${e.base_text || ""}</span></span>
-              <span><strong>${riwayaName}:</strong> <span class="quran-cell">${variant.text || wordText}</span></span>
+            <div class="field">
+              <label for="auditCondition">الشرط (condition)</label>
+              <select id="auditCondition">
+                <option value="always">always (دائماً)</option>
+                <option value="wasl">wasl (وصلاً)</option>
+                <option value="waqf">waqf (وقفاً)</option>
+              </select>
             </div>
-            ${e.reviewer_notes ? `<p style="color:var(--muted); margin-top:0.3rem;">${e.reviewer_notes}</p>` : ""}
+            <div class="field">
+              <label for="auditVariantText">النص الجديد (اتركه كما هو للحكم الأدائي)</label>
+              <input id="auditVariantText" type="text" value="${escapeHtml(hafsWord)}" />
+            </div>
+            <div class="field">
+              <label for="auditBaytNum">رقم البيت في الشاطبية/الدرة (اختياري)</label>
+              <input id="auditBaytNum" type="number" placeholder="مثلاً: 115" />
+            </div>
           </div>
-        `;
-      }).join("");
+          <div class="field" style="margin-bottom:0.65rem;">
+            <label for="auditNote">ملاحظة المراجع / وصف الحكم</label>
+            <input id="auditNote" type="text" placeholder="مثلاً: إدغام كبير للسوسي / سكت لخلف / تصحيح حركة..." />
+          </div>
+          <div class="btn-group">
+            <button id="addToQueueBtn" class="primary" type="button">+ إضافة لسلة التعديلات</button>
+            <button id="copySingleJsonBtn" type="button">نسخ JSON هذه الكلمة فقط</button>
+          </div>
+        </div>
+      ` : "";
 
       box.innerHTML = `
         <div class="inspector-head">
-          <div>
-            <span class="inspector-word">${wordText}</span>
-            <span class="badge" style="margin-right:0.5rem;">الموضع <strong>${loc}</strong></span>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.5rem;">
+            <span class="inspector-word">${escapeHtml(wordText)}</span>
+            <span class="badge">الموضع <strong>${escapeHtml(loc)}</strong></span>
+            ${badgesHtml}
           </div>
-          <button type="button" id="closeInspectorBtn">إغلاق</button>
+          <div class="btn-group">
+            <button id="compare20Btn" type="button">مقارنة الـ 20 رواية لهذه الكلمة</button>
+            ${!state.auditMode ? `<button id="enableAuditHereBtn" type="button">تسجيل خطأ / إضافة حكم</button>` : ""}
+            <button id="closeInspectorBtn" type="button">إغلاق</button>
+          </div>
         </div>
-        ${itemsHtml}
+        ${entriesHtml}
+        ${auditFormHtml}
+        <div id="matrix20Container"></div>
       `;
 
       document.getElementById("closeInspectorBtn").addEventListener("click", () => {
         box.classList.remove("open");
       });
+
+      const enableBtn = document.getElementById("enableAuditHereBtn");
+      if (enableBtn) {
+        enableBtn.addEventListener("click", () => {
+          state.auditMode = true;
+          document.getElementById("toggleAuditBtn").classList.add("active");
+          openInspector({ riwayaId, surahId, loc, wordText, hits, signals });
+        });
+      }
+
+      document.getElementById("compare20Btn").addEventListener("click", () => {
+        render20RiwayatMatrix(surahId, loc, hafsWord);
+      });
+
+      if (state.auditMode) {
+        const buildEntryFromForm = () => {
+          const presetKey = document.getElementById("auditPreset").value;
+          const preset = AUDIT_PRESETS.find(p => p.value === presetKey) || AUDIT_PRESETS[0];
+          const cond = document.getElementById("auditCondition").value;
+          const vText = document.getElementById("auditVariantText").value.trim() || hafsWord;
+          const baytRaw = document.getElementById("auditBaytNum").value.trim();
+          const note = document.getElementById("auditNote").value.trim() || preset.label;
+          const poem = meta.poem === "الدرة" ? "durrah" : "shatibiyyah";
+
+          return {
+            loc,
+            op: preset.op,
+            category: preset.cat,
+            base_text: hafsWord,
+            variants: [
+              {
+                text: preset.op === "feature_only" ? hafsWord : vText,
+                condition: cond,
+                usul_tags: preset.tag ? [preset.tag] : []
+              }
+            ],
+            evidence: {
+              poem,
+              bayt_number: baytRaw ? Number(baytRaw) : null,
+              bayt_text: ""
+            },
+            status: "draft",
+            reviewer_notes: note
+          };
+        };
+
+        document.getElementById("addToQueueBtn").addEventListener("click", () => {
+          const entry = buildEntryFromForm();
+          auditQueue.push({
+            riwaya_id: riwayaId,
+            surah_id: Number(surahId),
+            file: `diffs/${riwayaId}/${pad3(surahId)}.json`,
+            entry
+          });
+          saveAuditQueue();
+          renderAuditQueue();
+          render();
+          showToast(`أُضيف تعديل ${loc} إلى سلة المراجعة`);
+        });
+
+        document.getElementById("copySingleJsonBtn").addEventListener("click", async () => {
+          const entry = buildEntryFromForm();
+          await copyText(JSON.stringify(entry, null, 2));
+          showToast("تم نسخ JSON الكلمة");
+        });
+      }
+
       box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    async function render20RiwayatMatrix(surahId, loc, hafsWord) {
+      const container = document.getElementById("matrix20Container");
+      container.innerHTML = `<div class="matrix-wrap"><div class="status-msg" style="padding:1rem;">جارٍ تحميل الموضع ${escapeHtml(loc)} عبر الـ 20 رواية...</div></div>`;
+
+      try {
+        const results = await Promise.all(
+          RIWAYAT.map(async r => {
+            const b = await loadSurahBundle(r.id, surahId);
+            const wMap = buildWordMap(b.surahDoc);
+            const word = wMap.get(loc) || "—";
+            const hits = (b.diffDoc.entries || []).filter(e => e.loc === loc);
+            const sigs = classifyWordSignals(r.id, word, hits);
+            return { meta: r, word, hits, sigs };
+          })
+        );
+
+        const rows = results.map(item => {
+          const isDiff = item.word !== hafsWord || item.sigs.length > 0;
+          const tagsHtml = item.sigs.length
+            ? item.sigs.map(s => `<span class="tag" style="border-color:${getGroupColor(s.group)};color:${getGroupColor(s.group)}">${escapeHtml(s.short)}</span>`).join(" ")
+            : `<span style="color:var(--muted);font-size:0.78rem;">موافق لحفص</span>`;
+          const note = item.hits.map(h => h.reviewer_notes).filter(Boolean).join(" | ");
+          return `
+            <tr style="${isDiff ? "background:rgba(251,191,36,0.06);" : ""}">
+              <td><strong>${escapeHtml(item.meta.name)}</strong></td>
+              <td class="quran-cell">${escapeHtml(item.word)}</td>
+              <td>${tagsHtml}</td>
+              <td style="color:var(--muted);font-size:0.8rem;">${escapeHtml(note)}</td>
+            </tr>
+          `;
+        }).join("");
+
+        container.innerHTML = `
+          <div class="matrix-wrap">
+            <h4 style="margin-bottom:0.55rem;font-size:0.88rem;">مقارنة الموضع <code>${escapeHtml(loc)}</code> في الـ 20 رواية</h4>
+            <table>
+              <thead>
+                <tr>
+                  <th>الرواية</th>
+                  <th>الكلمة</th>
+                  <th>الأحكام</th>
+                  <th>التفاصيل</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+      } catch (err) {
+        container.innerHTML = `<div class="matrix-wrap"><p class="status-msg error" style="padding:0.75rem;">تعذّر تحميل المقارنة الشاملة (${escapeHtml(err.message)})</p></div>`;
+      }
+    }
+
+    function renderAuditQueue() {
+      const wrap = document.getElementById("auditQueueWrap");
+      const title = document.getElementById("auditQueueTitle");
+      const list = document.getElementById("auditQueueList");
+      const preview = document.getElementById("auditJsonPreview");
+
+      wrap.classList.toggle("hidden", auditQueue.length === 0 && !state.auditMode);
+      title.textContent = `سلة ملاحظات وتعديلات المراجعة (${auditQueue.length})`;
+
+      if (auditQueue.length === 0) {
+        list.innerHTML = `<p style="color:var(--muted);font-size:0.86rem;">اضغط على أي كلمة داخل المصحف لإضافة حكم ناقص (إدغام كبير، سكت، إشمام، فرش...) أو تسجيل خطأ.</p>`;
+        preview.value = "[]";
+        return;
+      }
+
+      list.innerHTML = `
+        <table>
+          <thead>
+            <tr><th>الملف</th><th>الموضع</th><th>الأصل ← الجديد</th><th>الحكم / الملاحظة</th><th>حذف</th></tr>
+          </thead>
+          <tbody>
+            ${auditQueue.map((item, idx) => `
+              <tr>
+                <td><span class="tag">${escapeHtml(item.file)}</span></td>
+                <td><span class="tag">${escapeHtml(item.entry.loc)}</span></td>
+                <td class="quran-cell">${escapeHtml(item.entry.base_text)} ← ${escapeHtml(item.entry.variants[0].text)}</td>
+                <td style="color:var(--muted);">${escapeHtml((item.entry.variants[0].usul_tags || []).join(", ") || item.entry.category)} — ${escapeHtml(item.entry.reviewer_notes)}</td>
+                <td><button type="button" class="danger" data-remove-q="${idx}" style="padding:0.2rem 0.5rem;font-size:0.75rem;">✕</button></td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `;
+
+      list.querySelectorAll("[data-remove-q]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          auditQueue.splice(Number(btn.dataset.removeQ), 1);
+          saveAuditQueue();
+          renderAuditQueue();
+          render();
+        });
+      });
+
+      preview.value = JSON.stringify(auditQueue, null, 2);
     }
 
     function renderDiffTable(riwayaId, surahId, diffDoc) {
@@ -719,11 +1528,11 @@
 
       wrap.classList.remove("hidden");
       const meta = getRiwayaMeta(riwayaId);
-      const filtered = state.filter === "all"
+      const filtered = state.tableFilter === "all"
         ? entries
-        : entries.filter(e => e.category === state.filter);
+        : entries.filter(e => e.category === state.tableFilter);
 
-      title.textContent = `فروق ${meta.name} في سورة ${getSurahName(surahId)} (${filtered.length})`;
+      title.textContent = `جدول فروق ${meta.name} في سورة ${getSurahName(surahId)} (${filtered.length})`;
       tbody.innerHTML = "";
 
       if (filtered.length === 0) {
@@ -733,54 +1542,79 @@
 
       filtered.forEach(e => {
         const variant = (e.variants && e.variants[0]) || {};
-        const tags = (variant.usul_tags || []).map(t => USUL_LABELS[t] || t).join("، ");
+        const vText = variant.text || e.base_text || "";
+        const sigs = classifyWordSignals(riwayaId, vText, [e]);
+        const tagsHtml = sigs.map(s => `<span class="tag" style="border-color:${getGroupColor(s.group)};color:${getGroupColor(s.group)}">${escapeHtml(s.label)}</span>`).join(" ");
+
         const tr = document.createElement("tr");
         tr.innerHTML = `
-          <td><span class="tag">${e.loc}</span></td>
-          <td class="quran-cell">${e.base_text || ""}</td>
-          <td class="quran-cell">${variant.text || e.base_text || ""}</td>
-          <td><span class="tag ${e.category}">${e.category === "farsh" ? "فرش" : "أصول"}</span></td>
-          <td style="color:var(--muted);">${tags ? `<strong style="color:var(--text);">${tags}</strong> — ` : ""}${e.reviewer_notes || ""}</td>
+          <td><span class="tag">${escapeHtml(e.loc)}</span></td>
+          <td class="quran-cell">${escapeHtml(e.base_text || "")}</td>
+          <td class="quran-cell">${escapeHtml(vText)}</td>
+          <td>${tagsHtml}</td>
+          <td style="color:var(--muted);">${escapeHtml(e.reviewer_notes || "")}</td>
         `;
         tr.addEventListener("click", () => {
-          const target = document.querySelector(`[data-loc="0:${e.loc}"]`);
-          if (target) {
-            target.scrollIntoView({ behavior: "smooth", block: "center" });
-            target.classList.add("pulse");
-            setTimeout(() => target.classList.remove("pulse"), 1400);
-          }
-          showInspector(meta.name, variant.text || e.base_text || "", e.loc, [e]);
+          focusWord(0, e.loc);
+          openInspector({ riwayaId, surahId, loc: e.loc, wordText: vText, hits: [e], signals: sigs });
         });
         tbody.appendChild(tr);
       });
     }
 
+    async function copyText(str) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(str);
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = str;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+    }
+
     async function render() {
+      syncUrl();
       const panels = document.getElementById("panels");
-      const inspector = document.getElementById("inspector");
-      inspector.classList.remove("open");
-      panels.className = `grid-panels${state.compare ? " compare" : ""}${state.highlights ? " highlights-on" : ""}`;
-      panels.innerHTML = `<div class="mushaf-card"><div class="status-msg">جارٍ تحميل البيانات...</div></div>`;
+      panels.className = `grid-panels${state.compare ? " compare" : ""} mode-${state.displayMode}`;
+      panels.innerHTML = `<div class="mushaf-card"><div class="status-msg">جارٍ تحميل السورة...</div></div>`;
 
       try {
-        const jobs = [loadSurahBundle(state.riwaya1, state.surahId)];
+        const jobs = [
+          loadSurahBundle("hafs", state.surahId),
+          loadSurahBundle(state.riwaya1, state.surahId)
+        ];
         if (state.compare) jobs.push(loadSurahBundle(state.riwaya2, state.surahId));
-        const bundles = await Promise.all(jobs);
+
+        const [hafsBundle, bundle1, bundle2] = await Promise.all(jobs);
+        currentHafsMap = buildWordMap(hafsBundle.surahDoc);
+        currentPrimaryBundle = bundle1;
 
         panels.innerHTML = "";
-        panels.appendChild(buildMushafCard(state.riwaya1, state.surahId, bundles[0], 0));
-        if (state.compare && bundles[1]) {
-          panels.appendChild(buildMushafCard(state.riwaya2, state.surahId, bundles[1], 1));
+        const res1 = buildMushafCard(state.riwaya1, state.surahId, bundle1, 0);
+        panels.appendChild(res1.card);
+
+        if (state.compare && bundle2) {
+          const res2 = buildMushafCard(state.riwaya2, state.surahId, bundle2, 1);
+          panels.appendChild(res2.card);
         }
 
-        renderDiffTable(state.riwaya1, state.surahId, bundles[0].diffDoc);
+        renderLegendBar(res1.groupCounts);
+        renderFootnotes(state.riwaya1, res1.footnoteBuckets);
+        renderDiffTable(state.riwaya1, state.surahId, bundle1.diffDoc);
+        renderAuditQueue();
       } catch (err) {
-        panels.innerHTML = `<div class="mushaf-card"><div class="status-msg error">تعذّر تحميل ملفات السورة (${err.message}). تأكد من تفعيل GitHub Pages أو تشغيل خادم محلي داخل مجلد المستودع.</div></div>`;
+        panels.innerHTML = `<div class="mushaf-card"><div class="status-msg error">تعذّر تحميل ملفات السورة (${escapeHtml(err.message)}).</div></div>`;
+        document.getElementById("footnotesGrid").classList.add("hidden");
         document.getElementById("diffTableWrap").classList.add("hidden");
       }
     }
 
-    function initSelectors() {
+    function initUI() {
+      readUrlState();
+
       const surahSel = document.getElementById("surahSelect");
       const r1Sel = document.getElementById("riwayaSelect");
       const r2Sel = document.getElementById("riwaya2Select");
@@ -793,24 +1627,66 @@
       });
 
       RIWAYAT.forEach(r => {
-        const label = `${r.name} (${r.poem})`;
-        const o1 = document.createElement("option");
-        o1.value = r.id;
-        o1.textContent = label;
-        r1Sel.appendChild(o1);
-        r2Sel.appendChild(o1.cloneNode(true));
+        const o = document.createElement("option");
+        o.value = r.id;
+        o.textContent = `${r.name} (${r.poem})`;
+        r1Sel.appendChild(o);
+        r2Sel.appendChild(o.cloneNode(true));
       });
 
       surahSel.value = state.surahId;
       r1Sel.value = state.riwaya1;
       r2Sel.value = state.riwaya2;
 
-      surahSel.addEventListener("change", e => { state.surahId = Number(e.target.value); render(); });
-      r1Sel.addEventListener("change", e => { state.riwaya1 = e.target.value; render(); });
-      r2Sel.addEventListener("change", e => { state.riwaya2 = e.target.value; render(); });
+      const setSurahByOffset = delta => {
+        const idx = SURAHS.findIndex(s => s[0] === state.surahId);
+        const nextIdx = (idx + delta + SURAHS.length) % SURAHS.length;
+        state.surahId = SURAHS[nextIdx][0];
+        surahSel.value = state.surahId;
+        document.getElementById("inspector").classList.remove("open");
+        render();
+      };
+
+      document.getElementById("prevSurahBtn").addEventListener("click", () => setSurahByOffset(-1));
+      document.getElementById("nextSurahBtn").addEventListener("click", () => setSurahByOffset(1));
+      surahSel.addEventListener("change", e => {
+        state.surahId = Number(e.target.value);
+        document.getElementById("inspector").classList.remove("open");
+        render();
+      });
+      r1Sel.addEventListener("change", e => {
+        state.riwaya1 = e.target.value;
+        document.getElementById("inspector").classList.remove("open");
+        render();
+      });
+      r2Sel.addEventListener("change", e => {
+        state.riwaya2 = e.target.value;
+        render();
+      });
+
+      const modeBtns = {
+        badges: document.getElementById("modeBadgesBtn"),
+        colors: document.getElementById("modeColorsBtn"),
+        plain: document.getElementById("modePlainBtn")
+      };
+
+      const setDisplayMode = mode => {
+        state.displayMode = mode;
+        Object.entries(modeBtns).forEach(([k, btn]) => btn.classList.toggle("active", k === mode));
+        const panels = document.getElementById("panels");
+        panels.classList.remove("mode-badges", "mode-colors", "mode-plain");
+        panels.classList.add(`mode-${mode}`);
+        syncUrl();
+      };
+
+      Object.entries(modeBtns).forEach(([k, btn]) => btn.addEventListener("click", () => setDisplayMode(k)));
+      setDisplayMode(state.displayMode);
 
       const compareBtn = document.getElementById("toggleCompareBtn");
       const r2Wrap = document.getElementById("riwaya2Wrap");
+      compareBtn.classList.toggle("active", state.compare);
+      r2Wrap.classList.toggle("hidden", !state.compare);
+
       compareBtn.addEventListener("click", () => {
         state.compare = !state.compare;
         compareBtn.classList.toggle("active", state.compare);
@@ -818,34 +1694,61 @@
         render();
       });
 
-      const hlBtn = document.getElementById("toggleHighlightsBtn");
-      hlBtn.addEventListener("click", () => {
-        state.highlights = !state.highlights;
-        hlBtn.classList.toggle("active", state.highlights);
-        document.getElementById("panels").classList.toggle("highlights-on", state.highlights);
+      const auditBtn = document.getElementById("toggleAuditBtn");
+      auditBtn.addEventListener("click", () => {
+        state.auditMode = !state.auditMode;
+        auditBtn.classList.toggle("active", state.auditMode);
+        renderAuditQueue();
+        if (state.auditMode) showToast("وضع المراجعة مفعّل — اضغط على أي كلمة لإضافة حكم أو تصحيح");
       });
 
       document.getElementById("fontUpBtn").addEventListener("click", () => {
-        state.fontSize = Math.min(3.2, +(state.fontSize + 0.2).toFixed(1));
+        state.fontSize = Math.min(3.3, +(state.fontSize + 0.2).toFixed(2));
         document.documentElement.style.setProperty("--mushaf-size", `${state.fontSize}rem`);
       });
 
       document.getElementById("fontDownBtn").addEventListener("click", () => {
-        state.fontSize = Math.max(1.2, +(state.fontSize - 0.2).toFixed(1));
+        state.fontSize = Math.max(1.25, +(state.fontSize - 0.2).toFixed(2));
         document.documentElement.style.setProperty("--mushaf-size", `${state.fontSize}rem`);
+      });
+
+      document.getElementById("copyShareUrlBtn").addEventListener("click", async () => {
+        await copyText(location.href);
+        showToast("تم نسخ رابط الصفحة الحالية");
       });
 
       document.querySelectorAll(".filter-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
-          state.filter = btn.dataset.filter;
-          loadSurahBundle(state.riwaya1, state.surahId).then(b => renderDiffTable(state.riwaya1, state.surahId, b.diffDoc));
+          state.tableFilter = btn.dataset.filter;
+          if (currentPrimaryBundle) renderDiffTable(state.riwaya1, state.surahId, currentPrimaryBundle.diffDoc);
         });
+      });
+
+      document.getElementById("copyQueueJsonBtn").addEventListener("click", async () => {
+        await copyText(JSON.stringify(auditQueue, null, 2));
+        showToast("تم نسخ تعديلات السلة كـ JSON");
+      });
+
+      document.getElementById("copyQueueReportBtn").addEventListener("click", async () => {
+        const lines = auditQueue.map((q, i) =>
+          `${i + 1}. [${q.riwaya_id} | ${q.entry.loc}] (${q.entry.base_text} -> ${q.entry.variants[0].text}) | tags=${(q.entry.variants[0].usul_tags || []).join(",") || q.entry.category} | ${q.entry.reviewer_notes}`
+        );
+        await copyText(lines.join("\n"));
+        showToast("تم نسخ تقرير المراجعة النصي");
+      });
+
+      document.getElementById("clearQueueBtn").addEventListener("click", () => {
+        auditQueue = [];
+        saveAuditQueue();
+        renderAuditQueue();
+        render();
+        showToast("تم مسح سلة المراجعة");
       });
     }
 
-    initSelectors();
+    initUI();
     render();
   </script>
 </body>
