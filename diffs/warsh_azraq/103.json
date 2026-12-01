@@ -7,13 +7,15 @@
     {
       "loc": "103:2:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْإِنسَـٰنَ",
       "variants": [
         {
           "text": "ٱلِانسَٰنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {

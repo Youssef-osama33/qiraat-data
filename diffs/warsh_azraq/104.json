@@ -5,26 +5,6 @@
   "source_poem": "shatibiyyah",
   "entries": [
     {
-      "loc": "104:2:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "مَالًۭا",
-      "variants": [
-        {
-          "text": "مَالاً",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
       "loc": "104:3:1",
       "op": "replace",
       "category": "farsh",
@@ -69,13 +49,15 @@
     {
       "loc": "104:7:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَفْـِٔدَةِ",
       "variants": [
         {
           "text": "ٱلَافْـِٕدَةِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -89,13 +71,15 @@
     {
       "loc": "104:8:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "مُّؤْصَدَةٌۭ",
       "variants": [
         {
           "text": "مُّوصَدَةٌ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {

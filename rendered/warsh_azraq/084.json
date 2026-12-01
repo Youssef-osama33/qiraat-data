@@ -87,13 +87,18 @@
           "text": "ٱلَارْضُ",
           "imlaei_base": "الأرض",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلَارْضُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -179,7 +184,7 @@
       "kufi_ayahs": [
         6
       ],
-      "text_uthmani": "يَـٰٓأَيُّهَا ٱلِانسَٰنُ إِنَّكَ كَادِحٌ ٱلَىٰ رَبِّكَ كَدْحاً فَمُلَـٰقِيهِ",
+      "text_uthmani": "يَـٰٓأَيُّهَا ٱلِانسَٰنُ إِنَّكَ كَادِحٌ ٱلَىٰ رَبِّكَ كَدْحًۭا فَمُلَـٰقِيهِ",
       "words": [
         {
           "w": 1,
@@ -194,13 +199,18 @@
           "text": "ٱلِانسَٰنُ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -246,19 +256,9 @@
         {
           "w": 7,
           "loc": "84:6:7",
-          "text": "كَدْحاً",
+          "text": "كَدْحًۭا",
           "imlaei_base": "كدحا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "كَدْحاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 8,
@@ -338,7 +338,7 @@
       "kufi_ayahs": [
         8
       ],
-      "text_uthmani": "فَسَوْفَ يُحَاسَبُ حِسَاباً يَسِيراً",
+      "text_uthmani": "فَسَوْفَ يُحَاسَبُ حِسَابًۭا يَسِيرًۭا",
       "words": [
         {
           "w": 1,
@@ -357,36 +357,16 @@
         {
           "w": 3,
           "loc": "84:8:3",
-          "text": "حِسَاباً",
+          "text": "حِسَابًۭا",
           "imlaei_base": "حسابا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "حِسَاباً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,
           "loc": "84:8:4",
-          "text": "يَسِيراً",
+          "text": "يَسِيرًۭا",
           "imlaei_base": "يسيرا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "يَسِيراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -395,7 +375,7 @@
       "kufi_ayahs": [
         9
       ],
-      "text_uthmani": "وَيَنقَلِبُ إِلَىٰٓ أَهْلِهِۦ مَسْرُوراً",
+      "text_uthmani": "وَيَنقَلِبُ إِلَىٰٓ أَهْلِهِۦ مَسْرُورًۭا",
       "words": [
         {
           "w": 1,
@@ -421,19 +401,9 @@
         {
           "w": 4,
           "loc": "84:9:4",
-          "text": "مَسْرُوراً",
+          "text": "مَسْرُورًۭا",
           "imlaei_base": "مسرورا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "مَسْرُوراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -513,7 +483,7 @@
       "kufi_ayahs": [
         11
       ],
-      "text_uthmani": "فَسَوْفَ يَدْعُوا۟ ثُبُوراً",
+      "text_uthmani": "فَسَوْفَ يَدْعُوا۟ ثُبُورًۭا",
       "words": [
         {
           "w": 1,
@@ -532,19 +502,9 @@
         {
           "w": 3,
           "loc": "84:11:3",
-          "text": "ثُبُوراً",
+          "text": "ثُبُورًۭا",
           "imlaei_base": "ثبورا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "ثُبُوراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -553,7 +513,7 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "وَيُصَلَّىٰ سَعِيراً",
+      "text_uthmani": "وَيُصَلَّىٰ سَعِيرًا",
       "words": [
         {
           "w": 1,
@@ -575,19 +535,9 @@
         {
           "w": 2,
           "loc": "84:12:2",
-          "text": "سَعِيراً",
+          "text": "سَعِيرًا",
           "imlaei_base": "سعيرا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "سَعِيراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -596,7 +546,7 @@
       "kufi_ayahs": [
         13
       ],
-      "text_uthmani": "ٱنَّهُۥ كَانَ فِىٓ أَهْلِهِۦ مَسْرُوراً",
+      "text_uthmani": "ٱنَّهُۥ كَانَ فِىٓ أَهْلِهِۦ مَسْرُورًا",
       "words": [
         {
           "w": 1,
@@ -639,19 +589,9 @@
         {
           "w": 5,
           "loc": "84:13:5",
-          "text": "مَسْرُوراً",
+          "text": "مَسْرُورًا",
           "imlaei_base": "مسرورا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "مَسْرُوراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -724,7 +664,7 @@
       "kufi_ayahs": [
         15
       ],
-      "text_uthmani": "بَلٜىٰٓ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيراً",
+      "text_uthmani": "بَلٜىٰٓ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرًۭا",
       "words": [
         {
           "w": 1,
@@ -779,19 +719,9 @@
         {
           "w": 6,
           "loc": "84:15:6",
-          "text": "بَصِيراً",
+          "text": "بَصِيرًۭا",
           "imlaei_base": "بصيرا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "بَصِيراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -890,7 +820,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "لَتَرْكَبُنَّ طَبَقاً عَن طَبَقٍۢ",
+      "text_uthmani": "لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍۢ",
       "words": [
         {
           "w": 1,
@@ -902,19 +832,9 @@
         {
           "w": 2,
           "loc": "84:19:2",
-          "text": "طَبَقاً",
+          "text": "طَبَقًا",
           "imlaei_base": "طبقا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "طَبَقاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -966,13 +886,18 @@
           "text": "يُومِنُونَ",
           "imlaei_base": "يؤمنون",
           "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "يُومِنُونَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "ibdal"
+              ],
               "status": "draft"
             }
           ]
@@ -1212,13 +1137,18 @@
           "text": "لَهُمُۥٓ",
           "imlaei_base": "لهم",
           "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "لَهُمُۥٓ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
               "status": "draft"
             }
           ]

@@ -213,13 +213,15 @@
     {
       "loc": "84:20:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "يُؤْمِنُونَ",
       "variants": [
         {
           "text": "يُومِنُونَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {

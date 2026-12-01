@@ -392,24 +392,14 @@
       "kufi_ayahs": [
         11
       ],
-      "text_uthmani": "كِرَامُۥا كَـٰتِبِينَ",
+      "text_uthmani": "كِرَامًۭا كَـٰتِبِينَ",
       "words": [
         {
           "w": 1,
           "loc": "82:11:1",
-          "text": "كِرَامُۥا",
+          "text": "كِرَامًۭا",
           "imlaei_base": "كراما",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "كِرَامُۥا",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 2,
@@ -721,7 +711,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "يَوْمُ لَا تَمْلِكُ نَفْسٌۭ لِّنَفْسٍۢ شَيْـُٔۥا وَٱلْأَمْرُ يَوْمَئِذٍۢ لِّلَّهِ",
+      "text_uthmani": "يَوْمُ لَا تَمْلِكُ نَفْسٌۭ لِّنَفْسٍۢ شَيْـًۭٔا ۖ وَٱلْأَمْرُ يَوْمَئِذٍۢ لِّلَّهِ",
       "words": [
         {
           "w": 1,
@@ -771,19 +761,9 @@
         {
           "w": 6,
           "loc": "82:19:6",
-          "text": "شَيْـُٔۥا",
+          "text": "شَيْـًۭٔا ۖ",
           "imlaei_base": "شيئا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "شَيْـُٔۥا",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 7,

@@ -7,13 +7,15 @@
     {
       "loc": "87:1:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَعْلَى",
       "variants": [
         {
           "text": "ٱلَاعْلَي",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -265,13 +267,15 @@
     {
       "loc": "87:11:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَشْقَى",
       "variants": [
         {
           "text": "ٱلَاشْقَي",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -413,13 +417,15 @@
     {
       "loc": "87:16:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "تُؤْثِرُونَ",
       "variants": [
         {
           "text": "تُوثِرُونَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {
@@ -504,7 +510,7 @@
           "text": "ٱلُاولٜىٰ",
           "condition": "always",
           "usul_tags": [
-            "taqlil"
+            "naql"
           ]
         }
       ],

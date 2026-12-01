@@ -47,13 +47,15 @@
     {
       "loc": "108:3:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَبْتَرُ",
       "variants": [
         {
           "text": "ٱلَابْتَرُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {

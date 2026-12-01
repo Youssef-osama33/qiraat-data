@@ -29,13 +29,15 @@
     {
       "loc": "91:6:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَٱلْأَرْضِ",
       "variants": [
         {
           "text": "وَالَارْضِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {

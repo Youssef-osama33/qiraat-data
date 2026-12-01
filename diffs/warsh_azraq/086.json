@@ -49,13 +49,15 @@
     {
       "loc": "86:5:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْإِنسَـٰنُ",
       "variants": [
         {
           "text": "ٱلِانسَٰنُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -69,53 +71,15 @@
     {
       "loc": "86:12:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَٱلْأَرْضِ",
       "variants": [
         {
           "text": "وَالَارْضِ",
           "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "86:15:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "كَيْدًۭا",
-      "variants": [
-        {
-          "text": "كَيْداً",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "86:16:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "كَيْدًۭا",
-      "variants": [
-        {
-          "text": "كَيْداً",
-          "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -138,26 +102,6 @@
           "usul_tags": [
             "taqlil"
           ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "86:17:4",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "رُوَيْدًۢا",
-      "variants": [
-        {
-          "text": "رُوَيْداً",
-          "condition": "always",
-          "usul_tags": []
         }
       ],
       "evidence": {

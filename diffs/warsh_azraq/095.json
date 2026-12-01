@@ -7,13 +7,15 @@
     {
       "loc": "95:3:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَمِينِ",
       "variants": [
         {
           "text": "ٱلَامِينِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -27,13 +29,15 @@
     {
       "loc": "95:4:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْإِنسَـٰنَ",
       "variants": [
         {
           "text": "ٱلِانسَٰنَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -47,13 +51,15 @@
     {
       "loc": "95:6:6",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "فَلَهُمْ",
       "variants": [
         {
           "text": "فَلَهُمُۥٓ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
         }
       ],
       "evidence": {

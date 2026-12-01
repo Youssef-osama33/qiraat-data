@@ -124,7 +124,7 @@
       "kufi_ayahs": [
         3
       ],
-      "text_uthmani": "وَأَرْسَلَ عَلَيْهِمْ طَيْراً ٱبَابِيلَ",
+      "text_uthmani": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا ٱبَابِيلَ",
       "words": [
         {
           "w": 1,
@@ -143,19 +143,9 @@
         {
           "w": 3,
           "loc": "105:3:3",
-          "text": "طَيْراً",
+          "text": "طَيْرًا",
           "imlaei_base": "طيرا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "طَيْراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,
@@ -240,13 +230,18 @@
           "text": "مَّاكُولٍ",
           "imlaei_base": "مأكول",
           "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "مَّاكُولٍ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "ibdal"
+              ],
               "status": "draft"
             }
           ]

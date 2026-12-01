@@ -309,13 +309,15 @@
     {
       "loc": "89:19:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَتَأْكُلُونَ",
       "variants": [
         {
           "text": "وَيَاكُلُونَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {

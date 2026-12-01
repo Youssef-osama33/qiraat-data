@@ -423,13 +423,15 @@
     {
       "loc": "92:18:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "يُؤْتِى",
       "variants": [
         {
           "text": "يُوتِي",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {

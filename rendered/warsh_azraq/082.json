@@ -191,13 +191,18 @@
           "text": "ٱلِانسَٰنُ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -417,24 +422,14 @@
       "kufi_ayahs": [
         11
       ],
-      "text_uthmani": "كِرَاماً كَـٰتِبِينَ",
+      "text_uthmani": "كِرَامًۭا كَـٰتِبِينَ",
       "words": [
         {
           "w": 1,
           "loc": "82:11:1",
-          "text": "كِرَاماً",
+          "text": "كِرَامًۭا",
           "imlaei_base": "كراما",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "كِرَاماً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 2,
@@ -495,13 +490,18 @@
           "text": "ٱلَابْرَارَ",
           "imlaei_base": "الأبرار",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلَابْرَارَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -756,7 +756,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "يَوْمَ لَا تَمْلِكُ نَفْسٌۭ لِّنَفْسٍۢ شَيْـٔاً وَالَامْرُ يَوْمَئِذٍۢ لِّلَّهِ",
+      "text_uthmani": "يَوْمَ لَا تَمْلِكُ نَفْسٌۭ لِّنَفْسٍۢ شَيْـًۭٔا ۖ وَالَامْرُ يَوْمَئِذٍۢ لِّلَّهِ",
       "words": [
         {
           "w": 1,
@@ -796,19 +796,9 @@
         {
           "w": 6,
           "loc": "82:19:6",
-          "text": "شَيْـٔاً",
+          "text": "شَيْـًۭٔا ۖ",
           "imlaei_base": "شيئا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "شَيْـٔاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 7,
@@ -816,13 +806,18 @@
           "text": "وَالَامْرُ",
           "imlaei_base": "والأمر",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "وَالَامْرُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]

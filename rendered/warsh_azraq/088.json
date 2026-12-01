@@ -127,7 +127,7 @@
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "تَصْلَىٰ نَاراً حَامِيَةًۭ",
+      "text_uthmani": "تَصْلَىٰ نَارًا حَامِيَةًۭ",
       "words": [
         {
           "w": 1,
@@ -139,19 +139,9 @@
         {
           "w": 2,
           "loc": "88:4:2",
-          "text": "نَاراً",
+          "text": "نَارًا",
           "imlaei_base": "نارا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "نَاراً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -649,13 +639,18 @@
           "text": "ٱلِابِلِ",
           "imlaei_base": "الإبل",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِابِلِ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -770,13 +765,18 @@
           "text": "ٱلَارْضِ",
           "imlaei_base": "الأرض",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلَارْضِ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -980,13 +980,18 @@
           "text": "ٱلَاكْبَرَ",
           "imlaei_base": "الأكبر",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلَاكْبَرَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]

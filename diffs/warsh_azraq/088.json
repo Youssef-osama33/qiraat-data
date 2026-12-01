@@ -47,26 +47,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
-      "loc": "88:4:2",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "نَارًا",
-      "variants": [
-        {
-          "text": "نَاراً",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
       "loc": "88:5:1",
       "op": "replace",
       "category": "usul",
@@ -191,13 +171,15 @@
     {
       "loc": "88:17:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْإِبِلِ",
       "variants": [
         {
           "text": "ٱلِابِلِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -211,13 +193,15 @@
     {
       "loc": "88:20:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَرْضِ",
       "variants": [
         {
           "text": "ٱلَارْضِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -313,13 +297,15 @@
     {
       "loc": "88:24:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱلْأَكْبَرَ",
       "variants": [
         {
           "text": "ٱلَاكْبَرَ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {

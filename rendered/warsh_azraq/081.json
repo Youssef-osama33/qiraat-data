@@ -747,13 +747,18 @@
           "text": "بِالُافُقِ",
           "imlaei_base": "بالأفق",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "بِالُافُقِ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -949,13 +954,18 @@
           "text": "مِنكُمُۥٓ",
           "imlaei_base": "منكم",
           "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "مِنكُمُۥٓ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
               "status": "draft"
             }
           ]

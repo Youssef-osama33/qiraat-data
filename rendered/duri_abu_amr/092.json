@@ -633,7 +633,7 @@
       "kufi_ayahs": [
         14
       ],
-      "text_uthmani": "فَأَنذَرْتُكُمْ نَارُۥا تَلَظّۭىٰ",
+      "text_uthmani": "فَأَنذَرْتُكُمْ نَارًۭا تَلَظّۭىٰ",
       "words": [
         {
           "w": 1,
@@ -645,19 +645,9 @@
         {
           "w": 2,
           "loc": "92:14:2",
-          "text": "نَارُۥا",
+          "text": "نَارًۭا",
           "imlaei_base": "نارا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "نَارُۥا",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,

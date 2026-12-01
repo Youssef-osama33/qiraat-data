@@ -25,26 +25,6 @@
       "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
     },
     {
-      "loc": "105:3:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "طَيْرًا",
-      "variants": [
-        {
-          "text": "طَيْراً",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-4); pending Shatibiyyah verification."
-    },
-    {
       "loc": "105:3:4",
       "op": "replace",
       "category": "farsh",
@@ -67,13 +47,15 @@
     {
       "loc": "105:5:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "مَّأْكُولٍۭ",
       "variants": [
         {
           "text": "مَّاكُولٍ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {

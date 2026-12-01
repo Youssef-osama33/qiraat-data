@@ -12,7 +12,7 @@
       "kufi_ayahs": [
         1
       ],
-      "text_uthmani": "وَٱلْعَـٰدِيَـٰتِ ضَبْحاً",
+      "text_uthmani": "وَٱلْعَـٰدِيَـٰتِ ضَبْحًۭا",
       "words": [
         {
           "w": 1,
@@ -24,19 +24,9 @@
         {
           "w": 2,
           "loc": "100:1:2",
-          "text": "ضَبْحاً",
+          "text": "ضَبْحًۭا",
           "imlaei_base": "ضبحا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "ضَبْحاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -45,7 +35,7 @@
       "kufi_ayahs": [
         2
       ],
-      "text_uthmani": "فَٱلْمُورِيَـٰتِ قَدْحاً",
+      "text_uthmani": "فَٱلْمُورِيَـٰتِ قَدْحًۭا",
       "words": [
         {
           "w": 1,
@@ -57,19 +47,9 @@
         {
           "w": 2,
           "loc": "100:2:2",
-          "text": "قَدْحاً",
+          "text": "قَدْحًۭا",
           "imlaei_base": "قدحا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "قَدْحاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -78,7 +58,7 @@
       "kufi_ayahs": [
         3
       ],
-      "text_uthmani": "فَٱلْمُغِيرَٰتِ صُبْحاً",
+      "text_uthmani": "فَٱلْمُغِيرَٰتِ صُبْحًۭا",
       "words": [
         {
           "w": 1,
@@ -90,19 +70,9 @@
         {
           "w": 2,
           "loc": "100:3:2",
-          "text": "صُبْحاً",
+          "text": "صُبْحًۭا",
           "imlaei_base": "صبحا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "صُبْحاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -111,7 +81,7 @@
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "فَأَثَرْنَ بِهِۦ نَقْعاً",
+      "text_uthmani": "فَأَثَرْنَ بِهِۦ نَقْعًۭا",
       "words": [
         {
           "w": 1,
@@ -130,19 +100,9 @@
         {
           "w": 3,
           "loc": "100:4:3",
-          "text": "نَقْعاً",
+          "text": "نَقْعًۭا",
           "imlaei_base": "نقعا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "نَقْعاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -151,7 +111,7 @@
       "kufi_ayahs": [
         5
       ],
-      "text_uthmani": "فَوَسَطْنَ بِهِۦ جَمْعاً",
+      "text_uthmani": "فَوَسَطْنَ بِهِۦ جَمْعًا",
       "words": [
         {
           "w": 1,
@@ -170,19 +130,9 @@
         {
           "w": 3,
           "loc": "100:5:3",
-          "text": "جَمْعاً",
+          "text": "جَمْعًا",
           "imlaei_base": "جمعا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "جَمْعاً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -216,13 +166,18 @@
           "text": "ٱلِانسَٰنَ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]

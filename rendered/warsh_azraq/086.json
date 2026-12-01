@@ -186,13 +186,18 @@
           "text": "ٱلِانسَٰنُ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -455,13 +460,18 @@
           "text": "وَالَارْضِ",
           "imlaei_base": "والأرض",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "وَالَارْضِ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -547,7 +557,7 @@
       "kufi_ayahs": [
         15
       ],
-      "text_uthmani": "إِنَّهُمْ يَكِيدُونَ كَيْداً",
+      "text_uthmani": "إِنَّهُمْ يَكِيدُونَ كَيْدًۭا",
       "words": [
         {
           "w": 1,
@@ -566,19 +576,9 @@
         {
           "w": 3,
           "loc": "86:15:3",
-          "text": "كَيْداً",
+          "text": "كَيْدًۭا",
           "imlaei_base": "كيدا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "كَيْداً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -587,7 +587,7 @@
       "kufi_ayahs": [
         16
       ],
-      "text_uthmani": "وَأَكِيدُ كَيْداً",
+      "text_uthmani": "وَأَكِيدُ كَيْدًۭا",
       "words": [
         {
           "w": 1,
@@ -599,19 +599,9 @@
         {
           "w": 2,
           "loc": "86:16:2",
-          "text": "كَيْداً",
+          "text": "كَيْدًۭا",
           "imlaei_base": "كيدا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "كَيْداً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -620,7 +610,7 @@
       "kufi_ayahs": [
         17
       ],
-      "text_uthmani": "فَمَهِّلِ ٱلْكٜـٰفِرِينَ أَمْهِلْهُمْ رُوَيْداً",
+      "text_uthmani": "فَمَهِّلِ ٱلْكٜـٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا",
       "words": [
         {
           "w": 1,
@@ -661,19 +651,9 @@
         {
           "w": 4,
           "loc": "86:17:4",
-          "text": "رُوَيْداً",
+          "text": "رُوَيْدًۢا",
           "imlaei_base": "رويدا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "رُوَيْداً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     }

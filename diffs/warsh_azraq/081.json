@@ -49,13 +49,15 @@
     {
       "loc": "81:23:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "بِٱلْأُفُقِ",
       "variants": [
         {
           "text": "بِالُافُقِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "naql"
+          ]
         }
       ],
       "evidence": {
@@ -69,13 +71,15 @@
     {
       "loc": "81:28:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "مِنكُمْ",
       "variants": [
         {
           "text": "مِنكُمُۥٓ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
         }
       ],
       "evidence": {

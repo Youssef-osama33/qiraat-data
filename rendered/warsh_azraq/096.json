@@ -71,13 +71,18 @@
           "text": "ٱلِانسَٰنَ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -125,13 +130,18 @@
           "text": "ٱلَاكْرَمُ",
           "imlaei_base": "الأكرم",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلَاكْرَمُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -188,13 +198,18 @@
           "text": "ٱلِانسَٰنَ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -249,13 +264,18 @@
           "text": "ٱلِانسَٰنَ",
           "imlaei_base": "الإنسان",
           "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ٱلِانسَٰنَ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "naql"
+              ],
               "status": "draft"
             }
           ]
@@ -456,24 +476,14 @@
       "kufi_ayahs": [
         10
       ],
-      "text_uthmani": "عَبْداً ٱذَا صَلّٜىٰٓ",
+      "text_uthmani": "عَبْدًا ٱذَا صَلّٜىٰٓ",
       "words": [
         {
           "w": 1,
           "loc": "96:10:1",
-          "text": "عَبْداً",
+          "text": "عَبْدًا",
           "imlaei_base": "عبدا",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "عَبْداً",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 2,
