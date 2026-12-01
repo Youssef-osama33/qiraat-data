@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "idris",
+  "surah_id": 90,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "90:5:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَيَحْسَبُ",
+      "variants": [
+        {
+          "text": "أَيَحْسِبُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "كسر السين في (أَيَحْسِبُ) للكسائي ويعقوب وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "90:7:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَيَحْسَبُ",
+      "variants": [
+        {
+          "text": "أَيَحْسِبُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "كسر السين في (أَيَحْسِبُ) للكسائي ويعقوب وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "90:12:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف في (أَدْرَىٰكَ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

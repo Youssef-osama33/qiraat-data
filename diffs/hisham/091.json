@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 91,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "91:11:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "كَذَّبَتْ",
+      "variants": [
+        {
+          "text": "كَذَّبَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام تاء التأنيث في الثاء (كَذَّبَتْ ثَمُودُ) لابن عامر وحمزة والكسائي. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "91:15:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَلَا",
+      "variants": [
+        {
+          "text": "فَلَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالفاء بدل الواو (فَلَا يَخَافُ) لابن عامر وأبي جعفر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

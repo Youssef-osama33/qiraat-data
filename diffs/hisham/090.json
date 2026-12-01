@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 90,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "90:20:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مُّؤْصَدَةٌۢ",
+      "variants": [
+        {
+          "text": "مُّوصَدَةٌ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إبدال الهمزة واواً ساكنة (مُّوصَدَةٌ) لابن عامر والكسائي وأبي جعفر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
