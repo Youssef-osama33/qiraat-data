@@ -23,9 +23,57 @@
       ]
     },
     {
+      "surah_id": 78,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي وإتحاف فضلاء البشر للدمياطي (عذابا قريبا: للبصري، والمكي بخلف عنه)",
+      "totals": { "kufi": 40, "madani_1": 40, "madani_2": 40, "makki": 41, "basri": 41, "shami": 40 },
+      "differences": [
+        {
+          "loc": "78:40:4",
+          "phrase": "قَرِيبًۭا",
+          "counted_by": ["makki", "basri"],
+          "omitted_by": ["kufi", "madani_1", "madani_2", "shami"]
+        }
+      ]
+    },
+    {
+      "surah_id": 79,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (أنعامكم معا لشام بصري دع والحجازي من طغى لا يجري)",
+      "totals": { "kufi": 46, "madani_1": 45, "madani_2": 45, "makki": 45, "basri": 45, "shami": 45 },
+      "differences": [
+        {
+          "loc": "79:33:3",
+          "phrase": "وَلِأَنْعَـٰمِكُمْ",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
+          "omitted_by": ["basri", "shami"]
+        },
+        {
+          "loc": "79:37:3",
+          "phrase": "طَغَىٰ (فَأَمَّا مَن طَغَىٰ)",
+          "counted_by": ["kufi", "basri", "shami"],
+          "omitted_by": ["madani_1", "madani_2", "makki"]
+        }
+      ]
+    },
+    {
+      "surah_id": 80,
+      "status": "draft",
+      "source": "الفرائد الحسان للقاضي (بانتظار مراجعة الموضعين الإضافيين المذكورين للدمشقي وأبي جعفر في كتب العدد)",
+      "totals": { "kufi": 42, "madani_1": 42, "madani_2": 42, "makki": 42, "basri": 41, "shami": 41 },
+      "differences": [
+        {
+          "loc": "80:32:3",
+          "phrase": "وَلِأَنْعَـٰمِكُمْ",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
+          "omitted_by": ["basri", "shami"]
+        }
+      ]
+    },
+    {
       "surah_id": 81,
       "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "source": "الفرائد الحسان وإتحاف فضلاء البشر (بانتظار استخراج إحداثي فأين تذهبون التي تركها أبو جعفر)",
       "totals": { "kufi": 29, "madani_1": 29, "madani_2": 29, "makki": 29, "basri": 29, "shami": 29 },
       "differences": []
     },
@@ -44,6 +92,26 @@
       "differences": []
     },
     {
+      "surah_id": 84,
+      "status": "reviewed",
+      "source": "الفرائد الحسان وإتحاف فضلاء البشر (الشامي = الدمشقي؛ وخالف الحمصي في كادح كدحا وفملاقيه)",
+      "totals": { "kufi": 25, "madani_1": 25, "madani_2": 25, "makki": 25, "basri": 23, "shami": 23 },
+      "differences": [
+        {
+          "loc": "84:7:5",
+          "phrase": "بِيَمِينِهِۦ",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
+          "omitted_by": ["basri", "shami"]
+        },
+        {
+          "loc": "84:10:6",
+          "phrase": "ظَهْرِهِۦ",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
+          "omitted_by": ["basri", "shami"]
+        }
+      ]
+    },
+    {
       "surah_id": 85,
       "status": "draft",
       "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
@@ -53,7 +121,7 @@
     {
       "surah_id": 86,
       "status": "draft",
-      "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
+      "source": "الفرائد الحسان وإتحاف فضلاء البشر (بانتظار استخراج إحداثي يكيدون كيدا التي تركها المدني الأول)",
       "totals": { "kufi": 17, "madani_1": 17, "madani_2": 17, "makki": 17, "basri": 17, "shami": 17 },
       "differences": []
     },
@@ -72,11 +140,57 @@
       "differences": []
     },
     {
+      "surah_id": 89,
+      "status": "reviewed",
+      "source": "الفرائد الحسان وإتحاف فضلاء البشر (الشامي = الدمشقي؛ وخالف الحمصي في أكرمن ونعمه)",
+      "totals": { "kufi": 30, "madani_1": 32, "madani_2": 32, "makki": 32, "basri": 29, "shami": 30 },
+      "differences": [
+        {
+          "loc": "89:15:8",
+          "phrase": "وَنَعَّمَهُۥ",
+          "counted_by": ["madani_1", "madani_2", "makki"],
+          "omitted_by": ["kufi", "basri", "shami"]
+        },
+        {
+          "loc": "89:16:7",
+          "phrase": "رِزْقَهُۥ",
+          "counted_by": ["madani_1", "madani_2", "makki"],
+          "omitted_by": ["kufi", "basri", "shami"]
+        },
+        {
+          "loc": "89:23:3",
+          "phrase": "بِجَهَنَّمَ ۚ",
+          "counted_by": ["madani_1", "madani_2", "makki", "shami"],
+          "omitted_by": ["kufi", "basri"]
+        },
+        {
+          "loc": "89:29:3",
+          "phrase": "عِبَـٰدِى",
+          "counted_by": ["kufi"],
+          "omitted_by": ["madani_1", "madani_2", "makki", "basri", "shami"]
+        }
+      ]
+    },
+    {
       "surah_id": 90,
       "status": "draft",
       "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
       "totals": { "kufi": 20, "madani_1": 20, "madani_2": 20, "makki": 20, "basri": 20, "shami": 20 },
       "differences": []
+    },
+    {
+      "surah_id": 91,
+      "status": "reviewed",
+      "source": "الفرائد الحسان وإتحاف فضلاء البشر (في فعقروها خلف عن المكي والمدني الأول؛ والشامي = الدمشقي)",
+      "totals": { "kufi": 15, "madani_1": 16, "madani_2": 15, "makki": 16, "basri": 15, "shami": 15 },
+      "differences": [
+        {
+          "loc": "91:14:2",
+          "phrase": "فَعَقَرُوهَا",
+          "counted_by": ["madani_1", "makki"],
+          "omitted_by": ["kufi", "madani_2", "basri", "shami"]
+        }
+      ]
     },
     {
       "surah_id": 92,
@@ -107,6 +221,26 @@
       "differences": []
     },
     {
+      "surah_id": 96,
+      "status": "reviewed",
+      "source": "الفرائد الحسان وإتحاف فضلاء البشر (الشامي = الدمشقي)",
+      "totals": { "kufi": 19, "madani_1": 20, "madani_2": 20, "makki": 20, "basri": 19, "shami": 18 },
+      "differences": [
+        {
+          "loc": "96:9:3",
+          "phrase": "يَنْهَىٰ",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki", "basri"],
+          "omitted_by": ["shami"]
+        },
+        {
+          "loc": "96:15:4",
+          "phrase": "يَنتَهِ",
+          "counted_by": ["madani_1", "madani_2", "makki"],
+          "omitted_by": ["kufi", "basri", "shami"]
+        }
+      ]
+    },
+    {
       "surah_id": 97,
       "status": "reviewed",
       "source": "إتحاف فضلاء البشر للدمياطي، والفرائد الحسان للقاضي",
@@ -121,11 +255,65 @@
       ]
     },
     {
+      "surah_id": 98,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي (والدين عن بصر وشام قد وقع)",
+      "totals": { "kufi": 8, "madani_1": 8, "madani_2": 8, "makki": 8, "basri": 9, "shami": 9 },
+      "differences": [
+        {
+          "loc": "98:5:8",
+          "phrase": "ٱلدِّينَ (مُخْلِصِينَ لَهُ ٱلدِّينَ)",
+          "counted_by": ["basri", "shami"],
+          "omitted_by": ["kufi", "madani_1", "madani_2", "makki"]
+        }
+      ]
+    },
+    {
+      "surah_id": 99,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي وإتحاف فضلاء البشر (للكوف أشتاتا مع الأول دع)",
+      "totals": { "kufi": 8, "madani_1": 8, "madani_2": 9, "makki": 9, "basri": 9, "shami": 9 },
+      "differences": [
+        {
+          "loc": "99:6:4",
+          "phrase": "أَشْتَاتًۭا",
+          "counted_by": ["madani_2", "makki", "basri", "shami"],
+          "omitted_by": ["kufi", "madani_1"]
+        }
+      ]
+    },
+    {
       "surah_id": 100,
       "status": "draft",
       "source": "الفرائد الحسان في عدّ آي القرآن (بانتظار المطابقة النهائية)",
       "totals": { "kufi": 11, "madani_1": 11, "madani_2": 11, "makki": 11, "basri": 11, "shami": 11 },
       "differences": []
+    },
+    {
+      "surah_id": 101,
+      "status": "reviewed",
+      "source": "الفرائد الحسان للقاضي وإتحاف فضلاء البشر (وعد كوف أولى القارعة، كلا موازينه حجاز تبعه)",
+      "totals": { "kufi": 11, "madani_1": 10, "madani_2": 10, "makki": 10, "basri": 8, "shami": 8 },
+      "differences": [
+        {
+          "loc": "101:1:1",
+          "phrase": "ٱلْقَارِعَةُ (الأولى)",
+          "counted_by": ["kufi"],
+          "omitted_by": ["madani_1", "madani_2", "makki", "basri", "shami"]
+        },
+        {
+          "loc": "101:6:4",
+          "phrase": "مَوَٰزِينُهُۥ (الأولى)",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
+          "omitted_by": ["basri", "shami"]
+        },
+        {
+          "loc": "101:8:4",
+          "phrase": "مَوَٰزِينُهُۥ (الثانية)",
+          "counted_by": ["kufi", "madani_1", "madani_2", "makki"],
+          "omitted_by": ["basri", "shami"]
+        }
+      ]
     },
     {
       "surah_id": 102,
