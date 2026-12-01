@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "rawh",
+  "surah_id": 93,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "93:5:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "فَتَرْضَىٰٓ",
+      "variants": [
+        {
+          "text": "فَتَرْضَىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "قصر المد المنفصل (حركتان). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

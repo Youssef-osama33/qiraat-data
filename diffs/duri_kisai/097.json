@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "duri_kisai",
+  "surah_id": 97,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "97:2:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف في (أَدْرَىٰكَ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "97:5:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مَطْلَعِ",
+      "variants": [
+        {
+          "text": "مَطْلِعِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "كسر اللام في (مَطْلِعِ) للكسائي وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

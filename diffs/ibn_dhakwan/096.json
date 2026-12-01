@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ibn_dhakwan",
+  "surah_id": 96,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "96:7:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَّءَاهُ",
+      "variants": [
+        {
+          "text": "رَّءَاهُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والهمزة في (رَّءَاهُ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "khallad",
+  "surah_id": 99,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "99:5:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَوْحَىٰ",
+      "variants": [
+        {
+          "text": "أَوْحَىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف في (أَوْحَىٰ) لحمزة والكسائي وخلف العاشر (استدراكاً على qiraat.json.gz). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "99:6:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَصْدُرُ",
+      "variants": [
+        {
+          "text": "يَصْدُرُ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_sad_zay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام الصاد الساكنة صوت الزاي قبل الدال في (يَصْدُرُ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

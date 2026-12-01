@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ibn_wardan",
+  "surah_id": 99,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "99:6:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَعْمَـٰلَهُمْ",
+      "variants": [
+        {
+          "text": "أَعْمَٰلَهُمُۥ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "صلة ميم الجمع وجوباً لأبي جعفر (متطابقة مع البزي). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "99:7:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ذَرَّةٍ",
+      "variants": [
+        {
+          "text": "ذَرَّةٍ",
+          "condition": "always",
+          "usul_tags": [
+            "ikhfa_ghayn_kha"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إخفاء التنوين عند الخاء (ذَرَّةٍ خَيْرًۭا) لأبي جعفر (استدراكاً على qiraat.json.gz). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

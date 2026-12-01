@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "duri_kisai",
+  "surah_id": 98,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "98:6:9",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نَارِ",
+      "variants": [
+        {
+          "text": "نَارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف قبل الراء المكسورة (نَارِ) لدوري الكسائي. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
