@@ -2,6 +2,43 @@
   "$defs": {
     "RenderedAyah": {
       "properties": {
+        "ayah_number": {
+          "minimum": 1,
+          "title": "Ayah Number",
+          "type": "integer"
+        },
+        "kufi_ayahs": {
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 1,
+          "title": "Kufi Ayahs",
+          "type": "array"
+        },
+        "text_uthmani": {
+          "minLength": 1,
+          "title": "Text Uthmani",
+          "type": "string"
+        },
+        "words": {
+          "items": {
+            "$ref": "#/$defs/RenderedWord"
+          },
+          "title": "Words",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ayah_number",
+        "kufi_ayahs",
+        "text_uthmani",
+        "words"
+      ],
+      "title": "RenderedAyah",
+      "type": "object"
+    },
+    "RenderedBasmalah": {
+      "properties": {
         "ayah_kufi": {
           "minimum": 1,
           "title": "Ayah Kufi",
@@ -25,7 +62,7 @@
         "text_uthmani",
         "words"
       ],
-      "title": "RenderedAyah",
+      "title": "RenderedBasmalah",
       "type": "object"
     },
     "RenderedVariantMeta": {
@@ -195,6 +232,18 @@
       "title": "Source Poem",
       "type": "string"
     },
+    "verse_count_school": {
+      "enum": [
+        "kufi",
+        "madani_1",
+        "madani_2",
+        "makki",
+        "basri",
+        "shami"
+      ],
+      "title": "Verse Count School",
+      "type": "string"
+    },
     "surah_id": {
       "maximum": 114,
       "minimum": 1,
@@ -204,6 +253,22 @@
     "name_ar": {
       "title": "Name Ar",
       "type": "string"
+    },
+    "ayah_count": {
+      "minimum": 1,
+      "title": "Ayah Count",
+      "type": "integer"
+    },
+    "basmalah": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/RenderedBasmalah"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
     },
     "ayahs": {
       "items": {
@@ -217,8 +282,10 @@
     "schema_version",
     "riwaya_id",
     "source_poem",
+    "verse_count_school",
     "surah_id",
     "name_ar",
+    "ayah_count",
     "ayahs"
   ],
   "title": "RenderedSurahFile",
