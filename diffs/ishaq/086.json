@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ishaq",
+  "surah_id": 86,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "86:2:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف في (أَدْرَىٰكَ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "86:4:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لَّمَّا",
+      "variants": [
+        {
+          "text": "لَمَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تخفيف الميم في (لَمَا) للكسائي ويعقوب وخلف العاشر. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

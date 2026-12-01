@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "hisham",
+  "surah_id": 88,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "88:5:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ءَانِيَةٍۢ",
+      "variants": [
+        {
+          "text": "ءَانِيَةٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف في (ءَانِيَةٍۢ) لهشام. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "88:22:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِمُصَيْطِرٍ",
+      "variants": [
+        {
+          "text": "بِمُسَيْطِرٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالسين الخالصة (بِمُسَيْطِرٍ) لهشام. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
