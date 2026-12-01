@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "khallad",
+  "surah_id": 112,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "112:4:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "كُفُوًا",
+      "variants": [
+        {
+          "text": "كُفْؤًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إسكان الفاء مع الهمز (كُفْؤًا). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

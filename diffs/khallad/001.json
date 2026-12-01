@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "khallad",
+  "surah_id": 1,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "1:4:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مَـٰلِكِ",
+      "variants": [
+        {
+          "text": "مَلِكِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "حذف الألف (مَلِكِ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "1:6:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلصِّرَٰطَ",
+      "variants": [
+        {
+          "text": "ٱلصِّرَٰطَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_sad_zay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام الصاد صوت الزاي في الموضع الأول (المعرّف) لخلاد فقط. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "1:7:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ضم هاء الضمير بعد الياء الساكنة (عَلَيْهُمْ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "1:7:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ضم هاء الضمير بعد الياء الساكنة (عَلَيْهُمْ). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
