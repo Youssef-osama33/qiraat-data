@@ -16,6 +16,11 @@ on:
         required: false
         default: "all"
         type: string
+      overwrite_drafts:
+        description: "Overwrite existing auto-extracted drafts (curated files stay protected)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -39,12 +44,16 @@ jobs:
         env:
           MODE: ${{ github.event.inputs.mode }}
           RIWAYAT: ${{ github.event.inputs.riwayat }}
+          OVERWRITE_DRAFTS: ${{ github.event.inputs.overwrite_drafts }}
         run: |
+          CMD="python scripts/extract_quranpedia_diffs.py --riwayat \"$RIWAYAT\""
           if [ "$MODE" = "write" ]; then
-            python scripts/extract_quranpedia_diffs.py --riwayat "$RIWAYAT" --write > extract_report.txt
-          else
-            python scripts/extract_quranpedia_diffs.py --riwayat "$RIWAYAT" > extract_report.txt
+            CMD="$CMD --write"
+            if [ "$OVERWRITE_DRAFTS" = "true" ]; then
+              CMD="$CMD --overwrite-drafts"
+            fi
           fi
+          eval "$CMD" > extract_report.txt
           cat extract_report.txt
           {
             echo '```text'
@@ -68,6 +77,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Extract draft diffs from Quranpedia dumps (${{ github.event.inputs.riwayat }})"
+            git commit -m "Fix U+0657 & Maghrebi fathatan normalization in Quranpedia drafts (${{ github.event.inputs.riwayat }})"
             git push
           fi
