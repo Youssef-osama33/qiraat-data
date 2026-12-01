@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ishaq",
+  "surah_id": 102,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "102:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَلْهَىٰكُمُ",
+      "variants": [
+        {
+          "text": "أَلْهَىٰكُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف اليائية في (أَلْهَىٰكُمُ) لحمزة والكسائي وخلف العاشر (استدراكاً على qiraat.json.gz). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

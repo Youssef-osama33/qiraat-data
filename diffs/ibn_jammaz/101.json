@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ibn_jammaz",
+  "surah_id": 101,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "101:3:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَا",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "قصر المد المنفصل (حركتان). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "101:7:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "فَهُوَ",
+      "variants": [
+        {
+          "text": "فَهْوَ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إسكان الهاء بعد الفاء (فَهْوَ) للكسائي وأبي جعفر (استدراكاً على qiraat.json.gz). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "101:10:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَا",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "قصر المد المنفصل (حركتان). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

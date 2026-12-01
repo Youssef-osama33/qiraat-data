@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ruways",
+  "surah_id": 101,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "101:3:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَا",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "قصر المد المنفصل (حركتان). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "101:10:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَا",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "قصر المد المنفصل (حركتان). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "101:10:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "هِيَهْ",
+      "variants": [
+        {
+          "text": "هِيَ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_sakt_hadhf_wasl"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "حذف هاء السكت وصلاً (مَا هِيَ نَارٌ) وإثباتها وقفاً لحمزة ويعقوب. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

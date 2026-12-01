@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "khallad",
+  "surah_id": 100,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "100:3:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَٱلْمُغِيرَٰتِ",
+      "variants": [
+        {
+          "text": "فَٱلْمُغِيرَٰتِ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام التاء في الصاد وصلاً (فَٱلْمُغِيرَٰتِ صُبْحًۭا) لخلاد بخلف عنه. Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}

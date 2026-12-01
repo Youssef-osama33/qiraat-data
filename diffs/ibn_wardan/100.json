@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "ibn_wardan",
+  "surah_id": 100,
+  "source_poem": "durrah",
+  "entries": [
+    {
+      "loc": "100:11:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "رَبَّهُم",
+      "variants": [
+        {
+          "text": "رَبَّهُمُۥ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "صلة ميم الجمع وجوباً لأبي جعفر (متطابقة مع البزي). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    },
+    {
+      "loc": "100:11:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "بِهِمْ",
+      "variants": [
+        {
+          "text": "بِهِمُۥ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "صلة ميم الجمع وجوباً لأبي جعفر (متطابقة مع البزي). Cross-checked against Quranpedia qiraat.json.gz (2026-12-01) and Shatibiyyah/Durrah rules; pending exact bayt citation."
+    }
+  ]
+}
