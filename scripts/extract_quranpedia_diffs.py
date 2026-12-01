@@ -29,16 +29,22 @@ RIWAYA_MUSHAF_MAP: dict[str, int] = {
 
 # رموز ممنوعة في validate.py
 FORBIDDEN_CHARS_RE = re.compile(r"[\u200b\ufeff\u200e\u200f\u00a0]")
-# علامات الوقف والسجدة فقط — مع الإبقاء على U+06DC (السين الصغيرة فوق الصاد لقنبل!)
+# علامات الوقف والسجدة فقط — مع الإبقاء على U+06DC (السين الصغيرة فوق الصاد لقنبل)
 WAQF_AND_ORNAMENTS_RE = re.compile(r"[\u06d6-\u06db\u06de\u06e9\u08cc]")
 # همزة الوصل في خطوط ورش وقالون والسوسي (Arabic Extended-B)
 EXT_B_WASL_RE = re.compile(r"[\u0870-\u087f][\u06ec\u065c]?")
-# همزة الوصل في خط الدوري (ا + حركة اختيارية + ۬ أو ۪ في أول الكلمة أو بعد حرف عطف/جر)
+# همزة الوصل في خط الدوري (ا + حركة اختيارية + ۬ أو ۪)
 DURI_WASL_RE = re.compile(r"((?:^|[وفبكل][\u064e-\u0650]?))ا[\u064e-\u0650]?[\u06ec\u06ea]")
 # فتحة على ألف الوصل قبل اللام في الدوري (مثل كَاَلْفَرَاشِ -> كَٱلْفَرَاشِ)
 DURI_AL_WASL_RE = re.compile(r"((?:^|[وفبكل][\u064e-\u0650]?))ا[\u064e-\u0650](?=ل)")
-# كلمات يسقط فيها الخط المغربي الشدّة رسماً فقط (لله، الذي، الذين، التي، الليل)
-MAGHRIBI_LAM_RE = re.compile(r"^(?:[وفبكلت][\u064e-\u0650]?)?(?:ٱللَّه|لِلَّه|ٱلَّذِ|ٱلَّتِ|ٱلَّيْل)")
+# هيكل الكلمات التي يسقط فيها الخط المغربي الشدّة على اللام رسماً فقط
+MAGHRIBI_LAM_SKELETONS = {
+    "الله", "والله", "فالله", "بالله", "تالله", "لله", "ولله", "فلله",
+    "الذي", "والذي", "فالذي", "كالذي", "بالذي", "للذي",
+    "الذين", "والذين", "فالذين", "بالذين", "للذين",
+    "التي", "والتي", "فالتي", "بالتي", "للتي",
+    "اليل", "واليل", "فاليل", "باليل", "الليل", "والليل",
+}
 # حركات وتشكيل عام لاستخراج الهيكل الساكن للمحاذاة
 HARAKAT_RE = re.compile(
     r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u08d3-\u08ff\u0640]"
@@ -64,7 +70,9 @@ def clean_display_word(word: str) -> str:
     s = DURI_AL_WASL_RE.sub(r"\1ٱ", s)
     # تنوين مفتوح/متتابع في خطوط مجمع الملك فهد -> تنوين قياسي
     s = s.replace("\u08f0", "\u064b").replace("\u08f1", "\u064c").replace("\u08f2", "\u064d")
-    s = s.replace("\u065e", "\u064c")  # ٞ -> ٌ (تنوين ضم متتابع في الدوري وقنبل)
+    s = s.replace("\u065e", "\u064c")  # ٞ -> ٌ
+    # الضمة المقلوبة (صلة هاء الضمير في الدوري وقنبل) -> ضمة + واو صلة قياسية
+    s = re.sub(r"\u064f?\u0657", "\u064f\u06e5", s)
     # ياء أردية -> ألف مقصورة، وياء متبوعة بألف خنجرية في الخط المغربي -> ىٰ
     s = s.replace("\u06d2", "ى")
     s = s.replace("ي\u0670", "ى\u0670")
@@ -93,34 +101,38 @@ def skeleton_key(word: str) -> str:
 
 
 def strict_compare_key(word: str, context_base: str = "") -> str:
-    """مفتاح مقارنة يعزل فروق الخط الصرفة مع الحفاظ على فروق القراءة (الحركات، الشدّة، المدّ، الإمالة، السين الصغيرة)."""
+    """مفتاح مقارنة يعزل فروق الخط الصرفة مع الحفاظ على فروق القراءة."""
     s = clean_display_word(word)
+    # فكّ آ الناتجة عن NFC إلى (ا + مدّ) لتوحيد التعامل مع المدّ المنفصل والمتصل
+    s = s.replace("\u0622", "ا\u0653")
     # توحيد رمز الكسرتين/الصلة المتتابع U+0656 حسب سياق الكلمة الأصلية
     if "\u0656" in s:
         if "\u064d" in context_base:
             s = s.replace("\u0656", "\u064d")
         elif "\u06e6" in context_base:
             s = s.replace("\u0656", "\u0650\u06e6")
-    # توحيد همزة الوصل مع الألف العارية (لا يؤثر على أ/إ/آ/ء)
+    # توحيد همزة الوصل مع الألف العارية
     s = s.replace("ٱ", "ا")
-    # إزالة التطويل وعلامات الإقلاب والصفر المستدير والسكون (تبقى الشدّة والمدّ والإمالة والسين الصغيرة)
+    # إزالة التطويل وعلامات الإقلاب والصفر المستدير والسكون
     s = s.replace("\u0640", "")
     s = s.replace("\u06e2", "").replace("\u06ed", "")
     s = s.replace("\u06df", "").replace("\u06e0", "")
     s = s.replace("\u0652", "")
-    return unicodedata.normalize("NFC", s)
+    return s
 
 
 def is_orthographic_noise(base_uthmani: str, rw_tok: str) -> bool:
-    """استبعاد الفروق الخطية الصرفة مثل سقوط الشدّة رسماً في الخط المغربي على (لله، الذين، الليل)."""
+    """استبعاد الفروق الخطية الصرفة (مثل سقوط شدّة اللام في الخط المغربي على لله والذين)."""
     b_clean = clean_display_word(base_uthmani)
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(rw_tok, b_clean)
     if b_key == r_key:
         return True
-    # سقوط الشدّة على اللام في (لله / الذي / الذين / التي / الليل) بالخط المغربي فقط
-    if MAGHRIBI_LAM_RE.match(b_clean):
-        if b_key.replace("ل\u0651", "ل") == r_key.replace("ل\u0651", "ل"):
+    # في NFC تأتي الحركة (فتحة/كسرة/ضمة) قبل الشدّة، لذا نطابق ل + حركة اختيارية + شدّة
+    if skeleton_key(b_clean) in MAGHRIBI_LAM_SKELETONS:
+        b_no_lam_shadda = re.sub(r"ل([\u064e-\u0650]?)\u0651", r"ل\1", b_key)
+        r_no_lam_shadda = re.sub(r"ل([\u064e-\u0650]?)\u0651", r"ل\1", r_key)
+        if b_no_lam_shadda == r_no_lam_shadda:
             return True
     return False
 
@@ -132,9 +144,8 @@ def classify_entry(
     b_clean = clean_display_word(base_uthmani)
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(rw_tok, b_clean)
-    tags: list[str] = []
 
-    # 1. قصر المد المنفصل (حذف علامة المدّ في آخر الكلمة فقط)
+    # 1. قصر المد المنفصل أو صلة كبرى (حذف علامة المدّ في آخر الكلمة فقط)
     if b_key.endswith("\u0653") and b_key[:-1] == r_key:
         return "usul", ["madd_munfasil_qasr"]
 
@@ -146,14 +157,13 @@ def classify_entry(
     if ("\u065c" in r_key and "\u065c" not in b_key) or (
         "\u06ea" in r_key and "\u06ea" not in b_key
     ):
-        tags.append("taqlil" if riwaya_id == "warsh_azraq" else "imalah")
-        return "usul", tags
+        return "usul", ["taqlil" if riwaya_id == "warsh_azraq" else "imalah"]
 
     return "farsh", []
 
 
 def finalize_variant_text(base_uthmani: str, rw_tok: str) -> str:
-    """ضبط عرض الكلمة النهائية عند الحفظ (تحويل U+0656 المتطرف إلى ٍ إن كان تنويناً)."""
+    """ضبط عرض الكلمة النهائية عند الحفظ."""
     s = clean_display_word(rw_tok)
     if "\u0656" in s and "\u064d" in base_uthmani:
         s = s.replace("\u0656", "\u064d")
@@ -205,6 +215,7 @@ def extract_surah_diffs(
 
     matcher = difflib.SequenceMatcher(None, base_skels, riwaya_skels, autojunk=False)
     entries: list[dict[str, Any]] = []
+    seen_keys: set[tuple[str, str]] = set()
     warnings: list[str] = []
     note = (
         f"Auto-extracted draft from Quranpedia (https://quranpedia.net, "
@@ -222,6 +233,14 @@ def extract_surah_diffs(
             category, usul_tags = classify_entry(riwaya_id, base_text, variant_text)
         else:
             category, usul_tags = "farsh", []
+
+        key = (base_word["loc"], category)
+        if key in seen_keys:
+            warnings.append(
+                f"Duplicate ({base_word['loc']}, {category}) skipped for op={op} text='{variant_text}'"
+            )
+            return
+        seen_keys.add(key)
 
         entries.append(
             {
@@ -350,6 +369,8 @@ def main() -> int:
         usul_count = 0
         total_warnings: list[str] = []
         rare_chars: Counter[str] = Counter()
+        rare_samples: dict[str, list[str]] = {}
+        non_replace: list[str] = []
         samples: dict[int, list[dict[str, Any]]] = {}
 
         for sid in surah_ids:
@@ -367,10 +388,16 @@ def main() -> int:
                     usul_count += 1
                 else:
                     farsh_count += 1
-                for ch in e["variants"][0]["text"]:
+                vtxt = e["variants"][0]["text"]
+                if e["op"] != "replace":
+                    non_replace.append(f"{e['loc']}:{e['op']}({e['base_text']}->{vtxt})")
+                for ch in vtxt:
                     cp = ord(ch)
                     if cp not in range(0x0621, 0x0656) and cp not in (0x0670, 0x0671, 0x06E5, 0x06E6):
-                        rare_chars[f"U+{cp:04X}"] += 1
+                        tag = f"U+{cp:04X}"
+                        rare_chars[tag] += 1
+                        if tag in ("U+0020", "U+06ED", "U+06EA") and len(rare_samples.get(tag, [])) < 3:
+                            rare_samples.setdefault(tag, []).append(f"{e['loc']}({e['base_text']}->{vtxt})")
 
             total_warnings.extend(warns)
             if sid in (1, 101):
@@ -408,6 +435,10 @@ def main() -> int:
                 for e in s_entries[:6]
             )
             print(f"  s{sid:03d} ({len(s_entries)}): {preview or 'NONE'}")
+        if non_replace:
+            print(f"  non_replace({len(non_replace)}): {', '.join(non_replace[:4])}")
+        for tag, exs in rare_samples.items():
+            print(f"  sample[{tag}]: {', '.join(exs)}")
 
     if args.write:
         print(f"\nDone: wrote {written_count} file(s), preserved {skipped_existing} existing file(s).")
