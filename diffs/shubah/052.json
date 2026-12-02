@@ -7,22 +7,24 @@
     {
       "loc": "52:24:6",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "لُؤْلُؤٌ",
       "variants": [
         {
           "text": "لُولُؤٌ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 222,
+        "bayt_text": "وَفي لُؤْلُؤٍ في العُرْفِ وَالنُّكْرِ شُعْبَةٌ ... وَيَأْلِتْكُمُ الدُّورِي وَالاِبْدَالُ يُجْتَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إبدال الهمزة الساكنة الأولى واواً لشعبة في (لُولُؤ) معرفةً ونكرةً مطّرداً."
     },
     {
       "loc": "52:37:7",

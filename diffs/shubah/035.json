@@ -49,42 +49,46 @@
     {
       "loc": "35:26:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "أَخَذْتُ",
       "variants": [
         {
           "text": "أَخَذتُّ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لشعبة في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "35:33:10",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَلُؤْلُؤًا ۖ",
       "variants": [
         {
           "text": "وَلُولُؤًا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ibdal"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 222,
+        "bayt_text": "وَفي لُؤْلُؤٍ في العُرْفِ وَالنُّكْرِ شُعْبَةٌ ... وَيَأْلِتْكُمُ الدُّورِي وَالاِبْدَالُ يُجْتَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إبدال الهمزة الساكنة الأولى واواً لشعبة في (لُولُؤ) معرفةً ونكرةً مطّرداً."
     },
     {
       "loc": "35:40:24",

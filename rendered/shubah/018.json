@@ -6846,7 +6846,7 @@
               "text": "هُزُؤًا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -9026,14 +9026,19 @@
           "text": "لَتَّخَذتَّ",
           "imlaei_base": "لاتخذت",
           "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "لَتَّخَذتَّ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -11827,7 +11832,7 @@
               "text": "هُزُؤًا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }

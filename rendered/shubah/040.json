@@ -428,14 +428,19 @@
           "text": "فَأَخَذتُّهُمْ",
           "imlaei_base": "فأخذتهم",
           "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "فَأَخَذتُّهُمْ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -7566,7 +7571,7 @@
               "text": "شِيُوخًا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },

@@ -29,22 +29,24 @@
     {
       "loc": "40:5:18",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "فَأَخَذْتُهُمْ ۖ",
       "variants": [
         {
           "text": "فَأَخَذتُّهُمْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لشعبة في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "40:26:15",
@@ -180,11 +182,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 626,
+        "bayt_text": "وَضَمَّ الْغُيُوبِ يَكْسِرَانِ عُيُوناً الْـ ... ـعُيُونِ شُيُوخاً دَانَهُ صُحْبَهٌ مِلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "قراءة شعبة بكسر الفاء في (عِيُون / غِيُوب / شِيُوخ) مع حمزة والكسائي، بخلاف ضم حفص."
     }
   ]
 }

@@ -87,22 +87,24 @@
     {
       "loc": "25:27:8",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ٱتَّخَذْتُ",
       "variants": [
         {
           "text": "ٱتَّخَذتُّ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لشعبة في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "25:38:2",
@@ -138,11 +140,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 459,
+        "bayt_text": "وَضُمَّ لِبَاقِيهِمْ وَحَمْزَةُ وَقْفُهُ ... بِوَاوٍ وَحَفْصٌ وَاقِفاً ثُمَّ مُوصِلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "قراءة شعبة بالهمز وضم ما قبله (هُزُؤًا / كُفُؤًا) مطّرداً حيث وردت، بخلاف واو حفص."
     },
     {
       "loc": "25:69:1",
