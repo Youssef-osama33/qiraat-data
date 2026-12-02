@@ -830,6 +830,38 @@
         "قصر"
       ],
       "expected_bayt": 170
+    },
+    {
+      "id": "durrah_naql_alaan",
+      "poem": "durrah",
+      "tags": [
+        "naql"
+      ],
+      "match_all": [
+        "ولا",
+        "نقل"
+      ],
+      "expected_bayt": 36,
+      "riwayat": [
+        "ibn_wardan",
+        "ibn_jammaz"
+      ]
+    },
+    {
+      "id": "durrah_sakt_idris",
+      "poem": "durrah",
+      "tags": [
+        "sakt_al",
+        "sakt_shay"
+      ],
+      "match_all": [
+        "استبرق",
+        "طيب"
+      ],
+      "expected_bayt": 37,
+      "riwayat": [
+        "idris"
+      ]
     }
   ],
   "farsh_rules": [
