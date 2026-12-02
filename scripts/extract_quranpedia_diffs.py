@@ -15,7 +15,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = ROOT / "text" / "hafs_base"
 DIFFS_DIR = ROOT / "diffs"
-USER_AGENT = "qiraat-data-extractor/0.3.0 (+https://github.com/Youssef-osama33/qiraat-data)"
+USER_AGENT = "qiraat-data-extractor/0.3.1 (+https://github.com/Youssef-osama33/qiraat-data)"
 AUTO_NOTE_MARKER = "Auto-extracted draft from Quranpedia"
 
 RIWAYA_MUSHAF_MAP: dict[str, int] = {
@@ -102,11 +102,8 @@ def strict_compare_key(word: str, context_base: str = "") -> str:
     s = s.replace("\u0622", "ا\u0653")
     s = s.replace("ٱ", "ا")
     s = s.replace("\u0640", "")
-    # توحيد الألف الخنجرية (مَٰلِكِ == مٰلِكِ) مع الإبقاء على الألف الخنجرية نفسها لعدم خلط مٰلك مع مَلك
     s = s.replace("\u064e\u0670", "\u0670")
-    # توحيد الألف المقصورة المتطرفة بعد الفتحة دون علامة إمالة/تقليل (مُوسَىٰ == مُوسَى)
     s = re.sub(r"(\u064eى)\u0670$", r"\1", s)
-    # توحيد الياء المتطرفة بعد الكسرة بين الرسم العثماني (فِى) والمنقوط (فِي)
     s = re.sub(r"([\u0650\u064d])\u0649$", r"\1ي", s)
     s = s.replace("\u06e2", "")
     s = re.sub(r"\u06ed(?!ى)", "", s)
@@ -138,15 +135,15 @@ def classify_entry(
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(r_clean, b_clean)
 
-    # 1. قصر المد المنفصل أو الصلة الكبرى (حذف علامة المدّ ٓ سواء في آخر الكلمة أو قبل الألف الفارقة أو وسطها)
+    # 1. قصر المد المنفصل أو الصلة الكبرى
     if "\u0653" in b_key and b_key.replace("\u0653", "") == r_key:
         return "usul", ["madd_munfasil_qasr"]
 
-    # 2. مدّ البدل واللين المهموز لورش (إضافة علامة المدّ ٓ فقط)
+    # 2. مدّ البدل واللين المهموز لورش
     if riwaya_id == "warsh_azraq" and "\u0653" in r_key and r_key.replace("\u0653", "") == b_key:
         return "usul", ["madd_badal"]
 
-    # 3. صلة ميم الجمع (الصغرى والكبرى)
+    # 3. صلة ميم الجمع
     if b_key.endswith("م") and r_key in (
         b_key + "\u064f\u06e5",
         b_key + "\u064f\u06e5\u0653",
@@ -155,7 +152,7 @@ def classify_entry(
     ):
         return "usul", ["meem_jam_silah"]
 
-    # 4. صلة هاء الكناية لابن كثير (البزي وقنبل: فِيهِۦ، عَلَيْهِۦ، مِنْهُۥ)
+    # 4. صلة هاء الكناية لابن كثير
     if riwaya_id in ("bazzi", "qunbul"):
         if re.search(r"ه[\u0650\u064f]$", b_key) and r_key in (
             b_key + "\u06e6",
@@ -175,11 +172,13 @@ def classify_entry(
         if re.search(r"[أؤئ]\u0652", b_clean) and not re.search(r"[أؤئ]", r_clean):
             return "usul", ["ibdal"]
 
-    # 7. الإمالة والتقليل حسب اصطلاح كل مصحف من مصاحف مجمع الملك فهد
+    # 7. الإمالة والتقليل حسب اصطلاح كل مصحف
     if riwaya_id == "duri_abu_amr":
         if "\u06ea" in r_key and "\u06ea" not in b_key:
             return "usul", ["imalah"]
-        if "\u06edى" in r_key and "\u06edى" not in b_key:
+        if ("\u065c" in r_key and "\u065c" not in b_key) or (
+            "\u06edى" in r_key and "\u06edى" not in b_key
+        ):
             return "usul", ["taqlil"]
     elif riwaya_id == "susi":
         if "\u065c" in r_key and "\u065c" not in b_key:
@@ -194,11 +193,11 @@ def classify_entry(
     ):
         return "usul", ["imalah"]
 
-    # 8. التسهيل (دائرة مطموسة عليا U+06EC في الكلمة دون حفص)
+    # 8. التسهيل
     if "\u06ec" in r_key and "\u06ec" not in b_key:
         return "usul", ["tashil"]
 
-    # 9. الإدغام الكبير للسوسي (إسكان آخر الكلمة أو تشديد أولها فقط مع تطابق الباقي)
+    # 9. الإدغام الكبير للسوسي
     if riwaya_id == "susi":
         if re.sub(r"[\u064e-\u0650]$", "", b_key) == re.sub(r"[\u064e-\u0650]$", "", r_key):
             if b_key[-1] in "\u064e\u064f\u0650" and r_key[-1] not in "\u064e\u064f\u0650":
@@ -209,10 +208,14 @@ def classify_entry(
     return "farsh", []
 
 
-def finalize_variant_text(base_uthmani: str, rw_tok: str) -> str:
+def finalize_variant_text(base_uthmani: str, rw_tok: str, riwaya_id: str) -> str:
+    """ضبط عرض الكلمة النهائية إلى Unicode عثماني قياسي."""
     s = clean_display_word(rw_tok)
     if "\u0656" in s and "\u064d" in base_uthmani:
         s = s.replace("\u0656", "\u064d")
+    # تحويل رمز التقليل في خط الدوري (U+06ED قبل ى) إلى النقطة السفلية القياسية U+065C
+    if riwaya_id == "duri_abu_amr":
+        s = re.sub(r"\u06ed(?=ى)", "\u065c", s)
     return unicodedata.normalize("NFC", s)
 
 
@@ -292,7 +295,11 @@ def extract_surah_diffs(
         base_word: dict[str, Any], op: str, raw_variant: str, extra_note: str = ""
     ) -> None:
         base_text = base_word["uthmani"]
-        variant_text = finalize_variant_text(base_text, raw_variant) if op == "replace" else raw_variant
+        variant_text = (
+            finalize_variant_text(base_text, raw_variant, riwaya_id)
+            if op == "replace"
+            else raw_variant
+        )
         if not variant_text:
             return
         if op == "replace":
@@ -398,6 +405,12 @@ def main() -> int:
         action="store_true",
         help="Safely overwrite existing auto-extracted draft files while preserving curated/reviewed files and Surah 1.",
     )
+    parser.add_argument(
+        "--gaps-json",
+        type=Path,
+        default=None,
+        help="Optional output path for alignment warnings JSON.",
+    )
     args = parser.parse_args()
 
     selected = (
@@ -429,6 +442,7 @@ def main() -> int:
 
     written_count = 0
     preserved_count = 0
+    warnings_by_riwaya: dict[str, list[str]] = {}
 
     for riwaya_id in selected:
         mid = RIWAYA_MUSHAF_MAP[riwaya_id]
@@ -466,7 +480,6 @@ def main() -> int:
                 out_dir.mkdir(parents=True, exist_ok=True)
                 out_file = out_dir / f"{sid:03d}.json"
                 if out_file.exists():
-                    # حماية تامة لسورة الفاتحة ولكل ملف محرّر يدوياً أو مراجَع
                     if sid == 1 or not (args.overwrite_drafts and is_auto_draft_file(out_file)):
                         preserved_count += 1
                         continue
@@ -483,10 +496,18 @@ def main() -> int:
                 )
                 written_count += 1
 
+        warnings_by_riwaya[riwaya_id] = total_warnings
         total = farsh_count + usul_count
         top_rare = ", ".join(f"{k}:{v}" for k, v in rare_chars.most_common(5)) or "NONE"
         print(
             f"=== {riwaya_id} (mushafs-{mid}) | total={total} (farsh={farsh_count}, usul={usul_count}) | warnings={len(total_warnings)} | rare=[{top_rare}] ==="
+        )
+
+    if args.gaps_json:
+        args.gaps_json.parent.mkdir(parents=True, exist_ok=True)
+        args.gaps_json.write_text(
+            json.dumps(warnings_by_riwaya, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
         )
 
     if args.write:
