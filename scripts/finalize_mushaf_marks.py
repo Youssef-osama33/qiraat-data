@@ -35,18 +35,18 @@ TRAILING_WAQF_RE = re.compile(r"(\s*[\u06d6-\u06db\u06de\u06e9]+)$")
 DIACRITICS_RE = re.compile(r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
 NON_AR_RE = re.compile(r"[^\u0621-\u064a\s]")
 
-# الكلمات السبع المجمع على إشمامها في باب الإشمام (قيل وغيض وجيء وسيء وسيق وحيل وسيئت)
-ISHMAM_VERBS_RE = re.compile(
-    r"^((?:[وفل]\u064e)?[قغجسح]\u0650)([ي])"
-)
+ISHMAM_VERBS_RE = re.compile(r"^((?:[وفل]\u064e)?[قغجسح]\u0650)([ي])")
 ISHMAM_IMLAEI = {
     "قيل", "وقيل", "فقيل", "غيض", "وغيض", "جيء", "وجيء",
     "سيء", "وسيء", "سيق", "وسيق", "حيل", "وحيل", "سيئت", "وسيئت",
 }
 
-# سكت ال (ال + همزة) وشيء لإدريس
-AL_HAMZAH_RE = re.compile(r"^((?:[وبفكل][\u064e\u0650]?)?(?:ٱلْ|لِلْ))([أإآء\u0640\u0654\u0655])")
-SHAY_RE = re.compile(r"^((?:[وبفكل][\u064e\u0650]?)?ش\u064e[ىي]\u0652)(ء[\u064b-\u0650]*ا?)$")
+AL_HAMZAH_RE = re.compile(
+    r"^((?:[وبفكل][\u064e\u0650]?)?(?:ٱل[\u0652\u06e1]|لِل[\u0652\u06e1]))([أإآء\u0640\u0654\u0655])"
+)
+SHAY_RE = re.compile(
+    r"^((?:[وبفكل][\u064e\u0650]?)?ش\u064e[ىي][\u0652\u06e1])(ء[\u064b-\u0650]*ا?)$"
+)
 
 
 def normalize_ar(text: str) -> str:
@@ -92,19 +92,19 @@ def apply_uthmani_mark(
     # 4. السكت على (ال) -> سين صغيرة عثمانية U+06DC بعد لام التعريف
     if "sakt_al" in tag_set and "\u06dc" not in core:
         if AL_HAMZAH_RE.search(core):
-            updated = AL_HAMZAH_RE.sub(r"\1\u06dc\2", core, count=1) + waqf
+            updated = AL_HAMZAH_RE.sub("\\1\u06dc\\2", core, count=1) + waqf
             return unicodedata.normalize("NFC", updated), "sakt_al"
 
     # 5. السكت على (شيء) -> سين صغيرة عثمانية U+06DC بعد الياء الساكنة
     if "sakt_shay" in tag_set and "\u06dc" not in core:
         if SHAY_RE.search(core):
-            updated = SHAY_RE.sub(r"\1\u06dc\2", core, count=1) + waqf
+            updated = SHAY_RE.sub("\\1\u06dc\\2", core, count=1) + waqf
             return unicodedata.normalize("NFC", updated), "sakt_shay"
 
     # 6. إشمام الكسرة ضماً في الأفعال السبع المعلومة -> معين علوي U+06EB
     if "ishmam_kasrah_damm" in tag_set and "\u06eb" not in core:
         if normalize_ar(imlaei) in ISHMAM_IMLAEI and ISHMAM_VERBS_RE.search(core):
-            updated = ISHMAM_VERBS_RE.sub(r"\1\u06eb\2", core, count=1) + waqf
+            updated = ISHMAM_VERBS_RE.sub("\\1\u06eb\\2", core, count=1) + waqf
             return unicodedata.normalize("NFC", updated), "ishmam_kasrah_damm"
 
     return base_text, None
@@ -183,11 +183,11 @@ def populate_idris_sakt(
 
             if AL_HAMZAH_RE.search(core):
                 tag = "sakt_al"
-                marked = unicodedata.normalize("NFC", AL_HAMZAH_RE.sub(r"\1\u06dc\2", core, count=1) + waqf)
+                marked = unicodedata.normalize("NFC", AL_HAMZAH_RE.sub("\\1\u06dc\\2", core, count=1) + waqf)
                 note = "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
             elif SHAY_RE.search(core):
                 tag = "sakt_shay"
-                marked = unicodedata.normalize("NFC", SHAY_RE.sub(r"\1\u06dc\2", core, count=1) + waqf)
+                marked = unicodedata.normalize("NFC", SHAY_RE.sub("\\1\u06dc\\2", core, count=1) + waqf)
                 note = "وجه السكت على (شيء) لإدريس عن خلف العاشر"
 
             if not tag or not marked or unicodedata.normalize("NFC", marked) == unicodedata.normalize("NFC", uth):
