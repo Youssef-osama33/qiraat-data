@@ -1,0 +1,66 @@
+name: Apply Manual Review & Verify Riwaya
+
+on:
+  workflow_dispatch:
+    inputs:
+      verify_riwaya:
+        description: "Optional riwaya_id to promote to verified (e.g. shubah)"
+        required: false
+        default: ""
+      verify_surahs:
+        description: "Surahs to verify (e.g. all, or 1,78-114)"
+        required: false
+        default: "all"
+      clear_inbox:
+        description: "Reset review_inbox.json to [] after applying"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  apply-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Apply review inbox, compile & validate
+        env:
+          VERIFY_RIWAYA: ${{ inputs.verify_riwaya }}
+          VERIFY_SURAHS: ${{ inputs.verify_surahs }}
+          CLEAR_INBOX: ${{ inputs.clear_inbox }}
+        run: |
+          ARGS="--summary-md review_report.md"
+          if [ -n "$VERIFY_RIWAYA" ]; then
+            ARGS="$ARGS --verify-riwaya $VERIFY_RIWAYA --verify-surahs $VERIFY_SURAHS"
+          fi
+          if [ "$CLEAR_INBOX" = "true" ]; then
+            ARGS="$ARGS --clear-inbox"
+          fi
+          python scripts/apply_review.py $ARGS
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+          cat review_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit applied review changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add review_inbox.json diffs/ rendered/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Apply manual review updates and recompile rendered corpus"
+            git push
+          fi
