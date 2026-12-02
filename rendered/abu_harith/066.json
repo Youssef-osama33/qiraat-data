@@ -82,7 +82,22 @@
           "loc": "66:1:10",
           "text": "مَرْضَاتَ",
           "imlaei_base": "مرضات",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "مَرْضَاتَ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 11,
@@ -205,7 +220,7 @@
       "kufi_ayahs": [
         3
       ],
-      "text_uthmani": "وَإِذْ أَسَرَّ ٱلنَّبِىُّ إِلَىٰ بَعْضِ أَزْوَٰجِهِۦ حَدِيثًا فَلَمَّا نَبَّأَتْ بِهِۦ وَأَظْهَرَهُ ٱللَّهُ عَلَيْهِ عَرَّفَ بَعْضَهُۥ وَأَعْرَضَ عَنۢ بَعْضٍۢ ۖ فَلَمَّا نَبَّأَهَا بِهِۦ قَالَتْ مَنْ أَنۢبَأَكَ هَـٰذَا ۖ قَالَ نَبَّأَنِىَ ٱلْعَلِيمُ ٱلْخَبِيرُ",
+      "text_uthmani": "وَإِذْ أَسَرَّ ٱلنَّبِىُّ إِلَىٰ بَعْضِ أَزْوَٰجِهِۦ حَدِيثًا فَلَمَّا نَبَّأَتْ بِهِۦ وَأَظْهَرَهُ ٱللَّهُ عَلَيْهِ عَرَفَ بَعْضَهُۥ وَأَعْرَضَ عَنۢ بَعْضٍۢ ۖ فَلَمَّا نَبَّأَهَا بِهِۦ قَالَتْ مَنْ أَنۢبَأَكَ هَـٰذَا ۖ قَالَ نَبَّأَنِىَ ٱلْعَلِيمُ ٱلْخَبِيرُ",
       "words": [
         {
           "w": 1,
@@ -301,9 +316,19 @@
         {
           "w": 14,
           "loc": "66:3:14",
-          "text": "عَرَّفَ",
+          "text": "عَرَفَ",
           "imlaei_base": "عرف",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "عَرَفَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 15,
@@ -417,7 +442,7 @@
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "إِن تَتُوبَآ إِلَى ٱللَّهِ فَقَدْ صَغَتْ قُلُوبُكُمَا ۖ وَإِن تَظَـٰهَرَا عَلَيْهِ فَإِنَّ ٱللَّهَ هُوَ مَوْلَىٰهُ وَجِبْرِيلُ وَصَـٰلِحُ ٱلْمُؤْمِنِينَ ۖ وَٱلْمَلَـٰٓئِكَةُ بَعْدَ ذَٰلِكَ ظَهِيرٌ",
+      "text_uthmani": "إِن تَتُوبَآ إِلَى ٱللَّهِ فَقَدْ صَغَتْ قُلُوبُكُمَا ۖ وَإِن تَظَـٰهَرَا عَلَيْهِ فَإِنَّ ٱللَّهَ هُوَ مَوْلَىٰهُ وَجَبْرَئِيلُ وَصَـٰلِحُ ٱلْمُؤْمِنِينَ ۖ وَٱلْمَلَـٰٓئِكَةُ بَعْدَ ذَٰلِكَ ظَهِيرٌ",
       "words": [
         {
           "w": 1,
@@ -452,7 +477,22 @@
           "loc": "66:4:5",
           "text": "فَقَدْ",
           "imlaei_base": "فقد",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "فَقَدْ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -520,9 +560,24 @@
         {
           "w": 15,
           "loc": "66:4:15",
-          "text": "وَجِبْرِيلُ",
+          "text": "وَجَبْرَئِيلُ",
           "imlaei_base": "وجبريل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَجَبْرَئِيلُ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 16,
@@ -608,7 +663,22 @@
           "loc": "66:5:5",
           "text": "أَن",
           "imlaei_base": "أن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَن",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -1521,7 +1591,22 @@
           "loc": "66:10:23",
           "text": "وَقِيلَ",
           "imlaei_base": "وقيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَقِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "ishmam_kasrah_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 24,
@@ -1735,7 +1820,7 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَـٰتِ رَبِّهَا وَكُتُبِهِۦ وَكَانَتْ مِنَ ٱلْقَـٰنِتِينَ",
+      "text_uthmani": "وَمَرْيَمَ ٱبْنَتَ عِمْرَٰنَ ٱلَّتِىٓ أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِن رُّوحِنَا وَصَدَّقَتْ بِكَلِمَـٰتِ رَبِّهَا وَكِتَابِهِ وَكَانَتْ مِنَ ٱلْقَـٰنِتِينَ",
       "words": [
         {
           "w": 1,
@@ -1831,9 +1916,19 @@
         {
           "w": 14,
           "loc": "66:12:14",
-          "text": "وَكُتُبِهِۦ",
+          "text": "وَكِتَابِهِ",
           "imlaei_base": "وكتبه",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَكِتَابِهِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 15,

@@ -3,5 +3,134 @@
   "riwaya_id": "hisham",
   "surah_id": 32,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "32:5:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلَى) بمد الألف 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "32:7:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "خَلَقَهُۥ ۖ",
+      "variants": [
+        {
+          "text": "خَلْقَهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(خَلْقَهُ) بإسكان اللام"
+    },
+    {
+      "loc": "32:10:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَءِذَا",
+      "variants": [
+        {
+          "text": "إِذَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِذَا) بهمزة واحدة مكسورة محققة"
+    },
+    {
+      "loc": "32:10:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَءِنَّا",
+      "variants": [
+        {
+          "text": "أَآءِنَّا",
+          "condition": "always",
+          "usul_tags": [
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 195,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَآءِنَّا) بهمزتين محققتين الأولى مفتوحة والثانية مكسورة مع ادخال ألف بينهما"
+    },
+    {
+      "loc": "32:20:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقِيلَ",
+      "variants": [
+        {
+          "text": "وَقِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 445,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإشمام كسرة القاف ضَمّاً وإظهار اللام الأولى مفتوحة وبإسكان الميم"
+    },
+    {
+      "loc": "32:22:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَظْلَمُ",
+      "variants": [
+        {
+          "text": "أَظْلَمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد الألف 4 حركات وتحقيق الهمزة الثانية"
+    }
+  ]
 }

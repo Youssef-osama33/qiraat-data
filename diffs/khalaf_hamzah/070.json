@@ -3,5 +3,91 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 70,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "70:16:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نَزَّاعَةً",
+      "variants": [
+        {
+          "text": "نَزَّاعَةٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَزَّاعَةٌ) برفع التاء وتنوينها"
+    },
+    {
+      "loc": "70:33:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِشَهَـٰدَٰتِهِمْ",
+      "variants": [
+        {
+          "text": "بِشَهَادَتِهِمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِشَهَادَتِهِمْ) بحذف الألف بعد الدال وبإسكان الميم"
+    },
+    {
+      "loc": "70:43:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْأَجْدَاثِ",
+      "variants": [
+        {
+          "text": "ٱلْأَجْدَاثِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بتحقيق الهمزة مع السكت على اللام وبإظهار الثاء مكسورة وتفخيم الراء"
+    },
+    {
+      "loc": "70:43:8",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "نُصُبٍۢ",
+      "variants": [
+        {
+          "text": "نَصْبٍ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَصْبٍ يُوفِضُونَ) بفتح النون وإسكان الصاد وإدغام التنوين في الياء بلا غنة"
+    }
+  ]
 }

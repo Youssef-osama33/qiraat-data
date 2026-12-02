@@ -3,5 +3,72 @@
   "riwaya_id": "abu_harith",
   "surah_id": 68,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "68:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نٓ ۚ",
+      "variants": [
+        {
+          "text": "نٓ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام النون في الواو بغنة"
+    },
+    {
+      "loc": "68:22:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَنِ",
+      "variants": [
+        {
+          "text": "أَنِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنُ) بضم النون"
+    },
+    {
+      "loc": "68:27:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "بَلْ",
+      "variants": [
+        {
+          "text": "بَلْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 269,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام اللام في النون مع الغنة حركتين"
+    }
+  ]
 }

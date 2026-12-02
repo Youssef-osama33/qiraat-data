@@ -3,5 +3,50 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 64,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "64:9:12",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "صَـٰلِحًا",
+      "variants": [
+        {
+          "text": "صَـٰلِحًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صَالِحًا يُكَفِّرْ) بالياء في (يُكَفَِّرْ) وادغام التنوين فيها بلا غنة"
+    },
+    {
+      "loc": "64:17:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حَسَنًا",
+      "variants": [
+        {
+          "text": "حَسَنًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(حَسَنًا يُضَاعِفْهُ) ادغام التنوين في الياء بلا غنة وبألف بعد الضاد وتخفيف العين وكسرها دون صلة للهاء"
+    }
+  ]
 }

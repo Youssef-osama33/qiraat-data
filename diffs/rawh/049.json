@@ -3,5 +3,221 @@
   "riwaya_id": "rawh",
   "surah_id": 49,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "49:1:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُقَدِّمُوا۟",
+      "variants": [
+        {
+          "text": "تَقَدَّمُوا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَقَدَّمُوا) بفتح التاء والدال"
+    },
+    {
+      "loc": "49:5:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "إِلَيْهِمْ",
+      "variants": [
+        {
+          "text": "إِلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِلَيْهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "49:6:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَكُمْ",
+      "variants": [
+        {
+          "text": "جَآءَكُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 3 حركات وإسكان الميم"
+    },
+    {
+      "loc": "49:6:8",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "فَتَبَيَّنُوٓا۟",
+      "variants": [
+        {
+          "text": "فَتَبَيَّنُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَتَبَيَّنُوا) بباء بعد التاء وبعدها ياء وبمد المنفصل حركتين"
+    },
+    {
+      "loc": "49:9:17",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "تَفِىٓءَ",
+      "variants": [
+        {
+          "text": "تَفِىٓءَ",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 22,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 3 حركات وقصر المنفصل وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "49:10:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَخَوَيْكُمْ ۚ",
+      "variants": [
+        {
+          "text": "إِخْوَتِكُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِخْوَتِكُمْ) بكسر الهمزة وإسكان الخاء وبتاء مكسورة بعد الواو وإسكان الميم"
+    },
+    {
+      "loc": "49:11:24",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "تَلْمِزُوٓا۟",
+      "variants": [
+        {
+          "text": "تَلْمِزُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah",
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَلْمُزُوا) بضم الميم وقصر المنفصل"
+    },
+    {
+      "loc": "49:11:36",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يَتُبْ",
+      "variants": [
+        {
+          "text": "يَتُبْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الباء مقلقلة ومد المتصل 3 حركات"
+    },
+    {
+      "loc": "49:13:10",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقَبَآئِلَ",
+      "variants": [
+        {
+          "text": "وَقَبَآئِلَ",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 22,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 3 حركات وقصر المنفصل واظهار اللام الأولى وتخفيف التاء"
+    },
+    {
+      "loc": "49:14:20",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَلِتْكُم",
+      "variants": [
+        {
+          "text": "يَئْلِتْكُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَئْلِتْكُمْ) بهمزة ساكنة بعد الياء واسكان الميم"
+    }
+  ]
 }

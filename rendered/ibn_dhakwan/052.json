@@ -829,7 +829,7 @@
       "kufi_ayahs": [
         21
       ],
-      "text_uthmani": "وَٱلَّذِينَ ءَامَنُوا۟ وَٱتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَـٰنٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَآ أَلَتْنَـٰهُم مِّنْ عَمَلِهِم مِّن شَىْءٍۢ ۚ كُلُّ ٱمْرِئٍ بِمَا كَسَبَ رَهِينٌ",
+      "text_uthmani": "وَٱلَّذِينَ ءَامَنُوا۟ وَٱتَّبَعَتْهُمْ ذُرِّيَاتِهِمْ بِإِيمَـٰنٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّاتِهِمْ وَمَآ أَلَتْنَـٰهُم مِّنْ عَمَلِهِم مِّن شَىْءٍۢ ۚ كُلُّ ٱمْرِئٍ بِمَا كَسَبَ رَهِينٌ",
       "words": [
         {
           "w": 1,
@@ -855,9 +855,26 @@
         {
           "w": 4,
           "loc": "52:21:4",
-          "text": "ذُرِّيَّتُهُم",
+          "text": "ذُرِّيَاتِهِمْ",
           "imlaei_base": "ذريتهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah",
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ذُرِّيَاتِهِمْ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah",
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -883,9 +900,19 @@
         {
           "w": 8,
           "loc": "52:21:8",
-          "text": "ذُرِّيَّتَهُمْ",
+          "text": "ذُرِّيَّاتِهِمْ",
           "imlaei_base": "ذريتهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "ذُرِّيَّاتِهِمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -1848,7 +1875,22 @@
           "loc": "52:37:3",
           "text": "خَزَآئِنُ",
           "imlaei_base": "خزائن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "خَزَآئِنُ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,

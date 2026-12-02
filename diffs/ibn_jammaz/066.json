@@ -3,5 +3,113 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 66,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "66:4:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَظَـٰهَرَا",
+      "variants": [
+        {
+          "text": "تَظَّاهَرَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَظَّاهَرَا) بتشديد الظاء"
+    },
+    {
+      "loc": "66:5:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "أَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَن يُبَدِّلَهُ) ادغام النون في الياء بغنة وبفتح الباء وتشديد الدال ومد الصلة حركتين"
+    },
+    {
+      "loc": "66:8:32",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَيْدِيهِمْ",
+      "variants": [
+        {
+          "text": "أَيْدِيهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيْدِيهِمُ) بكسر الهاء وصلة الميم"
+    },
+    {
+      "loc": "66:9:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ ۚ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهِمُ) بكسر الهاء وصلة الميم"
+    },
+    {
+      "loc": "66:12:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَكُتُبِهِۦ",
+      "variants": [
+        {
+          "text": "وَكِتَابِهِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَكِتَابِهِ) بكسر الكاف وفتح التاء وبعدها ألف"
+    }
+  ]
 }

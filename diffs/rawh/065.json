@@ -3,5 +3,134 @@
   "riwaya_id": "rawh",
   "surah_id": 65,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "65:3:15",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَمْرِهِۦ ۚ",
+      "variants": [
+        {
+          "text": "أَمْرَهُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بَالِغُ أَمْرَهُ) بضم الغين وتنوينها وبفتح الراء وضم الهاء وصلتها بواو"
+    },
+    {
+      "loc": "65:4:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَٱلَّـٰٓـِٔى",
+      "variants": [
+        {
+          "text": "وَاللآَّءِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَاللآَّءِ) بمد المتصل 3 حركات وتحقيق الهمزة وحذف الياء بعدها"
+    },
+    {
+      "loc": "65:6:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مِّن",
+      "variants": [
+        {
+          "text": "مِّن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مِن وِجْدِكُمْ) بكسر الواو وادغام النون في الواو بغنة وبإسكان الميم"
+    },
+    {
+      "loc": "65:6:10",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِنَّ ۚ",
+      "variants": [
+        {
+          "text": "عَلَيْهُنَّ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُنَّ) بضم الهاء"
+    },
+    {
+      "loc": "65:8:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نُّكْرًا",
+      "variants": [
+        {
+          "text": "نُكُرًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نُكُرًا) بضم الكاف"
+    },
+    {
+      "loc": "65:11:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "مُبَيِّنَـٰتٍۢ",
+      "variants": [
+        {
+          "text": "مُبَيَّنَاتٍ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُبَيَّنَاتٍ) بفتح الياء"
+    }
+  ]
 }

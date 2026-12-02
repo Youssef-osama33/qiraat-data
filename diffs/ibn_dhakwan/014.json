@@ -3,5 +3,199 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 14,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "14:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "الٓر ۚ",
+      "variants": [
+        {
+          "text": "الٓر ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "دون سكت مع إمالة را"
+    },
+    {
+      "loc": "14:2:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱللَّهِ",
+      "variants": [
+        {
+          "text": "اللهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(اللهُ) برفع الهاء"
+    },
+    {
+      "loc": "14:6:19",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَيَسْتَحْيُونَ",
+      "variants": [
+        {
+          "text": "وَيَسْتَحْيُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إظهار النون الأولى ومد المتصل 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "14:9:18",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَتْهُمْ",
+      "variants": [
+        {
+          "text": "جَآءَتْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإمالة الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "14:22:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لِىَ",
+      "variants": [
+        {
+          "text": "لِى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَمَا كَانَ لِى) بإسكان الياء"
+    },
+    {
+      "loc": "14:27:18",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يَشَآءُ",
+      "variants": [
+        {
+          "text": "يَشَآءُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "14:31:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لِّعِبَادِىَ",
+      "variants": [
+        {
+          "text": "لِعِبَادِى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِعِبَادِى الَّذِينَ) بإسكان الياء ثم حذفها لالتقاء الساكنين"
+    },
+    {
+      "loc": "14:37:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) باسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "14:40:9",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "دُعَآءِ",
+      "variants": [
+        {
+          "text": "دُعَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(دُعَآءِ) بمد المتصل 4 حركات وحذف الياء بعد الهمزة"
+    }
+  ]
 }

@@ -3,5 +3,110 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 31,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "31:3:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "هُدًى",
+      "variants": [
+        {
+          "text": "هُدًى",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُدًى وَرَحْمَةٌ) ادغام التنوين في الواو بلا غنة وبرفع التاء وتنوينها"
+    },
+    {
+      "loc": "31:6:14",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "هُزُوًا ۚ",
+      "variants": [
+        {
+          "text": "هُزُوًا ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُزْؤًا أُولَئِكَ) بإسكان الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة أولئك دون سكت قبلها | (هُزْؤًا أُولئِكَ) بإسكان الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة أُولئك مع السكت قبلها"
+    },
+    {
+      "loc": "31:18:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُصَعِّرْ",
+      "variants": [
+        {
+          "text": "تُصَاعِرْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تُصَاعِرْ) بألف بعد الصاد وتخفيف العين"
+    },
+    {
+      "loc": "31:20:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نِعَمَهُۥ",
+      "variants": [
+        {
+          "text": "نِعْمَةً",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نِعْمَةً) بإسكان العين وبتاء منونة بالفتح بعد الميم"
+    },
+    {
+      "loc": "31:34:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَيُنَزِّلُ",
+      "variants": [
+        {
+          "text": "وَيُنْزِلُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيُنْزِلُ) بإسكان النون وتخفيف الزاي"
+    }
+  ]
 }

@@ -3,5 +3,182 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 63,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "63:1:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَكَ",
+      "variants": [
+        {
+          "text": "جَآءَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بفتح الألف ومدها 3 حركات"
+    },
+    {
+      "loc": "63:4:15",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ ۚ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهِمُ) بكسر الهاء وصلة الميم"
+    },
+    {
+      "loc": "63:5:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قِيلَ",
+      "variants": [
+        {
+          "text": "قِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بكسرة خالصة للقاف واظهار اللام الأولى مفتوحة وصلة الميم"
+    },
+    {
+      "loc": "63:5:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَسْتَغْفِرْ",
+      "variants": [
+        {
+          "text": "يَسْتَغْفِرْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الراء ساكنة وصلة الميم"
+    },
+    {
+      "loc": "63:6:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهِمُ) بكسر الهاء وصلة الميم ومدها حركتين"
+    },
+    {
+      "loc": "63:6:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "تَسْتَغْفِرْ",
+      "variants": [
+        {
+          "text": "تَسْتَغْفِرْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الراء ساكنة وصلة الميم"
+    },
+    {
+      "loc": "63:11:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَن",
+      "variants": [
+        {
+          "text": "وَلَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَلَن يُوَخِّرَ) ادغام النون الساكنة في الياء بغنة وبواو مفتوحة بعد الياء وبتفخيم الراء"
+    },
+    {
+      "loc": "63:11:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَ أَجَلُهَا) فتح الألف ومدها 3 حركات وتحقيق الهمزة الأولى وتسهيل الثانية"
+    }
+  ]
 }

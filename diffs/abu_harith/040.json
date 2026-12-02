@@ -3,5 +3,665 @@
   "riwaya_id": "abu_harith",
   "surah_id": 40,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "40:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حمٓ",
+      "variants": [
+        {
+          "text": "حمٓ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة (حا) دون سكت على الحرفين المقطعين"
+    },
+    {
+      "loc": "40:5:18",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَأَخَذْتُهُمْ ۖ",
+      "variants": [
+        {
+          "text": "فَأَخَذْتُهُمْ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الذال في التاء وإسكان الميم"
+    },
+    {
+      "loc": "40:9:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَقِهِمُ",
+      "variants": [
+        {
+          "text": "وَقِهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَقِهُمُ) بضم الهاء والميم"
+    },
+    {
+      "loc": "40:10:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِذْ",
+      "variants": [
+        {
+          "text": "إِذْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 258,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الذال في التاء"
+    },
+    {
+      "loc": "40:25:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَهُم",
+      "variants": [
+        {
+          "text": "جَآءَهُم",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "40:26:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ذَرُونِىٓ",
+      "variants": [
+        {
+          "text": "ذَرُونِىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ذَرُونِى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:26:8",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:26:15",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُظْهِرَ",
+      "variants": [
+        {
+          "text": "يَظْهَرَ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَن يَظْهَرَ) ادغام النون في الياء بغنة وبفتح الياء والهاء وتفخيم الراء"
+    },
+    {
+      "loc": "40:26:18",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْفَسَادَ",
+      "variants": [
+        {
+          "text": "الْفَسَادُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الْفَسَادُ) برفع الدال"
+    },
+    {
+      "loc": "40:27:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عُذْتُ",
+      "variants": [
+        {
+          "text": "عُذْتُ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُذتُّ) ادغام الذال في التاء"
+    },
+    {
+      "loc": "40:28:15",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقَدْ",
+      "variants": [
+        {
+          "text": "وَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الجيم وفتح الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "40:29:14",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَنَا ۚ",
+      "variants": [
+        {
+          "text": "جَآءَنَا ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "40:30:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:32:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:34:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الجيم وفتح الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "40:34:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَكُمْ",
+      "variants": [
+        {
+          "text": "جَآءَكُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "40:36:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَّعَلِّىٓ",
+      "variants": [
+        {
+          "text": "لَّعَلِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَعَلِّى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:37:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَأَطَّلِعَ",
+      "variants": [
+        {
+          "text": "فَأَطَّلِعُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَأَطَّلِعُ) برفع العين"
+    },
+    {
+      "loc": "40:39:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْقَرَارِ",
+      "variants": [
+        {
+          "text": "ٱلْقَرَارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "40:44:6",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَمْرِىٓ",
+      "variants": [
+        {
+          "text": "أَمْرِىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَمْرِى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:46:9",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَدْخِلُوٓا۟",
+      "variants": [
+        {
+          "text": "أَدْخِلُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَدْخِلُوا) بهمزة قطع مفتوحة وبكسر الخاء ومد المنفصل 4 حركات"
+    },
+    {
+      "loc": "40:53:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِسْرَٰٓءِيلَ",
+      "variants": [
+        {
+          "text": "إِسْرَٰٓءِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "40:60:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱدْعُونِىٓ",
+      "variants": [
+        {
+          "text": "ٱدْعُونِىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ادْعُونِى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "40:62:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَأَنَّىٰ",
+      "variants": [
+        {
+          "text": "فَأَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "40:66:12",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَنِىَ",
+      "variants": [
+        {
+          "text": "جَآءَنِىَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "40:67:20",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شُيُوخًا ۚ",
+      "variants": [
+        {
+          "text": "شُيُوخًا ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(شِيُوخًا وَمِنكُمْ) بكسر الشين وادغام التنوين في الواو بغنة وإسكان الميم"
+    },
+    {
+      "loc": "40:69:9",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَنَّىٰ",
+      "variants": [
+        {
+          "text": "أَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "40:73:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قِيلَ",
+      "variants": [
+        {
+          "text": "قِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 445,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإشمام كسرة القاف ضَمًّا واظهار اللام الأولى مفتوحة وإسكان الميم دون سكت"
+    },
+    {
+      "loc": "40:78:25",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَ أَمْرُ) بفتح الألف ومدها 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "40:83:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَتْهُمْ",
+      "variants": [
+        {
+          "text": "جَآءَتْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات وإسكان الميم"
+    }
+  ]
 }

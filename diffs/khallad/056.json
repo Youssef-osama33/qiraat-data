@@ -3,5 +3,110 @@
   "riwaya_id": "khallad",
   "surah_id": 56,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "56:17:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "56:22:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَحُورٌ",
+      "variants": [
+        {
+          "text": "وَحُورٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَحُورٍ عِينٍ) بتنوين الراء والنون بالكسر"
+    },
+    {
+      "loc": "56:22:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "عِينٌ",
+      "variants": [
+        {
+          "text": "عِينٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَحُورٍ عِينٍ) بتنوين الراء والنون بالكسر"
+    },
+    {
+      "loc": "56:37:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عُرُبًا",
+      "variants": [
+        {
+          "text": "عُرُبًا",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُرْبًا أَتْرَابًا) بإسكان الراء الأولى وتحقيق الهمزة دون سكت قبلها"
+    },
+    {
+      "loc": "56:75:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِمَوَٰقِعِ",
+      "variants": [
+        {
+          "text": "بِمَوْقِعِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَقْسِمُ بِمَوْقِعِ) اظهار الميم الأولى مضمومة واسكان الواو وحذف الألف"
+    }
+  ]
 }

@@ -26,7 +26,22 @@
           "loc": "63:1:2",
           "text": "جَآءَكَ",
           "imlaei_base": "جاءك",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "جَآءَكَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -496,7 +511,22 @@
           "loc": "63:5:2",
           "text": "قِيلَ",
           "imlaei_base": "قيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "قِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "ishmam_kasrah_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1327,7 +1357,22 @@
           "loc": "63:11:6",
           "text": "جَآءَ",
           "imlaei_base": "جاء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "جَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,

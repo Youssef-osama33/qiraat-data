@@ -3,5 +3,28 @@
   "riwaya_id": "abu_harith",
   "surah_id": 62,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "62:5:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلتَّوْرَىٰةَ",
+      "variants": [
+        {
+          "text": "ٱلتَّوْرَىٰةَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف واظهار التاء مفتوحة"
+    }
+  ]
 }

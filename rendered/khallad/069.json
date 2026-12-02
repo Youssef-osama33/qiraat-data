@@ -58,7 +58,22 @@
           "loc": "69:3:1",
           "text": "وَمَآ",
           "imlaei_base": "وما",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَمَآ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -95,7 +110,22 @@
           "loc": "69:4:1",
           "text": "كَذَّبَتْ",
           "imlaei_base": "كذبت",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "كَذَّبَتْ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -213,7 +243,7 @@
       "kufi_ayahs": [
         7
       ],
-      "text_uthmani": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍۢ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍۢ",
+      "text_uthmani": "سَخَّرَهَا عَلَيْهُمْ سَبْعَ لَيَالٍۢ وَثَمَـٰنِيَةَ أَيَّامٍ حُسُومًا فَتَرَى ٱلْقَوْمَ فِيهَا صَرْعَىٰ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ خَاوِيَةٍۢ",
       "words": [
         {
           "w": 1,
@@ -225,9 +255,24 @@
         {
           "w": 2,
           "loc": "69:7:2",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهُمْ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -334,7 +379,24 @@
           "loc": "69:8:1",
           "text": "فَهَلْ",
           "imlaei_base": "فهل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "فَهَلْ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn",
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -378,7 +440,22 @@
           "loc": "69:9:1",
           "text": "وَجَآءَ",
           "imlaei_base": "وجاء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَجَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -851,7 +928,22 @@
           "loc": "69:18:3",
           "text": "لَا",
           "imlaei_base": "لا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "لَا",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -1298,7 +1390,7 @@
       "kufi_ayahs": [
         28
       ],
-      "text_uthmani": "مَآ أَغْنَىٰ عَنِّى مَالِيَهْ ۜ",
+      "text_uthmani": "مَآ أَغْنَىٰ عَنِّى مَالِىَ",
       "words": [
         {
           "w": 1,
@@ -1324,9 +1416,19 @@
         {
           "w": 4,
           "loc": "69:28:4",
-          "text": "مَالِيَهْ ۜ",
+          "text": "مَالِىَ",
           "imlaei_base": "ماليه",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَالِىَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1335,7 +1437,7 @@
       "kufi_ayahs": [
         29
       ],
-      "text_uthmani": "هَلَكَ عَنِّى سُلْطَـٰنِيَهْ",
+      "text_uthmani": "هَلَكَ عَنِّى سُلْطَانِىَ",
       "words": [
         {
           "w": 1,
@@ -1354,9 +1456,19 @@
         {
           "w": 3,
           "loc": "69:29:3",
-          "text": "سُلْطَـٰنِيَهْ",
+          "text": "سُلْطَانِىَ",
           "imlaei_base": "سلطانيه",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سُلْطَانِىَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

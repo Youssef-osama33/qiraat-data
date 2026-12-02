@@ -12,14 +12,29 @@
       "kufi_ayahs": [
         1
       ],
-      "text_uthmani": "سَأَلَ سَآئِلٌۢ بِعَذَابٍۢ وَاقِعٍۢ",
+      "text_uthmani": "سَالَ سَآئِلٌۢ بِعَذَابٍۢ وَاقِعٍۢ",
       "words": [
         {
           "w": 1,
           "loc": "70:1:1",
-          "text": "سَأَلَ",
+          "text": "سَالَ",
           "imlaei_base": "سأل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "سَالَ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -602,14 +617,24 @@
       "kufi_ayahs": [
         16
       ],
-      "text_uthmani": "نَزَّاعَةً لِّلشَّوَىٰ",
+      "text_uthmani": "نَزَّاعَةٌ لِّلشَّوَىٰ",
       "words": [
         {
           "w": 1,
           "loc": "70:16:1",
-          "text": "نَزَّاعَةً",
+          "text": "نَزَّاعَةٌ",
           "imlaei_base": "نزاعة",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَزَّاعَةٌ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1280,7 +1305,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "وَٱلَّذِينَ هُم بِشَهَـٰدَٰتِهِمْ قَآئِمُونَ",
+      "text_uthmani": "وَٱلَّذِينَ هُم بِشَهَادَتِهِمْ قَآئِمُونَ",
       "words": [
         {
           "w": 1,
@@ -1299,9 +1324,19 @@
         {
           "w": 3,
           "loc": "70:33:3",
-          "text": "بِشَهَـٰدَٰتِهِمْ",
+          "text": "بِشَهَادَتِهِمْ",
           "imlaei_base": "بشهاداتهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِشَهَادَتِهِمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,

@@ -3,5 +3,158 @@
   "riwaya_id": "duri_kisai",
   "surah_id": 55,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "55:12:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَٱلرَّيْحَانُ",
+      "variants": [
+        {
+          "text": "وَالرَّيْحَانِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(والحَبُّ ذُو العَصْفِ وَالرَّيْحَانِ) برفع (الْحَبُّ) و (ذو) وكسر النون في (الرَّيْحَانِ)"
+    },
+    {
+      "loc": "55:14:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "كَٱلْفَخَّارِ",
+      "variants": [
+        {
+          "text": "كَٱلْفَخَّارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "55:15:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نَّارٍۢ",
+      "variants": [
+        {
+          "text": "نَّارٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "55:24:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْجَوَارِ",
+      "variants": [
+        {
+          "text": "ٱلْجَوَارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "55:31:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سَنَفْرُغُ",
+      "variants": [
+        {
+          "text": "سَيَفْرُغُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سَيَفْرُغُ) بالياء"
+    },
+    {
+      "loc": "55:33:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مِنْ",
+      "variants": [
+        {
+          "text": "مِنْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بتحقيق الهمزة دون سكت وإمالة الألف"
+    },
+    {
+      "loc": "55:35:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نَّارٍۢ",
+      "variants": [
+        {
+          "text": "نَّارٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَارٍ وَنُحَاسٌ) إمالة ألف (نارٍ) وادغام التنوين في الواو بغنة وبضم السين"
+    }
+  ]
 }

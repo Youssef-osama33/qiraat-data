@@ -3,5 +3,159 @@
   "riwaya_id": "abu_harith",
   "surah_id": 69,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "69:3:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَآ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المنفصل 4 حركات وإمالة الراء والألف"
+    },
+    {
+      "loc": "69:4:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "كَذَّبَتْ",
+      "variants": [
+        {
+          "text": "كَذَّبَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام التاء في الثاء"
+    },
+    {
+      "loc": "69:8:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَهَلْ",
+      "variants": [
+        {
+          "text": "فَهَلْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 269,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام اللام في التاء وإمالة الراء والألف"
+    },
+    {
+      "loc": "69:9:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَجَآءَ",
+      "variants": [
+        {
+          "text": "وَجَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "69:9:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قَبْلَهُۥ",
+      "variants": [
+        {
+          "text": "قِبَلَهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قِبَلَهُ) بكسر القاف وفتح الباء"
+    },
+    {
+      "loc": "69:16:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَهِىَ",
+      "variants": [
+        {
+          "text": "فَهِىَ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اسكان الهاء واظهار الياء الأولى مفتوحة"
+    },
+    {
+      "loc": "69:18:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "لَا",
+      "variants": [
+        {
+          "text": "لَا",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لاَ يَخْفَى) بالياء وإمالة الألف"
+    }
+  ]
 }

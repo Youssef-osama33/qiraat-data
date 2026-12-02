@@ -721,7 +721,22 @@
           "loc": "67:9:3",
           "text": "قَدْ",
           "imlaei_base": "قد",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "قَدْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -1265,7 +1280,24 @@
           "loc": "67:15:14",
           "text": "ٱلنُّشُورُ",
           "imlaei_base": "النشور",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلنُّشُورُ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1302,7 +1334,22 @@
           "loc": "67:16:4",
           "text": "ٱلسَّمَآءِ",
           "imlaei_base": "السماء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلسَّمَآءِ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -1360,7 +1407,7 @@
       "kufi_ayahs": [
         17
       ],
-      "text_uthmani": "أَمْ أَمِنتُم مَّن فِى ٱلسَّمَآءِ أَن يُرْسِلَ عَلَيْكُمْ حَاصِبًا ۖ فَسَتَعْلَمُونَ كَيْفَ نَذِيرِ",
+      "text_uthmani": "أَمْ أَمِنتُم مَّن فِى ٱلسَّمَآءِ أَن يُرْسِلَ عَلَيْكُمْ حَاصِبًا ۖ فَسَتَعْلَمُونَ كَيْفَ نَذِيرِى",
       "words": [
         {
           "w": 1,
@@ -1395,7 +1442,22 @@
           "loc": "67:17:5",
           "text": "ٱلسَّمَآءِ",
           "imlaei_base": "السماء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلسَّمَآءِ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -1442,9 +1504,24 @@
         {
           "w": 12,
           "loc": "67:17:12",
-          "text": "نَذِيرِ",
+          "text": "نَذِيرِى",
           "imlaei_base": "نذير",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "نَذِيرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1453,7 +1530,7 @@
       "kufi_ayahs": [
         18
       ],
-      "text_uthmani": "وَلَقَدْ كَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ فَكَيْفَ كَانَ نَكِيرِ",
+      "text_uthmani": "وَلَقَدْ كَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ فَكَيْفَ كَانَ نَكِيرِى",
       "words": [
         {
           "w": 1,
@@ -1507,9 +1584,24 @@
         {
           "w": 8,
           "loc": "67:18:8",
-          "text": "نَكِيرِ",
+          "text": "نَكِيرِى",
           "imlaei_base": "نكير",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "نَكِيرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1839,7 +1931,7 @@
       "kufi_ayahs": [
         22
       ],
-      "text_uthmani": "أَفَمَن يَمْشِى مُكِبًّا عَلَىٰ وَجْهِهِۦٓ أَهْدَىٰٓ أَمَّن يَمْشِى سَوِيًّا عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ",
+      "text_uthmani": "أَفَمَن يَمْشِى مُكِبًّا عَلَىٰ وَجْهِهِۦٓ أَهْدَىٰٓ أَمَّن يَمْشِى سَوِيًّا عَلَىٰ سِرَاطٍ مُّسْتَقِيمٍۢ",
       "words": [
         {
           "w": 1,
@@ -1914,9 +2006,19 @@
         {
           "w": 11,
           "loc": "67:22:11",
-          "text": "صِرَٰطٍۢ",
+          "text": "سِرَاطٍ",
           "imlaei_base": "صراط",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سِرَاطٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 12,
@@ -2220,7 +2322,7 @@
       "kufi_ayahs": [
         27
       ],
-      "text_uthmani": "فَلَمَّا رَأَوْهُ زُلْفَةً سِيٓـَٔتْ وُجُوهُ ٱلَّذِينَ كَفَرُوا۟ وَقِيلَ هَـٰذَا ٱلَّذِى كُنتُم بِهِۦ تَدَّعُونَ",
+      "text_uthmani": "فَلَمَّا رَأَوْهُ زُلْفَةً سِيٓـَٔتْ وُجُوهُ ٱلَّذِينَ كَفَرُوا۟ وَقِيلَ هَـٰذَا ٱلَّذِى كُنتُم بِهِۦ تَدْعُونَ",
       "words": [
         {
           "w": 1,
@@ -2248,7 +2350,22 @@
           "loc": "67:27:4",
           "text": "سِيٓـَٔتْ",
           "imlaei_base": "سيئت",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "سِيٓـَٔتْ",
+              "condition": "always",
+              "usul_tags": [
+                "ishmam_kasrah_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -2276,7 +2393,22 @@
           "loc": "67:27:8",
           "text": "وَقِيلَ",
           "imlaei_base": "وقيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَقِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "ishmam_kasrah_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -2309,9 +2441,19 @@
         {
           "w": 13,
           "loc": "67:27:13",
-          "text": "تَدَّعُونَ",
+          "text": "تَدْعُونَ",
           "imlaei_base": "تدعون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَدْعُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -2369,7 +2511,22 @@
           "loc": "67:28:7",
           "text": "مَّعِىَ",
           "imlaei_base": "معي",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "مَّعِىَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 8,
@@ -2404,7 +2561,22 @@
           "loc": "67:28:12",
           "text": "ٱلْكَـٰفِرِينَ",
           "imlaei_base": "الكافرين",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلْكَـٰفِرِينَ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 13,

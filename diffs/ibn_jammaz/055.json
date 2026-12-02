@@ -3,5 +3,112 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 55,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "55:22:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يَخْرُجُ",
+      "variants": [
+        {
+          "text": "يُخْرَجُ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُخْرَجُ) بضم الياء وفتح الراء"
+    },
+    {
+      "loc": "55:22:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱللُّؤْلُؤُ",
+      "variants": [
+        {
+          "text": "اللُّولُؤُ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 28,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(اللُّولُؤُ) إبدال الهمزة الساكنة واوًا"
+    },
+    {
+      "loc": "55:46:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَلِمَنْ",
+      "variants": [
+        {
+          "text": "وَلِمَنْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اخفاء النون وفتح الألف"
+    },
+    {
+      "loc": "55:54:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مُتَّكِـِٔينَ",
+      "variants": [
+        {
+          "text": "مُتَّكِينَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُتَّكِينَ) بحذف الهمزة"
+    },
+    {
+      "loc": "55:76:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مُتَّكِـِٔينَ",
+      "variants": [
+        {
+          "text": "مُتَّكِينَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُتَّكِينَ) بحذف الهمزة"
+    }
+  ]
 }

@@ -165,7 +165,22 @@
           "loc": "54:4:1",
           "text": "وَلَقَدْ",
           "imlaei_base": "ولقد",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "وَلَقَدْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -295,7 +310,22 @@
           "loc": "54:6:5",
           "text": "ٱلدَّاعِ",
           "imlaei_base": "الداع",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلدَّاعِ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -325,14 +355,31 @@
       "kufi_ayahs": [
         7
       ],
-      "text_uthmani": "خُشَّعًا أَبْصَـٰرُهُمْ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
+      "text_uthmani": "خَاشِعًا أَبْصَـٰرُهُمْ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
       "words": [
         {
           "w": 1,
           "loc": "54:7:1",
-          "text": "خُشَّعًا",
+          "text": "خَاشِعًا",
           "imlaei_base": "خشعا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt",
+            "naql"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "خَاشِعًا",
+              "condition": "always",
+              "usul_tags": [
+                "sakt",
+                "naql"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -404,7 +451,22 @@
           "loc": "54:8:2",
           "text": "إِلَى",
           "imlaei_base": "إلى",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "إِلَى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -578,7 +640,22 @@
           "loc": "54:11:1",
           "text": "فَفَتَحْنَآ",
           "imlaei_base": "ففتحنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "فَفَتَحْنَآ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -833,7 +910,7 @@
       "kufi_ayahs": [
         16
       ],
-      "text_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "text_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِى",
       "words": [
         {
           "w": 1,
@@ -859,9 +936,24 @@
         {
           "w": 4,
           "loc": "54:16:4",
-          "text": "وَنُذُرِ",
+          "text": "وَنُذُرِى",
           "imlaei_base": "ونذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَنُذُرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -928,7 +1020,7 @@
       "kufi_ayahs": [
         18
       ],
-      "text_uthmani": "كَذَّبَتْ عَادٌ فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "text_uthmani": "كَذَّبَتْ عَادٌ فَكَيْفَ كَانَ عَذَابِى وَنُذُرِى",
       "words": [
         {
           "w": 1,
@@ -968,9 +1060,24 @@
         {
           "w": 6,
           "loc": "54:18:6",
-          "text": "وَنُذُرِ",
+          "text": "وَنُذُرِى",
           "imlaei_base": "ونذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَنُذُرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -979,7 +1086,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ رِيحًا صَرْصَرًا فِى يَوْمِ نَحْسٍۢ مُّسْتَمِرٍّۢ",
+      "text_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهُمْ رِيحًا صَرْصَرًا فِى يَوْمِ نَحْسٍۢ مُّسْتَمِرٍّۢ",
       "words": [
         {
           "w": 1,
@@ -998,9 +1105,24 @@
         {
           "w": 3,
           "loc": "54:19:3",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهُمْ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -1102,7 +1224,7 @@
       "kufi_ayahs": [
         21
       ],
-      "text_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "text_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِى",
       "words": [
         {
           "w": 1,
@@ -1128,9 +1250,19 @@
         {
           "w": 4,
           "loc": "54:21:4",
-          "text": "وَنُذُرِ",
+          "text": "وَنُذُرِى",
           "imlaei_base": "ونذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَنُذُرِى",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1313,7 +1445,24 @@
           "loc": "54:25:1",
           "text": "أَءُلْقِىَ",
           "imlaei_base": "أألقي",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَءُلْقِىَ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1582,7 +1731,7 @@
       "kufi_ayahs": [
         30
       ],
-      "text_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "text_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِى",
       "words": [
         {
           "w": 1,
@@ -1608,9 +1757,24 @@
         {
           "w": 4,
           "loc": "54:30:4",
-          "text": "وَنُذُرِ",
+          "text": "وَنُذُرِى",
           "imlaei_base": "ونذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَنُذُرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1619,7 +1783,7 @@
       "kufi_ayahs": [
         31
       ],
-      "text_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ صَيْحَةً وَٰحِدَةً فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ",
+      "text_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهُمْ صَيْحَةً وَٰحِدَةً فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ",
       "words": [
         {
           "w": 1,
@@ -1638,9 +1802,24 @@
         {
           "w": 3,
           "loc": "54:31:3",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهُمْ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -1779,7 +1958,7 @@
       "kufi_ayahs": [
         34
       ],
-      "text_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ حَاصِبًا إِلَّآ ءَالَ لُوطٍۢ ۖ نَّجَّيْنَـٰهُم بِسَحَرٍۢ",
+      "text_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهُمْ حَاصِبًا إِلَّآ ءَالَ لُوطٍۢ ۖ نَّجَّيْنَـٰهُم بِسَحَرٍۢ",
       "words": [
         {
           "w": 1,
@@ -1798,9 +1977,24 @@
         {
           "w": 3,
           "loc": "54:34:3",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهُمْ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -1953,7 +2147,7 @@
       "kufi_ayahs": [
         37
       ],
-      "text_uthmani": "وَلَقَدْ رَٰوَدُوهُ عَن ضَيْفِهِۦ فَطَمَسْنَآ أَعْيُنَهُمْ فَذُوقُوا۟ عَذَابِى وَنُذُرِ",
+      "text_uthmani": "وَلَقَدْ رَٰوَدُوهُ عَن ضَيْفِهِۦ فَطَمَسْنَآ أَعْيُنَهُمْ فَذُوقُوا۟ عَذَابِى وَنُذُرِى",
       "words": [
         {
           "w": 1,
@@ -2014,9 +2208,24 @@
         {
           "w": 9,
           "loc": "54:37:9",
-          "text": "وَنُذُرِ",
+          "text": "وَنُذُرِى",
           "imlaei_base": "ونذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَنُذُرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -2069,7 +2278,7 @@
       "kufi_ayahs": [
         39
       ],
-      "text_uthmani": "فَذُوقُوا۟ عَذَابِى وَنُذُرِ",
+      "text_uthmani": "فَذُوقُوا۟ عَذَابِى وَنُذُرِى",
       "words": [
         {
           "w": 1,
@@ -2088,9 +2297,24 @@
         {
           "w": 3,
           "loc": "54:39:3",
-          "text": "وَنُذُرِ",
+          "text": "وَنُذُرِى",
           "imlaei_base": "ونذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَنُذُرِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -2164,7 +2388,22 @@
           "loc": "54:41:1",
           "text": "وَلَقَدْ",
           "imlaei_base": "ولقد",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَلَقَدْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

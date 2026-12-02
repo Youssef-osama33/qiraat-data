@@ -3,5 +3,92 @@
   "riwaya_id": "rawh",
   "surah_id": 66,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "66:4:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَظَـٰهَرَا",
+      "variants": [
+        {
+          "text": "تَظَّاهَرَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَظَّاهَرَا) بتشديد الظاء"
+    },
+    {
+      "loc": "66:5:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "أَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَن يُبْدِلَهُ) ادغام النون في الياء بغنة واسكان الباء وتخفيف الدال ومد الصلة حركتين"
+    },
+    {
+      "loc": "66:8:32",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَيْدِيهِمْ",
+      "variants": [
+        {
+          "text": "أَيْدِيهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيْدِيهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "66:9:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ ۚ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    }
+  ]
 }

@@ -3,5 +3,158 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 53,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "53:11:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَأَىٰٓ",
+      "variants": [
+        {
+          "text": "رَأَىٰٓ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والهمزة ومد المنفصل 4 حركات"
+    },
+    {
+      "loc": "53:18:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَأَىٰ",
+      "variants": [
+        {
+          "text": "رَأَىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والهمزة وقصر البدل"
+    },
+    {
+      "loc": "53:22:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ضِيزَىٰٓ",
+      "variants": [
+        {
+          "text": "ضِيزَىٰٓ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ضِيزَى) بياء ساكنة بعد الضاد وفتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "53:23:21",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الدال مقلقلة وإمالة الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "53:27:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلْمَلَـٰٓئِكَةَ",
+      "variants": [
+        {
+          "text": "ٱلْمَلَـٰٓئِكَةَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات واظهار التاء الأولى مفتوحة"
+    },
+    {
+      "loc": "53:32:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "كَبَـٰٓئِرَ",
+      "variants": [
+        {
+          "text": "كَبَـٰٓئِرَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(كَبَآئِرَ) بفتح الباء وبعدها ألف تمد 4 حركات وبعدها همزة مكسورة ثم راء مفخمة"
+    },
+    {
+      "loc": "53:51:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَثَمُودَا۟",
+      "variants": [
+        {
+          "text": "وَثَمُودًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَثَمُودًا) بفتح الدال وتنوينها"
+    }
+  ]
 }

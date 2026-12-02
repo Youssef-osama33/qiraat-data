@@ -305,7 +305,22 @@
           "loc": "72:4:7",
           "text": "شَطَطًا",
           "imlaei_base": "شططا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "شَطَطًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -463,14 +478,46 @@
           "loc": "72:6:10",
           "text": "فَزَادُوهُمْ",
           "imlaei_base": "فزادوهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "فَزَادُوهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 11,
           "loc": "72:6:11",
           "text": "رَهَقًا",
           "imlaei_base": "رهقا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "رَهَقًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -542,7 +589,22 @@
           "loc": "72:7:9",
           "text": "أَحَدًا",
           "imlaei_base": "أحدا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَحَدًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -551,7 +613,7 @@
       "kufi_ayahs": [
         8
       ],
-      "text_uthmani": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَـٰهَا مُلِئَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
+      "text_uthmani": "وَأَنَّا لَمَسْنَا ٱلسَّمَآءَ فَوَجَدْنَـٰهَا مُلِيَتْ حَرَسًا شَدِيدًا وَشُهُبًا",
       "words": [
         {
           "w": 1,
@@ -584,9 +646,24 @@
         {
           "w": 5,
           "loc": "72:8:5",
-          "text": "مُلِئَتْ",
+          "text": "مُلِيَتْ",
           "imlaei_base": "ملئت",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "مُلِيَتْ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -607,7 +684,22 @@
           "loc": "72:8:8",
           "text": "وَشُهُبًا",
           "imlaei_base": "وشهبا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَشُهُبًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -679,7 +771,22 @@
           "loc": "72:9:9",
           "text": "ٱلْـَٔانَ",
           "imlaei_base": "الآن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "naql"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلْـَٔانَ",
+              "condition": "always",
+              "usul_tags": [
+                "naql"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 10,
@@ -707,7 +814,22 @@
           "loc": "72:9:13",
           "text": "رَّصَدًا",
           "imlaei_base": "رصدا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "رَّصَدًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -807,7 +929,22 @@
           "loc": "72:10:13",
           "text": "رَشَدًا",
           "imlaei_base": "رشدا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "رَشَدًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -872,14 +1009,44 @@
           "loc": "72:11:8",
           "text": "طَرَآئِقَ",
           "imlaei_base": "طرائق",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "طَرَآئِقَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
           "loc": "72:11:9",
           "text": "قِدَدًا",
           "imlaei_base": "قددا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "قِدَدًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -965,7 +1132,22 @@
           "loc": "72:12:11",
           "text": "هَرَبًا",
           "imlaei_base": "هربا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "هَرَبًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1072,7 +1254,22 @@
           "loc": "72:13:14",
           "text": "رَهَقًا",
           "imlaei_base": "رهقا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "رَهَقًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1262,7 +1459,7 @@
       "kufi_ayahs": [
         17
       ],
-      "text_uthmani": "لِّنَفْتِنَهُمْ فِيهِ ۚ وَمَن يُعْرِضْ عَن ذِكْرِ رَبِّهِۦ يَسْلُكْهُ عَذَابًا صَعَدًا",
+      "text_uthmani": "لِّنَفْتِنَهُمْ فِيهِ ۚ وَمَن يُعْرِضْ عَن ذِكْرِ رَبِّهِۦ نَسْلُكْهُ عَذَابًا صَعَدًا",
       "words": [
         {
           "w": 1,
@@ -1316,9 +1513,19 @@
         {
           "w": 8,
           "loc": "72:17:8",
-          "text": "يَسْلُكْهُ",
+          "text": "نَسْلُكْهُ",
           "imlaei_base": "يسلكه",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَسْلُكْهُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -1985,7 +2192,22 @@
           "loc": "72:25:10",
           "text": "رَبِّىٓ",
           "imlaei_base": "ربي",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "رَبِّىٓ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 11,
@@ -2159,7 +2381,7 @@
       "kufi_ayahs": [
         28
       ],
-      "text_uthmani": "لِّيَعْلَمَ أَن قَدْ أَبْلَغُوا۟ رِسَـٰلَـٰتِ رَبِّهِمْ وَأَحَاطَ بِمَا لَدَيْهِمْ وَأَحْصَىٰ كُلَّ شَىْءٍ عَدَدًۢا",
+      "text_uthmani": "لِّيَعْلَمَ أَن قَدْ أَبْلَغُوا۟ رِسَـٰلَـٰتِ رَبِّهِمْ وَأَحَاطَ بِمَا لَدَيهِمُ وَأَحْصَىٰ كُلَّ شَىْءٍ عَدَدًۢا",
       "words": [
         {
           "w": 1,
@@ -2220,9 +2442,24 @@
         {
           "w": 9,
           "loc": "72:28:9",
-          "text": "لَدَيْهِمْ",
+          "text": "لَدَيهِمُ",
           "imlaei_base": "لديهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "لَدَيهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 10,

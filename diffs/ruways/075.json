@@ -3,5 +3,153 @@
   "riwaya_id": "ruways",
   "surah_id": 75,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "75:1:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَآ",
+      "variants": [
+        {
+          "text": "لَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لآَ أُقْسِمُ) بإثبات الألف ومدها حركتين وبإظهار الميم مرفوعة"
+    },
+    {
+      "loc": "75:3:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَيَحْسَبُ",
+      "variants": [
+        {
+          "text": "أَيَحْسِبُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيَحْسِبُ) بكسر السين"
+    },
+    {
+      "loc": "75:20:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُحِبُّونَ",
+      "variants": [
+        {
+          "text": "يُحِبُّون",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بَلْ يُحِبُّون) بالياء واظهار اللام"
+    },
+    {
+      "loc": "75:21:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَتَذَرُونَ",
+      "variants": [
+        {
+          "text": "وَيَذَرُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيَذَرُونَ) بالياء"
+    },
+    {
+      "loc": "75:27:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقِيلَ",
+      "variants": [
+        {
+          "text": "وَقِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 62,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام كسرة القاف ضَمًّا"
+    },
+    {
+      "loc": "75:27:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَنْ ۜ",
+      "variants": [
+        {
+          "text": "مَنْ ۜ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَن رَّاقٍ) ادغام النون في الراء ودون سكت على النون"
+    },
+    {
+      "loc": "75:36:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَيَحْسَبُ",
+      "variants": [
+        {
+          "text": "أَيَحْسِبُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيَحْسِبُ) بكسر السين"
+    }
+  ]
 }

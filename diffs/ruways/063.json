@@ -3,5 +3,139 @@
   "riwaya_id": "ruways",
   "surah_id": 63,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "63:1:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَكَ",
+      "variants": [
+        {
+          "text": "جَآءَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بفتح الألف ومدها 3 حركات"
+    },
+    {
+      "loc": "63:4:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مُّسَنَّدَةٌ ۖ",
+      "variants": [
+        {
+          "text": "مُّسَنَّدَةٌ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُسَنَّدَةٌ يَحْسِبُونَ) ادغام التنوين في الياء بغنة وبكسر سين (يحسِبون)"
+    },
+    {
+      "loc": "63:4:15",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ ۚ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "63:5:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قِيلَ",
+      "variants": [
+        {
+          "text": "قِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 62,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام كسرة القاف ضَمًّا واظهار اللام الأولى مفتوحة واسكان الميم"
+    },
+    {
+      "loc": "63:6:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "63:11:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَ أَجَلُهَا) فتح الألف ومدها 3 حركات وتحقيق الهمزة الأولى وتسهيل الثانية"
+    }
+  ]
 }

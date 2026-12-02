@@ -3,5 +3,128 @@
   "riwaya_id": "rawh",
   "surah_id": 56,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "56:17:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "56:19:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُنزِفُونَ",
+      "variants": [
+        {
+          "text": "يُنزَفُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُنزَفُونَ) بفتح الزاي"
+    },
+    {
+      "loc": "56:47:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مِتْنَا",
+      "variants": [
+        {
+          "text": "مُتْنَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُتْنَا) بضم الميم"
+    },
+    {
+      "loc": "56:47:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَءِنَّا",
+      "variants": [
+        {
+          "text": "إِنَّا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنَّا) بهمزة واحدة مكسورة محققة"
+    },
+    {
+      "loc": "56:55:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "شُرْبَ",
+      "variants": [
+        {
+          "text": "شَرْبَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(شَرْبَ) بفتح الشين"
+    },
+    {
+      "loc": "56:62:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَذَكَّرُونَ",
+      "variants": [
+        {
+          "text": "تَذَّكَّرُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَذَّكَّرُونَ) بتشديد الذال"
+    }
+  ]
 }

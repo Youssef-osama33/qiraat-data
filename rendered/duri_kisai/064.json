@@ -1087,7 +1087,22 @@
           "loc": "64:10:7",
           "text": "ٱلنَّارِ",
           "imlaei_base": "النار",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلنَّارِ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 8,

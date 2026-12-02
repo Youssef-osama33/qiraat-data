@@ -740,14 +740,29 @@
       "kufi_ayahs": [
         22
       ],
-      "text_uthmani": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+      "text_uthmani": "يُخْرَجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
       "words": [
         {
           "w": 1,
           "loc": "55:22:1",
-          "text": "يَخْرُجُ",
+          "text": "يُخْرَجُ",
           "imlaei_base": "يخرج",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يُخْرَجُ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1143,14 +1158,24 @@
       "kufi_ayahs": [
         31
       ],
-      "text_uthmani": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+      "text_uthmani": "سَيَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
       "words": [
         {
           "w": 1,
           "loc": "55:31:1",
-          "text": "سَنَفْرُغُ",
+          "text": "سَيَفْرُغُ",
           "imlaei_base": "سنفرغ",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سَيَفْرُغُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1410,7 +1435,22 @@
           "loc": "55:35:5",
           "text": "نَّارٍۢ",
           "imlaei_base": "نار",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "نَّارٍۢ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -2028,14 +2068,29 @@
       "kufi_ayahs": [
         50
       ],
-      "text_uthmani": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ",
+      "text_uthmani": "فِيهُمَا عَيْنَانِ تَجْرِيَانِ",
       "words": [
         {
           "w": 1,
           "loc": "55:50:1",
-          "text": "فِيهِمَا",
+          "text": "فِيهُمَا",
           "imlaei_base": "فيهما",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فِيهُمَا",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2095,14 +2150,29 @@
       "kufi_ayahs": [
         52
       ],
-      "text_uthmani": "فِيهِمَا مِن كُلِّ فَـٰكِهَةٍۢ زَوْجَانِ",
+      "text_uthmani": "فِيهُمَا مِن كُلِّ فَـٰكِهَةٍۢ زَوْجَانِ",
       "words": [
         {
           "w": 1,
           "loc": "55:52:1",
-          "text": "فِيهِمَا",
+          "text": "فِيهُمَا",
           "imlaei_base": "فيهما",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فِيهُمَا",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2285,14 +2355,29 @@
       "kufi_ayahs": [
         56
       ],
-      "text_uthmani": "فِيهِنَّ قَـٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
+      "text_uthmani": "فِيهُنَّ قَـٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ",
       "words": [
         {
           "w": 1,
           "loc": "55:56:1",
-          "text": "فِيهِنَّ",
+          "text": "فِيهُنَّ",
           "imlaei_base": "فيهن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فِيهُنَّ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2662,14 +2747,29 @@
       "kufi_ayahs": [
         66
       ],
-      "text_uthmani": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ",
+      "text_uthmani": "فِيهُمَا عَيْنَانِ نَضَّاخَتَانِ",
       "words": [
         {
           "w": 1,
           "loc": "55:66:1",
-          "text": "فِيهِمَا",
+          "text": "فِيهُمَا",
           "imlaei_base": "فيهما",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فِيهُمَا",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2729,14 +2829,29 @@
       "kufi_ayahs": [
         68
       ],
-      "text_uthmani": "فِيهِمَا فَـٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ",
+      "text_uthmani": "فِيهُمَا فَـٰكِهَةٌ وَنَخْلٌ وَرُمَّانٌ",
       "words": [
         {
           "w": 1,
           "loc": "55:68:1",
-          "text": "فِيهِمَا",
+          "text": "فِيهُمَا",
           "imlaei_base": "فيهما",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فِيهُمَا",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2803,14 +2918,29 @@
       "kufi_ayahs": [
         70
       ],
-      "text_uthmani": "فِيهِنَّ خَيْرَٰتٌ حِسَانٌ",
+      "text_uthmani": "فِيهُنَّ خَيْرَٰتٌ حِسَانٌ",
       "words": [
         {
           "w": 1,
           "loc": "55:70:1",
-          "text": "فِيهِنَّ",
+          "text": "فِيهُنَّ",
           "imlaei_base": "فيهن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فِيهُنَّ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

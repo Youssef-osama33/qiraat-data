@@ -3,5 +3,94 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 67,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "67:9:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الدال مقلقلة وإمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "67:16:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "67:17:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "67:27:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "سِيٓـَٔتْ",
+      "variants": [
+        {
+          "text": "سِيٓـَٔتْ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 445,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اشمام كسرة السين ضمًا ومد المتصل 4 حركات"
+    }
+  ]
 }

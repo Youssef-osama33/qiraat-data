@@ -924,7 +924,22 @@
           "loc": "64:9:12",
           "text": "صَـٰلِحًا",
           "imlaei_base": "صالحا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "صَـٰلِحًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 13,
@@ -1759,7 +1774,22 @@
           "loc": "64:17:5",
           "text": "حَسَنًا",
           "imlaei_base": "حسنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "حَسَنًا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,

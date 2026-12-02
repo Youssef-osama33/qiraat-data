@@ -3,5 +3,73 @@
   "riwaya_id": "ruways",
   "surah_id": 62,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "62:2:9",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم دون سكت"
+    },
+    {
+      "loc": "62:2:11",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَيُزَكِّيهِمْ",
+      "variants": [
+        {
+          "text": "وَيُزَكِّيهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيُزَكِّيهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "62:7:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَيْدِيهِمْ ۚ",
+      "variants": [
+        {
+          "text": "أَيْدِيهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيْدِيهُمْ) بضم الهاء واسكان الميم"
+    }
+  ]
 }

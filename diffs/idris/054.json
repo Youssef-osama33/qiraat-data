@@ -3,5 +3,119 @@
   "riwaya_id": "idris",
   "surah_id": 54,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "54:4:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الجيم وإمالة الألف ومدها 4 حركات واسكان الميم"
+    },
+    {
+      "loc": "54:7:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "خُشَّعًا",
+      "variants": [
+        {
+          "text": "خَاشِعًا",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "naql"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نُكُرٍ خَاشِعًا أَبْصَارُهُمْ) بضم الكاف واظهار التنوين قبل الخاء وبفتح الخاء وبعدها ألف وبكسر الشين وتخفيفها وبتحقيق الهمزة دون سكت أو نقل وبإسكان الميم"
+    },
+    {
+      "loc": "54:11:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "فَفَتَحْنَآ",
+      "variants": [
+        {
+          "text": "فَفَتَحْنَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَفَتَحْنَآ) بتخفيف التاء وتوسط المنفصل"
+    },
+    {
+      "loc": "54:38:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغم الدال في الصاد واسكان الميم"
+    },
+    {
+      "loc": "54:41:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الجيم وإمالة الألف مدها 4 حركات وتحقيق الهمزتين وقصر البدل"
+    }
+  ]
 }

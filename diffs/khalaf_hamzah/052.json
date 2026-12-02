@@ -3,5 +3,116 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 52,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "52:23:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "تَأْثِيمٌ",
+      "variants": [
+        {
+          "text": "تَأْثِيمٌ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَأْثِيمٌ وَيَطُوفُ) تحقيق الهمزة الساكنة وضم الميم وتنوينها وادغام التنوين في الواو بلا غنة"
+    },
+    {
+      "loc": "52:24:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "52:37:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "خَزَآئِنُ",
+      "variants": [
+        {
+          "text": "خَزَآئِنُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 6 حركات واظهار النون المضمومة"
+    },
+    {
+      "loc": "52:37:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلْمُصَۣيْطِرُونَ",
+      "variants": [
+        {
+          "text": "ٱلْمُصَۣيْطِرُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الْمُصَيْطِرُونَ) بصادٍ مشماة زاياً وبتفخيم الراء"
+    },
+    {
+      "loc": "52:45:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُصْعَقُونَ",
+      "variants": [
+        {
+          "text": "يَصْعَقُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَصْعَقُونَ) بفتح الياء"
+    }
+  ]
 }

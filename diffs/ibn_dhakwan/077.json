@@ -3,5 +3,92 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 77,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "77:6:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عُذْرًا",
+      "variants": [
+        {
+          "text": "عُذْرًا",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُذْرًا أَوْ نُذُرًا إِنَّمَا) إسكان الذال الأولى وضم الثانية وتحقيق الهمزتين دون سكت"
+    },
+    {
+      "loc": "77:30:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱنطَلِقُوٓا۟",
+      "variants": [
+        {
+          "text": "ٱنطَلِقُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(انطَلِقُوا) بكسر اللام ومد المنفصل 4 حركات"
+    },
+    {
+      "loc": "77:33:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "جِمَـٰلَتٌ",
+      "variants": [
+        {
+          "text": "جِمَالاَتٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جِمَالاَتٌ) بكسر الجيم وبألف بعد اللام"
+    },
+    {
+      "loc": "77:41:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ظِلَـٰلٍۢ",
+      "variants": [
+        {
+          "text": "ظِلَـٰلٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ظِلاَلٍ وَعِيُونٍ وَفَوَاكِهَ) ادغام التنوين في الواو بغنة وبكسر العين"
+    }
+  ]
 }

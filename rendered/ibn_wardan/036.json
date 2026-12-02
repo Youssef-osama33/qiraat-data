@@ -19,7 +19,22 @@
           "loc": "36:1:1",
           "text": "يسٓ",
           "imlaei_base": "يس",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "يسٓ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -111,14 +126,24 @@
       "kufi_ayahs": [
         5
       ],
-      "text_uthmani": "تَنزِيلَ ٱلْعَزِيزِ ٱلرَّحِيمِ",
+      "text_uthmani": "تَنزِيلُ ٱلْعَزِيزِ ٱلرَّحِيمِ",
       "words": [
         {
           "w": 1,
           "loc": "36:5:1",
-          "text": "تَنزِيلَ",
+          "text": "تَنزِيلُ",
           "imlaei_base": "تنزيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَنزِيلُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -343,7 +368,7 @@
       "kufi_ayahs": [
         9
       ],
-      "text_uthmani": "وَجَعَلْنَا مِنۢ بَيْنِ أَيْدِيهِمْ سَدًّا وَمِنْ خَلْفِهِمْ سَدًّا فَأَغْشَيْنَـٰهُمْ فَهُمْ لَا يُبْصِرُونَ",
+      "text_uthmani": "وَجَعَلْنَا مِنۢ بَيْنِ أَيدِيهِمُ سُدًّا وَمِنْ خَلْفِهِمْ سَدًّا فَأَغْشَيْنَـٰهُمْ فَهُمْ لَا يُبْصِرُونَ",
       "words": [
         {
           "w": 1,
@@ -369,16 +394,54 @@
         {
           "w": 4,
           "loc": "36:9:4",
-          "text": "أَيْدِيهِمْ",
+          "text": "أَيدِيهِمُ",
           "imlaei_base": "أيديهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَيدِيهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
           "loc": "36:9:5",
-          "text": "سَدًّا",
+          "text": "سُدًّا",
           "imlaei_base": "سدا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سُدًّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "سَدًّا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -436,7 +499,7 @@
       "kufi_ayahs": [
         10
       ],
-      "text_uthmani": "وَسَوَآءٌ عَلَيْهِمْ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
+      "text_uthmani": "وَسَوَآءٌ عَلَيْهِمُ ءَأَنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُؤْمِنُونَ",
       "words": [
         {
           "w": 1,
@@ -448,16 +511,50 @@
         {
           "w": 2,
           "loc": "36:10:2",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهِمُ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
           "loc": "36:10:3",
           "text": "ءَأَنذَرْتَهُمْ",
           "imlaei_base": "أأنذرتهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنذَرْتَهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -743,7 +840,22 @@
           "loc": "36:13:6",
           "text": "إِذْ",
           "imlaei_base": "إذ",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "إِذْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -1154,7 +1266,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "قَالُوا۟ طَـٰٓئِرُكُم مَّعَكُمْ ۚ أَئِن ذُكِّرْتُم ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
+      "text_uthmani": "قَالُوا۟ طَـٰٓئِرُكُم مَّعَكُمْ ۚ أَآئَنْ ذُكِرْتُمُ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
       "words": [
         {
           "w": 1,
@@ -1180,16 +1292,48 @@
         {
           "w": 4,
           "loc": "36:19:4",
-          "text": "أَئِن",
+          "text": "أَآئَنْ",
           "imlaei_base": "أئن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَآئَنْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
           "loc": "36:19:5",
-          "text": "ذُكِّرْتُم ۚ",
+          "text": "ذُكِرْتُمُ",
           "imlaei_base": "ذكرتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ذُكِرْتُمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -1233,7 +1377,22 @@
           "loc": "36:20:1",
           "text": "وَجَآءَ",
           "imlaei_base": "وجاء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "وَجَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1428,14 +1587,31 @@
       "kufi_ayahs": [
         23
       ],
-      "text_uthmani": "ءَأَتَّخِذُ مِن دُونِهِۦٓ ءَالِهَةً إِن يُرِدْنِ ٱلرَّحْمَـٰنُ بِضُرٍّۢ لَّا تُغْنِ عَنِّى شَفَـٰعَتُهُمْ شَيْـًٔا وَلَا يُنقِذُونِ",
+      "text_uthmani": "أَآتَّخِذُ مِن دُونِهِۦٓ ءَالِهَةً إِن يُرِدْنِىَ ٱلرَّحْمَـٰنُ بِضُرٍّۢ لَّا تُغْنِ عَنِّى شَفَـٰعَتُهُمْ شَيْـًٔا وَلَا يُنقِذُونِ",
       "words": [
         {
           "w": 1,
           "loc": "36:23:1",
-          "text": "ءَأَتَّخِذُ",
+          "text": "أَآتَّخِذُ",
           "imlaei_base": "أأتخذ",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَآتَّخِذُ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1468,9 +1644,19 @@
         {
           "w": 6,
           "loc": "36:23:6",
-          "text": "يُرِدْنِ",
+          "text": "يُرِدْنِىَ",
           "imlaei_base": "يردن",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يُرِدْنِىَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -1549,7 +1735,22 @@
           "loc": "36:24:1",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "إِنِّىٓ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1593,7 +1794,22 @@
           "loc": "36:25:1",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "إِنِّىٓ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1867,7 +2083,22 @@
           "loc": "36:29:4",
           "text": "صَيْحَةً",
           "imlaei_base": "صيحة",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "صَيْحَةً",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -1904,7 +2135,7 @@
       "kufi_ayahs": [
         30
       ],
-      "text_uthmani": "يَـٰحَسْرَةً عَلَى ٱلْعِبَادِ ۚ مَا يَأْتِيهِم مِّن رَّسُولٍ إِلَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+      "text_uthmani": "يَـٰحَسْرَةً عَلَى ٱلْعِبَادِ ۚ مَا يَاتِيهِمُ مِّن رَّسُولٍ إِلَّا كَانُوا۟ بِهِۦ يَسْتَهزُونَ",
       "words": [
         {
           "w": 1,
@@ -1937,9 +2168,26 @@
         {
           "w": 5,
           "loc": "36:30:5",
-          "text": "يَأْتِيهِم",
+          "text": "يَاتِيهِمُ",
           "imlaei_base": "يأتيهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يَاتِيهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -1979,9 +2227,19 @@
         {
           "w": 11,
           "loc": "36:30:11",
-          "text": "يَسْتَهْزِءُونَ",
+          "text": "يَسْتَهزُونَ",
           "imlaei_base": "يستهزئون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَسْتَهزُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1990,7 +2248,7 @@
       "kufi_ayahs": [
         31
       ],
-      "text_uthmani": "أَلَمْ يَرَوْا۟ كَمْ أَهْلَكْنَا قَبْلَهُم مِّنَ ٱلْقُرُونِ أَنَّهُمْ إِلَيْهِمْ لَا يَرْجِعُونَ",
+      "text_uthmani": "أَلَمْ يَرَوْا۟ كَمْ أَهْلَكْنَا قَبْلَهُم مِّنَ ٱلْقُرُونِ أَنَّهُمْ إِلَيْهِمُ لَا يَرْجِعُونَ",
       "words": [
         {
           "w": 1,
@@ -2051,9 +2309,24 @@
         {
           "w": 9,
           "loc": "36:31:9",
-          "text": "إِلَيْهِمْ",
+          "text": "إِلَيْهِمُ",
           "imlaei_base": "إليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِلَيْهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 10,
@@ -2076,7 +2349,7 @@
       "kufi_ayahs": [
         32
       ],
-      "text_uthmani": "وَإِن كُلٌّ لَّمَّا جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ",
+      "text_uthmani": "وَإِن كُلٌّ لَمَا جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ",
       "words": [
         {
           "w": 1,
@@ -2095,9 +2368,19 @@
         {
           "w": 3,
           "loc": "36:32:3",
-          "text": "لَّمَّا",
+          "text": "لَمَا",
           "imlaei_base": "لما",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لَمَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -2127,7 +2410,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "وَءَايَةٌ لَّهُمُ ٱلْأَرْضُ ٱلْمَيْتَةُ أَحْيَيْنَـٰهَا وَأَخْرَجْنَا مِنْهَا حَبًّا فَمِنْهُ يَأْكُلُونَ",
+      "text_uthmani": "وَءَايَةٌ لَّهُمُ ٱلْأَرْضُ الْمَيِّتَةُ أَحْيَيْنَـٰهَا وَأَخْرَجْنَا مِنْهَا حَبًّا فَمِنْهُ يَأْكُلُونَ",
       "words": [
         {
           "w": 1,
@@ -2153,9 +2436,19 @@
         {
           "w": 4,
           "loc": "36:33:4",
-          "text": "ٱلْمَيْتَةُ",
+          "text": "الْمَيِّتَةُ",
           "imlaei_base": "الميتة",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "الْمَيِّتَةُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -2320,7 +2613,24 @@
           "loc": "36:35:5",
           "text": "عَمِلَتْهُ",
           "imlaei_base": "عملته",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah",
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "عَمِلَتْهُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah",
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -2759,7 +3069,7 @@
       "kufi_ayahs": [
         41
       ],
-      "text_uthmani": "وَءَايَةٌ لَّهُمْ أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+      "text_uthmani": "وَءَايَةٌ لَّهُمْ أَنَّا حَمَلْنَا ذُرِّيَّاتِهِمُ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
       "words": [
         {
           "w": 1,
@@ -2792,9 +3102,24 @@
         {
           "w": 5,
           "loc": "36:41:5",
-          "text": "ذُرِّيَّتَهُمْ",
+          "text": "ذُرِّيَّاتِهِمُ",
           "imlaei_base": "ذريتهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ذُرِّيَّاتِهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -2875,7 +3200,7 @@
       "kufi_ayahs": [
         43
       ],
-      "text_uthmani": "وَإِن نَّشَأْ نُغْرِقْهُمْ فَلَا صَرِيخَ لَهُمْ وَلَا هُمْ يُنقَذُونَ",
+      "text_uthmani": "وَإِن نَشَا نُغْرِقْهُمْ فَلَا صَرِيخَ لَهُمْ وَلَا هُمْ يُنقَذُونَ",
       "words": [
         {
           "w": 1,
@@ -2887,9 +3212,24 @@
         {
           "w": 2,
           "loc": "36:43:2",
-          "text": "نَّشَأْ",
+          "text": "نَشَا",
           "imlaei_base": "نشأ",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "نَشَا",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -3084,7 +3424,7 @@
       "kufi_ayahs": [
         46
       ],
-      "text_uthmani": "وَمَا تَأْتِيهِم مِّنْ ءَايَةٍۢ مِّنْ ءَايَـٰتِ رَبِّهِمْ إِلَّا كَانُوا۟ عَنْهَا مُعْرِضِينَ",
+      "text_uthmani": "وَمَا تَاتِيهِمُ مِّنْ ءَايَةٍۢ مِّنْ ءَايَـٰتِ رَبِّهِمْ إِلَّا كَانُوا۟ عَنْهَا مُعْرِضِينَ",
       "words": [
         {
           "w": 1,
@@ -3096,9 +3436,26 @@
         {
           "w": 2,
           "loc": "36:46:2",
-          "text": "تَأْتِيهِم",
+          "text": "تَاتِيهِمُ",
           "imlaei_base": "تأتيهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "تَاتِيهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -3184,7 +3541,22 @@
           "loc": "36:47:2",
           "text": "قِيلَ",
           "imlaei_base": "قيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "قِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -3405,7 +3777,7 @@
       "kufi_ayahs": [
         49
       ],
-      "text_uthmani": "مَا يَنظُرُونَ إِلَّا صَيْحَةً وَٰحِدَةً تَأْخُذُهُمْ وَهُمْ يَخِصِّمُونَ",
+      "text_uthmani": "مَا يَنظُرُونَ إِلَّا صَيْحَةً وَٰحِدَةً تَأْخُذُهُمْ وَهُمْ يَخْصِّمُونَ",
       "words": [
         {
           "w": 1,
@@ -3459,9 +3831,19 @@
         {
           "w": 8,
           "loc": "36:49:8",
-          "text": "يَخِصِّمُونَ",
+          "text": "يَخْصِّمُونَ",
           "imlaei_base": "يخصمون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَخْصِّمُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -3649,7 +4031,22 @@
           "loc": "36:52:6",
           "text": "مَّرْقَدِنَا ۜ ۗ",
           "imlaei_base": "مرقدنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "مَّرْقَدِنَا ۜ ۗ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -3728,7 +4125,22 @@
           "loc": "36:53:4",
           "text": "صَيْحَةً",
           "imlaei_base": "صيحة",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "صَيْحَةً",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -3865,7 +4277,7 @@
       "kufi_ayahs": [
         55
       ],
-      "text_uthmani": "إِنَّ أَصْحَـٰبَ ٱلْجَنَّةِ ٱلْيَوْمَ فِى شُغُلٍۢ فَـٰكِهُونَ",
+      "text_uthmani": "إِنَّ أَصْحَـٰبَ ٱلْجَنَّةِ ٱلْيَوْمَ فِى شُغُلٍۢ فَكِهُونَ",
       "words": [
         {
           "w": 1,
@@ -3912,9 +4324,19 @@
         {
           "w": 7,
           "loc": "36:55:7",
-          "text": "فَـٰكِهُونَ",
+          "text": "فَكِهُونَ",
           "imlaei_base": "فاكهون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فَكِهُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -3923,7 +4345,7 @@
       "kufi_ayahs": [
         56
       ],
-      "text_uthmani": "هُمْ وَأَزْوَٰجُهُمْ فِى ظِلَـٰلٍ عَلَى ٱلْأَرَآئِكِ مُتَّكِـُٔونَ",
+      "text_uthmani": "هُمْ وَأَزْوَٰجُهُمْ فِى ظِلَـٰلٍ عَلَى ٱلْأَرَآئِكِ مُتَّكُونَ",
       "words": [
         {
           "w": 1,
@@ -3970,9 +4392,19 @@
         {
           "w": 7,
           "loc": "36:56:7",
-          "text": "مُتَّكِـُٔونَ",
+          "text": "مُتَّكُونَ",
           "imlaei_base": "متكئون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُتَّكُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -4220,7 +4652,22 @@
           "loc": "36:61:1",
           "text": "وَأَنِ",
           "imlaei_base": "وأن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "وَأَنِ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -4410,7 +4857,7 @@
       "kufi_ayahs": [
         65
       ],
-      "text_uthmani": "ٱلْيَوْمَ نَخْتِمُ عَلَىٰٓ أَفْوَٰهِهِمْ وَتُكَلِّمُنَآ أَيْدِيهِمْ وَتَشْهَدُ أَرْجُلُهُم بِمَا كَانُوا۟ يَكْسِبُونَ",
+      "text_uthmani": "ٱلْيَوْمَ نَخْتِمُ عَلَىٰٓ أَفْوَٰهِهِمْ وَتُكَلِّمُنَآ أَيدِيهِمُ وَتَشْهَدُ أَرْجُلُهُم بِمَا كَانُوا۟ يَكْسِبُونَ",
       "words": [
         {
           "w": 1,
@@ -4450,9 +4897,24 @@
         {
           "w": 6,
           "loc": "36:65:6",
-          "text": "أَيْدِيهِمْ",
+          "text": "أَيدِيهِمُ",
           "imlaei_base": "أيديهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَيدِيهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -4568,7 +5030,7 @@
       "kufi_ayahs": [
         67
       ],
-      "text_uthmani": "وَلَوْ نَشَآءُ لَمَسَخْنَـٰهُمْ عَلَىٰ مَكَانَتِهِمْ فَمَا ٱسْتَطَـٰعُوا۟ مُضِيًّا وَلَا يَرْجِعُونَ",
+      "text_uthmani": "وَلَوْ نَشَآءُ لَمَسَخْنَـٰهُمْ عَلَىٰ مَكَانَتِهِمُ فَمَا ٱسْتَطَـٰعُوا۟ مُضِيًّا وَلَا يَرْجِعُونَ",
       "words": [
         {
           "w": 1,
@@ -4601,9 +5063,24 @@
         {
           "w": 5,
           "loc": "36:67:5",
-          "text": "مَكَانَتِهِمْ",
+          "text": "مَكَانَتِهِمُ",
           "imlaei_base": "مكانتهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "مَكَانَتِهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -4647,7 +5124,7 @@
       "kufi_ayahs": [
         68
       ],
-      "text_uthmani": "وَمَن نُّعَمِّرْهُ نُنَكِّسْهُ فِى ٱلْخَلْقِ ۖ أَفَلَا يَعْقِلُونَ",
+      "text_uthmani": "وَمَن نُّعَمِّرْهُ نَنْكُسْهُ فِى ٱلْخَلْقِ ۖ أَفَلَا تَعْقِلُونَ",
       "words": [
         {
           "w": 1,
@@ -4666,9 +5143,24 @@
         {
           "w": 3,
           "loc": "36:68:3",
-          "text": "نُنَكِّسْهُ",
+          "text": "نَنْكُسْهُ",
           "imlaei_base": "ننكسه",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "نَنْكُسْهُ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -4694,9 +5186,19 @@
         {
           "w": 7,
           "loc": "36:68:7",
-          "text": "يَعْقِلُونَ",
+          "text": "تَعْقِلُونَ",
           "imlaei_base": "يعقلون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَعْقِلُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -4798,14 +5300,24 @@
       "kufi_ayahs": [
         70
       ],
-      "text_uthmani": "لِّيُنذِرَ مَن كَانَ حَيًّا وَيَحِقَّ ٱلْقَوْلُ عَلَى ٱلْكَـٰفِرِينَ",
+      "text_uthmani": "لِتُنذِرَ مَن كَانَ حَيًّا وَيَحِقَّ ٱلْقَوْلُ عَلَى ٱلْكَـٰفِرِينَ",
       "words": [
         {
           "w": 1,
           "loc": "36:70:1",
-          "text": "لِّيُنذِرَ",
+          "text": "لِتُنذِرَ",
           "imlaei_base": "لينذر",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لِتُنذِرَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -5130,7 +5642,22 @@
           "loc": "36:75:2",
           "text": "يَسْتَطِيعُونَ",
           "imlaei_base": "يستطيعون",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "يَسْتَطِيعُونَ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -5511,7 +6038,22 @@
           "loc": "36:80:2",
           "text": "جَعَلَ",
           "imlaei_base": "جعل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "جَعَلَ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,

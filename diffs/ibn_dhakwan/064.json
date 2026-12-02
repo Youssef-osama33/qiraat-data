@@ -3,5 +3,68 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 64,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "64:9:13",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُكَفِّرْ",
+      "variants": [
+        {
+          "text": "نُكَفِّرْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صَالِحًا نُكَفِّرْ) بالنون في (نُكَفِّرْ)"
+    },
+    {
+      "loc": "64:9:16",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَيُدْخِلْهُ",
+      "variants": [
+        {
+          "text": "وَنُدْخِلْهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَنُدْخِلْهُ) بالنون دون صلة للهاء"
+    },
+    {
+      "loc": "64:17:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حَسَنًا",
+      "variants": [
+        {
+          "text": "حَسَنًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(حَسَنًا يُضَعِّفْهُ) ادغام التنوين في الياء بغنة وبحذف الألف وكسر العين وتشديدهما دون صلة للهاء"
+    }
+  ]
 }

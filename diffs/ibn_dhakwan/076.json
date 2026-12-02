@@ -3,5 +3,70 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 76,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "76:21:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "سُندُسٍ",
+      "variants": [
+        {
+          "text": "سُندُسٍ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سُندُسٍ خُضْرٌ وَإِسْتَبْرَقٍ وَحُلُّوا) اظهار التنوين قبل الخاء وبرفع الراء وكسر القاف وادغام تنوينهما في الواو بغنة"
+    },
+    {
+      "loc": "76:29:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "76:30:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَشَآءُونَ",
+      "variants": [
+        {
+          "text": "يَشَآءُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَشَآءُونَ) بالياء ومد المتصل 4 حركات وقصر البدل"
+    }
+  ]
 }

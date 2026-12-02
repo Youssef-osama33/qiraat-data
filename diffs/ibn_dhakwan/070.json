@@ -3,5 +3,68 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 70,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "70:1:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "سَأَلَ",
+      "variants": [
+        {
+          "text": "سَالَ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 213,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سَالَ) إبدال الهمزة ألفاً"
+    },
+    {
+      "loc": "70:16:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نَزَّاعَةً",
+      "variants": [
+        {
+          "text": "نَزَّاعَةٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَزَّاعَةٌ) برفع التاء وتنوينها"
+    },
+    {
+      "loc": "70:33:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِشَهَـٰدَٰتِهِمْ",
+      "variants": [
+        {
+          "text": "بِشَهَادَتِهِمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِشَهَادَتِهِمْ) بحذف الألف بعد الدال وبإسكان الميم"
+    }
+  ]
 }

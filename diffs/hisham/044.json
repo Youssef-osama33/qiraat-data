@@ -3,5 +3,179 @@
   "riwaya_id": "hisham",
   "surah_id": 44,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "44:7:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "رَبِّ",
+      "variants": [
+        {
+          "text": "رَبُّ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رَبُّ) بضم الباء"
+    },
+    {
+      "loc": "44:13:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقَدْ",
+      "variants": [
+        {
+          "text": "وَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الجيم وفتح الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "44:17:6",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَجَآءَهُمْ",
+      "variants": [
+        {
+          "text": "وَجَآءَهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "44:19:6",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "44:30:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِسْرَٰٓءِيلَ",
+      "variants": [
+        {
+          "text": "إِسْرَٰٓءِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 4 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "44:45:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَغْلِى",
+      "variants": [
+        {
+          "text": "تَغْلِى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَغْلِى) بالتاء"
+    },
+    {
+      "loc": "44:47:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "فَٱعْتِلُوهُ",
+      "variants": [
+        {
+          "text": "فَاعْتُلُوهُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَاعْتُلُوهُ) بضم التاء دون صلة الهاء"
+    },
+    {
+      "loc": "44:51:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "مَقَامٍ",
+      "variants": [
+        {
+          "text": "مُقَامٍ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "naql"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُقَامٍ أَمِينٍ) بضم الميم الأولى وتحقيق الهمزة دون سكت أو نقل"
+    }
+  ]
 }

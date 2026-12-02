@@ -3,5 +3,114 @@
   "riwaya_id": "abu_harith",
   "surah_id": 32,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "32:5:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلَى) بمد الألف 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "32:10:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَءِنَّا",
+      "variants": [
+        {
+          "text": "إِنَّا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنَّا) بهمزة واحدة مكسورة محققة"
+    },
+    {
+      "loc": "32:20:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقِيلَ",
+      "variants": [
+        {
+          "text": "وَقِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 445,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإشمام كسرة القاف ضَمّاً وإظهار اللام الأولى مفتوحة وبإسكان الميم"
+    },
+    {
+      "loc": "32:22:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَظْلَمُ",
+      "variants": [
+        {
+          "text": "أَظْلَمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد الألف 4 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "32:24:6",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَمَّا",
+      "variants": [
+        {
+          "text": "لَمَّا",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِمَا) بكسر اللام وتخفيف الميم"
+    }
+  ]
 }

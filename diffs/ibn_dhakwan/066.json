@@ -3,5 +3,68 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 66,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "66:4:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَظَـٰهَرَا",
+      "variants": [
+        {
+          "text": "تَظَّاهَرَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَظَّاهَرَا) بتشديد الظاء"
+    },
+    {
+      "loc": "66:5:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "أَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَن يُبْدِلَهُ) ادغام النون في الياء بغنة واسكان الباء وتخفيف الدال ومد الصلة 4 حركات"
+    },
+    {
+      "loc": "66:12:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَكُتُبِهِۦ",
+      "variants": [
+        {
+          "text": "وَكِتَابِهِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَكِتَابِهِ) بكسر الكاف وفتح التاء وبعدها ألف"
+    }
+  ]
 }

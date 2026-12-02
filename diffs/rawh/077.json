@@ -3,5 +3,92 @@
   "riwaya_id": "rawh",
   "surah_id": 77,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "77:6:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عُذْرًا",
+      "variants": [
+        {
+          "text": "عُذْرًا",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُذُرًا أَوْ نُذُرًا إِنَّمَا) بضم الذال في الكلمتين وبتحقيق الهمزتين دون سكت"
+    },
+    {
+      "loc": "77:30:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱنطَلِقُوٓا۟",
+      "variants": [
+        {
+          "text": "ٱنطَلِقُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 22,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(انطَلِقُوا) بكسر اللام وقصر المنفصل"
+    },
+    {
+      "loc": "77:33:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "جِمَـٰلَتٌ",
+      "variants": [
+        {
+          "text": "جِمَالاَتٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جِمَالاَتٌ) بكسر الجيم وبألف بعد اللام"
+    },
+    {
+      "loc": "77:39:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "فَكِيدُونِ",
+      "variants": [
+        {
+          "text": "فَكِيدُونِى",
+          "condition": "always",
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 56,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَكِيدُونِى) بإثبات ياء ساكنة بعد النون"
+    }
+  ]
 }

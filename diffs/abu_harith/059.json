@@ -3,5 +3,198 @@
   "riwaya_id": "abu_harith",
   "surah_id": 59,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "59:2:31",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "قُلُوبِهِمُ",
+      "variants": [
+        {
+          "text": "قُلُوبِهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قُلُوبِهُمُ الرُّعُبَ) بضم الهاء والميم والعين"
+    },
+    {
+      "loc": "59:2:32",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلرُّعْبَ ۚ",
+      "variants": [
+        {
+          "text": "الرُّعُبَ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قُلُوبِهُمُ الرُّعُبَ) بضم الهاء والميم والعين"
+    },
+    {
+      "loc": "59:2:34",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بُيُوتَهُم",
+      "variants": [
+        {
+          "text": "بِيُوتَهُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِيُوتَهُمْ) بكسر الباء واسكان الميم"
+    },
+    {
+      "loc": "59:3:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمُ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمُ) بضم الهاء والميم"
+    },
+    {
+      "loc": "59:10:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءُو",
+      "variants": [
+        {
+          "text": "جَآءُو",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات وقصر البدل"
+    },
+    {
+      "loc": "59:10:22",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "رَءُوفٌ",
+      "variants": [
+        {
+          "text": "رَؤُفٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رَؤُفٌ) بحذف الواو الساكنة"
+    },
+    {
+      "loc": "59:11:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "لِإِخْوَٰنِهِمُ",
+      "variants": [
+        {
+          "text": "لإِخْوَانِهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لإِخْوَانِهُمُ) بضم الهاء والميم"
+    },
+    {
+      "loc": "59:14:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَحْسَبُهُمْ",
+      "variants": [
+        {
+          "text": "تَحْسِبُهُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَحْسِبُهُمْ) بكسر السين واسكان الميم"
+    },
+    {
+      "loc": "59:16:13",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
+    }
+  ]
 }

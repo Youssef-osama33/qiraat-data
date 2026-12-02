@@ -3,5 +3,111 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 75,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "75:1:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَآ",
+      "variants": [
+        {
+          "text": "لَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لآَ أُقْسِمُ) بإثبات الألف ومدها 4 حركات وبإظهار الميم مرفوعة"
+    },
+    {
+      "loc": "75:20:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُحِبُّونَ",
+      "variants": [
+        {
+          "text": "يُحِبُّون",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بَلْ يُحِبُّون) بالياء واظهار اللام"
+    },
+    {
+      "loc": "75:21:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَتَذَرُونَ",
+      "variants": [
+        {
+          "text": "وَيَذَرُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيَذَرُونَ) بالياء"
+    },
+    {
+      "loc": "75:27:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَنْ ۜ",
+      "variants": [
+        {
+          "text": "مَنْ ۜ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَن رَّاقٍ) ادغام النون في الراء ودون سكت على النون"
+    },
+    {
+      "loc": "75:37:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُمْنَىٰ",
+      "variants": [
+        {
+          "text": "تُمْنَى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تُمْنَى) بالتاء وفتح الألف"
+    }
+  ]
 }

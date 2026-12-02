@@ -698,21 +698,41 @@
       "kufi_ayahs": [
         22
       ],
-      "text_uthmani": "وَحُورٌ عِينٌ",
+      "text_uthmani": "وَحُورٍ عِينٍ",
       "words": [
         {
           "w": 1,
           "loc": "56:22:1",
-          "text": "وَحُورٌ",
+          "text": "وَحُورٍ",
           "imlaei_base": "وحور",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَحُورٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
           "loc": "56:22:2",
-          "text": "عِينٌ",
+          "text": "عِينٍ",
           "imlaei_base": "عين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "عِينٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1490,7 +1510,7 @@
       "kufi_ayahs": [
         47
       ],
-      "text_uthmani": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "text_uthmani": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا إِنَّا لَمَبْعُوثُونَ",
       "words": [
         {
           "w": 1,
@@ -1544,9 +1564,19 @@
         {
           "w": 8,
           "loc": "56:47:8",
-          "text": "أَءِنَّا",
+          "text": "إِنَّا",
           "imlaei_base": "أإنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِنَّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -1821,7 +1851,7 @@
       "kufi_ayahs": [
         55
       ],
-      "text_uthmani": "فَشَـٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+      "text_uthmani": "فَشَـٰرِبُونَ شَرْبَ ٱلْهِيمِ",
       "words": [
         {
           "w": 1,
@@ -1833,9 +1863,19 @@
         {
           "w": 2,
           "loc": "56:55:2",
-          "text": "شُرْبَ",
+          "text": "شَرْبَ",
           "imlaei_base": "شرب",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "شَرْبَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1932,7 +1972,22 @@
           "loc": "56:58:1",
           "text": "أَفَرَءَيْتُم",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُم",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2187,7 +2242,22 @@
           "loc": "56:63:1",
           "text": "أَفَرَءَيْتُم",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُم",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2335,7 +2405,22 @@
           "loc": "56:67:1",
           "text": "بَلْ",
           "imlaei_base": "بل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "بَلْ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2365,7 +2450,22 @@
           "loc": "56:68:1",
           "text": "أَفَرَءَيْتُمُ",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُمُ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2511,7 +2611,22 @@
           "loc": "56:71:1",
           "text": "أَفَرَءَيْتُمُ",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُمُ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2673,7 +2788,7 @@
       "kufi_ayahs": [
         75
       ],
-      "text_uthmani": "فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+      "text_uthmani": "فَلَآ أُقْسِمُ بِمَوْقِعِ ٱلنُّجُومِ",
       "words": [
         {
           "w": 1,
@@ -2692,9 +2807,19 @@
         {
           "w": 3,
           "loc": "56:75:3",
-          "text": "بِمَوَٰقِعِ",
+          "text": "بِمَوْقِعِ",
           "imlaei_base": "بمواقع",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِمَوْقِعِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,

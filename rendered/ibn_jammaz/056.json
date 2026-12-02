@@ -476,14 +476,24 @@
       "kufi_ayahs": [
         16
       ],
-      "text_uthmani": "مُّتَّكِـِٔينَ عَلَيْهَا مُتَقَـٰبِلِينَ",
+      "text_uthmani": "مُتَّكِينَ عَلَيْهَا مُتَقَـٰبِلِينَ",
       "words": [
         {
           "w": 1,
           "loc": "56:16:1",
-          "text": "مُّتَّكِـِٔينَ",
+          "text": "مُتَّكِينَ",
           "imlaei_base": "متكئين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُتَّكِينَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -506,7 +516,7 @@
       "kufi_ayahs": [
         17
       ],
-      "text_uthmani": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ",
+      "text_uthmani": "يَطُوفُ عَلَيْهِمُ وِلْدَٰنٌ مُّخَلَّدُونَ",
       "words": [
         {
           "w": 1,
@@ -518,9 +528,24 @@
         {
           "w": 2,
           "loc": "56:17:2",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهِمُ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -587,7 +612,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ",
+      "text_uthmani": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزَفُونَ",
       "words": [
         {
           "w": 1,
@@ -620,9 +645,19 @@
         {
           "w": 5,
           "loc": "56:19:5",
-          "text": "يُنزِفُونَ",
+          "text": "يُنزَفُونَ",
           "imlaei_base": "ينزفون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يُنزَفُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -698,21 +733,41 @@
       "kufi_ayahs": [
         22
       ],
-      "text_uthmani": "وَحُورٌ عِينٌ",
+      "text_uthmani": "وَحُورٍ عِينٍ",
       "words": [
         {
           "w": 1,
           "loc": "56:22:1",
-          "text": "وَحُورٌ",
+          "text": "وَحُورٍ",
           "imlaei_base": "وحور",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَحُورٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
           "loc": "56:22:2",
-          "text": "عِينٌ",
+          "text": "عِينٍ",
           "imlaei_base": "عين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "عِينٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -721,7 +776,7 @@
       "kufi_ayahs": [
         23
       ],
-      "text_uthmani": "كَأَمْثَـٰلِ ٱللُّؤْلُؤِ ٱلْمَكْنُونِ",
+      "text_uthmani": "كَأَمْثَـٰلِ اللُّولُؤِ ٱلْمَكْنُونِ",
       "words": [
         {
           "w": 1,
@@ -733,9 +788,24 @@
         {
           "w": 2,
           "loc": "56:23:2",
-          "text": "ٱللُّؤْلُؤِ",
+          "text": "اللُّولُؤِ",
           "imlaei_base": "اللؤلؤ",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "اللُّولُؤِ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1490,7 +1560,7 @@
       "kufi_ayahs": [
         47
       ],
-      "text_uthmani": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "text_uthmani": "وَكَانُوا۟ يَقُولُونَ أَائِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا إِنَّا لَمَبْعُوثُونَ",
       "words": [
         {
           "w": 1,
@@ -1509,16 +1579,43 @@
         {
           "w": 3,
           "loc": "56:47:3",
-          "text": "أَئِذَا",
+          "text": "أَائِذَا",
           "imlaei_base": "أئذا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَائِذَا",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
           "loc": "56:47:4",
-          "text": "مِتْنَا",
+          "text": "مُتْنَا",
           "imlaei_base": "متنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُتْنَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -1544,9 +1641,19 @@
         {
           "w": 8,
           "loc": "56:47:8",
-          "text": "أَءِنَّا",
+          "text": "إِنَّا",
           "imlaei_base": "أإنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِنَّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -1754,14 +1861,24 @@
       "kufi_ayahs": [
         53
       ],
-      "text_uthmani": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+      "text_uthmani": "فَمَالُونَ مِنْهَا ٱلْبُطُونَ",
       "words": [
         {
           "w": 1,
           "loc": "56:53:1",
-          "text": "فَمَالِـُٔونَ",
+          "text": "فَمَالُونَ",
           "imlaei_base": "فمالئون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فَمَالُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1932,7 +2049,24 @@
           "loc": "56:58:1",
           "text": "أَفَرَءَيْتُم",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُم",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1962,7 +2096,26 @@
           "loc": "56:59:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2129,7 +2282,7 @@
       "kufi_ayahs": [
         62
       ],
-      "text_uthmani": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَكَّرُونَ",
+      "text_uthmani": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَّكَّرُونَ",
       "words": [
         {
           "w": 1,
@@ -2169,9 +2322,19 @@
         {
           "w": 6,
           "loc": "56:62:6",
-          "text": "تَذَكَّرُونَ",
+          "text": "تَذَّكَّرُونَ",
           "imlaei_base": "تذكرون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَذَّكَّرُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -2187,7 +2350,24 @@
           "loc": "56:63:1",
           "text": "أَفَرَءَيْتُم",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُم",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2217,7 +2397,26 @@
           "loc": "56:64:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2365,14 +2564,48 @@
           "loc": "56:68:1",
           "text": "أَفَرَءَيْتُمُ",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُمُ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
           "loc": "56:68:2",
           "text": "ٱلْمَآءَ",
           "imlaei_base": "الماء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلْمَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -2402,7 +2635,26 @@
           "loc": "56:69:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2511,7 +2763,22 @@
           "loc": "56:71:1",
           "text": "أَفَرَءَيْتُمُ",
           "imlaei_base": "أفرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَفَرَءَيْتُمُ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2548,7 +2815,26 @@
           "loc": "56:72:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal",
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal",
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

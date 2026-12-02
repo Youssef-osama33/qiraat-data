@@ -3,5 +3,91 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 75,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "75:1:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَآ",
+      "variants": [
+        {
+          "text": "لَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لآَ أُقْسِمُ) بإثبات الألف ومدها حركتين وبإظهار الميم مرفوعة"
+    },
+    {
+      "loc": "75:7:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بَرِقَ",
+      "variants": [
+        {
+          "text": "بَرَقَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بَرَقَ) بفتح الراء"
+    },
+    {
+      "loc": "75:27:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَنْ ۜ",
+      "variants": [
+        {
+          "text": "مَنْ ۜ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَن رَّاقٍ) ادغام النون في الراء ودون سكت على النون"
+    },
+    {
+      "loc": "75:37:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُمْنَىٰ",
+      "variants": [
+        {
+          "text": "تُمْنَى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تُمْنَى) بالتاء وفتح الألف"
+    }
+  ]
 }

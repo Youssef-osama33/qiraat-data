@@ -3,5 +3,140 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 68,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "68:14:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "ءَاأَن",
+          "condition": "always",
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَاأَن) بهمزتين مفتوحتين الأولى محققة والثانية مسهلة مع ادخال ألف بينهما"
+    },
+    {
+      "loc": "68:22:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَنِ",
+      "variants": [
+        {
+          "text": "أَنِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنُ) بضم النون"
+    },
+    {
+      "loc": "68:32:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُبْدِلَنَا",
+      "variants": [
+        {
+          "text": "يُبَدِّلَنَا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَن يُبَدِّلَنَا) ادغام النون في الياء بغنة وبفتح الباء وتشديد الدال"
+    },
+    {
+      "loc": "68:44:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْحَدِيثِ ۖ",
+      "variants": [
+        {
+          "text": "ٱلْحَدِيثِ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الثاء مكسورة وصلة الميم"
+    },
+    {
+      "loc": "68:51:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "لَيُزْلِقُونَكَ",
+      "variants": [
+        {
+          "text": "لَيَزْلِقُونَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَيَزْلِقُونَكَ) بفتح الياء"
+    },
+    {
+      "loc": "68:51:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "بِأَبْصَـٰرِهِمْ",
+      "variants": [
+        {
+          "text": "بِأَبْصَـٰرِهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف وصلة الميم"
+    }
+  ]
 }

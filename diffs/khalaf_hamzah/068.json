@@ -3,5 +3,72 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 68,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "68:14:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "ءَأَن",
+          "condition": "always",
+          "usul_tags": [
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 195,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَأَن) بهمزتين مفتوحتين محققتين دون إدخال"
+    },
+    {
+      "loc": "68:32:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "أَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنْ يُبْدِلَنَا) ادغام النون في الياء بلا غنة وبإسكان الباء وتخفيف الدال"
+    },
+    {
+      "loc": "68:44:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَمَن",
+      "variants": [
+        {
+          "text": "وَمَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام النون في الياء بلا غنة واظهار الباء الأولى"
+    }
+  ]
 }

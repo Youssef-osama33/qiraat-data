@@ -134,7 +134,22 @@
           "loc": "77:6:1",
           "text": "عُذْرًا",
           "imlaei_base": "عذرا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "عُذْرًا",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -931,7 +946,22 @@
           "loc": "77:30:1",
           "text": "ٱنطَلِقُوٓا۟",
           "imlaei_base": "انطلقوا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱنطَلِقُوٓا۟",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1063,7 +1093,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "كَأَنَّهُۥ جِمَـٰلَتٌ صُفْرٌ",
+      "text_uthmani": "كَأَنَّهُۥ جُمَالاَتٌ صُفْرٌ",
       "words": [
         {
           "w": 1,
@@ -1075,9 +1105,19 @@
         {
           "w": 2,
           "loc": "77:33:2",
-          "text": "جِمَـٰلَتٌ",
+          "text": "جُمَالاَتٌ",
           "imlaei_base": "جمالت",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "جُمَالاَتٌ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1271,7 +1311,7 @@
       "kufi_ayahs": [
         39
       ],
-      "text_uthmani": "فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِ",
+      "text_uthmani": "فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِى",
       "words": [
         {
           "w": 1,
@@ -1304,9 +1344,24 @@
         {
           "w": 5,
           "loc": "77:39:5",
-          "text": "فَكِيدُونِ",
+          "text": "فَكِيدُونِى",
           "imlaei_base": "فكيدون",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_zawaid_ithbat"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فَكِيدُونِى",
+              "condition": "always",
+              "usul_tags": [
+                "ya_zawaid_ithbat"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1625,7 +1680,22 @@
           "loc": "77:48:2",
           "text": "قِيلَ",
           "imlaei_base": "قيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "قِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "ishmam_kasrah_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,

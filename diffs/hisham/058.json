@@ -3,5 +3,204 @@
   "riwaya_id": "hisham",
   "surah_id": 58,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "58:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في السين"
+    },
+    {
+      "loc": "58:2:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُظَـٰهِرُونَ",
+      "variants": [
+        {
+          "text": "يَظَّاهَرُون",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَظَّاهَرُون) بفتح الياء والظاء والهاء وبتشديد الظاء وبعدها ألف وتخفيف الهاء"
+    },
+    {
+      "loc": "58:2:12",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلَّـٰٓـِٔى",
+      "variants": [
+        {
+          "text": "ٱلَّـٰٓـِٔى",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(اللآَّئِى) بمد المتصل 4 حركات و بعدها همزة محققة ثم ياء ساكنة"
+    },
+    {
+      "loc": "58:3:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُظَـٰهِرُونَ",
+      "variants": [
+        {
+          "text": "يَظَّاهَرُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَظَّاهَرُونَ) بفتح الياء وتشديد الظاء وفتح الهاء وتخفيفها"
+    },
+    {
+      "loc": "58:8:19",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءُوكَ",
+      "variants": [
+        {
+          "text": "جَآءُوكَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات وقصر البدل"
+    },
+    {
+      "loc": "58:11:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قِيلَ",
+      "variants": [
+        {
+          "text": "قِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 445,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام كسرة القاف ضَمًّا | بإشمام كسرة القاف ضَمًّا واظهار اللام الأولى واسكان الميم"
+    },
+    {
+      "loc": "58:11:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْمَجَـٰلِسِ",
+      "variants": [
+        {
+          "text": "الْمَجْلِسِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الْمَجْلِسِ) بإسكان الجيم وحذف الألف"
+    },
+    {
+      "loc": "58:13:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ءَأَشْفَقْتُمْ",
+      "variants": [
+        {
+          "text": "ءَأَشْفَقْتُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "idkhal",
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَآأَشْفَقْتُمْ) بتحقيق الهمزة الثانية وادخال ألف قبلها وبإسكان الميم دون سكت | (ءَآأَشْفَقْتُمْ) بتسهيل الهمزة الثانية وادخال ألف قبلها وبإسكان الميم دون سكت"
+    },
+    {
+      "loc": "58:21:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَرُسُلِىٓ ۚ",
+      "variants": [
+        {
+          "text": "وَرُسُلِىٓ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَرُسُلِىَ) بفتح الياء"
+    }
+  ]
 }

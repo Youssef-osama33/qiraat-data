@@ -3,5 +3,94 @@
   "riwaya_id": "ishaq",
   "surah_id": 63,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "63:1:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَكَ",
+      "variants": [
+        {
+          "text": "جَآءَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "63:4:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مُّسَنَّدَةٌ ۖ",
+      "variants": [
+        {
+          "text": "مُّسَنَّدَةٌ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُسَنَّدَةٌ يَحْسِبُونَ) ادغام التنوين في الياء بغنة وبكسر سين (يحسِبون)"
+    },
+    {
+      "loc": "63:4:21",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَنَّىٰ",
+      "variants": [
+        {
+          "text": "أَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "63:11:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَ أَجَلُهَا) إمالة الألف ومدها 4 حركات وتحقيق الهمزتين"
+    }
+  ]
 }

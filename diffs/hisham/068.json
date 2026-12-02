@@ -3,5 +3,73 @@
   "riwaya_id": "hisham",
   "surah_id": 68,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "68:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نٓ ۚ",
+      "variants": [
+        {
+          "text": "نٓ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام النون في الواو بغنة"
+    },
+    {
+      "loc": "68:14:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "ءَاأَن",
+          "condition": "always",
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 182,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَاأَن) بهمزتين مفتوحتين الأولى محققة والثانية مسهلة مع ادخال ألف بينهما"
+    },
+    {
+      "loc": "68:22:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَنِ",
+      "variants": [
+        {
+          "text": "أَنِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنُ) بضم النون"
+    }
+  ]
 }

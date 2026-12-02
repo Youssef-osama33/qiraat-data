@@ -3,5 +3,50 @@
   "riwaya_id": "idris",
   "surah_id": 32,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "32:5:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلَى) بمد الألف 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "32:22:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَظْلَمُ",
+      "variants": [
+        {
+          "text": "أَظْلَمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد الألف 4 حركات وتحقيق الهمزة الثانية"
+    }
+  ]
 }

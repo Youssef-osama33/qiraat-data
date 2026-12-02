@@ -3,5 +3,179 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 64,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "64:2:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "خَلَقَكُمْ",
+      "variants": [
+        {
+          "text": "خَلَقَكُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار القاف مفتوحة وصلة الميم"
+    },
+    {
+      "loc": "64:6:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "تَّأْتِيهِمْ",
+      "variants": [
+        {
+          "text": "تَاتِيهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal",
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَاتِيهِمُ) إبدال الهمزة وكسر الهاء وصلة الميم"
+    },
+    {
+      "loc": "64:6:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "رُسُلُهُم",
+      "variants": [
+        {
+          "text": "رُسُلُهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رُسُلُهُمُ) بضم السين وصلة الميم"
+    },
+    {
+      "loc": "64:9:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يَجْمَعُكُمْ",
+      "variants": [
+        {
+          "text": "يَجْمَعُكُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَجْمَعُكُمُ) بالياء وصلة الميم"
+    },
+    {
+      "loc": "64:9:13",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُكَفِّرْ",
+      "variants": [
+        {
+          "text": "نُكَفِّرْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صَالِحًا نُكَفِّرْ) بالنون في (نُكَفِّرْ)"
+    },
+    {
+      "loc": "64:9:16",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَيُدْخِلْهُ",
+      "variants": [
+        {
+          "text": "وَنُدْخِلْهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَنُدْخِلْهُ) بالنون دون صلة للهاء"
+    },
+    {
+      "loc": "64:17:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حَسَنًا",
+      "variants": [
+        {
+          "text": "حَسَنًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(حَسَنًا يُضَعِّفْهُ) ادغام التنوين في الياء بغنة وبحذف الألف وكسر العين وتشديدهما دون صلة للهاء"
+    },
+    {
+      "loc": "64:17:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَيَغْفِرْ",
+      "variants": [
+        {
+          "text": "وَيَغْفِرْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الراء ساكنة وبصلة الميم"
+    }
+  ]
 }

@@ -3,5 +3,347 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 36,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "36:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يسٓ",
+      "variants": [
+        {
+          "text": "يسٓ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح (يا) وادغام (سين) في الواو وبإسكان الراء وبعدها همزة مفتوحة وبعدم السكت (والقُرْءَانِ)"
+    },
+    {
+      "loc": "36:9:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سَدًّا",
+      "variants": [
+        {
+          "text": "سُدًّا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سُدًّا) بضم السين"
+    },
+    {
+      "loc": "36:9:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "سَدًّا",
+      "variants": [
+        {
+          "text": "سَدًّا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سُدًّا وَمِنْ) بضم السين وادغام التنوين في الواو بغنة"
+    },
+    {
+      "loc": "36:13:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِذْ",
+      "variants": [
+        {
+          "text": "إِذْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الذال وإمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "36:20:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَجَآءَ",
+      "variants": [
+        {
+          "text": "وَجَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "36:24:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "36:25:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنِّىَ) بإسكان الياء ومدها 4 حركات وقصر البدل"
+    },
+    {
+      "loc": "36:34:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْعُيُونِ",
+      "variants": [
+        {
+          "text": "الْعِيُونِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الْعِيُونِ) بكسر العين"
+    },
+    {
+      "loc": "36:41:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ذُرِّيَّتَهُمْ",
+      "variants": [
+        {
+          "text": "ذُرِّيَاتِهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ذُرِّيَاتِهِمْ) بألف بعد الياء وبكسر التاء والهاء وإسكان الميم"
+    },
+    {
+      "loc": "36:52:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَّرْقَدِنَا ۜ ۗ",
+      "variants": [
+        {
+          "text": "مَّرْقَدِنَا ۜ ۗ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "دون سكت على ألف (مَرْقَدِنَا)"
+    },
+    {
+      "loc": "36:61:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَأَنِ",
+      "variants": [
+        {
+          "text": "وَأَنِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَأَنُ) بضم النون"
+    },
+    {
+      "loc": "36:62:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "جِبِلًّا",
+      "variants": [
+        {
+          "text": "جُبْلاً",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جُبْلاً) بضم الجيم وإسكان الباء وتخفيف اللام"
+    },
+    {
+      "loc": "36:68:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "نُنَكِّسْهُ",
+      "variants": [
+        {
+          "text": "نَنْكُسْهُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَنْكُسْهُ) بفتح النون الأولى وإسكان الثانية وضم الكاف وتخفيفها دون صلة الهاء"
+    },
+    {
+      "loc": "36:68:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَعْقِلُونَ",
+      "variants": [
+        {
+          "text": "تَعْقِلُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَعْقِلُونَ) بالتاء"
+    },
+    {
+      "loc": "36:70:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لِّيُنذِرَ",
+      "variants": [
+        {
+          "text": "لِتُنذِرَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِتُنذِرَ) بالتاء وتفخيم الراء"
+    },
+    {
+      "loc": "36:82:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَيَكُونُ",
+      "variants": [
+        {
+          "text": "فَيَكُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَيَكُونَ) بنصب النون"
+    }
+  ]
 }

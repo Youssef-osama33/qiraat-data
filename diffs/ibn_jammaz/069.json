@@ -3,5 +3,200 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 69,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "69:3:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المنفصل حركتين وفتح الراء والألف"
+    },
+    {
+      "loc": "69:7:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهِمُ) بكسر الهاء وصلة الميم"
+    },
+    {
+      "loc": "69:9:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَجَآءَ",
+      "variants": [
+        {
+          "text": "وَجَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 3 حركات"
+    },
+    {
+      "loc": "69:9:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "بِٱلْخَاطِئَةِ",
+      "variants": [
+        {
+          "text": "بِالخَاطِيَةِ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 28,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِالخَاطِيَةِ) إبدال الهمزة ياءً مفتوحة"
+    },
+    {
+      "loc": "69:10:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَسُولَ",
+      "variants": [
+        {
+          "text": "رَسُولَ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار اللام مفتوحة وصلة الميم"
+    },
+    {
+      "loc": "69:16:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَهِىَ",
+      "variants": [
+        {
+          "text": "فَهِىَ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اسكان الهاء واظهار الياء الأولى مفتوحة"
+    },
+    {
+      "loc": "69:37:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْخَـٰطِـُٔونَ",
+      "variants": [
+        {
+          "text": "الْخَاطُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الْخَاطُونَ) بضم الطاء وحذف الهمزة"
+    },
+    {
+      "loc": "69:41:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "تُؤْمِنُونَ",
+      "variants": [
+        {
+          "text": "تُومِنُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 28,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تُومِنُونَ) بالتاء وإبدال الهمزة"
+    },
+    {
+      "loc": "69:42:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَذَكَّرُونَ",
+      "variants": [
+        {
+          "text": "تَذَّكَّرُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَذَّكَّرُونَ) بالتاء وتشديد الذال"
+    }
+  ]
 }

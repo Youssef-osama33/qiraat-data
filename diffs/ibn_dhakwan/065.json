@@ -3,5 +3,134 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 65,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "65:1:16",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بُيُوتِهِنَّ",
+      "variants": [
+        {
+          "text": "بِيُوتِهِنَّ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِيُوتِهِنَّ) بكسر الباء"
+    },
+    {
+      "loc": "65:1:31",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَقَدْ",
+      "variants": [
+        {
+          "text": "فَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الظاء وترقيق اللام"
+    },
+    {
+      "loc": "65:3:15",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَمْرِهِۦ ۚ",
+      "variants": [
+        {
+          "text": "أَمْرَهُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بَالِغُ أَمْرَهُ) بضم الغين وتنوينها وبفتح الراء وضم الهاء وصلتها بواو"
+    },
+    {
+      "loc": "65:4:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَٱلَّـٰٓـِٔى",
+      "variants": [
+        {
+          "text": "وَٱلَّـٰٓـِٔى",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَاللآَّئِى) بمد المتصل 4 حركات وبعده همزة محققة ثم ياء ساكنة"
+    },
+    {
+      "loc": "65:8:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نُّكْرًا",
+      "variants": [
+        {
+          "text": "نُكُرًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نُكُرًا) بضم الكاف"
+    },
+    {
+      "loc": "65:11:20",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "صَـٰلِحًا",
+      "variants": [
+        {
+          "text": "صَـٰلِحًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صَالِحًا نُدْخِلْهُ) بالنون ودون صلة للهاء وبإدغام التنوين في النون بغنة"
+    }
+  ]
 }

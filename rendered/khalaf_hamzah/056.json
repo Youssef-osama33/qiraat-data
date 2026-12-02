@@ -506,7 +506,7 @@
       "kufi_ayahs": [
         17
       ],
-      "text_uthmani": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌ مُّخَلَّدُونَ",
+      "text_uthmani": "يَطُوفُ عَلَيْهُمْ وِلْدَٰنٌ مُّخَلَّدُونَ",
       "words": [
         {
           "w": 1,
@@ -518,9 +518,24 @@
         {
           "w": 2,
           "loc": "56:17:2",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهُمْ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -698,21 +713,41 @@
       "kufi_ayahs": [
         22
       ],
-      "text_uthmani": "وَحُورٌ عِينٌ",
+      "text_uthmani": "وَحُورٍ عِينٍ",
       "words": [
         {
           "w": 1,
           "loc": "56:22:1",
-          "text": "وَحُورٌ",
+          "text": "وَحُورٍ",
           "imlaei_base": "وحور",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَحُورٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
           "loc": "56:22:2",
-          "text": "عِينٌ",
+          "text": "عِينٍ",
           "imlaei_base": "عين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "عِينٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1162,7 +1197,22 @@
           "loc": "56:37:1",
           "text": "عُرُبًا",
           "imlaei_base": "عربا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "عُرُبًا",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2673,7 +2723,7 @@
       "kufi_ayahs": [
         75
       ],
-      "text_uthmani": "فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+      "text_uthmani": "فَلَآ أُقْسِمُ بِمَوْقِعِ ٱلنُّجُومِ",
       "words": [
         {
           "w": 1,
@@ -2692,9 +2742,19 @@
         {
           "w": 3,
           "loc": "56:75:3",
-          "text": "بِمَوَٰقِعِ",
+          "text": "بِمَوْقِعِ",
           "imlaei_base": "بمواقع",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِمَوْقِعِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -3219,7 +3279,22 @@
           "loc": "56:89:1",
           "text": "فَرَوْحٌ",
           "imlaei_base": "فروح",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "فَرَوْحٌ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

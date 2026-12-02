@@ -3,5 +3,94 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 77,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "77:14:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف"
+    },
+    {
+      "loc": "77:21:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَرَارٍۢ",
+      "variants": [
+        {
+          "text": "قَرَارٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "taqlil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 313,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تقليل الراء الأولى والألف"
+    },
+    {
+      "loc": "77:30:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱنطَلِقُوٓا۟",
+      "variants": [
+        {
+          "text": "ٱنطَلِقُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(انطَلِقُوا) بكسر اللام ومد المنفصل 6 حركات"
+    },
+    {
+      "loc": "77:41:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ظِلَـٰلٍۢ",
+      "variants": [
+        {
+          "text": "ظِلَـٰلٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ظِلاَلٍ وَعِيُونٍ وَفَوَاكِهَ) ادغام التنوين في الواو بلا غنة وبكسر العين"
+    }
+  ]
 }

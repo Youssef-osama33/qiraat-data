@@ -3,5 +3,631 @@
   "riwaya_id": "ishaq",
   "surah_id": 43,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "43:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حمٓ",
+      "variants": [
+        {
+          "text": "حمٓ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة (حا) دون سكت على الحرفين المقطعين"
+    },
+    {
+      "loc": "43:4:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "فِىٓ",
+      "variants": [
+        {
+          "text": "فِىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فِى أُمِّ) بمد الياء 4 حركات وضم الهمزة"
+    },
+    {
+      "loc": "43:5:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "إِن",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "naql"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صَفْحَا إِن) بكسر الهمزة وتحقيقها دون سكت أو نقل"
+    },
+    {
+      "loc": "43:11:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُخْرَجُونَ",
+      "variants": [
+        {
+          "text": "تَخْرُجُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَخْرُجُونَ) بفتح التاء وضم الراء"
+    },
+    {
+      "loc": "43:20:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "43:24:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "قَـٰلَ",
+      "variants": [
+        {
+          "text": "قُلْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "naql"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قُلْ أَوَلَوْ) بضم القاف وإسكان اللام وحذف الألف وتحقيق الهمزة دون سكت أو نقل"
+    },
+    {
+      "loc": "43:29:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَهُمُ",
+      "variants": [
+        {
+          "text": "جَآءَهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "43:30:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَهُمُ",
+      "variants": [
+        {
+          "text": "جَآءَهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "43:33:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لِبُيُوتِهِمْ",
+      "variants": [
+        {
+          "text": "لِبِيُوتِهِمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِبِيُوتِهِمْ) بكسر الباء وإسكان الميم"
+    },
+    {
+      "loc": "43:34:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلِبُيُوتِهِمْ",
+      "variants": [
+        {
+          "text": "وَلِبُيُوتِهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَلِبِيُوتِهِمْ) بكسر الباء وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "43:35:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لَمَّا",
+      "variants": [
+        {
+          "text": "لَمَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَمَا) بتخفيف الميم"
+    },
+    {
+      "loc": "43:37:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَيَحْسَبُونَ",
+      "variants": [
+        {
+          "text": "وَيَحْسِبُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيَحْسِبُونَ) بكسر السين"
+    },
+    {
+      "loc": "43:38:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَنَا",
+      "variants": [
+        {
+          "text": "جَآءَنَا",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَنَا) بإمالة الألف ومدها 4 حركات وحذف الألف بعد الهمزة"
+    },
+    {
+      "loc": "43:45:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "رُّسُلِنَآ",
+      "variants": [
+        {
+          "text": "رُّسُلِنَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رُسُلِنَآ) بضم السين ومد الألف 4 حركات"
+    },
+    {
+      "loc": "43:47:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَهُم",
+      "variants": [
+        {
+          "text": "جَآءَهُم",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "43:51:15",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "تَحْتِىٓ ۖ",
+      "variants": [
+        {
+          "text": "تَحْتِىٓ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَحْتِى) بإسكان الياء ومدها 4 حركات"
+    },
+    {
+      "loc": "43:53:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَسْوِرَةٌ",
+      "variants": [
+        {
+          "text": "أَسَاوِرَةٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَسَاوِرَةٌ) بفتح السين وبعدها ألف وتفخيم الراء"
+    },
+    {
+      "loc": "43:53:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "43:57:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَصِدُّونَ",
+      "variants": [
+        {
+          "text": "يَصُدُّونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَصُدُّونَ) بضم الصاد"
+    },
+    {
+      "loc": "43:59:10",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِسْرَٰٓءِيلَ",
+      "variants": [
+        {
+          "text": "إِسْرَٰٓءِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "43:63:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "43:63:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَد جِّئْتُكُمْ) ادغام الدال في الجيم وتحقيق الهمزة وإسكان الميم"
+    },
+    {
+      "loc": "43:71:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَشْتَهِيهِ",
+      "variants": [
+        {
+          "text": "تَشْتَهِى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَشْتَهِى) بحذف الهاء بعد الياء ثم حذف الياء لالتقاء الساكنين"
+    },
+    {
+      "loc": "43:78:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "لَقَدْ",
+      "variants": [
+        {
+          "text": "لَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَقَد جِّئْنَاكُمْ) ادغام الدال في الجيم وتحقيق الهمزة الساكنة وإسكان الميم"
+    },
+    {
+      "loc": "43:80:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَحْسَبُونَ",
+      "variants": [
+        {
+          "text": "يَحْسِبُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَحْسِبُونَ) بكسر السين"
+    },
+    {
+      "loc": "43:84:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلَهٌ) بمد المتصل 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "43:85:13",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "تُرْجَعُونَ",
+      "variants": [
+        {
+          "text": "يُرْجَعُون",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُرْجَعُون) بياء مضمومة وفتح الجيم"
+    },
+    {
+      "loc": "43:87:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَأَنَّىٰ",
+      "variants": [
+        {
+          "text": "فَأَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "43:88:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَقِيلِهِۦ",
+      "variants": [
+        {
+          "text": "وَقِيلَهُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَقِيلَهُ) بفتح اللام وضم الهاء"
+    }
+  ]
 }

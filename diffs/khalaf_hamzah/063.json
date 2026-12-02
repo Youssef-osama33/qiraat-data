@@ -3,5 +3,162 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 63,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "63:1:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَكَ",
+      "variants": [
+        {
+          "text": "جَآءَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "63:4:12",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يَحْسَبُونَ",
+      "variants": [
+        {
+          "text": "يُحْسَبُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُسَنَّدَةٌ يُحْسَبُونَ) ادغام التنوين في الياء بلا غنة وبفتح سين (يحسَبونَ)"
+    },
+    {
+      "loc": "63:4:15",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ ۚ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "63:4:21",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَنَّىٰ",
+      "variants": [
+        {
+          "text": "أَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "63:6:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم دون سكت عليها | (عَلَيْهُمْ) بضم الهاء واسكان الميم مع السكت عليها"
+    },
+    {
+      "loc": "63:11:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَن",
+      "variants": [
+        {
+          "text": "وَلَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَلَن يُؤَخِّرَ) ادغام النون الساكنة في الياء بلا غنة وبهمزة مفتوحة بعد الياء وبتفخيم الراء"
+    },
+    {
+      "loc": "63:11:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَ أَجَلُهَا) إمالة الألف ومدها 6 حركات وتحقيق الهمزتين"
+    }
+  ]
 }

@@ -3,5 +3,438 @@
   "riwaya_id": "khallad",
   "surah_id": 45,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "45:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حمٓ",
+      "variants": [
+        {
+          "text": "حمٓ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة (حَا) دون سكت على الحرفين المقطعين"
+    },
+    {
+      "loc": "45:4:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ءَايَـٰتٌ",
+      "variants": [
+        {
+          "text": "ءَايَاتٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَايَاتٍ) بقصر البدل وكسر التاء وتنوينها"
+    },
+    {
+      "loc": "45:5:17",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلرِّيَـٰحِ",
+      "variants": [
+        {
+          "text": "الرِّيحِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الرِّيحِ) بإسكان الياء وحذف الألف"
+    },
+    {
+      "loc": "45:5:18",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ءَايَـٰتٌ",
+      "variants": [
+        {
+          "text": "ءَايَاتٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَايَاتٍ) بقصر البدل وتنوين التاء بالكسر"
+    },
+    {
+      "loc": "45:6:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُؤْمِنُونَ",
+      "variants": [
+        {
+          "text": "تُؤْمِنُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تُؤْمِنُونَ) بالتاء وتحقيق الهمزة"
+    },
+    {
+      "loc": "45:9:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "هُزُوًا ۚ",
+      "variants": [
+        {
+          "text": "هُزُوًا ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُزْؤًا أُولئِكَ) بإسكان الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة أولئك دون سكت على الساكن قبلها"
+    },
+    {
+      "loc": "45:11:11",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَلِيمٌ",
+      "variants": [
+        {
+          "text": "أَلِيمٍ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "naql"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رِجْزٍ أَلِيمٍ) بتحقيق الهمزة دون سكت أو نقل مع كسر الميم وتنوينها"
+    },
+    {
+      "loc": "45:14:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لِيَجْزِىَ",
+      "variants": [
+        {
+          "text": "لِنَجْزِىَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِنَجْزِىَ) بنون مفتوحة وبكسر الزاي وبعدها ياء مفتوحة"
+    },
+    {
+      "loc": "45:16:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِسْرَٰٓءِيلَ",
+      "variants": [
+        {
+          "text": "إِسْرَٰٓءِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 6 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "45:17:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَهُمُ",
+      "variants": [
+        {
+          "text": "جَآءَهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "45:20:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "بَصَـٰٓئِرُ",
+      "variants": [
+        {
+          "text": "بَصَـٰٓئِرُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 6 حركات واظهار الراء مفتوحة مفخمة وفتح ألف (للناس)"
+    },
+    {
+      "loc": "45:21:11",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلصَّـٰلِحَـٰتِ",
+      "variants": [
+        {
+          "text": "ٱلصَّـٰلِحَـٰتِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار التاء مكسورة ومد المتصل 6 حركات ونصب همزة (سواءً)"
+    },
+    {
+      "loc": "45:23:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِلَـٰهَهُۥ",
+      "variants": [
+        {
+          "text": "إِلَـٰهَهُۥ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الهاء الثانية مضمومة مع الصلة وإمالة ألف (هَوَاهُ) دون صلة هاء الكفاية"
+    },
+    {
+      "loc": "45:23:17",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "غِشَـٰوَةً",
+      "variants": [
+        {
+          "text": "غَشْوَةً",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(غَشْوَةً) بفتح الغين وإسكان الشين وحذف الألف"
+    },
+    {
+      "loc": "45:25:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "45:32:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَٱلسَّاعَةُ",
+      "variants": [
+        {
+          "text": "وَالسَّاعَةَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَالسَّاعَةَ) بنصب التاء"
+    },
+    {
+      "loc": "45:33:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَحَاقَ",
+      "variants": [
+        {
+          "text": "وَحَاقَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "45:35:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱتَّخَذْتُمْ",
+      "variants": [
+        {
+          "text": "ٱتَّخَذْتُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الذال في التاء وإسكان الميم دون سكت عليها مع قصر البدل"
+    },
+    {
+      "loc": "45:35:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ءَايَـٰتِ",
+      "variants": [
+        {
+          "text": "ءَايَـٰتِ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ha_damir_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بقصر البدل واظهار الهاء الأولى وإسكان الزاي وبعدها همزة منونة بالفتح وادغام التنوين في الواو بغنة (هُزْؤًا)"
+    },
+    {
+      "loc": "45:35:12",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُخْرَجُونَ",
+      "variants": [
+        {
+          "text": "يَخْرُجُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَخْرُجُونَ) بفتح الياء وضم الراء"
+    }
+  ]
 }

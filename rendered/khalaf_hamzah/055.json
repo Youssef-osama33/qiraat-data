@@ -356,7 +356,7 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ",
+      "text_uthmani": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَالرَّيْحَانِ",
       "words": [
         {
           "w": 1,
@@ -382,9 +382,19 @@
         {
           "w": 4,
           "loc": "55:12:4",
-          "text": "وَٱلرَّيْحَانُ",
+          "text": "وَالرَّيْحَانِ",
           "imlaei_base": "والريحان",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَالرَّيْحَانِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -981,7 +991,24 @@
           "loc": "55:27:6",
           "text": "وَٱلْإِكْرَامِ",
           "imlaei_base": "والإكرام",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَٱلْإِكْرَامِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt",
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1143,14 +1170,24 @@
       "kufi_ayahs": [
         31
       ],
-      "text_uthmani": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+      "text_uthmani": "سَيَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
       "words": [
         {
           "w": 1,
           "loc": "55:31:1",
-          "text": "سَنَفْرُغُ",
+          "text": "سَيَفْرُغُ",
           "imlaei_base": "سنفرغ",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سَيَفْرُغُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1410,7 +1447,22 @@
           "loc": "55:35:5",
           "text": "نَّارٍۢ",
           "imlaei_base": "نار",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "نَّارٍۢ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -1894,7 +1946,22 @@
           "loc": "55:46:1",
           "text": "وَلِمَنْ",
           "imlaei_base": "ولمن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَلِمَنْ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2211,7 +2278,24 @@
           "loc": "55:54:5",
           "text": "مِنْ",
           "imlaei_base": "من",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah",
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "مِنْ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah",
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -3162,7 +3246,22 @@
           "loc": "55:78:6",
           "text": "وَٱلْإِكْرَامِ",
           "imlaei_base": "والإكرام",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَٱلْإِكْرَامِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     }

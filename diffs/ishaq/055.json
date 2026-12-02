@@ -3,5 +3,26 @@
   "riwaya_id": "ishaq",
   "surah_id": 55,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "55:12:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَٱلرَّيْحَانُ",
+      "variants": [
+        {
+          "text": "وَالرَّيْحَانِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(والحَبُّ ذُو العَصْفِ وَالرَّيْحَانِ) برفع (الْحَبُّ) و (ذو) وكسر النون في (الرَّيْحَانِ)"
+    }
+  ]
 }

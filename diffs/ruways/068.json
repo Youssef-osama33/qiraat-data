@@ -3,5 +3,51 @@
   "riwaya_id": "ruways",
   "surah_id": 68,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "68:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نٓ ۚ",
+      "variants": [
+        {
+          "text": "نٓ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام النون في الواو بغنة"
+    },
+    {
+      "loc": "68:14:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "ءَأَنْ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ءَأَنْ) بهمزتين مفتوحتين الأولى محققة والثانية مسهلة دون إدخال"
+    }
+  ]
 }

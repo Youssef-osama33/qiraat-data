@@ -3,5 +3,225 @@
   "riwaya_id": "ibn_wardan",
   "surah_id": 32,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "32:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "الٓمٓ",
+      "variants": [
+        {
+          "text": "الٓمٓ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالسكت على الحروف الثلاثة"
+    },
+    {
+      "loc": "32:5:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلَى) بمد الألف 3 حركات وتحقيق الهمزة الأولى وتسهيل الثانية"
+    },
+    {
+      "loc": "32:7:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "خَلَقَهُۥ ۖ",
+      "variants": [
+        {
+          "text": "خَلْقَهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(خَلْقَهُ) بإسكان اللام"
+    },
+    {
+      "loc": "32:10:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَءِذَا",
+      "variants": [
+        {
+          "text": "إِذَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِذَا) بهمزة واحدة مكسورة محققة"
+    },
+    {
+      "loc": "32:10:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَءِنَّا",
+      "variants": [
+        {
+          "text": "أَءِنَّا",
+          "condition": "always",
+          "usul_tags": [
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَءِنَّا) بهمزتين الأولى مفتوحة محققة والثانية مكسورة مسهلة وبينهما ألف"
+    },
+    {
+      "loc": "32:20:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَقِيلَ",
+      "variants": [
+        {
+          "text": "وَقِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بكسرة خالصة للقاف واظهار اللام الأولى مفتوحة وصلة الميم"
+    },
+    {
+      "loc": "32:21:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْأَكْبَرِ",
+      "variants": [
+        {
+          "text": "ٱلْأَكْبَرِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بتحقيق الهمزة دون سكت وبإظهار الراء مكسورة وبصلة الميم"
+    },
+    {
+      "loc": "32:22:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَظْلَمُ",
+      "variants": [
+        {
+          "text": "أَظْلَمُ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد الألف حركتين أو ثلاثة وتسهيل الهمزة الثانية"
+    },
+    {
+      "loc": "32:24:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَئِمَّةً",
+      "variants": [
+        {
+          "text": "أَآئِمَّةً",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "tashil",
+            "idkhal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَآئِمَّةً يَهْدُونَ) بتسهيل الهمزة الثانية وإدخال ألف قبلها وبإدغام التنوين في الياء بغنة"
+    },
+    {
+      "loc": "32:27:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْمَآءَ",
+      "variants": [
+        {
+          "text": "ٱلْمَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بتسهيل الهمزة الثانية"
+    }
+  ]
 }

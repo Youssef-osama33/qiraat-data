@@ -3,5 +3,134 @@
   "riwaya_id": "abu_harith",
   "surah_id": 76,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "76:4:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "سَلَـٰسِلَا۟",
+      "variants": [
+        {
+          "text": "سَلَـٰسِلَا۟",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سَلاَسِلاً وَأَغْلاَلاً) بتنوين اللام بالفتح وبإدغام التنوين في الواو بغنة"
+    },
+    {
+      "loc": "76:15:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قَوَارِيرَا۠",
+      "variants": [
+        {
+          "text": "قَوَارِيرًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَوَارِيرًا قَوَارِيرًا) بالتنوين فيهما وتفخيم الراء المنونة فيهما"
+    },
+    {
+      "loc": "76:16:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قَوَارِيرَا۟",
+      "variants": [
+        {
+          "text": "قَوَارِيرًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَوَارِيرًا قَوَارِيرًا) بالتنوين فيهما وتفخيم الراء المنونة فيهما"
+    },
+    {
+      "loc": "76:21:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "سُندُسٍ",
+      "variants": [
+        {
+          "text": "سُندُسٍ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سُندُسٍ خُضْرٍ وَإِسْتَبْرَقٍ وَحُلُّوا) اظهار التنوين قبل الخاء وكسر الراء والقاف وادغام تنوينهما في الواو بغنة"
+    },
+    {
+      "loc": "76:29:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "76:30:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "تَشَآءُونَ",
+      "variants": [
+        {
+          "text": "تَشَآءُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَشَآءُونَ) بالتاء ومد المتصل 4 حركات وقصر البدل"
+    }
+  ]
 }

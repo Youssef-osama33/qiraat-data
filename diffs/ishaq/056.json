@@ -3,5 +3,68 @@
   "riwaya_id": "ishaq",
   "surah_id": 56,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "56:37:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عُرُبًا",
+      "variants": [
+        {
+          "text": "عُرُبًا",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُرْبًا أَتْرَابًا) بإسكان الراء الأولى وتحقيق الهمزة دون سكت قبلها"
+    },
+    {
+      "loc": "56:55:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "شُرْبَ",
+      "variants": [
+        {
+          "text": "شَرْبَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(شَرْبَ) بفتح الشين"
+    },
+    {
+      "loc": "56:75:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِمَوَٰقِعِ",
+      "variants": [
+        {
+          "text": "بِمَوْقِعِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَقْسِمُ بِمَوْقِعِ) اظهار الميم الأولى مضمومة واسكان الواو وحذف الألف"
+    }
+  ]
 }

@@ -3,5 +3,134 @@
   "riwaya_id": "hisham",
   "surah_id": 69,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "69:3:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المنفصل 4 حركات وفتح الراء والألف"
+    },
+    {
+      "loc": "69:4:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "كَذَّبَتْ",
+      "variants": [
+        {
+          "text": "كَذَّبَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام التاء في الثاء"
+    },
+    {
+      "loc": "69:8:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَهَلْ",
+      "variants": [
+        {
+          "text": "فَهَلْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 269,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام اللام في التاء وفتح الراء والألف"
+    },
+    {
+      "loc": "69:9:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَجَآءَ",
+      "variants": [
+        {
+          "text": "وَجَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "69:41:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُؤْمِنُونَ",
+      "variants": [
+        {
+          "text": "يُؤْمِنُون",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُؤْمِنُون) بالياء وتحقيق الهمزة"
+    },
+    {
+      "loc": "69:42:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَذَكَّرُونَ",
+      "variants": [
+        {
+          "text": "يَذَّكَّرُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَذَّكَّرُونَ) بالياء وتشديد الذال"
+    }
+  ]
 }

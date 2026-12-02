@@ -356,7 +356,7 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ",
+      "text_uthmani": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَالرَّيْحَانِ",
       "words": [
         {
           "w": 1,
@@ -382,9 +382,19 @@
         {
           "w": 4,
           "loc": "55:12:4",
-          "text": "وَٱلرَّيْحَانُ",
+          "text": "وَالرَّيْحَانِ",
           "imlaei_base": "والريحان",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَالرَّيْحَانِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

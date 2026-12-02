@@ -3,5 +3,70 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 73,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "73:6:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَطْـًٔا",
+      "variants": [
+        {
+          "text": "وَطْـًٔا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَطْئًا وَأَقْوَمُ) بفتح الواو واسكان الطاء وحذف الألف وادغام التنوين في الواو بلا غنة"
+    },
+    {
+      "loc": "73:9:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "رَّبُّ",
+      "variants": [
+        {
+          "text": "رَبِّ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رَبِّ) بكسر الباء"
+    },
+    {
+      "loc": "73:19:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 6 حركات"
+    }
+  ]
 }

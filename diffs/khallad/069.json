@@ -3,5 +3,179 @@
   "riwaya_id": "khallad",
   "surah_id": 69,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "69:3:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَمَآ",
+      "variants": [
+        {
+          "text": "وَمَآ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المنفصل 6 حركات وإمالة الراء والألف"
+    },
+    {
+      "loc": "69:4:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "كَذَّبَتْ",
+      "variants": [
+        {
+          "text": "كَذَّبَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام التاء في الثاء"
+    },
+    {
+      "loc": "69:7:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "69:8:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَهَلْ",
+      "variants": [
+        {
+          "text": "فَهَلْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 269,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام اللام في التاء وإمالة الراء والألف"
+    },
+    {
+      "loc": "69:9:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَجَآءَ",
+      "variants": [
+        {
+          "text": "وَجَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "69:18:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "لَا",
+      "variants": [
+        {
+          "text": "لَا",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لاَ يَخْفَى) بالياء وإمالة الألف"
+    },
+    {
+      "loc": "69:28:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مَالِيَهْ ۜ",
+      "variants": [
+        {
+          "text": "مَالِىَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَالِىَ هَلَكَ) بحذف الهاء الأولى"
+    },
+    {
+      "loc": "69:29:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سُلْطَـٰنِيَهْ",
+      "variants": [
+        {
+          "text": "سُلْطَانِىَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سُلْطَانِىَ) بحذف الهاء"
+    }
+  ]
 }

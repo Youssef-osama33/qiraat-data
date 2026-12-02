@@ -3,5 +3,178 @@
   "riwaya_id": "duri_kisai",
   "surah_id": 74,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "74:5:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَٱلرُّجْزَ",
+      "variants": [
+        {
+          "text": "وَٱلرُّجْزَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(والرِّجْزَ) بكسر الراء"
+    },
+    {
+      "loc": "74:10:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْكَـٰفِرِينَ",
+      "variants": [
+        {
+          "text": "ٱلْكَـٰفِرِينَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "74:27:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف"
+    },
+    {
+      "loc": "74:31:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلنَّارِ",
+      "variants": [
+        {
+          "text": "ٱلنَّارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "74:33:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "إِذْ",
+      "variants": [
+        {
+          "text": "إِذَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِذَا دَبَرَ) بفتح الذال وبعدها ألف وبفتح الدال"
+    },
+    {
+      "loc": "74:33:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَدْبَرَ",
+      "variants": [
+        {
+          "text": "دَبَرَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِذَا دَبَرَ) بفتح الذال وبعدها ألف وبفتح الدال"
+    },
+    {
+      "loc": "74:37:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "74:55:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    }
+  ]
 }

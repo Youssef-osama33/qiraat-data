@@ -3,5 +3,90 @@
   "riwaya_id": "khallad",
   "surah_id": 32,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "32:5:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "إِلَى",
+      "variants": [
+        {
+          "text": "إِلى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلى) بمد الألف 6 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "32:17:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أُخْفِىَ",
+      "variants": [
+        {
+          "text": "أُخْفِى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أُخْفِى) بإسكان الياء"
+    },
+    {
+      "loc": "32:22:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَظْلَمُ",
+      "variants": [
+        {
+          "text": "أَظْلَمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد الألف 6 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "32:24:6",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَمَّا",
+      "variants": [
+        {
+          "text": "لَمَّا",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِمَا) بكسر اللام وتخفيف الميم"
+    }
+  ]
 }

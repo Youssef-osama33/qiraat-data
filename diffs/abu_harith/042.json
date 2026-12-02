@@ -3,5 +3,245 @@
   "riwaya_id": "abu_harith",
   "surah_id": 42,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "42:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حمٓ",
+      "variants": [
+        {
+          "text": "حمٓ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة (حا) دون سكت على الحروف المقطعة"
+    },
+    {
+      "loc": "42:3:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يُوحِىٓ",
+      "variants": [
+        {
+          "text": "يُوحِىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُوحِى) بكسر الحاء وبعدها ياء ساكنة تمد 4 حركات"
+    },
+    {
+      "loc": "42:5:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَكَادُ",
+      "variants": [
+        {
+          "text": "يَكَادُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَكَادُ) بالياء"
+    },
+    {
+      "loc": "42:8:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "42:14:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَهُمُ",
+      "variants": [
+        {
+          "text": "جَآءَهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "42:22:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَهُوَ",
+      "variants": [
+        {
+          "text": "وَهْوَ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_iskan"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَهْوَ وَاقِعٌ) إسكان الهاء وإظهار الواو الثانية مفتوحة"
+    },
+    {
+      "loc": "42:23:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُبَشِّرُ",
+      "variants": [
+        {
+          "text": "يَبْشُرُ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَبْشُرُ) بفتح الياء وإسكان الباء وضم الشين وتخفيفها وتفخيم الراء المضمومة"
+    },
+    {
+      "loc": "42:27:13",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يَشَآءُ ۚ",
+      "variants": [
+        {
+          "text": "يَشَآءُ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "42:28:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يُنَزِّلُ",
+      "variants": [
+        {
+          "text": "يُنَزِّلُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُنْزِلُ) إسكان النون وتخفيف الزاي"
+    },
+    {
+      "loc": "42:37:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "كَبَـٰٓئِرَ",
+      "variants": [
+        {
+          "text": "كَبِيرَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(كَبِيرَ) بكسر الباء وبعدها ياء ساكنة ثم راء مفخمة"
+    },
+    {
+      "loc": "42:51:19",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يَشَآءُ ۚ",
+      "variants": [
+        {
+          "text": "يَشَآءُ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 4 حركات وتحقق الهمزة الثانية"
+    }
+  ]
 }

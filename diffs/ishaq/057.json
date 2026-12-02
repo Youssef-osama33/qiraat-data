@@ -3,5 +3,150 @@
   "riwaya_id": "ishaq",
   "surah_id": 57,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "57:5:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تُرْجَعُ",
+      "variants": [
+        {
+          "text": "تَرْجِعُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَرْجِعُ) بفتح التاء وكسر الجيم"
+    },
+    {
+      "loc": "57:9:16",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لَرَءُوفٌ",
+      "variants": [
+        {
+          "text": "لَرَؤُفٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَرَؤُفٌ) بحذف الواو الساكنة"
+    },
+    {
+      "loc": "57:11:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَيُضَـٰعِفَهُۥ",
+      "variants": [
+        {
+          "text": "فَيُضَاعِفُهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَيُضَاعِفُهُ) بألف بعد الضاد وتخفيف العين ورفع الفاء الثانية"
+    },
+    {
+      "loc": "57:14:15",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(جَآءَ أَمْرُ) إمالة الألف ومدها 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "57:16:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نَزَلَ",
+      "variants": [
+        {
+          "text": "نَزَّلَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَمَا نَزَّلَ) بتشديد الزاي"
+    },
+    {
+      "loc": "57:16:22",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمُ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمُ) بضم الهاء والميم"
+    },
+    {
+      "loc": "57:24:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِٱلْبُخْلِ ۗ",
+      "variants": [
+        {
+          "text": "بِالْبَخَلِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِالْبَخَلِ) بفتح الباء والخاء"
+    }
+  ]
 }

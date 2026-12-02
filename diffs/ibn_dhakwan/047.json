@@ -3,5 +3,112 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 47,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "47:4:32",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قُتِلُوا۟",
+      "variants": [
+        {
+          "text": "قَاتَلُوا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَاتَلُوا) بفتح القاف والتاء وبينهما ألف"
+    },
+    {
+      "loc": "47:18:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَقَدْ",
+      "variants": [
+        {
+          "text": "فَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الدال مقلقلة وإمالة الألف ومدها 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "47:18:14",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَتْهُمْ",
+      "variants": [
+        {
+          "text": "جَآءَتْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 4 حركات وإسكان الميم"
+    },
+    {
+      "loc": "47:22:9",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَتُقَطِّعُوٓا۟",
+      "variants": [
+        {
+          "text": "وَتُقَطِّعُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَتُقَطِّعُوا) بضم التاء وفتح القاف وتشديد الطاء وكسرها ومد المنفصل 4 حركات"
+    },
+    {
+      "loc": "47:26:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "إِسْرَارَهُمْ",
+      "variants": [
+        {
+          "text": "أَسْرَارَهُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَسْرَارَهُمْ) بفتح الهمزة وإسكان الميم"
+    }
+  ]
 }

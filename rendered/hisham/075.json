@@ -19,7 +19,22 @@
           "loc": "75:1:1",
           "text": "لَآ",
           "imlaei_base": "لا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "لَآ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -743,7 +758,7 @@
       "kufi_ayahs": [
         20
       ],
-      "text_uthmani": "كَلَّا بَلْ تُحِبُّونَ ٱلْعَاجِلَةَ",
+      "text_uthmani": "كَلَّا بَلْ يُحِبُّون ٱلْعَاجِلَةَ",
       "words": [
         {
           "w": 1,
@@ -762,9 +777,19 @@
         {
           "w": 3,
           "loc": "75:20:3",
-          "text": "تُحِبُّونَ",
+          "text": "يُحِبُّون",
           "imlaei_base": "تحبون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يُحِبُّون",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -780,14 +805,24 @@
       "kufi_ayahs": [
         21
       ],
-      "text_uthmani": "وَتَذَرُونَ ٱلْـَٔاخِرَةَ",
+      "text_uthmani": "وَيَذَرُونَ ٱلْـَٔاخِرَةَ",
       "words": [
         {
           "w": 1,
           "loc": "75:21:1",
-          "text": "وَتَذَرُونَ",
+          "text": "وَيَذَرُونَ",
           "imlaei_base": "وتذرون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَيَذَرُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -981,14 +1016,46 @@
           "loc": "75:27:1",
           "text": "وَقِيلَ",
           "imlaei_base": "وقيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَقِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "ishmam_kasrah_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
           "loc": "75:27:2",
           "text": "مَنْ ۜ",
           "imlaei_base": "من",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "مَنْ ۜ",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn",
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1323,7 +1390,7 @@
       "kufi_ayahs": [
         37
       ],
-      "text_uthmani": "أَلَمْ يَكُ نُطْفَةً مِّن مَّنِىٍّۢ يُمْنَىٰ",
+      "text_uthmani": "أَلَمْ يَكُ نُطْفَةً مِّن مَّنِىٍّۢ تُمْنَى",
       "words": [
         {
           "w": 1,
@@ -1363,9 +1430,19 @@
         {
           "w": 6,
           "loc": "75:37:6",
-          "text": "يُمْنَىٰ",
+          "text": "تُمْنَى",
           "imlaei_base": "يمنى",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تُمْنَى",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

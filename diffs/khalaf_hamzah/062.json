@@ -3,5 +3,51 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 62,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "62:2:9",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء واسكان الميم دون سكت | (عَلَيْهُمْ) بضم الهاء واسكان الميم مع السكت عليها"
+    },
+    {
+      "loc": "62:5:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلتَّوْرَىٰةَ",
+      "variants": [
+        {
+          "text": "ٱلتَّوْرَىٰةَ",
+          "condition": "always",
+          "usul_tags": [
+            "taqlil"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 313,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تقليل الألف والراء واظهار التاء مفتوحة"
+    }
+  ]
 }

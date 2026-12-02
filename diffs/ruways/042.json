@@ -3,5 +3,439 @@
   "riwaya_id": "ruways",
   "surah_id": 42,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "42:3:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يُوحِىٓ",
+      "variants": [
+        {
+          "text": "يُوحِىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُوحِى) بكسر الحاء وبعدها ياء ساكنة تمد حركتين"
+    },
+    {
+      "loc": "42:5:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَتَفَطَّرْنَ",
+      "variants": [
+        {
+          "text": "يَنْفَطِرْنَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَنْفَطِرْنَ) بنون ساكنة بعد الياء وبكسر الطاء وتخفيفها"
+    },
+    {
+      "loc": "42:6:8",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "42:8:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 3 حركات"
+    },
+    {
+      "loc": "42:14:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "جَآءَهُمُ",
+      "variants": [
+        {
+          "text": "جَآءَهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 3 حركات"
+    },
+    {
+      "loc": "42:16:14",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَعَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "42:20:15",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "نُؤْتِهِۦ",
+      "variants": [
+        {
+          "text": "نُؤْتِهِۦ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نُؤْتِهِ) بتحقيق الهمزة وكسر الهاء دون صلة"
+    },
+    {
+      "loc": "42:25:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَفْعَلُونَ",
+      "variants": [
+        {
+          "text": "يَفْعَلُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَفْعَلُونَ) بالياء"
+    },
+    {
+      "loc": "42:27:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُنَزِّلُ",
+      "variants": [
+        {
+          "text": "يُنْزِلُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُنْزِلُ) إسكان النون وتخفيف الزاي"
+    },
+    {
+      "loc": "42:27:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَشَآءُ ۚ",
+      "variants": [
+        {
+          "text": "يَشَآءُ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil",
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 3 حركات وتسهيل الهمزة الثانية أو إبدالها واواً مكسورة"
+    },
+    {
+      "loc": "42:28:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "يُنَزِّلُ",
+      "variants": [
+        {
+          "text": "يُنَزِّلُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يُنْزِلُ) إسكان النون وتخفيف الزاي"
+    },
+    {
+      "loc": "42:32:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْجَوَارِ",
+      "variants": [
+        {
+          "text": "الْجَوَارِي",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الْجَوَارِي) بفتح الألف وبياء ساكنة بعد الراء"
+    },
+    {
+      "loc": "42:37:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "كَبَـٰٓئِرَ",
+      "variants": [
+        {
+          "text": "كَبَـٰٓئِرَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(كَبَآئِرَ) بفتح الباء وبعدها ألف تمد 3 حركات ثم همزة مكسورة ثم راء مفخمة"
+    },
+    {
+      "loc": "42:41:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِم",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "42:45:19",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَأَهْلِيهِمْ",
+      "variants": [
+        {
+          "text": "وَأَهْلِيهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَأَهْلِيهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "42:48:24",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَيْدِيهِمْ",
+      "variants": [
+        {
+          "text": "أَيْدِيهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيْدِيهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "42:49:10",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَشَآءُ",
+      "variants": [
+        {
+          "text": "يَشَآءُ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil",
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "تسهيل الهمزة الثانية أو إبدالها واواً مكسورة"
+    },
+    {
+      "loc": "42:51:19",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَشَآءُ ۚ",
+      "variants": [
+        {
+          "text": "يَشَآءُ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "tashil",
+            "ibdal"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 23,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 3 حركات وتسهيل الهمزة الثانية أو إبدالها وَاوًا مسكورة"
+    },
+    {
+      "loc": "42:52:26",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "صِرَٰطٍۢ",
+      "variants": [
+        {
+          "text": "سِرَاطٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سِرَاطٍ) بالسين الخالصة"
+    },
+    {
+      "loc": "42:53:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "صِرَٰطِ",
+      "variants": [
+        {
+          "text": "سِرَاطِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سِرَاطِ) بالسين الخالصة"
+    }
+  ]
 }

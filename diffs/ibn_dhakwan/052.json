@@ -3,5 +3,71 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 52,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "52:21:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ذُرِّيَّتُهُم",
+      "variants": [
+        {
+          "text": "ذُرِّيَاتِهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَاتَّبَعَتْهُمْ ذُرِّيَاتِهِمْ) بهمزة وصل وبعدها تاء مشددة وبفتح العين وبعدها تاء ساكنة وبألف بعد الياء في (ذرياتِهم) وبإسكان الميم في الكلمتين"
+    },
+    {
+      "loc": "52:21:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ذُرِّيَّتَهُمْ",
+      "variants": [
+        {
+          "text": "ذُرِّيَّاتِهِمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِهِمْ ذُرِّيَّاتِهِمْ) بألف بعد الياء وبكسر التاء واسكان الميم في الكلمتين"
+    },
+    {
+      "loc": "52:37:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "خَزَآئِنُ",
+      "variants": [
+        {
+          "text": "خَزَآئِنُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 4 حركات واظهار النون مضمومة"
+    }
+  ]
 }

@@ -521,14 +521,29 @@
       "kufi_ayahs": [
         14
       ],
-      "text_uthmani": "أَن كَانَ ذَا مَالٍۢ وَبَنِينَ",
+      "text_uthmani": "ءَأَن كَانَ ذَا مَالٍۢ وَبَنِينَ",
       "words": [
         {
           "w": 1,
           "loc": "68:14:1",
-          "text": "أَن",
+          "text": "ءَأَن",
           "imlaei_base": "أن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ءَأَن",
+              "condition": "always",
+              "usul_tags": [
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1327,7 +1342,22 @@
           "loc": "68:32:3",
           "text": "أَن",
           "imlaei_base": "أن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَن",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -2023,7 +2053,22 @@
           "loc": "68:44:2",
           "text": "وَمَن",
           "imlaei_base": "ومن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَمَن",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_bila_ghunnah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,

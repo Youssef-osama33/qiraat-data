@@ -3,5 +3,204 @@
   "riwaya_id": "khallad",
   "surah_id": 67,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "67:3:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَفَـٰوُتٍۢ ۖ",
+      "variants": [
+        {
+          "text": "تَفَوُّتٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَفَوُّتٍ) بحذف الألف وتشديد الواو"
+    },
+    {
+      "loc": "67:3:15",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "هَلْ",
+      "variants": [
+        {
+          "text": "هَلْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 269,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام اللام في التاء وإمالة الراء والألف"
+    },
+    {
+      "loc": "67:5:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الزاي"
+    },
+    {
+      "loc": "67:9:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الدال في الجيم وإمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "67:16:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 6 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "67:17:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 6 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "67:27:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "سِيٓـَٔتْ",
+      "variants": [
+        {
+          "text": "سِيٓـَٔتْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بكسرة خالصة للسين ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "67:28:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِنْ",
+      "variants": [
+        {
+          "text": "إِنْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالتحقيق دون سكت واسكان الياء ثم حذفها"
+    },
+    {
+      "loc": "67:28:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "مَّعِىَ",
+      "variants": [
+        {
+          "text": "مَّعِىَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَعِى) بإسكان الياء ومدها 6 حركات"
+    }
+  ]
 }

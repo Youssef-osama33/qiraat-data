@@ -3,5 +3,2150 @@
   "riwaya_id": "khalaf_hamzah",
   "surah_id": 6,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "6:5:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَهُمْ ۖ",
+      "variants": [
+        {
+          "text": "جَآءَهُمْ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah",
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات وإسكان الميم"
+    },
+    {
+      "loc": "6:6:18",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِم",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:9:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِم",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:10:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَحَاقَ",
+      "variants": [
+        {
+          "text": "فَحَاقَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة"
+    },
+    {
+      "loc": "6:14:14",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إنّى) إسكان الياء ومدها 6 حركات"
+    },
+    {
+      "loc": "6:15:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إِنِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنّي) إسكان الياء ومدها 6 حركات"
+    },
+    {
+      "loc": "6:16:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُصْرَفْ",
+      "variants": [
+        {
+          "text": "يَصْرِف",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(من يَصْرِف) بفتح الياء وكسر الراء وإدغام النون في الياء بلا غنة"
+    },
+    {
+      "loc": "6:23:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَكُن",
+      "variants": [
+        {
+          "text": "يكن",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يكن) بالياء"
+    },
+    {
+      "loc": "6:23:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فِتْنَتُهُمْ",
+      "variants": [
+        {
+          "text": "فِتْنَتُهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فتنتُهمْ) بالرفع وإسكان الميم دون سكت عليها | (فتنتُهمْ) بالرفع وإسكان الميم والسكت عليها"
+    },
+    {
+      "loc": "6:23:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "رَبِّنَا",
+      "variants": [
+        {
+          "text": "ربَّنا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ربَّنا) بنصب الباء"
+    },
+    {
+      "loc": "6:25:23",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءُوكَ",
+      "variants": [
+        {
+          "text": "جَآءُوكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات وقصر البدل"
+    },
+    {
+      "loc": "6:31:9",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَتْهُمُ",
+      "variants": [
+        {
+          "text": "جَآءَتْهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:32:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَلدَّارُ",
+      "variants": [
+        {
+          "text": "وَلَلدَّارُ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وللدارُ الآخرةُ) بلامين ورفع التاء مع السكت على الساكن قبل الهمزة وقصرالبدل وتفخيم الراء"
+    },
+    {
+      "loc": "6:32:12",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَفَلَا",
+      "variants": [
+        {
+          "text": "أَفَلَا",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يعقلون) بالياء"
+    },
+    {
+      "loc": "6:34:18",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام الدال في الجيم وإمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "6:35:20",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد الألف 6 حركات"
+    },
+    {
+      "loc": "6:37:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "أَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أن يُنَزِّل) إدغام النون في الياء بلا غنة وبفتح النون وتشديد الزاي"
+    },
+    {
+      "loc": "6:39:12",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَمَن",
+      "variants": [
+        {
+          "text": "وَمَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ومن يشأْ) إدغام النون في الياء بلا غنة وتحقيق الهمزة الساكنة"
+    },
+    {
+      "loc": "6:39:16",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "صِرَٰطٍۢ",
+      "variants": [
+        {
+          "text": "صِرَٰطٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_sad_zay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 108,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صراط) اشمام الصاد زاياً"
+    },
+    {
+      "loc": "6:41:9",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:43:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِذْ",
+      "variants": [
+        {
+          "text": "إِذْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إظهار الذال وإمالة الألف ومدها 6 حركات وإسكان الميم"
+    },
+    {
+      "loc": "6:44:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم دون سكت | (عليهُمْ) بضم الهاء وإسكان الميم مع السكت"
+    },
+    {
+      "loc": "6:46:20",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْـَٔايَـٰتِ",
+      "variants": [
+        {
+          "text": "ٱلْـَٔايَـٰتِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالسكت وقصر البدل وإظهار التاء مكسورة"
+    },
+    {
+      "loc": "6:46:23",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَصْدِفُونَ",
+      "variants": [
+        {
+          "text": "يَصْدِفُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_sad_zay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 108,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام الصاد صوت الزاي"
+    },
+    {
+      "loc": "6:48:12",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:52:19",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِم",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:53:9",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِم",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:54:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَكَ",
+      "variants": [
+        {
+          "text": "جَآءَكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد الألف 6 حركات"
+    },
+    {
+      "loc": "6:54:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَنَّهُۥ",
+      "variants": [
+        {
+          "text": "إِنّه",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِنّه) بكسر الهمزة"
+    },
+    {
+      "loc": "6:54:25",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَأَنَّهُۥ",
+      "variants": [
+        {
+          "text": "فإنه",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فإنه) بكسر الهمزة"
+    },
+    {
+      "loc": "6:55:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَلِتَسْتَبِينَ",
+      "variants": [
+        {
+          "text": "ولِيَستبين",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ولِيَستبين) بالياء"
+    },
+    {
+      "loc": "6:56:15",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام الدال في الضاد"
+    },
+    {
+      "loc": "6:57:18",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَقُصُّ",
+      "variants": [
+        {
+          "text": "يَقْضِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَقْضِ) بإسكان القاف وبعدها ضاد مخففة مكسورة"
+    },
+    {
+      "loc": "6:61:10",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد الألف 6 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "6:61:13",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَوَفَّتْهُ",
+      "variants": [
+        {
+          "text": "توفاهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الموتُ توفاهُ) إظهار التاء الأولى وبألف ممالة بعد الفاء وبقصر الهاء"
+    },
+    {
+      "loc": "6:63:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَن",
+      "variants": [
+        {
+          "text": "مَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(من يُنَجِّيكمْ) إدغام النون في الياء بلا غنة وبفتح النون وتشديد الجيم وإسكان الميم"
+    },
+    {
+      "loc": "6:63:9",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "تَضَرُّعًا",
+      "variants": [
+        {
+          "text": "تَضَرُّعًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تضرعاً وخُفية) إدغام التنوين في الواو بلا غنة وبضم الخاء"
+    },
+    {
+      "loc": "6:63:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "لَّئِنْ",
+      "variants": [
+        {
+          "text": "لَّئِنْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَئِنْ أَنْجَانا) بالسكت على الساكن قبل الهمز وبألف ممالة بعد الجيم وبعدها نون | (لئنْ أَنْجَانا) بتحقيق الهمزة دون سكت وبألف ممالة بعد الجيم وبعدها نون"
+    },
+    {
+      "loc": "6:71:19",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱسْتَهْوَتْهُ",
+      "variants": [
+        {
+          "text": "استهوَاهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(استهوَاهُ) بألف ممالة بعد الواو"
+    },
+    {
+      "loc": "6:74:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "إِنِّىٓ",
+      "variants": [
+        {
+          "text": "إنّى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إنّى) إسكان الياء ومدها 6 حركات"
+    },
+    {
+      "loc": "6:76:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلَّيْلُ",
+      "variants": [
+        {
+          "text": "ٱلَّيْلُ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إظهار اللام وإمالة الراء والهمزة وقصر البدل"
+    },
+    {
+      "loc": "6:77:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَءَا",
+      "variants": [
+        {
+          "text": "رَءَا",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء وفتح الهمزة"
+    },
+    {
+      "loc": "6:78:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "رَءَا",
+      "variants": [
+        {
+          "text": "رَءَا",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء وفتح الهمزة"
+    },
+    {
+      "loc": "6:79:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَجْهِىَ",
+      "variants": [
+        {
+          "text": "وجهِىْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وجهِىْ) بإسكان الياء"
+    },
+    {
+      "loc": "6:86:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَٱلْيَسَعَ",
+      "variants": [
+        {
+          "text": "وَالَّليْسَعَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَالَّليْسَعَ) بلام مشددة مفتوحة وبعدها ياء ساكنة ثم سين وعين مفتوحتان"
+    },
+    {
+      "loc": "6:87:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "صِرَٰطٍۢ",
+      "variants": [
+        {
+          "text": "صِرَٰطٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_sad_zay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 108,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صراط) بإشمام الصاد زايا"
+    },
+    {
+      "loc": "6:90:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱقْتَدِهْ ۗ",
+      "variants": [
+        {
+          "text": "اقتدِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(اقتدِ قل) بحذف الهاء"
+    },
+    {
+      "loc": "6:90:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قُل",
+      "variants": [
+        {
+          "text": "قل",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(اقتدِ قل) بحذف الهاء"
+    },
+    {
+      "loc": "6:91:20",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:94:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَقَدْ",
+      "variants": [
+        {
+          "text": "وَلَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام الدال في الجيم وتحقيق الهمزة"
+    },
+    {
+      "loc": "6:94:24",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بَيْنَكُمْ",
+      "variants": [
+        {
+          "text": "بينُكمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بينُكمْ) برفع النون وإسكان الميم"
+    },
+    {
+      "loc": "6:95:16",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَأَنَّىٰ",
+      "variants": [
+        {
+          "text": "فَأَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة"
+    },
+    {
+      "loc": "6:98:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَمُسْتَقَرٌّ",
+      "variants": [
+        {
+          "text": "فَمُسْتَقَرٌّ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فمستقَرٌّ) بفتح القاف وإدغام التنوين في الواو بلا غنة"
+    },
+    {
+      "loc": "6:99:35",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ثَمَرِهِۦٓ",
+      "variants": [
+        {
+          "text": "ثَمَرِهِۦٓ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ثُمُرِه) بضم الثاء والميم ومد الصلة 6 حركات"
+    },
+    {
+      "loc": "6:101:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَنَّىٰ",
+      "variants": [
+        {
+          "text": "أَنَّىٰ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة"
+    },
+    {
+      "loc": "6:104:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام الدال في الجيم وإمالة الألف ومدها 6 حركات وإسكان الميم"
+    },
+    {
+      "loc": "6:107:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:107:8",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:109:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَتْهُمْ",
+      "variants": [
+        {
+          "text": "جَآءَتْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah",
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات وإسكان الميم دون سكت عليها | بالإمالة ومد المتصل 6 حركات وإسكان الميم مع السكت عليها"
+    },
+    {
+      "loc": "6:109:17",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَنَّهَآ",
+      "variants": [
+        {
+          "text": "أَنَّهَآ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أنها) بفتح الهمزة ومد الألف 6 حركات"
+    },
+    {
+      "loc": "6:109:19",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَتْ",
+      "variants": [
+        {
+          "text": "جَآءَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:109:21",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُؤْمِنُونَ",
+      "variants": [
+        {
+          "text": "تؤمنون",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تؤمنون) بالتاء وتحقيق الهمزة"
+    },
+    {
+      "loc": "6:111:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "إِلَيْهِمُ",
+      "variants": [
+        {
+          "text": "إليهُمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إليهُمُ) بضم الهاء والميم"
+    },
+    {
+      "loc": "6:111:9",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:112:17",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد الألف 6 حركات"
+    },
+    {
+      "loc": "6:114:16",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مُنَزَّلٌ",
+      "variants": [
+        {
+          "text": "مُنْزَلٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُنْزَلٌ) بإسكان النون وتخفيف الزاي"
+    },
+    {
+      "loc": "6:119:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "حَرَّمَ",
+      "variants": [
+        {
+          "text": "حُرِّم",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(حُرِّم) بضم الحاء وكسر الراء"
+    },
+    {
+      "loc": "6:124:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَتْهُمْ",
+      "variants": [
+        {
+          "text": "جَآءَتْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "imalah",
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات وإسكان الميم دون سكت | بالإمالة ومد المتصل 6 حركات وإسكان الميم مع السكت عليها"
+    },
+    {
+      "loc": "6:124:18",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "رِسَالَتَهُۥ ۗ",
+      "variants": [
+        {
+          "text": "رسالاتِهِ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يجعلُ رسالاتِهِ) اظهار اللام الأولى مضمومة وبألف بعد اللام الثانية وبكسر التاء والهاء"
+    },
+    {
+      "loc": "6:126:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "صِرَٰطُ",
+      "variants": [
+        {
+          "text": "صِرَٰطُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صراط) بالصاد المشماة زايا"
+    },
+    {
+      "loc": "6:128:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَحْشُرُهُمْ",
+      "variants": [
+        {
+          "text": "نحشرهُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نحشرهُمْ) بالنون وإسكان الميم"
+    },
+    {
+      "loc": "6:128:30",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:133:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِن",
+      "variants": [
+        {
+          "text": "إِن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إن يَّشأْ) إدغام النون في الياء بلا غنة وتحقيق الهمزة الساكنة"
+    },
+    {
+      "loc": "6:135:10",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَن",
+      "variants": [
+        {
+          "text": "مَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(من يكون) بالياء وإدغام النون فيها بلا غنة"
+    },
+    {
+      "loc": "6:137:8",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "شُرَكَآؤُهُمْ",
+      "variants": [
+        {
+          "text": "شركآؤُهمْ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 110,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(شركآؤُهمْ) برفع الهمزة وإسكان الميم ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:137:11",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:137:14",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:138:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حُرِّمَتْ",
+      "variants": [
+        {
+          "text": "حُرِّمَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام التاء في الظاء"
+    },
+    {
+      "loc": "6:139:12",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَإِن",
+      "variants": [
+        {
+          "text": "وَإِن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وإن يكن) بالياء وإدغام النون فيها بلا غنة"
+    },
+    {
+      "loc": "6:140:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "قَتَلُوٓا۟",
+      "variants": [
+        {
+          "text": "قَتَلُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَتَلُوا) بتخفيف التاء ومد المنفصل 6 حركات"
+    },
+    {
+      "loc": "6:140:16",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَدْ",
+      "variants": [
+        {
+          "text": "قَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام الدال في الضاد"
+    },
+    {
+      "loc": "6:141:19",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ثَمَرِهِۦٓ",
+      "variants": [
+        {
+          "text": "ثَمَرِهِۦٓ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ثُمُرِه) بضم الثاء والميم ومد الهاء 6 حركات"
+    },
+    {
+      "loc": "6:141:25",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "حَصَادِهِۦ ۖ",
+      "variants": [
+        {
+          "text": "حِصَاده",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(حِصَاده) بكسر الحاء"
+    },
+    {
+      "loc": "6:142:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "خُطُوَٰتِ",
+      "variants": [
+        {
+          "text": "خُطْوات",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(خُطْوات) بإسكان الطاء"
+    },
+    {
+      "loc": "6:143:18",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْأُنثَيَيْنِ ۖ",
+      "variants": [
+        {
+          "text": "ٱلْأُنثَيَيْنِ ۖ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 226,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الأنثيين نبئونى) بالسكت وإظهار النون الثانية وبكسر الباء وبعدها همزة مضمومة وقصر البدل"
+    },
+    {
+      "loc": "6:145:14",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَكُونَ",
+      "variants": [
+        {
+          "text": "تكون",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أن تكون) بالتاء وإخفاء النون عندها"
+    },
+    {
+      "loc": "6:146:12",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عليهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عليهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "6:146:16",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حَمَلَتْ",
+      "variants": [
+        {
+          "text": "حَمَلَتْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام التاء في الظاء"
+    },
+    {
+      "loc": "6:148:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:149:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "6:153:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَأَنَّ",
+      "variants": [
+        {
+          "text": "وإِنّ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وإِنّ) بكسر الهمزة وتشديد النون"
+    },
+    {
+      "loc": "6:153:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "صِرَٰطِى",
+      "variants": [
+        {
+          "text": "صِرَٰطِى",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صراطىْ) بالصاد المشماة زايا وإسكان الياء"
+    },
+    {
+      "loc": "6:157:11",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَقَدْ",
+      "variants": [
+        {
+          "text": "فَقَدْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 261,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إدغام الدال في الجيم وإمالة الألف ومدها 6 حركات وإسكان الميم"
+    },
+    {
+      "loc": "6:157:28",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "يَصْدِفُونَ",
+      "variants": [
+        {
+          "text": "يَصْدِفُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_sad_zay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 108,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إشمام الصاد زايا"
+    },
+    {
+      "loc": "6:158:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَن",
+      "variants": [
+        {
+          "text": "أَن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_bila_ghunnah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 286,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أن يأتيهم) بالياء وإدغام النون فيها بلا غنة وتحقيق الهمزة الساكنة"
+    },
+    {
+      "loc": "6:159:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَرَّقُوا۟",
+      "variants": [
+        {
+          "text": "فَارَقُوا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَارَقُوا) بألف بعد الفاء وبتخفيف الراء"
+    },
+    {
+      "loc": "6:160:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَ",
+      "variants": [
+        {
+          "text": "جَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالإمالة ومد المتصل 6 حركات"
+    },
+    {
+      "loc": "6:161:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "رَبِّىٓ",
+      "variants": [
+        {
+          "text": "رَبِّىٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ربي) بإسكان الياء ومدها 6 حركات"
+    },
+    {
+      "loc": "6:161:6",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "صِرَٰطٍۢ",
+      "variants": [
+        {
+          "text": "صِرَٰطٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(صراط) بالصاد المشماة زايا"
+    }
+  ]
 }

@@ -393,7 +393,22 @@
           "loc": "52:13:4",
           "text": "نَارِ",
           "imlaei_base": "نار",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "نَارِ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -1291,7 +1306,7 @@
       "kufi_ayahs": [
         28
       ],
-      "text_uthmani": "إِنَّا كُنَّا مِن قَبْلُ نَدْعُوهُ ۖ إِنَّهُۥ هُوَ ٱلْبَرُّ ٱلرَّحِيمُ",
+      "text_uthmani": "إِنَّا كُنَّا مِن قَبْلُ نَدْعُوهُ ۖ أَنَّهُ هُوَ ٱلْبَرُّ ٱلرَّحِيمُ",
       "words": [
         {
           "w": 1,
@@ -1331,9 +1346,24 @@
         {
           "w": 6,
           "loc": "52:28:6",
-          "text": "إِنَّهُۥ",
+          "text": "أَنَّهُ",
           "imlaei_base": "إنه",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَنَّهُ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -1848,7 +1878,22 @@
           "loc": "52:37:3",
           "text": "خَزَآئِنُ",
           "imlaei_base": "خزائن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "خَزَآئِنُ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -2305,7 +2350,7 @@
       "kufi_ayahs": [
         45
       ],
-      "text_uthmani": "فَذَرْهُمْ حَتَّىٰ يُلَـٰقُوا۟ يَوْمَهُمُ ٱلَّذِى فِيهِ يُصْعَقُونَ",
+      "text_uthmani": "فَذَرْهُمْ حَتَّىٰ يُلَـٰقُوا۟ يَوْمَهُمُ ٱلَّذِى فِيهِ يَصْعَقُونَ",
       "words": [
         {
           "w": 1,
@@ -2352,9 +2397,24 @@
         {
           "w": 7,
           "loc": "52:45:7",
-          "text": "يُصْعَقُونَ",
+          "text": "يَصْعَقُونَ",
           "imlaei_base": "يصعقون",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يَصْعَقُونَ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

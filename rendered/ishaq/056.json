@@ -1162,7 +1162,22 @@
           "loc": "56:37:1",
           "text": "عُرُبًا",
           "imlaei_base": "عربا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "عُرُبًا",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1821,7 +1836,7 @@
       "kufi_ayahs": [
         55
       ],
-      "text_uthmani": "فَشَـٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+      "text_uthmani": "فَشَـٰرِبُونَ شَرْبَ ٱلْهِيمِ",
       "words": [
         {
           "w": 1,
@@ -1833,9 +1848,19 @@
         {
           "w": 2,
           "loc": "56:55:2",
-          "text": "شُرْبَ",
+          "text": "شَرْبَ",
           "imlaei_base": "شرب",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "شَرْبَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -2673,7 +2698,7 @@
       "kufi_ayahs": [
         75
       ],
-      "text_uthmani": "فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+      "text_uthmani": "فَلَآ أُقْسِمُ بِمَوْقِعِ ٱلنُّجُومِ",
       "words": [
         {
           "w": 1,
@@ -2692,9 +2717,19 @@
         {
           "w": 3,
           "loc": "56:75:3",
-          "text": "بِمَوَٰقِعِ",
+          "text": "بِمَوْقِعِ",
           "imlaei_base": "بمواقع",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِمَوْقِعِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,

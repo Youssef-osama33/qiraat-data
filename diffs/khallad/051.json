@@ -3,5 +3,244 @@
   "riwaya_id": "khallad",
   "surah_id": 51,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "51:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَٱلذَّٰرِيَـٰتِ",
+      "variants": [
+        {
+          "text": "وَٱلذَّٰرِيَـٰتِ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_kabir"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 115,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام التاء في الذال ادغاماً كبيراً"
+    },
+    {
+      "loc": "51:15:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَنَّـٰتٍۢ",
+      "variants": [
+        {
+          "text": "جَنَّـٰتٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام التنوين في الواو بغنة وكسر العين وتحقيق الهمزة دون سكت وبقصر البدل"
+    },
+    {
+      "loc": "51:23:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مِّثْلَ",
+      "variants": [
+        {
+          "text": "مِثْلُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مِثْلُ) بضم اللام"
+    },
+    {
+      "loc": "51:25:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "إِذْ",
+      "variants": [
+        {
+          "text": "إِذْ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 258,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "ادغام الذال في الدال"
+    },
+    {
+      "loc": "51:25:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سَلَـٰمٌ",
+      "variants": [
+        {
+          "text": "سِلْمٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَالَ سِلْمٌ) بكسر السين وإسكان اللام وحذف الألف"
+    },
+    {
+      "loc": "51:26:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "فَجَآءَ",
+      "variants": [
+        {
+          "text": "فَجَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف ومدها 6 حركات"
+    },
+    {
+      "loc": "51:27:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "إِلَيْهِمْ",
+      "variants": [
+        {
+          "text": "إِلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِلَيْهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "51:33:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم"
+    },
+    {
+      "loc": "51:41:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "عَلَيْهِمُ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهُمُ) بضم الهاء والميم"
+    },
+    {
+      "loc": "51:46:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَقَوْمَ",
+      "variants": [
+        {
+          "text": "وَقَوْمِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَقَوْمِ) بكسر الميم"
+    },
+    {
+      "loc": "51:60:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مِن",
+      "variants": [
+        {
+          "text": "مِن",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مِن يَوْمِهُمُ) ادغام النون في الياء بغنة وبضم الهاء والميم"
+    }
+  ]
 }

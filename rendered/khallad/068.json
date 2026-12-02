@@ -521,14 +521,29 @@
       "kufi_ayahs": [
         14
       ],
-      "text_uthmani": "أَن كَانَ ذَا مَالٍۢ وَبَنِينَ",
+      "text_uthmani": "ءَأَن كَانَ ذَا مَالٍۢ وَبَنِينَ",
       "words": [
         {
           "w": 1,
           "loc": "68:14:1",
-          "text": "أَن",
+          "text": "ءَأَن",
           "imlaei_base": "أن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ءَأَن",
+              "condition": "always",
+              "usul_tags": [
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

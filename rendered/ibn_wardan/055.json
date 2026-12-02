@@ -740,14 +740,29 @@
       "kufi_ayahs": [
         22
       ],
-      "text_uthmani": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+      "text_uthmani": "يُخْرَجُ مِنْهُمَا اللُّولُؤُ وَٱلْمَرْجَانُ",
       "words": [
         {
           "w": 1,
           "loc": "55:22:1",
-          "text": "يَخْرُجُ",
+          "text": "يُخْرَجُ",
           "imlaei_base": "يخرج",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يُخْرَجُ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -759,9 +774,24 @@
         {
           "w": 3,
           "loc": "55:22:3",
-          "text": "ٱللُّؤْلُؤُ",
+          "text": "اللُّولُؤُ",
           "imlaei_base": "اللؤلؤ",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "اللُّولُؤُ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -1894,7 +1924,22 @@
           "loc": "55:46:1",
           "text": "وَلِمَنْ",
           "imlaei_base": "ولمن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "وَلِمَنْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2176,14 +2221,24 @@
       "kufi_ayahs": [
         54
       ],
-      "text_uthmani": "مُتَّكِـِٔينَ عَلَىٰ فُرُشٍ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍۢ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍۢ",
+      "text_uthmani": "مُتَّكِينَ عَلَىٰ فُرُشٍ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍۢ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍۢ",
       "words": [
         {
           "w": 1,
           "loc": "55:54:1",
-          "text": "مُتَّكِـِٔينَ",
+          "text": "مُتَّكِينَ",
           "imlaei_base": "متكئين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُتَّكِينَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -3032,14 +3087,24 @@
       "kufi_ayahs": [
         76
       ],
-      "text_uthmani": "مُتَّكِـِٔينَ عَلَىٰ رَفْرَفٍ خُضْرٍۢ وَعَبْقَرِىٍّ حِسَانٍۢ",
+      "text_uthmani": "مُتَّكِينَ عَلَىٰ رَفْرَفٍ خُضْرٍۢ وَعَبْقَرِىٍّ حِسَانٍۢ",
       "words": [
         {
           "w": 1,
           "loc": "55:76:1",
-          "text": "مُتَّكِـِٔينَ",
+          "text": "مُتَّكِينَ",
           "imlaei_base": "متكئين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُتَّكِينَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

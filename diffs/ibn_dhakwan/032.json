@@ -3,5 +3,90 @@
   "riwaya_id": "ibn_dhakwan",
   "surah_id": 32,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "32:5:4",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلسَّمَآءِ",
+      "variants": [
+        {
+          "text": "ٱلسَّمَآءِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(السَّمَآءِ إِلَى) بمد الألف 4 حركات وتحقيق الهمزتين"
+    },
+    {
+      "loc": "32:7:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "خَلَقَهُۥ ۖ",
+      "variants": [
+        {
+          "text": "خَلْقَهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(خَلْقَهُ) بإسكان اللام"
+    },
+    {
+      "loc": "32:10:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَءِذَا",
+      "variants": [
+        {
+          "text": "إِذَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(إِذَا) بهمزة واحدة مكسورة محققة"
+    },
+    {
+      "loc": "32:22:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَظْلَمُ",
+      "variants": [
+        {
+          "text": "أَظْلَمُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد الألف 4 حركات وتحقيق الهمزة الثانية"
+    }
+  ]
 }

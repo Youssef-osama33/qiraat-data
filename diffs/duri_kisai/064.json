@@ -3,5 +3,28 @@
   "riwaya_id": "duri_kisai",
   "surah_id": 64,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "64:10:7",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلنَّارِ",
+      "variants": [
+        {
+          "text": "ٱلنَّارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    }
+  ]
 }

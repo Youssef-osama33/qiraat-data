@@ -3,5 +3,50 @@
   "riwaya_id": "ishaq",
   "surah_id": 52,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "52:37:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "خَزَآئِنُ",
+      "variants": [
+        {
+          "text": "خَزَآئِنُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 4 حركات واظهار النون مضمومة"
+    },
+    {
+      "loc": "52:45:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُصْعَقُونَ",
+      "variants": [
+        {
+          "text": "يَصْعَقُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَصْعَقُونَ) بفتح الياء"
+    }
+  ]
 }

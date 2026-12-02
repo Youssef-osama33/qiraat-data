@@ -356,21 +356,41 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ",
+      "text_uthmani": "وَالحَبَّ ذَا ٱلْعَصْفِ وَالرَّيْحَانَ",
       "words": [
         {
           "w": 1,
           "loc": "55:12:1",
-          "text": "وَٱلْحَبُّ",
+          "text": "وَالحَبَّ",
           "imlaei_base": "والحب",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَالحَبَّ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
           "loc": "55:12:2",
-          "text": "ذُو",
+          "text": "ذَا",
           "imlaei_base": "ذو",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "ذَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -382,9 +402,19 @@
         {
           "w": 4,
           "loc": "55:12:4",
-          "text": "وَٱلرَّيْحَانُ",
+          "text": "وَالرَّيْحَانَ",
           "imlaei_base": "والريحان",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَالرَّيْحَانَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1143,7 +1173,7 @@
       "kufi_ayahs": [
         31
       ],
-      "text_uthmani": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+      "text_uthmani": "سَنَفْرُغُ لَكُمْ أَيُّهُ ٱلثَّقَلَانِ",
       "words": [
         {
           "w": 1,
@@ -1162,9 +1192,24 @@
         {
           "w": 3,
           "loc": "55:31:3",
-          "text": "أَيُّهَ",
+          "text": "أَيُّهُ",
           "imlaei_base": "أيه",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_damm"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَيُّهُ",
+              "condition": "always",
+              "usul_tags": [
+                "ha_damir_damm"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -3148,7 +3193,22 @@
           "loc": "55:78:4",
           "text": "ذِى",
           "imlaei_base": "ذي",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "ذِى",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,

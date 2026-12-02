@@ -3,5 +3,94 @@
   "riwaya_id": "duri_kisai",
   "surah_id": 52,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "52:13:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "نَارِ",
+      "variants": [
+        {
+          "text": "نَارِ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الألف"
+    },
+    {
+      "loc": "52:28:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "إِنَّهُۥ",
+      "variants": [
+        {
+          "text": "أَنَّهُ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 109,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنَّهُ هُوَ) بفتح الهمزة واظهار الهاء الأولى مضمومة مع الصلة"
+    },
+    {
+      "loc": "52:37:3",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "خَزَآئِنُ",
+      "variants": [
+        {
+          "text": "خَزَآئِنُ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بمد المتصل 4 حركات واظهار النون مضمومة"
+    },
+    {
+      "loc": "52:45:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "يُصْعَقُونَ",
+      "variants": [
+        {
+          "text": "يَصْعَقُونَ",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 386,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(يَصْعَقُونَ) بفتح الياء"
+    }
+  ]
 }

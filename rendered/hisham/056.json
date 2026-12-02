@@ -587,7 +587,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ",
+      "text_uthmani": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزَفُونَ",
       "words": [
         {
           "w": 1,
@@ -620,9 +620,19 @@
         {
           "w": 5,
           "loc": "56:19:5",
-          "text": "يُنزِفُونَ",
+          "text": "يُنزَفُونَ",
           "imlaei_base": "ينزفون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يُنزَفُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1490,7 +1500,7 @@
       "kufi_ayahs": [
         47
       ],
-      "text_uthmani": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "text_uthmani": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
       "words": [
         {
           "w": 1,
@@ -1516,9 +1526,19 @@
         {
           "w": 4,
           "loc": "56:47:4",
-          "text": "مِتْنَا",
+          "text": "مُتْنَا",
           "imlaei_base": "متنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُتْنَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -1821,7 +1841,7 @@
       "kufi_ayahs": [
         55
       ],
-      "text_uthmani": "فَشَـٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+      "text_uthmani": "فَشَـٰرِبُونَ شَرْبَ ٱلْهِيمِ",
       "words": [
         {
           "w": 1,
@@ -1833,9 +1853,19 @@
         {
           "w": 2,
           "loc": "56:55:2",
-          "text": "شُرْبَ",
+          "text": "شَرْبَ",
           "imlaei_base": "شرب",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "شَرْبَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1962,7 +1992,24 @@
           "loc": "56:59:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idkhal",
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "idkhal",
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2129,7 +2176,7 @@
       "kufi_ayahs": [
         62
       ],
-      "text_uthmani": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَكَّرُونَ",
+      "text_uthmani": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَّكَّرُونَ",
       "words": [
         {
           "w": 1,
@@ -2169,9 +2216,19 @@
         {
           "w": 6,
           "loc": "56:62:6",
-          "text": "تَذَكَّرُونَ",
+          "text": "تَذَّكَّرُونَ",
           "imlaei_base": "تذكرون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَذَّكَّرُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -2217,7 +2274,24 @@
           "loc": "56:64:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idkhal",
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "idkhal",
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2402,7 +2476,26 @@
           "loc": "56:69:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt",
+            "idkhal",
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt",
+                "idkhal",
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -2548,7 +2641,26 @@
           "loc": "56:72:1",
           "text": "ءَأَنتُمْ",
           "imlaei_base": "أأنتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt",
+            "idkhal",
+            "tashil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ءَأَنتُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt",
+                "idkhal",
+                "tashil"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,

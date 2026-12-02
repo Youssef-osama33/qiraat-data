@@ -3,5 +3,70 @@
   "riwaya_id": "ruways",
   "surah_id": 64,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "64:6:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "تَّأْتِيهِمْ",
+      "variants": [
+        {
+          "text": "تَأْتِيهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 11,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَأْتِيهُمْ) بتحقيق الهمزة وضم الهاء واسكان الميم"
+    },
+    {
+      "loc": "64:9:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَجْمَعُكُمْ",
+      "variants": [
+        {
+          "text": "نَجْمَعُكُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَجْمَعُكُمْ) بالنون واسكان الميم"
+    },
+    {
+      "loc": "64:17:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "حَسَنًا",
+      "variants": [
+        {
+          "text": "حَسَنًا",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(حَسَنًا يُضَعِّفْهُ) ادغام التنوين في الياء بغنة وبحذف الألف وكسر العين وتشديدهما دون صلة للهاء"
+    }
+  ]
 }

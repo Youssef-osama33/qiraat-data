@@ -3,5 +3,174 @@
   "riwaya_id": "ibn_wardan",
   "surah_id": 31,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "31:1:1",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "الٓمٓ",
+      "variants": [
+        {
+          "text": "الٓمٓ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالسكت على الحروف الثلاثة المقطعة"
+    },
+    {
+      "loc": "31:6:13",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَيَتَّخِذَهَا",
+      "variants": [
+        {
+          "text": "وَيَتَّخِذُهَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيَتَّخِذُهَا) بضم الذال"
+    },
+    {
+      "loc": "31:6:14",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "هُزُوًا ۚ",
+      "variants": [
+        {
+          "text": "هُزُوًا ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُزُؤًا أُولَئِكَ) بضم الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة أولئك دون سكت قبلها"
+    },
+    {
+      "loc": "31:12:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَنِ",
+      "variants": [
+        {
+          "text": "أَنِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنُ) بضم النون"
+    },
+    {
+      "loc": "31:14:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَنِ",
+      "variants": [
+        {
+          "text": "أَنُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَنُ اشْكُرْ لِى) بضم النون واظهار الراء ساكنة"
+    },
+    {
+      "loc": "31:16:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "مِثْقَالَ",
+      "variants": [
+        {
+          "text": "مِثْقَالُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مِثْقَالُ) برفع اللام"
+    },
+    {
+      "loc": "31:20:5",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "سَخَّرَ",
+      "variants": [
+        {
+          "text": "سَخَّرَ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "اظهار الراء مفتوحة وصلة الميم"
+    },
+    {
+      "loc": "31:30:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يَدْعُونَ",
+      "variants": [
+        {
+          "text": "تَدْعُونَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(تَدْعُونَ) بالتاء"
+    }
+  ]
 }

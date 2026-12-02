@@ -917,7 +917,7 @@
       "kufi_ayahs": [
         30
       ],
-      "text_uthmani": "عَلَيْهَا تِسْعَةَ عَشَرَ",
+      "text_uthmani": "عَلَيْهَا تِسْعَةَ عْشَرَ",
       "words": [
         {
           "w": 1,
@@ -936,9 +936,19 @@
         {
           "w": 3,
           "loc": "74:30:3",
-          "text": "عَشَرَ",
+          "text": "عْشَرَ",
           "imlaei_base": "عشر",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "عْشَرَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1378,7 +1388,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "وَٱلَّيْلِ إِذْ أَدْبَرَ",
+      "text_uthmani": "وَٱلَّيْلِ إِذَا دَبَرَ",
       "words": [
         {
           "w": 1,
@@ -1390,16 +1400,36 @@
         {
           "w": 2,
           "loc": "74:33:2",
-          "text": "إِذْ",
+          "text": "إِذَا",
           "imlaei_base": "إذ",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِذَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
           "loc": "74:33:3",
-          "text": "أَدْبَرَ",
+          "text": "دَبَرَ",
           "imlaei_base": "أدبر",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "دَبَرَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1505,7 +1535,22 @@
           "loc": "74:37:2",
           "text": "شَآءَ",
           "imlaei_base": "شاء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "شَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1690,7 +1735,22 @@
           "loc": "74:42:2",
           "text": "سَلَكَكُمْ",
           "imlaei_base": "سلككم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "سَلَكَكُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1979,7 +2039,7 @@
       "kufi_ayahs": [
         50
       ],
-      "text_uthmani": "كَأَنَّهُمْ حُمُرٌ مُّسْتَنفِرَةٌ",
+      "text_uthmani": "كَأَنَّهُمْ حُمُرٌ مُسْتَنفَرَةٌ",
       "words": [
         {
           "w": 1,
@@ -1998,9 +2058,19 @@
         {
           "w": 3,
           "loc": "74:50:3",
-          "text": "مُّسْتَنفِرَةٌ",
+          "text": "مُسْتَنفَرَةٌ",
           "imlaei_base": "مستنفرة",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مُسْتَنفَرَةٌ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -2199,7 +2269,22 @@
           "loc": "74:55:2",
           "text": "شَآءَ",
           "imlaei_base": "شاء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "شَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,

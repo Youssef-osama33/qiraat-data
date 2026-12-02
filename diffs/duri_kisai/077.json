@@ -3,5 +3,136 @@
   "riwaya_id": "duri_kisai",
   "surah_id": 77,
   "source_poem": "shatibiyyah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "77:14:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف"
+    },
+    {
+      "loc": "77:21:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَرَارٍۢ",
+      "variants": [
+        {
+          "text": "قَرَارٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء الأولى والألف"
+    },
+    {
+      "loc": "77:23:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "فَقَدَرْنَا",
+      "variants": [
+        {
+          "text": "فَقَدَّرْنَا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فَقَدَّرْنَا) بتشديد الدال"
+    },
+    {
+      "loc": "77:30:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱنطَلِقُوٓا۟",
+      "variants": [
+        {
+          "text": "ٱنطَلِقُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(انطَلِقُوا) بكسر اللام ومد المنفصل 4 حركات"
+    },
+    {
+      "loc": "77:41:4",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ظِلَـٰلٍۢ",
+      "variants": [
+        {
+          "text": "ظِلَـٰلٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 276,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(ظِلاَلٍ وَعِيُونٍ وَفَوَاكِهَ) ادغام التنوين في الواو بغنة وبكسر العين"
+    },
+    {
+      "loc": "77:48:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قِيلَ",
+      "variants": [
+        {
+          "text": "قِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "ishmam_kasrah_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 445,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بإشمام كسرة القاف ضَمًّا واظهار اللام الأولى"
+    }
+  ]
 }

@@ -3,5 +3,110 @@
   "riwaya_id": "rawh",
   "surah_id": 73,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "73:3:2",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "أَوِ",
+      "variants": [
+        {
+          "text": "أَوِ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَوُ) بضم الواو"
+    },
+    {
+      "loc": "73:9:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "رَّبُّ",
+      "variants": [
+        {
+          "text": "رَبِّ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(رَبِّ) بكسر الباء"
+    },
+    {
+      "loc": "73:19:5",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "شَآءَ",
+      "variants": [
+        {
+          "text": "شَآءَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 3 حركات"
+    },
+    {
+      "loc": "73:20:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَنِصْفَهُۥ",
+      "variants": [
+        {
+          "text": "وَنِصْفِهِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَنِصْفِهِ وَثُلُثِهِ) بكسر الفاء والهاء والثاء الثانية والهاء"
+    },
+    {
+      "loc": "73:20:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَثُلُثَهُۥ",
+      "variants": [
+        {
+          "text": "وَثُلُثِهِ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَنِصْفِهِ وَثُلُثِهِ) بكسر الفاء والهاء والثاء الثانية والهاء"
+    }
+  ]
 }

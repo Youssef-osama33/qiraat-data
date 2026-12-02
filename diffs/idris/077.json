@@ -3,5 +3,72 @@
   "riwaya_id": "idris",
   "surah_id": 77,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "77:14:2",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "أَدْرَىٰكَ",
+      "variants": [
+        {
+          "text": "أَدْرَىٰكَ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء والألف"
+    },
+    {
+      "loc": "77:21:3",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "قَرَارٍۢ",
+      "variants": [
+        {
+          "text": "قَرَارٍۢ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 43,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "إمالة الراء الأولى والألف"
+    },
+    {
+      "loc": "77:30:1",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱنطَلِقُوٓا۟",
+      "variants": [
+        {
+          "text": "ٱنطَلِقُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(انطَلِقُوا) بكسر اللام ومد المنفصل 4 حركات"
+    }
+  ]
 }

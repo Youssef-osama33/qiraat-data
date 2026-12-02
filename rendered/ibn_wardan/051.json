@@ -58,7 +58,7 @@
       "kufi_ayahs": [
         3
       ],
-      "text_uthmani": "فَٱلْجَـٰرِيَـٰتِ يُسْرًا",
+      "text_uthmani": "فَٱلْجَـٰرِيَـٰتِ يُسُرًا",
       "words": [
         {
           "w": 1,
@@ -70,9 +70,19 @@
         {
           "w": 2,
           "loc": "51:3:2",
-          "text": "يُسْرًا",
+          "text": "يُسُرًا",
           "imlaei_base": "يسرا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يُسُرًا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1056,7 +1066,22 @@
           "loc": "51:26:4",
           "text": "فَجَآءَ",
           "imlaei_base": "فجاء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "فَجَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -1079,7 +1104,7 @@
       "kufi_ayahs": [
         27
       ],
-      "text_uthmani": "فَقَرَّبَهُۥٓ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ",
+      "text_uthmani": "فَقَرَّبَهُۥٓ إِلَيْهِمُ قَالَ أَلَا تَأْكُلُونَ",
       "words": [
         {
           "w": 1,
@@ -1091,9 +1116,24 @@
         {
           "w": 2,
           "loc": "51:27:2",
-          "text": "إِلَيْهِمْ",
+          "text": "إِلَيْهِمُ",
           "imlaei_base": "إليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِلَيْهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -1427,7 +1467,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "لِنُرْسِلَ عَلَيْهِمْ حِجَارَةً مِّن طِينٍۢ",
+      "text_uthmani": "لِنُرْسِلَ عَلَيْهِمُ حِجَارَةً مِّن طِينٍۢ",
       "words": [
         {
           "w": 1,
@@ -1439,9 +1479,24 @@
         {
           "w": 2,
           "loc": "51:33:2",
-          "text": "عَلَيْهِمْ",
+          "text": "عَلَيْهِمُ",
           "imlaei_base": "عليهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْهِمُ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -2007,7 +2062,22 @@
           "loc": "51:43:4",
           "text": "قِيلَ",
           "imlaei_base": "قيل",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "قِيلَ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -2065,7 +2135,22 @@
           "loc": "51:44:3",
           "text": "أَمْرِ",
           "imlaei_base": "أمر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "أَمْرِ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -2313,7 +2398,7 @@
       "kufi_ayahs": [
         49
       ],
-      "text_uthmani": "وَمِن كُلِّ شَىْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ",
+      "text_uthmani": "وَمِن كُلِّ شَىْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَّكَّرُونَ",
       "words": [
         {
           "w": 1,
@@ -2360,9 +2445,19 @@
         {
           "w": 7,
           "loc": "51:49:7",
-          "text": "تَذَكَّرُونَ",
+          "text": "تَذَّكَّرُونَ",
           "imlaei_base": "تذكرون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَذَّكَّرُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

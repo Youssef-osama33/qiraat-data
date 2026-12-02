@@ -3,5 +3,185 @@
   "riwaya_id": "ruways",
   "surah_id": 61,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "61:5:15",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "زَاغُوٓا۟",
+      "variants": [
+        {
+          "text": "زَاغُوٓا۟",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(زَاغُوا) فتح الألف ومد المنفصل حركتين"
+    },
+    {
+      "loc": "61:6:7",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِسْرَٰٓءِيلَ",
+      "variants": [
+        {
+          "text": "إِسْرَٰٓءِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 3 حركات وتحقيق الهمزة الثانية"
+    },
+    {
+      "loc": "61:6:22",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "بَعْدِى",
+      "variants": [
+        {
+          "text": "بَعْدِى",
+          "condition": "always",
+          "usul_tags": [
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بَعْدِىَ) بفتح ياء الإضافة"
+    },
+    {
+      "loc": "61:6:26",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "جَآءَهُم",
+      "variants": [
+        {
+          "text": "جَآءَهُم",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "فتح الألف ومدها 3 حركات وصلة الميم"
+    },
+    {
+      "loc": "61:8:7",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "مُتِمُّ",
+      "variants": [
+        {
+          "text": "مُتِمٌّ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُتِمٌّ نُورَهُ) بضم الميم وتنوينها وبفتح الراء وضم الهاء وصلتها بواو"
+    },
+    {
+      "loc": "61:8:8",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "نُورِهِۦ",
+      "variants": [
+        {
+          "text": "نُورَهُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah",
+            "ha_damir_damm"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مُتِمٌّ نُورَهُ) بضم الميم وتنوينها وبفتح الراء وضم الهاء وصلتها بواو"
+    },
+    {
+      "loc": "61:14:13",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَنْ",
+      "variants": [
+        {
+          "text": "مَنْ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 52,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَنْ أَنصَارِى) بتحقيق الهمزة دون سكت على النون وفتح الألف واسكان الياء ومدها حركتين"
+    },
+    {
+      "loc": "61:14:26",
+      "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِسْرَٰٓءِيلَ",
+      "variants": [
+        {
+          "text": "إِسْرَٰٓءِيلَ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "مد المتصل 3 حركات وتحقيق الهمزة الثانية"
+    }
+  ]
 }

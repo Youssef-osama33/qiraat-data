@@ -3,5 +3,69 @@
   "riwaya_id": "idris",
   "surah_id": 70,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "70:16:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نَزَّاعَةً",
+      "variants": [
+        {
+          "text": "نَزَّاعَةٌ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَزَّاعَةٌ) برفع التاء وتنوينها"
+    },
+    {
+      "loc": "70:33:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِشَهَـٰدَٰتِهِمْ",
+      "variants": [
+        {
+          "text": "بِشَهَادَتِهِمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِشَهَادَتِهِمْ) بحذف الألف بعد الدال وبإسكان الميم"
+    },
+    {
+      "loc": "70:43:8",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "نُصُبٍۢ",
+      "variants": [
+        {
+          "text": "نَصْبٍ",
+          "condition": "always",
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ya_idafah_fath"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 38,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(نَصْبٍ يُوفِضُونَ) بفتح النون واسكان الصاد وبإدغام التنوين في الياء بغنة"
+    }
+  ]
 }

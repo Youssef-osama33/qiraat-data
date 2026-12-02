@@ -521,14 +521,31 @@
       "kufi_ayahs": [
         14
       ],
-      "text_uthmani": "أَن كَانَ ذَا مَالٍۢ وَبَنِينَ",
+      "text_uthmani": "ءَاأَن كَانَ ذَا مَالٍۢ وَبَنِينَ",
       "words": [
         {
           "w": 1,
           "loc": "68:14:1",
-          "text": "أَن",
+          "text": "ءَاأَن",
           "imlaei_base": "أن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "tashil",
+            "idkhal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ءَاأَن",
+              "condition": "always",
+              "usul_tags": [
+                "tashil",
+                "idkhal"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -866,7 +883,22 @@
           "loc": "68:22:1",
           "text": "أَنِ",
           "imlaei_base": "أن",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "farsh"
+          ],
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "أَنِ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 2,
@@ -1306,7 +1338,7 @@
       "kufi_ayahs": [
         32
       ],
-      "text_uthmani": "عَسَىٰ رَبُّنَآ أَن يُبْدِلَنَا خَيْرًا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
+      "text_uthmani": "عَسَىٰ رَبُّنَآ أَن يُبَدِّلَنَا خَيْرًا مِّنْهَآ إِنَّآ إِلَىٰ رَبِّنَا رَٰغِبُونَ",
       "words": [
         {
           "w": 1,
@@ -1332,9 +1364,26 @@
         {
           "w": 4,
           "loc": "68:32:4",
-          "text": "يُبْدِلَنَا",
+          "text": "يُبَدِّلَنَا",
           "imlaei_base": "يبدلنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "idgham_mutaqaribayn",
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يُبَدِّلَنَا",
+              "condition": "always",
+              "usul_tags": [
+                "idgham_mutaqaribayn",
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -2044,7 +2093,22 @@
           "loc": "68:44:5",
           "text": "ٱلْحَدِيثِ ۖ",
           "imlaei_base": "الحديث",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلْحَدِيثِ ۖ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
@@ -2443,7 +2507,7 @@
       "kufi_ayahs": [
         51
       ],
-      "text_uthmani": "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُوا۟ لَيُزْلِقُونَكَ بِأَبْصَـٰرِهِمْ لَمَّا سَمِعُوا۟ ٱلذِّكْرَ وَيَقُولُونَ إِنَّهُۥ لَمَجْنُونٌ",
+      "text_uthmani": "وَإِن يَكَادُ ٱلَّذِينَ كَفَرُوا۟ لَيَزْلِقُونَكَ بِأَبْصَـٰرِهِمْ لَمَّا سَمِعُوا۟ ٱلذِّكْرَ وَيَقُولُونَ إِنَّهُۥ لَمَجْنُونٌ",
       "words": [
         {
           "w": 1,
@@ -2476,16 +2540,46 @@
         {
           "w": 5,
           "loc": "68:51:5",
-          "text": "لَيُزْلِقُونَكَ",
+          "text": "لَيَزْلِقُونَكَ",
           "imlaei_base": "ليزلقونك",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "لَيَزْلِقُونَكَ",
+              "condition": "always",
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,
           "loc": "68:51:6",
           "text": "بِأَبْصَـٰرِهِمْ",
           "imlaei_base": "بأبصارهم",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "meem_jam_silah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "بِأَبْصَـٰرِهِمْ",
+              "condition": "always",
+              "usul_tags": [
+                "meem_jam_silah"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,

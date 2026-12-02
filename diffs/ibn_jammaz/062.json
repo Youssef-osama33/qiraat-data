@@ -3,5 +3,72 @@
   "riwaya_id": "ibn_jammaz",
   "surah_id": 62,
   "source_poem": "durrah",
-  "entries": []
+  "entries": [
+    {
+      "loc": "62:2:9",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "عَلَيْهِمْ",
+      "variants": [
+        {
+          "text": "عَلَيْهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عَلَيْهِمُ) بكسر الهاء وصلة الميم ومدها حركتين"
+    },
+    {
+      "loc": "62:2:11",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَيُزَكِّيهِمْ",
+      "variants": [
+        {
+          "text": "وَيُزَكِّيهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَيُزَكِّيهِمُ) بكسر الهاء وصلة الميم"
+    },
+    {
+      "loc": "62:7:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "أَيْدِيهِمْ ۚ",
+      "variants": [
+        {
+          "text": "أَيْدِيهِمُ",
+          "condition": "always",
+          "usul_tags": [
+            "meem_jam_silah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": 13,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَيْدِيهِمُ) بكسر الهاء وصلة الميم"
+    }
+  ]
 }
