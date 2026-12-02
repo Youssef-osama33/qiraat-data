@@ -21,38 +21,27 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Fix Duri taqlil glyphs, resolve Durrah evidence, export gaps, compile & validate
+      - name: Apply final surgical fixes, link evidence, compile & validate
         run: |
-          python scripts/extract_quranpedia_diffs.py \
-            --riwayat warsh_azraq,bazzi,duri_abu_amr,qaloon,qunbul,susi \
-            --write --overwrite-drafts \
-            --gaps-json /tmp/mushaf_gaps.json | tee extract_refined.txt
-          python scripts/finalize_pre_review.py \
-            --mushaf-gaps /tmp/mushaf_gaps.json \
-            --summary-md pre_review_report.md
+          python scripts/patch_final_fixes.py --summary-md patch_report.md
           python scripts/link_evidence.py --summary-md evidence_report.md
           python scripts/compile_riwayat.py
           python scripts/validate.py
           pytest -v
           {
-            echo "## Digital Mushafs Glyph Fix Summary"
-            echo '```text'
-            cat extract_refined.txt
-            echo '```'
-            echo ""
-            cat pre_review_report.md
+            cat patch_report.md
             echo ""
             cat evidence_report.md
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Commit final pre-review assets
+      - name: Commit final review-ready corpus
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add meta/usul_evidence_map.json meta/review_progress.json docs/extraction_gaps.md diffs/ rendered/
+          git add meta/usul_evidence_map.json meta/review_progress.json diffs/ rendered/
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Normalize Duri taqlil glyphs, resolve remaining Durrah evidence, export extraction gaps and review progress"
+            git commit -m "Revert Idris Tayyibah sakt for Durrah fidelity, fix Duri/Qaloon/Warsh glyphs, link Ruways ishmam bayt 62"
             git push
           fi
