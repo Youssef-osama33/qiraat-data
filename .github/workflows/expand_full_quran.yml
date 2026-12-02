@@ -1,0 +1,51 @@
+name: Expand Corpus to Full Quran (114 Surahs)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  expand-full-quran:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build 114 surahs, extract 7 riwayat, link evidence, compile & validate
+        run: |
+          python scripts/build_base.py
+          python scripts/extract_quranpedia_diffs.py --write
+          python scripts/expand_full_quran.py | tee expand_report.txt
+          python scripts/link_evidence.py --summary-md evidence_report.md
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+          {
+            echo "## Full Quran Expansion Report"
+            echo '```text'
+            cat expand_report.txt
+            echo '```'
+            cat evidence_report.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit full 114-surah corpus
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add text/hafs_base/ meta/verse_counts.json diffs/ rendered/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Expand qiraat-data corpus to all 114 surahs across 20 riwayat"
+            git push
+          fi
