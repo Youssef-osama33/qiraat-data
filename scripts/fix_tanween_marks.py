@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -13,6 +14,10 @@ DIFFS_DIR = ROOT / "diffs"
 # إزالة U+06ED (ۭ) فقط عندما يلي تنويناً (ً ٌ ٍ) — حيلة التنوين المتتابع في KFGQPC
 # مع الإبقاء التام على ميم الإقلاب الحقيقية (ِۭ بعد الكسرة، و ۢ بعد الفتحة/الضمة/النون)
 STAGGERED_TANWEEN_RE = re.compile(r"([\u064b\u064c\u064d])\u06ed")
+
+
+def sha256_hex(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
 
 
 def clean_str(text: str) -> tuple[str, int]:
@@ -41,20 +46,80 @@ def clean_recursive(obj: Any) -> tuple[Any, int]:
     return obj, 0
 
 
+def update_hafs_index(
+    modified_files: list[tuple[str, bytes, Any, bytes, Any]]
+) -> int:
+    index_path = HAFS_DIR / "index.json"
+    if not index_path.exists() or not modified_files:
+        return 0
+
+    index_text = index_path.read_text(encoding="utf-8")
+    updated = 0
+
+    for fname, old_bytes, old_doc, new_bytes, new_doc in modified_files:
+        candidates = [
+            (sha256_hex(old_bytes), sha256_hex(new_bytes)),
+            (
+                sha256_hex(old_bytes.replace(b"\r\n", b"\n")),
+                sha256_hex(new_bytes.replace(b"\r\n", b"\n")),
+            ),
+            (
+                sha256_hex(json.dumps(old_doc, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")),
+                sha256_hex(json.dumps(new_doc, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")),
+            ),
+            (
+                sha256_hex(json.dumps(old_doc, ensure_ascii=True, sort_keys=True, separators=(",", ":")).encode("utf-8")),
+                sha256_hex(json.dumps(new_doc, ensure_ascii=True, sort_keys=True, separators=(",", ":")).encode("utf-8")),
+            ),
+        ]
+
+        matched = False
+        for old_hex, new_hex in candidates:
+            if old_hex in index_text:
+                index_text = index_text.replace(old_hex, new_hex)
+                updated += 1
+                matched = True
+                break
+            if old_hex.upper() in index_text:
+                index_text = index_text.replace(old_hex.upper(), new_hex.upper())
+                updated += 1
+                matched = True
+                break
+
+        if not matched:
+            print(f"WARNING: could not find existing hash for {fname} in index.json", file=sys.stderr)
+
+    if updated > 0:
+        with index_path.open("w", encoding="utf-8", newline="\n") as f:
+            f.write(index_text)
+
+    return updated
+
+
 def main() -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
 
     hafs_files_changed = 0
     hafs_replacements = 0
+    modified_hafs: list[tuple[str, bytes, Any, bytes, Any]] = []
 
     for p in sorted(HAFS_DIR.glob("*.json")):
-        doc = json.loads(p.read_text(encoding="utf-8"))
+        if p.name == "index.json" or not p.stem.isdigit():
+            continue
+        old_bytes = p.read_bytes()
+        doc = json.loads(old_bytes.decode("utf-8"))
         cleaned, count = clean_recursive(doc)
         if count > 0:
-            p.write_text(json.dumps(cleaned, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            new_text = json.dumps(cleaned, ensure_ascii=False, indent=2) + "\n"
+            with p.open("w", encoding="utf-8", newline="\n") as f:
+                f.write(new_text)
+            new_bytes = p.read_bytes()
+            modified_hafs.append((p.name, old_bytes, doc, new_bytes, cleaned))
             hafs_files_changed += 1
             hafs_replacements += count
+
+    hashes_updated = update_hafs_index(modified_hafs)
 
     diff_files_changed = 0
     diff_replacements = 0
@@ -64,6 +129,8 @@ def main() -> int:
         if not riwaya_dir.is_dir():
             continue
         for p in sorted(riwaya_dir.glob("*.json")):
+            if not p.stem.isdigit():
+                continue
             doc = json.loads(p.read_text(encoding="utf-8"))
             entries = doc.get("entries", [])
             new_entries = []
@@ -82,7 +149,6 @@ def main() -> int:
                 variants = c_entry.get("variants") or []
                 has_tags = any(v.get("usul_tags") for v in variants)
 
-                # حذف المدخلات الوهمية التي كان فرقها الوحيد هو علامة التنوين المتتابع (ًۭ مقابل ً)
                 if (
                     count > 0
                     and c_entry.get("op") == "replace"
@@ -99,11 +165,13 @@ def main() -> int:
 
             if file_changed:
                 doc["entries"] = new_entries
-                p.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                with p.open("w", encoding="utf-8", newline="\n") as f:
+                    f.write(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
                 diff_files_changed += 1
 
-    print(f"hafs_base: cleaned {hafs_replacements} marks across {hafs_files_changed} files")
-    print(f"diffs:     cleaned {diff_replacements} marks across {diff_files_changed} files (removed {noop_removed} false farsh no-ops)")
+    print(f"hafs_base:  cleaned {hafs_replacements} marks across {hafs_files_changed} files")
+    print(f"index.json: updated {hashes_updated}/{hafs_files_changed} SHA-256 checksums")
+    print(f"diffs:      cleaned {diff_replacements} marks across {diff_files_changed} files (removed {noop_removed} false farsh no-ops)")
     return 0
 
 
