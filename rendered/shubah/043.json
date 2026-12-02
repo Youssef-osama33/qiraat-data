@@ -32,7 +32,7 @@
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -1177,7 +1177,7 @@
       "kufi_ayahs": [
         18
       ],
-      "text_uthmani": "أَوَمَن يَنشَؤُاْ فِى ٱلْحِلْيَةِ وَهُوَ فِى ٱلْخِصَامِ غَيْرُ مُبِينٍۢ",
+      "text_uthmani": "أَوَمَن يَنشَؤُا۟ فِى ٱلْحِلْيَةِ وَهُوَ فِى ٱلْخِصَامِ غَيْرُ مُبِينٍۢ",
       "words": [
         {
           "w": 1,
@@ -1189,17 +1189,17 @@
         {
           "w": 2,
           "loc": "43:18:2",
-          "text": "يَنشَؤُاْ",
+          "text": "يَنشَؤُا۟",
           "imlaei_base": "ينشأ",
           "diff_applied": true,
           "variants": [
             {
               "category": "farsh",
               "op": "replace",
-              "text": "يَنشَؤُاْ",
+              "text": "يَنشَؤُا۟",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -1788,7 +1788,7 @@
               "text": "قُلْ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -2987,7 +2987,7 @@
               "text": "جَآءَٰنَا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -4182,7 +4182,7 @@
               "text": "أَسَٰوِرَةٌ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -5279,14 +5279,19 @@
           "text": "يَٰعِبَادِيَ",
           "imlaei_base": "يا عباد",
           "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "يَٰعِبَادِيَ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -5505,7 +5510,7 @@
               "text": "تَشْتَهِي",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },

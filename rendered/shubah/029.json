@@ -1819,7 +1819,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "أَوَلَمْ تَرَوْاْ كَيْفَ يُبْدِئُ ٱللَّهُ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥٓ ۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٌ",
+      "text_uthmani": "أَوَلَمْ تَرَوْا۟ كَيْفَ يُبْدِئُ ٱللَّهُ ٱلْخَلْقَ ثُمَّ يُعِيدُهُۥٓ ۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٌ",
       "words": [
         {
           "w": 1,
@@ -1831,17 +1831,17 @@
         {
           "w": 2,
           "loc": "29:19:2",
-          "text": "تَرَوْاْ",
+          "text": "تَرَوْا۟",
           "imlaei_base": "يروا",
           "diff_applied": true,
           "variants": [
             {
               "category": "farsh",
               "op": "replace",
-              "text": "تَرَوْاْ",
+              "text": "تَرَوْا۟",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -2513,7 +2513,7 @@
       "kufi_ayahs": [
         25
       ],
-      "text_uthmani": "وَقَالَ إِنَّمَا ٱتَّخَذتُّم مِّن دُونِ ٱللَّهِ أَوْثَـٰنًا مَّوَدَّةَ بَيْنَكُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ ثُمَّ يَوْمَ ٱلْقِيَـٰمَةِ يَكْفُرُ بَعْضُكُم بِبَعْضٍۢ وَيَلْعَنُ بَعْضُكُم بَعْضًا وَمَأْوَىٰكُمُ ٱلنَّارُ وَمَا لَكُم مِّن نَّـٰصِرِينَ",
+      "text_uthmani": "وَقَالَ إِنَّمَا ٱتَّخَذتُّم مِّن دُونِ ٱللَّهِ أَوْثَـٰنًا مَّوَدَّةً بَيْنَكُمْ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا ۖ ثُمَّ يَوْمَ ٱلْقِيَـٰمَةِ يَكْفُرُ بَعْضُكُم بِبَعْضٍۢ وَيَلْعَنُ بَعْضُكُم بَعْضًا وَمَأْوَىٰكُمُ ٱلنَّارُ وَمَا لَكُم مِّن نَّـٰصِرِينَ",
       "words": [
         {
           "w": 1,
@@ -2582,9 +2582,19 @@
         {
           "w": 8,
           "loc": "29:25:8",
-          "text": "مَّوَدَّةَ",
+          "text": "مَّوَدَّةً",
           "imlaei_base": "مودة",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَّوَدَّةً",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "verified"
+            }
+          ]
         },
         {
           "w": 9,
@@ -2599,7 +2609,7 @@
               "text": "بَيْنَكُمْ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -3007,7 +3017,7 @@
               "text": "أَءِنَّكُمْ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -3664,7 +3674,7 @@
               "text": "مُنجُوكَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -4069,7 +4079,7 @@
               "text": "وَثَمُودًا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -5604,7 +5614,7 @@
               "text": "ءَايَتٌ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -6314,7 +6324,7 @@
               "text": "يُرْجَعُونَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }

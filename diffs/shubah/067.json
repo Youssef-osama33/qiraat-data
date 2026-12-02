@@ -7,22 +7,24 @@
     {
       "loc": "67:28:7",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "مَّعِىَ",
       "variants": [
         {
           "text": "مَّعِيٓ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 397,
+        "bayt_text": "أَرَهْطِي سَمَا مَوْلىً وَمَالِي سَمَا لِوىً ... لَعَلِّي سَمَا كُفْؤًا مَعِي نَفْرُ الْعُلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إسكان ياء الإضافة لشعبة قبل الهمز المفتوح في (مَعِي أَبَدًا / مَعِي أَوْ)، بخلاف فتح حفص."
     }
   ]
 }

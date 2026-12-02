@@ -7,22 +7,24 @@
     {
       "loc": "71:28:7",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "بَيْتِىَ",
       "variants": [
         {
           "text": "بَيْتِي",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 413,
+        "bayt_text": "وَعَمَّ عُلاً وَجْهِيْ وَبَيْتِيْ بِنُوحِ عَنْ ... لِوىً وَسِوَاهُ عُدَّ أَصْلاً لِيُحْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إسكان ياء الإضافة لشعبة في (وَجْهِي / بَيْتِي)، بخلاف فتح حفص."
     }
   ]
 }

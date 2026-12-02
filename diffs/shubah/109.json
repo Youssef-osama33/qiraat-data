@@ -7,22 +7,24 @@
     {
       "loc": "109:6:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَلِىَ",
       "variants": [
         {
           "text": "وَلِي",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
+        "bayt_number": 414,
+        "bayt_text": "وَمَعْ شُرَكَاءِيْ مِنْ وَرَاءِيْ دَوَّنُوا ... وَلِيْ دِينِ عَنْ هَادٍ بِخُلْفٍ لَهُ الْحُلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+      "status": "verified",
+      "reviewer_notes": "إسكان ياء الإضافة لشعبة في (وَلِي دِينِ)، بخلاف فتح حفص."
     }
   ]
 }

@@ -78,7 +78,7 @@
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -1313,7 +1313,7 @@
       "kufi_ayahs": [
         28
       ],
-      "text_uthmani": "مَآ أَغْنَىٰ عَنِّى مَالِيَهْۜ",
+      "text_uthmani": "مَآ أَغْنَىٰ عَنِّى مَالِيَهْ ۜ",
       "words": [
         {
           "w": 1,
@@ -1339,19 +1339,9 @@
         {
           "w": 4,
           "loc": "69:28:4",
-          "text": "مَالِيَهْۜ",
+          "text": "مَالِيَهْ ۜ",
           "imlaei_base": "ماليه",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "مَالِيَهْۜ",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -1933,7 +1923,7 @@
               "text": "تَذَّكَّرُونَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }

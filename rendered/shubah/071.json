@@ -1782,14 +1782,19 @@
           "text": "بَيْتِي",
           "imlaei_base": "بيتي",
           "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "بَيْتِي",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "ya_idafah_iskan"
+              ],
+              "status": "verified"
             }
           ]
         },

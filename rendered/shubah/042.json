@@ -32,7 +32,7 @@
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -246,7 +246,7 @@
               "text": "يَنفَطِرْنَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -2547,14 +2547,19 @@
           "text": "نُؤْتِهْ",
           "imlaei_base": "نؤته",
           "diff_applied": true,
+          "usul_tags": [
+            "ha_damir_iskan"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "نُؤْتِهْ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "ha_damir_iskan"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -3421,7 +3426,7 @@
               "text": "يَفْعَلُونَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }

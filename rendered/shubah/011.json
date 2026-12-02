@@ -32,7 +32,7 @@
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -1542,7 +1542,7 @@
       "kufi_ayahs": [
         13
       ],
-      "text_uthmani": "أَمْ يَقُولُونَ ٱفْتَرَىٰهُ قُلْ فَأْتُوا۟ بِعَشْرِ سُوَرٍۢ مِّثْلِهِۦ مُفْتَرَيَـٰتٍۢ وَٱدْعُوا۟ مَنِ ٱسْتَطَعْتُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَـٰدِقِينَ",
+      "text_uthmani": "أَمْ يَقُولُونَ افْتَرَاهُ ۖ قُلْ فَأْتُوا۟ بِعَشْرِ سُوَرٍۢ مِّثْلِهِۦ مُفْتَرَيَـٰتٍۢ وَٱدْعُوا۟ مَنِ ٱسْتَطَعْتُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَـٰدِقِينَ",
       "words": [
         {
           "w": 1,
@@ -1561,19 +1561,9 @@
         {
           "w": 3,
           "loc": "11:13:3",
-          "text": "ٱفْتَرَىٰهُ",
+          "text": "افْتَرَاهُ ۖ",
           "imlaei_base": "افتراه",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "ٱفْتَرَىٰهُ",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,
@@ -3073,7 +3063,7 @@
               "text": "تَذَّكَّرُونَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -3560,7 +3550,7 @@
               "text": "فَعَمِيَتْ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -3656,14 +3646,19 @@
           "text": "أَجْرِيٓ",
           "imlaei_base": "أجري",
           "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "أَجْرِيٓ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "ya_idafah_iskan"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -3850,7 +3845,7 @@
               "text": "تَذَّكَّرُونَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -5014,7 +5009,7 @@
               "text": "كُلِّ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -5180,7 +5175,7 @@
               "text": "مُجْرَىٰهَا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -6547,14 +6542,19 @@
           "text": "أَجْرِيٓ",
           "imlaei_base": "أجري",
           "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_iskan"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "أَجْرِيٓ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "ya_idafah_iskan"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -8635,7 +8635,7 @@
               "text": "ثَمُودًا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -8822,7 +8822,7 @@
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -9016,7 +9016,7 @@
               "text": "يَعْقُوبُ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -10724,7 +10724,7 @@
               "text": "أَصَلَوَٰتُكَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -13048,7 +13048,7 @@
               "text": "سَعِدُوا۟",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -13463,7 +13463,7 @@
               "text": "وَإِن",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -14662,7 +14662,7 @@
               "text": "يَرْجِعُ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -14742,7 +14742,7 @@
               "text": "يَعْمَلُونَ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }

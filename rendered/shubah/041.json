@@ -32,7 +32,7 @@
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         }
@@ -2884,7 +2884,7 @@
               "text": "أَرْنَا",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -4625,14 +4625,19 @@
           "text": "ءَأَعْجَمِيٌّ",
           "imlaei_base": "أأعجمي",
           "diff_applied": true,
+          "usul_tags": [
+            "tahqiq_hamzatayn"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ءَأَعْجَمِيٌّ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "tahqiq_hamzatayn"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -5075,7 +5080,7 @@
               "text": "ثَمَرَتٍ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },

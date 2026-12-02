@@ -646,14 +646,19 @@
           "text": "بَعْدِيَ",
           "imlaei_base": "بعدي",
           "diff_applied": true,
+          "usul_tags": [
+            "ya_idafah_fath"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "بَعْدِيَ",
               "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
+              "usul_tags": [
+                "ya_idafah_fath"
+              ],
+              "status": "verified"
             }
           ]
         },
@@ -905,7 +910,7 @@
               "text": "مُتِمٌّ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -922,7 +927,7 @@
               "text": "نُّورَهُۥ",
               "condition": "always",
               "usul_tags": [],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
