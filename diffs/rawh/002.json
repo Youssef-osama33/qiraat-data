@@ -2031,28 +2031,6 @@
       "reviewer_notes": "(فِيهُمَا إِثمٌ) بضم الهاء ومد المنفصل حركتين"
     },
     {
-      "loc": "2:219:7",
-      "op": "replace",
-      "category": "usul",
-      "base_text": "إِثْمٌ",
-      "variants": [
-        {
-          "text": "إِثمٌ",
-          "condition": "always",
-          "usul_tags": [
-            "ha_damir_damm"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "durrah",
-        "bayt_number": 11,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(فِيهُمَا إِثمٌ) بضم الهاء ومد المنفصل حركتين"
-    },
-    {
       "loc": "2:220:20",
       "op": "feature_only",
       "category": "farsh",
@@ -2674,15 +2652,13 @@
     {
       "loc": "2:265:13",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "بِرَبْوَةٍ",
       "variants": [
         {
           "text": "برُبوةٍ",
           "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {

@@ -933,16 +933,14 @@
     },
     {
       "loc": "3:112:28",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "ٱلْأَنۢبِيَآءَ",
       "variants": [
         {
-          "text": "ٱلْأَنۢبِيَآءَ",
+          "text": "الأنبياء",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -1346,7 +1344,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "ya_idafah_fath"
           ]
         }
@@ -1510,14 +1507,14 @@
     {
       "loc": "3:181:16",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلْأَنۢبِيَآءَ",
       "variants": [
         {
           "text": "ٱلْأَنۢبِيَآءَ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],

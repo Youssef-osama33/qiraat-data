@@ -9059,17 +9059,26 @@
           "imlaei_base": "بضياء",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "بِضِيَآءٍ ۖ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
               "text": "بِضِيَآءٍ ۖ",
               "condition": "always",
               "usul_tags": [
-                "naql",
                 "sakt"
               ],
               "status": "draft"

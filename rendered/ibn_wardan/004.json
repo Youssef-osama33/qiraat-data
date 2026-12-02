@@ -3541,22 +3541,7 @@
           "loc": "4:18:13",
           "text": "تُبْتُ",
           "imlaei_base": "تبت",
-          "diff_applied": true,
-          "usul_tags": [
-            "naql"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "تُبْتُ",
-              "condition": "always",
-              "usul_tags": [
-                "naql"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 14,
@@ -10992,7 +10977,6 @@
           "imlaei_base": "أيديهم",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
             "meem_jam_silah"
           ],
           "variants": [
@@ -11002,7 +10986,6 @@
               "text": "أيديهِمُ",
               "condition": "always",
               "usul_tags": [
-                "naql",
                 "meem_jam_silah"
               ],
               "status": "draft"
@@ -25977,16 +25960,16 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "naql"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "naql"
+                "farsh"
               ],
               "status": "draft"
             }

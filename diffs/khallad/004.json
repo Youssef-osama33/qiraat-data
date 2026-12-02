@@ -1513,14 +1513,33 @@
     {
       "loc": "4:155:8",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلْأَنۢبِيَآءَ",
       "variants": [
         {
           "text": "الأنبياء",
           "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الأنبياء) بياء مفتوحة بعد الباء ومد المتصل 6 حركات دون سكت أو نقل"
+    },
+    {
+      "loc": "4:155:8",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "ٱلْأَنۢبِيَآءَ",
+      "variants": [
+        {
+          "text": "ٱلْأَنۢبِيَآءَ",
+          "condition": "always",
           "usul_tags": [
-            "naql",
             "sakt"
           ]
         }
@@ -1531,7 +1550,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(الأنبياء) بياء مفتوحة بعد الباء ومد المتصل 6 حركات دون سكت أو نقل | (الأنبياء) بياء مفتوحة بعد الباء ومد المتصل 6 حركات مع السكت على اللام الساكنة"
+      "reviewer_notes": "(الأنبياء) بياء مفتوحة بعد الباء ومد المتصل 6 حركات مع السكت على اللام الساكنة"
     },
     {
       "loc": "4:159:13",

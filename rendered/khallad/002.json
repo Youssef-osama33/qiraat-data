@@ -42442,19 +42442,25 @@
           "imlaei_base": "بربوة",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
               "category": "usul",
+              "op": "feature_only",
+              "text": "بِرَبْوَةٍ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            },
+            {
+              "category": "farsh",
               "op": "replace",
               "text": "برُبوةٍ",
               "condition": "always",
-              "usul_tags": [
-                "sakt",
-                "naql"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

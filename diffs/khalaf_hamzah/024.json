@@ -539,16 +539,15 @@
     },
     {
       "loc": "24:36:2",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "بُيُوتٍ",
       "variants": [
         {
-          "text": "بِيُوتٍ",
+          "text": "بُيُوتٍ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -558,7 +557,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(بِيُوتٍ أَذِنَ) بكسر الباء مع السكت على نون التنوين الساكنة قبل الهمزة | (بِيُوتٍ أَذِنَ) بكسر الباء وتحقيق الهمزة دون سكت أو نقل"
+      "reviewer_notes": "(بِيُوتٍ أَذِنَ) بكسر الباء مع السكت على نون التنوين الساكنة قبل الهمزة"
+    },
+    {
+      "loc": "24:36:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بُيُوتٍ",
+      "variants": [
+        {
+          "text": "بِيُوتٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِيُوتٍ أَذِنَ) بكسر الباء وتحقيق الهمزة دون سكت أو نقل"
     },
     {
       "loc": "24:36:14",

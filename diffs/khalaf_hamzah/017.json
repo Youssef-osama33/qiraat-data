@@ -789,16 +789,15 @@
     },
     {
       "loc": "17:92:7",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "كِسَفًا",
       "variants": [
         {
-          "text": "كِسْفاً",
+          "text": "كِسَفًا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -808,7 +807,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(كِسْفاً أَوْ) بإسكان السين مع السكت على الساكن قبل الهمزة | (كِسْفاً أَوْ) بإسكان السين وتحقيق الهمزة دون سكت أو نقل"
+      "reviewer_notes": "(كِسْفاً أَوْ) بإسكان السين مع السكت على الساكن قبل الهمزة"
+    },
+    {
+      "loc": "17:92:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "كِسَفًا",
+      "variants": [
+        {
+          "text": "كِسْفاً",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(كِسْفاً أَوْ) بإسكان السين وتحقيق الهمزة دون سكت أو نقل"
     },
     {
       "loc": "17:94:6",

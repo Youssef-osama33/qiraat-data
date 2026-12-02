@@ -25603,17 +25603,23 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
             "sakt"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "الأنبياء",
               "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "ٱلْأَنۢبِيَآءَ",
+              "condition": "always",
               "usul_tags": [
-                "naql",
                 "sakt"
               ],
               "status": "draft"

@@ -281,28 +281,6 @@
       "reviewer_notes": "(عليهِمُ) بكسر الهاء وصلة الميم"
     },
     {
-      "loc": "4:18:13",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "تُبْتُ",
-      "variants": [
-        {
-          "text": "تُبْتُ",
-          "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "durrah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(تُبْتُ لاَنَ) بالنقل وقصر البدل"
-    },
-    {
       "loc": "4:18:14",
       "op": "replace",
       "category": "usul",
@@ -894,7 +872,6 @@
           "text": "أيديهِمُ",
           "condition": "always",
           "usul_tags": [
-            "naql",
             "meem_jam_silah"
           ]
         }
@@ -2064,14 +2041,14 @@
     {
       "loc": "4:155:8",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلْأَنۢبِيَآءَ",
       "variants": [
         {
           "text": "ٱلْأَنۢبِيَآءَ",
           "condition": "always",
           "usul_tags": [
-            "naql"
+            "farsh"
           ]
         }
       ],

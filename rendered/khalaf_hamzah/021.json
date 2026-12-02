@@ -3078,17 +3078,23 @@
           "imlaei_base": "هزوا",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
             "sakt"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "هُزْؤًا",
               "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "هُزُوًا",
+              "condition": "always",
               "usul_tags": [
-                "naql",
                 "sakt"
               ],
               "status": "draft"

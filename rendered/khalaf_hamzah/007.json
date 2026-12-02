@@ -21321,17 +21321,23 @@
           "imlaei_base": "معذرة",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
             "sakt"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "مَعْذِرَةٌ",
               "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "مَعْذِرَةً",
+              "condition": "always",
               "usul_tags": [
-                "naql",
                 "sakt"
               ],
               "status": "draft"

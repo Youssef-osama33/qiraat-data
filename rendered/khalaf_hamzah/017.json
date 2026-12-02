@@ -10162,19 +10162,25 @@
           "imlaei_base": "كسفا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
               "category": "usul",
+              "op": "feature_only",
+              "text": "كِسَفًا",
+              "condition": "always",
+              "usul_tags": [
+                "sakt"
+              ],
+              "status": "draft"
+            },
+            {
+              "category": "farsh",
               "op": "replace",
               "text": "كِسْفاً",
               "condition": "always",
-              "usul_tags": [
-                "sakt",
-                "naql"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

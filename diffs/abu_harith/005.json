@@ -67,28 +67,6 @@
       "reviewer_notes": "(جآء أحد) بتحقيق الهمزتين وفتح الألف ومدها 4 حركات"
     },
     {
-      "loc": "5:6:34",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "أَوْ",
-      "variants": [
-        {
-          "text": "أَوْ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(أَوْ لَمَسْتُمُ) بحذف الألف بعد اللام"
-    },
-    {
       "loc": "5:6:35",
       "op": "replace",
       "category": "farsh",
@@ -569,20 +547,18 @@
     {
       "loc": "5:45:9",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَٱلْأَنفَ",
       "variants": [
         {
           "text": "والأنفُ",
           "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 225,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -591,20 +567,18 @@
     {
       "loc": "5:45:11",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَٱلْأُذُنَ",
       "variants": [
         {
           "text": "والأُذُنُ",
           "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 225,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

@@ -2737,16 +2737,15 @@
     },
     {
       "loc": "2:265:13",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "بِرَبْوَةٍ",
       "variants": [
         {
-          "text": "برُبوةٍ",
+          "text": "بِرَبْوَةٍ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -2756,7 +2755,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(برُبوةٍ أصابها) : بضم الراء والسكت على الساكن قبل الهمز | (برُبوةٍ أصابها) : بضم الراء وتحقيق الهمزة دون سكت أو نقل"
+      "reviewer_notes": "(برُبوةٍ أصابها) : بضم الراء والسكت على الساكن قبل الهمز"
+    },
+    {
+      "loc": "2:265:13",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بِرَبْوَةٍ",
+      "variants": [
+        {
+          "text": "برُبوةٍ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(برُبوةٍ أصابها) : بضم الراء وتحقيق الهمزة دون سكت أو نقل"
     },
     {
       "loc": "2:266:13",

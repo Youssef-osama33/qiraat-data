@@ -8851,7 +8851,6 @@
           "imlaei_base": "يومئذ",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -8861,7 +8860,6 @@
               "text": "يَوْمَئِذٍ",
               "condition": "always",
               "usul_tags": [
-                "naql",
                 "ya_idafah_fath"
               ],
               "status": "draft"
@@ -8873,24 +8871,7 @@
           "loc": "11:66:14",
           "text": "إِنَّ",
           "imlaei_base": "إن",
-          "diff_applied": true,
-          "usul_tags": [
-            "naql",
-            "ya_idafah_fath"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "إِنَّ",
-              "condition": "always",
-              "usul_tags": [
-                "naql",
-                "ya_idafah_fath"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 15,

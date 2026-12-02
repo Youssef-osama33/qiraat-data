@@ -241,16 +241,15 @@
     },
     {
       "loc": "25:41:6",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "هُزُوًا",
       "variants": [
         {
-          "text": "هُزْؤًا",
+          "text": "هُزُوًا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -260,7 +259,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(هُزْؤًا أَهَذَا) بإسكان الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة (أهذا) مع السكت على الساكن قبلها | (هُزْؤًا أَهَذَا) بإسكان الزاي وبعدها همزة منونة بالفتح وتحقيق همزة (أهذا) دون سكت أو نقل"
+      "reviewer_notes": "(هُزْؤًا أَهَذَا) بإسكان الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة (أهذا) مع السكت على الساكن قبلها"
+    },
+    {
+      "loc": "25:41:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "هُزُوًا",
+      "variants": [
+        {
+          "text": "هُزْؤًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُزْؤًا أَهَذَا) بإسكان الزاي وبعدها همزة منونة بالفتح وتحقيق همزة (أهذا) دون سكت أو نقل"
     },
     {
       "loc": "25:43:4",

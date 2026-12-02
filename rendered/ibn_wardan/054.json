@@ -361,7 +361,22 @@
           "loc": "54:6:8",
           "text": "نُّكُرٍ",
           "imlaei_base": "نكر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "ikhfa_ghayn_kha"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "نُّكُرٍ",
+              "condition": "always",
+              "usul_tags": [
+                "ikhfa_ghayn_kha"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -370,7 +385,7 @@
       "kufi_ayahs": [
         7
       ],
-      "text_uthmani": "خُشَّعًا أَبْصَارُهُمُ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
+      "text_uthmani": "خُشَّعًا أَبْصَـٰرُهُمْ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
       "words": [
         {
           "w": 1,
@@ -382,26 +397,9 @@
         {
           "w": 2,
           "loc": "54:7:2",
-          "text": "أَبْصَارُهُمُ",
+          "text": "أَبْصَـٰرُهُمْ",
           "imlaei_base": "أبصارهم",
-          "diff_applied": true,
-          "usul_tags": [
-            "naql",
-            "ikhfa_ghayn_kha"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "replace",
-              "text": "أَبْصَارُهُمُ",
-              "condition": "always",
-              "usul_tags": [
-                "naql",
-                "ikhfa_ghayn_kha"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,

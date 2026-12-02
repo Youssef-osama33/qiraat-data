@@ -71,20 +71,18 @@
     {
       "loc": "43:5:5",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَن",
       "variants": [
         {
           "text": "إِن",
           "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 225,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -202,16 +200,15 @@
     },
     {
       "loc": "43:24:1",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "قَـٰلَ",
       "variants": [
         {
-          "text": "قُلْ",
+          "text": "قَـٰلَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -221,7 +218,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(قُلْ أَوَلَوْ) بضم القاف وإسكان اللام مع السكت عليها وحذف الألف | (قُلْ أَوَلَوْ) بضم القاف وإسكان اللام وحذف الألف وتحقيق الهمزة دون سكت أو نقل"
+      "reviewer_notes": "(قُلْ أَوَلَوْ) بضم القاف وإسكان اللام مع السكت عليها وحذف الألف"
+    },
+    {
+      "loc": "43:24:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قَـٰلَ",
+      "variants": [
+        {
+          "text": "قُلْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قُلْ أَوَلَوْ) بضم القاف وإسكان اللام وحذف الألف وتحقيق الهمزة دون سكت أو نقل"
     },
     {
       "loc": "43:29:6",

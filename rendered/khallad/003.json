@@ -15041,17 +15041,26 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "naql",
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "ٱلْأَنۢبِيَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "naql",
                 "sakt"
               ],
               "status": "draft"
@@ -21748,7 +21757,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -21759,7 +21767,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "ya_idafah_fath"
               ],
               "status": "draft"
@@ -24725,7 +24732,7 @@
           "diff_applied": true,
           "usul_tags": [
             "sakt",
-            "naql"
+            "farsh"
           ],
           "variants": [
             {
@@ -24734,8 +24741,17 @@
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "sakt"
+              ],
+              "status": "draft"
+            },
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "ٱلْأَنۢبِيَآءَ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
               ],
               "status": "draft"
             }

@@ -1756,14 +1756,33 @@
     {
       "loc": "7:164:15",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مَعْذِرَةً",
       "variants": [
         {
           "text": "مَعْذِرَةٌ",
           "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَعْذِرَةٌ إِلَى) بتفخيم الراء ورفع التاء دون سكت أو نقل"
+    },
+    {
+      "loc": "7:164:15",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "مَعْذِرَةً",
+      "variants": [
+        {
+          "text": "مَعْذِرَةً",
+          "condition": "always",
           "usul_tags": [
-            "naql",
             "sakt"
           ]
         }
@@ -1774,7 +1793,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(مَعْذِرَةٌ إِلَى) بتفخيم الراء ورفع التاء دون سكت أو نقل | (مَعْذِرَةٌ إِلَى) بتفخيم الراء ورفع التاء والسكت على الساكن قبل الهمزة"
+      "reviewer_notes": "(مَعْذِرَةٌ إِلَى) بتفخيم الراء ورفع التاء والسكت على الساكن قبل الهمزة"
     },
     {
       "loc": "7:167:1",

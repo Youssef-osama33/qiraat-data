@@ -488,8 +488,7 @@
           "text": "وَجَنَّـٰتٍۢ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "naql"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -708,20 +707,18 @@
     {
       "loc": "26:197:4",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ءَايَةً",
       "variants": [
         {
           "text": "ءَايَةٌ",
           "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 225,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

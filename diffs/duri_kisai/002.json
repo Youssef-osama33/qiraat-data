@@ -3026,20 +3026,18 @@
     {
       "loc": "2:265:13",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "بِرَبْوَةٍ",
       "variants": [
         {
           "text": "برُبوةٍ",
           "condition": "always",
-          "usul_tags": [
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 225,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -3247,8 +3245,7 @@
           "text": "كَفَّارٍ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "naql"
+            "imalah"
           ]
         }
       ],

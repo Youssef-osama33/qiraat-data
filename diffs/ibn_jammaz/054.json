@@ -71,16 +71,15 @@
       "reviewer_notes": "(الدَّاعِى) بإثبات ياء ساكنة بعد العين تمد حركتين"
     },
     {
-      "loc": "54:7:2",
-      "op": "replace",
+      "loc": "54:6:8",
+      "op": "feature_only",
       "category": "usul",
-      "base_text": "أَبْصَـٰرُهُمْ",
+      "base_text": "نُّكُرٍ",
       "variants": [
         {
-          "text": "أَبْصَارُهُمُ",
+          "text": "نُّكُرٍ",
           "condition": "always",
           "usul_tags": [
-            "naql",
             "ikhfa_ghayn_kha"
           ]
         }

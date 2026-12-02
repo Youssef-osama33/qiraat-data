@@ -6965,8 +6965,7 @@
           "imlaei_base": "وجنات",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "naql"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -6975,8 +6974,7 @@
               "text": "وَجَنَّـٰتٍۢ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "naql"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -10221,18 +10219,13 @@
           "text": "ءَايَةٌ",
           "imlaei_base": "آية",
           "diff_applied": true,
-          "usul_tags": [
-            "naql"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "ءَايَةٌ",
               "condition": "always",
-              "usul_tags": [
-                "naql"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
