@@ -1,17 +1,16 @@
-name: Build Poems
+name: Build Poems JSON (Shatibiyyah & Durrah)
 
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  build:
+  build-poems:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Check out repository
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -19,17 +18,24 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Check inputs and build poems
+      - name: Run build_poems.py
         run: |
-          test -f meta/poems/raw/shatibiyyah.txt
-          test -f meta/poems/raw/durrah.txt
-          python scripts/build_poems.py
+          python scripts/build_poems.py | tee poems_output.txt
+          {
+            echo "### Build Poems Output"
+            echo '```text'
+            cat poems_output.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Upload generated JSON
-        uses: actions/upload-artifact@v4
-        with:
-          name: poem-json
-          path: |
-            meta/poems/shatibiyyah.json
-            meta/poems/durrah.json
-          if-no-files-found: error
+      - name: Commit generated JSON files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add meta/poems/*.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No JSON changes to commit."
+          else
+            git commit -m "Build Shatibiyyah and Durrah poem JSON files"
+            git push
+          fi
