@@ -1,0 +1,48 @@
+name: Import 12 Remaining Riwayat (Surahs 002-077)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-12-riwayat:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Remove redundant empty hafs_asim mirror and import 12 riwayat
+        run: |
+          rm -rf diffs/hafs_asim rendered/hafs_asim
+          python scripts/import_quranpedia_qiraat.py --summary-md import_12_report.md
+          python scripts/link_evidence.py --summary-md evidence_report.md
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+          {
+            cat import_12_report.md
+            echo ""
+            cat evidence_report.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit updated corpus
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A diffs/ rendered/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Populate surahs 002-077 for 12 remaining riwayat from Quranpedia qiraat.json.gz and link evidence"
+            git push
+          fi
