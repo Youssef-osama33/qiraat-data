@@ -14,12 +14,6 @@
       font-display: swap;
     }
 
-    @font-face {
-      font-family: "surah-name-v4-color";
-      src: url("https://fonts.quran.ws/assets/fonts/surah-name-v4-color.ttf") format("truetype");
-      font-display: swap;
-    }
-
     /* الوضع النهاري (افتراضي بطابع المصحف الورقي) */
     :root,
     [data-theme="light"] {
@@ -333,8 +327,9 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      gap: 0.75rem;
       margin: 0.25rem auto 1rem;
-      padding: 0.45rem 1.25rem;
+      padding: 0.5rem 1.35rem;
       border: 1px solid var(--border);
       border-radius: 12px;
       background: var(--surface-2);
@@ -342,19 +337,19 @@
       text-align: center;
     }
 
-    .surah-calligraphy {
-      font-family: "surah-name-v4-color", var(--mushaf-font);
-      font-size: 2.35rem;
-      line-height: 1.35;
-      color: var(--text);
-      font-feature-settings: "liga" 1, "clig" 1;
+    .surah-ornament {
+      color: var(--c-usul);
+      font-size: 1.05rem;
+      opacity: 0.85;
+      user-select: none;
     }
 
-    .surah-fallback {
-      font-family: var(--mushaf-font);
-      font-size: 1.75rem;
+    .surah-title-ar {
+      font-family: "Amiri Quran", var(--mushaf-font);
+      font-size: 1.8rem;
       line-height: 1.5;
-      color: var(--c-usul);
+      color: var(--text);
+      font-weight: 400;
     }
 
     .basmalah {
@@ -894,7 +889,8 @@
             <th>حفص (الأصل)</th>
             <th>الرواية</th>
             <th>العلامات</th>
-            <th>التفاصيل والشاهد من المتن</th>
+            <th>التفاصيل</th>
+            <th>الشاهد من المتن</th>
           </tr>
         </thead>
         <tbody id="diffTableBody"></tbody>
@@ -997,6 +993,7 @@
       madd_munfasil_qasr:       { label: "قصر المنفصل",              symbol: "ق", kind: "arab", group: "usul" },
       ikhfa_ghayn_kha:          { label: "إخفاء عند غ/خ",            symbol: "خ", kind: "arab", group: "usul" },
       ha_damir_damm:            { label: "ضم هاء الضمير",            symbol: "ﹸ", kind: "arab", group: "usul" },
+      ha_damir_iskan:           { label: "إسكان هاء الضمير",         symbol: "ْ", kind: "arab", group: "usul" },
       ha_meem_damm_before_sakin:{ label: "ضم الهاء والميم",          symbol: "ﹸ", kind: "arab", group: "usul" },
       meem_kasr_before_sakin:   { label: "كسر الميم قبل ساكن",       symbol: "ﹺ", kind: "arab", group: "usul" },
       ya_zawaid_ithbat:         { label: "إثبات ياء زائدة",          symbol: "ى", kind: "arab", group: "usul" },
@@ -1005,6 +1002,7 @@
     };
 
     const AUDIT_PRESETS = [
+      { value: "farsh_fix", label: "فرش / تصحيح نص الكلمة (✦ — replace)", op: "replace", cat: "farsh", tag: "" },
       { value: "idgham_kabir", label: "إدغام كبير (ﹼ — feature_only)", op: "feature_only", cat: "usul", tag: "idgham_kabir" },
       { value: "sakt_al", label: "سكت على ال (س — feature_only)", op: "feature_only", cat: "usul", tag: "sakt_al" },
       { value: "sakt_mafsul", label: "سكت الساكن المفصول (س — feature_only)", op: "feature_only", cat: "usul", tag: "sakt_mafsul" },
@@ -1017,8 +1015,7 @@
       { value: "tashil", label: "تسهيل الهمز (● — feature_only)", op: "feature_only", cat: "usul", tag: "tashil" },
       { value: "naql", label: "نقل حركة الهمز (ن — replace)", op: "replace", cat: "usul", tag: "naql" },
       { value: "ibdal", label: "إبدال الهمز (ء — replace)", op: "replace", cat: "usul", tag: "ibdal" },
-      { value: "meem_jam_silah", label: "صلة ميم الجمع (ۥ — replace)", op: "replace", cat: "usul", tag: "meem_jam_silah" },
-      { value: "farsh_fix", label: "فرش / تصحيح نص الكلمة (✦ — replace)", op: "replace", cat: "farsh", tag: "" }
+      { value: "meem_jam_silah", label: "صلة ميم الجمع (ۥ — replace)", op: "replace", cat: "usul", tag: "meem_jam_silah" }
     ];
 
     const savedPrefs = (() => {
@@ -1037,8 +1034,7 @@
       fontSize: 2.1,
       theme: savedPrefs.theme === "dark" ? "dark" : "light",
       fontKey: FONT_STACKS[savedPrefs.fontKey] ? savedPrefs.fontKey : "digitalkhatt",
-      hiddenGroups: new Set(),
-      surahNameFontReady: false
+      hiddenGroups: new Set()
     };
 
     const jsonCache = new Map();
@@ -1069,6 +1065,12 @@
         .trim();
     }
 
+    function formatReviewerNote(raw) {
+      const note = String(raw || "").trim();
+      if (!note || /^Auto-extracted draft from Quranpedia/i.test(note)) return "";
+      return note;
+    }
+
     function savePrefs() {
       try {
         localStorage.setItem(PREFS_STORAGE_KEY, JSON.stringify({
@@ -1086,26 +1088,6 @@
 
     function applyFont() {
       document.documentElement.style.setProperty("--mushaf-font", FONT_STACKS[state.fontKey]);
-    }
-
-    async function probeSurahNameFont() {
-      if (!document.fonts || !document.fonts.load) return;
-      try {
-        const loaded = await document.fonts.load('2rem "surah-name-v4-color"');
-        if (loaded && loaded.length > 0 && document.fonts.check('2rem "surah-name-v4-color"')) {
-          state.surahNameFontReady = true;
-          updateSurahBanners();
-        }
-      } catch {}
-    }
-
-    function updateSurahBanners() {
-      document.querySelectorAll(".surah-banner[data-surah-id]").forEach(el => {
-        const sid = Number(el.dataset.surahId);
-        el.innerHTML = state.surahNameFontReady
-          ? `<span class="surah-calligraphy" aria-label="سورة ${escapeHtml(getSurahName(sid))}">surah${pad3(sid)}</span>`
-          : `<span class="surah-fallback">سورة ${escapeHtml(getSurahName(sid))}</span>`;
-      });
     }
 
     function showToast(msg) {
@@ -1258,7 +1240,7 @@
       if (!allowLookupBtn) return "";
       return `
         <div class="bayt-pending">
-          <span>الشاهد (${escapeHtml(res.poemLabel)}): بانتظار إسناد رقم البيت</span>
+          <span>الشاهد من المتن (${escapeHtml(res.poemLabel)}): --</span>
           <button type="button" class="open-poem-lookup" data-poem="${escapeHtml(res.poemId)}" style="padding:0.2rem 0.55rem;font-size:0.76rem;">بحث في ${escapeHtml(res.poemLabel)}</button>
         </div>
       `;
@@ -1418,10 +1400,6 @@
           .map(q => q.entry.loc)
       );
 
-      const bannerContent = state.surahNameFontReady
-        ? `<span class="surah-calligraphy" aria-label="سورة ${escapeHtml(getSurahName(surahId))}">surah${pad3(surahId)}</span>`
-        : `<span class="surah-fallback">سورة ${escapeHtml(getSurahName(surahId))}</span>`;
-
       const card = document.createElement("article");
       card.className = "mushaf-card";
       card.innerHTML = `
@@ -1433,7 +1411,11 @@
             ${riwayaId !== "hafs" ? `<span class="badge">المدخلات: <strong>${entries.length}</strong></span>` : ""}
           </div>
         </div>
-        <div class="surah-banner" data-surah-id="${Number(surahId)}">${bannerContent}</div>
+        <div class="surah-banner">
+          <span class="surah-ornament" aria-hidden="true">❖</span>
+          <span class="surah-title-ar">سورة ${escapeHtml(getSurahName(surahId))}</span>
+          <span class="surah-ornament" aria-hidden="true">❖</span>
+        </div>
         ${Number(surahId) !== 1 ? `<div class="basmalah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>` : ""}
         <div class="mushaf-text"></div>
       `;
@@ -1722,6 +1704,7 @@
             }).join("");
 
             const evidenceBlock = renderEvidenceHtml(e.evidence, meta.poemId, true);
+            const cleanNote = formatReviewerNote(e.reviewer_notes);
 
             return `
               <div class="diff-entry">
@@ -1734,7 +1717,7 @@
                   <span><strong>حفص (الأصل):</strong> <span class="quran-cell">${escapeHtml(e.base_text || hafsWord)}</span></span>
                 </div>
                 ${variantsHtml}
-                ${e.reviewer_notes ? `<p style="color:var(--muted);margin-top:0.3rem;">${escapeHtml(e.reviewer_notes)}</p>` : ""}
+                ${cleanNote ? `<p style="color:var(--muted);margin-top:0.3rem;">${escapeHtml(cleanNote)}</p>` : ""}
                 ${evidenceBlock}
               </div>
             `;
@@ -1910,14 +1893,15 @@
           const tagsHtml = item.sigs.length
             ? item.sigs.map(s => `<span class="tag" style="border-color:${getGroupColor(s.group)};color:${getGroupColor(s.group)}"><strong>${escapeHtml(s.symbol)}</strong> ${escapeHtml(s.label)}</span>`).join(" ")
             : `<span style="color:var(--muted);font-size:0.78rem;">موافق لحفص</span>`;
-          const note = item.hits.map(h => h.reviewer_notes).filter(Boolean).join(" | ");
+          const note = item.hits.map(h => formatReviewerNote(h.reviewer_notes)).filter(Boolean).join(" | ");
           const baytsHtml = item.hits.map(h => renderEvidenceHtml(h.evidence, item.meta.poemId, false)).join("");
           return `
             <tr style="${isDiff ? "background:var(--c-usul-bg);" : ""}">
               <td><strong>${escapeHtml(item.meta.name)}</strong></td>
               <td class="quran-cell">${escapeHtml(item.word)}</td>
               <td>${tagsHtml}</td>
-              <td style="color:var(--muted);font-size:0.8rem;">${escapeHtml(note)}${baytsHtml}</td>
+              <td style="color:var(--muted);font-size:0.8rem;">${note ? escapeHtml(note) : "--"}</td>
+              <td style="color:var(--muted);font-size:0.8rem;">${baytsHtml || "--"}</td>
             </tr>
           `;
         }).join("");
@@ -1927,7 +1911,7 @@
             <h4 style="margin-bottom:0.55rem;font-size:0.88rem;">مقارنة الموضع <code>${escapeHtml(loc)}</code> في الـ 20 رواية</h4>
             <table>
               <thead>
-                <tr><th>الرواية</th><th>الكلمة</th><th>العلامات</th><th>التفاصيل والشاهد</th></tr>
+                <tr><th>الرواية</th><th>الكلمة</th><th>العلامات</th><th>التفاصيل</th><th>الشاهد من المتن</th></tr>
               </thead>
               <tbody>${rows}</tbody>
             </table>
@@ -2008,7 +1992,7 @@
       tbody.innerHTML = "";
 
       if (filtered.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;color:var(--muted);">لا توجد فروق ضمن هذا التصنيف.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--muted);">لا توجد فروق ضمن هذا التصنيف.</td></tr>`;
         return;
       }
 
@@ -2018,6 +2002,7 @@
         const sigs = classifyWordSignals(riwayaId, vText, [e]);
         const tagsHtml = sigs.map(s => `<span class="tag" style="border-color:${getGroupColor(s.group)};color:${getGroupColor(s.group)}"><strong>${escapeHtml(s.symbol)}</strong> ${escapeHtml(s.label)}</span>`).join(" ");
         const baytHtml = renderEvidenceHtml(e.evidence, meta.poemId, false);
+        const cleanNote = formatReviewerNote(e.reviewer_notes);
 
         const tr = document.createElement("tr");
         tr.innerHTML = `
@@ -2025,10 +2010,8 @@
           <td class="quran-cell">${escapeHtml(e.base_text || "")}</td>
           <td class="quran-cell">${escapeHtml(vText)}</td>
           <td>${tagsHtml}</td>
-          <td style="color:var(--muted);">
-            <div>${escapeHtml(e.reviewer_notes || "")}</div>
-            ${baytHtml}
-          </td>
+          <td style="color:var(--muted);">${cleanNote ? escapeHtml(cleanNote) : "--"}</td>
+          <td style="color:var(--muted);">${baytHtml || "--"}</td>
         `;
         tr.addEventListener("click", () => {
           focusWord(0, e.loc);
@@ -2095,7 +2078,6 @@
       readUrlState();
       applyTheme();
       applyFont();
-      probeSurahNameFont();
 
       const surahSel = document.getElementById("surahSelect");
       const r1Sel = document.getElementById("riwayaSelect");
