@@ -14,7 +14,6 @@
       font-display: swap;
     }
 
-    /* الوضع النهاري (افتراضي بطابع المصحف الورقي) */
     :root,
     [data-theme="light"] {
       --bg: #f6f4ee;
@@ -32,7 +31,6 @@
       --card-shadow: 0 4px 20px rgba(24, 28, 36, 0.05);
       --bayt-bg: #faf6ec;
 
-      /* ألوان دلالية عالية التباين للأبواب وعلامات الضبط */
       --c-farsh: #c81e1e;
       --c-farsh-bg: rgba(200, 30, 30, 0.09);
       --c-farsh-text: #9b1c1c;
@@ -69,7 +67,6 @@
       --mushaf-size: 2.1rem;
     }
 
-    /* الوضع الليلي */
     [data-theme="dark"] {
       --bg: #090c12;
       --surface: #111622;
@@ -240,7 +237,6 @@
       align-items: center;
     }
 
-    /* مفتاح علامات الضبط والأبواب */
     .legend-bar {
       display: flex;
       flex-wrap: wrap;
@@ -287,7 +283,6 @@
 
     .rule-chip.off { opacity: 0.36; text-decoration: line-through; }
 
-    /* لوحات المصحف */
     .grid-panels {
       display: grid;
       grid-template-columns: 1fr;
@@ -375,7 +370,6 @@
       line-height: 2.35;
     }
 
-    /* الكلمة مع علامة الضبط العائمة فوقها (س، ◆، ◐، ◇، ●، ﹼ...) بدون صناديق كلام */
     ruby.q-word {
       ruby-position: over;
       ruby-align: center;
@@ -471,7 +465,6 @@
       user-select: none;
     }
 
-    /* بطاقة البيت الشعري (الشاطبية والدرة) */
     .bayt-card {
       margin-top: 0.55rem;
       padding: 0.65rem 0.9rem;
@@ -535,7 +528,6 @@
       border-radius: 8px;
     }
 
-    /* صندوق تفاصيل الكلمة */
     .inspector {
       margin-top: 1.1rem;
       background: var(--surface);
@@ -620,7 +612,6 @@
       padding: 0.7rem;
     }
 
-    /* حاشية الصفحة المجمّعة بالأبواب */
     .footnotes-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -662,7 +653,6 @@
     .fn-chip:hover { border-color: var(--box-color, var(--c-usul)); }
     .fn-chip .q-mini { font-family: var(--mushaf-font); font-size: 1.2rem; color: var(--text); }
 
-    /* متصفح المتون المنبثق */
     .poems-drawer {
       margin-bottom: 1rem;
       background: var(--surface);
@@ -780,7 +770,6 @@
       </div>
     </header>
 
-    <!-- متصفح وباحث الشاطبية والدرة -->
     <section id="poemsDrawer" class="poems-drawer hidden">
       <div class="section-head" style="margin-bottom:0.65rem;">
         <h3>البحث في متني الشاطبية والدرة</h3>
@@ -799,7 +788,7 @@
 
     <section class="controls">
       <div class="field">
-        <label for="surahSelect">السورة (38 سورة)</label>
+        <label for="surahSelect" id="surahSelectLabel">السورة (114 سورة)</label>
         <div class="surah-nav">
           <button id="prevSurahBtn" type="button" title="السورة السابقة">‹</button>
           <select id="surahSelect"></select>
@@ -852,7 +841,6 @@
 
     <section id="footnotesGrid" class="footnotes-grid hidden"></section>
 
-    <!-- شواهد السورة المجمّعة من الشاطبية والدرة -->
     <section id="surahEvidenceWrap" class="card-section hidden">
       <div class="section-head">
         <h3 id="surahEvidenceTitle">شواهد السورة من الشاطبية والدرة</h3>
@@ -910,7 +898,7 @@
       amiri: '"Amiri Quran", serif'
     };
 
-    const SURAHS = [
+    let SURAHS = [
       [1, "الفاتحة"], [78, "النبأ"], [79, "النازعات"], [80, "عبس"], [81, "التكوير"],
       [82, "الانفطار"], [83, "المطففين"], [84, "الانشقاق"], [85, "البروج"], [86, "الطارق"],
       [87, "الأعلى"], [88, "الغاشية"], [89, "الفجر"], [90, "البلد"], [91, "الشمس"],
@@ -954,7 +942,6 @@
       durrah: "الدرة المضية"
     };
 
-    // الأبواب ورموزها المصحفية العائمة
     const GROUPS = [
       { key: "farsh",  title: "فرش",          symbol: "✦", color: "var(--c-farsh)" },
       { key: "imalah", title: "إمالة",        symbol: "◆", color: "var(--c-imalah)" },
@@ -968,7 +955,6 @@
 
     const GROUP_PRIORITY = ["farsh", "sakt", "ishmam", "imalah", "taqlil", "idgham", "hamz", "usul"];
 
-    // خريطة كل وسم إلى علامة ضبط مصحفية واحدة (س، ◆، ◐، ◇، ●، ﹼ، ۥ، ق، ن، خ، ء، ✦)
     const TAG_CATALOG = {
       farsh:                    { label: "فرش الحروف",               symbol: "✦", kind: "geo",  group: "farsh" },
       imalah:                   { label: "إمالة كبرى",               symbol: "◆", kind: "geo",  group: "imalah" },
@@ -1024,11 +1010,11 @@
     })();
 
     const state = {
-      surahId: 83,
-      riwaya1: "khalaf_hamzah",
+      surahId: 1,
+      riwaya1: "shubah",
       riwaya2: "hafs",
       compare: false,
-      displayMode: "symbols", // symbols | colors | plain
+      displayMode: "symbols",
       auditMode: false,
       tableFilter: "all",
       fontSize: 2.1,
@@ -1143,7 +1129,17 @@
       throw lastErr;
     }
 
-    // تحميل متني الشاطبية والدرة من meta/poems/
+    async function loadSurahCatalog() {
+      try {
+        const idx = await fetchJson("text/hafs_base/index.json");
+        if (idx && Array.isArray(idx.surahs) && idx.surahs.length > 0) {
+          SURAHS = idx.surahs.map(s => [Number(s.surah_id), s.name_ar]);
+          const lbl = document.getElementById("surahSelectLabel");
+          if (lbl) lbl.textContent = `السورة (${toArabicDigits(SURAHS.length)} سورة)`;
+        }
+      } catch {}
+    }
+
     function ensurePoemsLoaded() {
       if (poemsPromise) return poemsPromise;
       poemsPromise = Promise.all(
@@ -1329,7 +1325,6 @@
         }
       }
 
-      // التقاط علامات الضبط الموجودة في النص العثماني مباشرة
       if (wordText.includes("\u06dc")) addSignal("sakt");
       if (wordText.includes("\u06ec")) addSignal("tashil");
       if (wordText.includes("\u06eb")) addSignal("ishmam");
@@ -1387,7 +1382,7 @@
       const ayahs = surahDoc.ayahs || [];
       const entries = diffDoc.entries || [];
       const diffsByLoc = indexDiffsByLoc(entries);
-      const schoolKey = surahDoc.verse_counting_school || surahDoc.school || meta.school;
+      const schoolKey = surahDoc.verse_counting_school || surahDoc.verse_count_school || surahDoc.school || meta.school;
       const schoolAr = SCHOOL_LABELS[schoolKey] || schoolKey;
 
       const groupCounts = {};
@@ -1399,6 +1394,8 @@
           .filter(q => q.riwaya_id === riwayaId && q.surah_id === Number(surahId))
           .map(q => q.entry.loc)
       );
+
+      const showBasmalah = Number(surahId) !== 1 && Number(surahId) !== 9;
 
       const card = document.createElement("article");
       card.className = "mushaf-card";
@@ -1416,7 +1413,7 @@
           <span class="surah-title-ar">سورة ${escapeHtml(getSurahName(surahId))}</span>
           <span class="surah-ornament" aria-hidden="true">❖</span>
         </div>
-        ${Number(surahId) !== 1 ? `<div class="basmalah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>` : ""}
+        ${showBasmalah ? `<div class="basmalah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>` : ""}
         <div class="mushaf-text"></div>
       `;
 
@@ -1458,7 +1455,6 @@
               const wrap = document.createElement("span");
               wrap.className = "rt-marks";
 
-              // عرض علامات الضبط فقط (س، ◆، ◐، ◇، ●، ﹼ، ۥ، ق...) بدون كلمات
               visibleSignals.slice(0, 2).forEach(sig => {
                 const mark = document.createElement("span");
                 mark.className = `rt-mark ${sig.kind}`;
@@ -1559,7 +1555,6 @@
       grid.classList.toggle("hidden", totalBoxes === 0);
     }
 
-    // تجميع كل الأبيات المستشهد بها في السورة الحالية
     function renderSurahEvidence(riwayaId, diffDoc) {
       const wrap = document.getElementById("surahEvidenceWrap");
       const listEl = document.getElementById("surahEvidenceList");
@@ -2074,7 +2069,8 @@
       }
     }
 
-    function initUI() {
+    async function initUI() {
+      await loadSurahCatalog();
       readUrlState();
       applyTheme();
       applyFont();
@@ -2084,6 +2080,7 @@
       const r2Sel = document.getElementById("riwaya2Select");
       const fontSel = document.getElementById("fontSelect");
 
+      surahSel.innerHTML = "";
       SURAHS.forEach(([id, name]) => {
         const opt = document.createElement("option");
         opt.value = id;
@@ -2116,7 +2113,6 @@
         savePrefs();
       });
 
-      // متصفح الشاطبية والدرة
       const poemsDrawer = document.getElementById("poemsDrawer");
       document.getElementById("togglePoemsBtn").addEventListener("click", async () => {
         await ensurePoemsLoaded();
@@ -2238,8 +2234,7 @@
       });
     }
 
-    initUI();
-    render();
+    initUI().then(() => render());
   </script>
 </body>
 </html>
