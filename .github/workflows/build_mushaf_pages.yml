@@ -1,0 +1,46 @@
+name: Build 604 Mushaf Pages Map
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-mushaf-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate meta/mushaf_pages.json and verify corpus
+        run: |
+          python scripts/build_mushaf_pages.py | tee pages_report.txt
+          python scripts/validate.py
+          pytest -v
+          {
+            echo "## 604 Mushaf Pages Map Generated"
+            echo '```text'
+            cat pages_report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit meta/mushaf_pages.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add meta/mushaf_pages.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Add 604-page Madinah Mushaf map (meta/mushaf_pages.json)"
+            git push
+          fi
