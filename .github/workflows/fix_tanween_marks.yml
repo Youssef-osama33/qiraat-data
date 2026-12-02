@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add text/hafs_base/ diffs/ rendered/
+          git add text/hafs_base/ diffs/ rendered/ meta/verse_counts.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
