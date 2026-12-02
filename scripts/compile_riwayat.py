@@ -92,7 +92,6 @@ def compile_surah(
     for entry in diff_doc.get("entries", []):
         entries_by_loc[entry["loc"]].append(entry)
 
-    # بناء مجموعة فواصل الآيات المعتمدة لمدرسة هذا الراوي
     end_locs: set[str] = {
         ayah["words"][-1]["loc"] for ayah in base_surah["ayahs"] if ayah["words"]
     }
@@ -102,7 +101,6 @@ def compile_surah(
         elif verse_count_school in diff["omitted_by"]:
             end_locs.discard(diff["loc"])
 
-    # معالجة حالة البسملة في الفاتحة للمدارس التي لا تعدّها آية (لا تُدمج مع الحمد لله)
     basmalah_loc = base_surah["ayahs"][0]["words"][-1]["loc"]
     has_unnumbered_basmalah = surah_id == 1 and basmalah_loc not in end_locs
     basmalah_out: dict[str, Any] | None = None
@@ -205,6 +203,7 @@ def main() -> int:
 
     RENDERED_DIR.mkdir(parents=True, exist_ok=True)
     summary: dict[str, list[int]] = {}
+    progress_by_riwaya: dict[str, dict[str, Any]] = {}
 
     for riwaya_dir in sorted(p for p in DIFFS_DIR.iterdir() if p.is_dir()):
         riwaya_id = riwaya_dir.name
@@ -216,6 +215,13 @@ def main() -> int:
         out_dir = RENDERED_DIR / riwaya_id
         out_dir.mkdir(parents=True, exist_ok=True)
         compiled_surahs: list[int] = []
+
+        r_total = 0
+        r_verified = 0
+        r_reviewed = 0
+        r_draft = 0
+        r_verified_surahs = 0
+        surah_progress: dict[str, dict[str, Any]] = {}
 
         for diff_file in sorted(riwaya_dir.glob("[0-9][0-9][0-9].json")):
             base_file = BASE_DIR / diff_file.name
@@ -230,6 +236,34 @@ def main() -> int:
                 print(f"Error: surah {surah_id} missing in meta/verse_counts.json")
                 return 1
 
+            entries = diff_doc.get("entries", [])
+            s_tot = len(entries)
+            s_ver = sum(1 for e in entries if e.get("status") == "verified")
+            s_rev = sum(1 for e in entries if e.get("status") == "reviewed")
+            s_drf = s_tot - s_ver - s_rev
+
+            if s_tot == 0:
+                s_state = "match"
+            elif s_ver == s_tot:
+                s_state = "verified"
+                r_verified_surahs += 1
+            elif s_ver > 0 or s_rev > 0:
+                s_state = "partial"
+            else:
+                s_state = "draft"
+
+            r_total += s_tot
+            r_verified += s_ver
+            r_reviewed += s_rev
+            r_draft += s_drf
+            surah_progress[str(surah_id)] = {
+                "total": s_tot,
+                "verified": s_ver,
+                "reviewed": s_rev,
+                "draft": s_drf,
+                "state": s_state,
+            }
+
             rendered = compile_surah(
                 base_surah, diff_doc, school, vc_by_surah[surah_id]
             )
@@ -239,13 +273,21 @@ def main() -> int:
                 encoding="utf-8",
             )
             compiled_surahs.append(surah_id)
-            print(
-                f"Compiled rendered/{riwaya_id}/{diff_file.name} "
-                f"(school={school}, ayahs={rendered['ayah_count']})"
-            )
 
         if compiled_surahs:
             summary[riwaya_id] = compiled_surahs
+            progress_by_riwaya[riwaya_id] = {
+                "total_entries": r_total,
+                "verified_entries": r_verified,
+                "reviewed_entries": r_reviewed,
+                "draft_entries": r_draft,
+                "verified_surahs": r_verified_surahs,
+                "surahs": surah_progress,
+            }
+            print(
+                f"Compiled {riwaya_id}: {len(compiled_surahs)} surahs "
+                f"(verified={r_verified}/{r_total})"
+            )
 
     index_payload = {
         "schema_version": "1.2.0",
@@ -256,9 +298,20 @@ def main() -> int:
         json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+
+    progress_payload = {
+        "schema_version": "1.0.0",
+        "generated_by": "scripts/compile_riwayat.py",
+        "riwayat": progress_by_riwaya,
+    }
+    (META_DIR / "review_progress.json").write_text(
+        json.dumps(progress_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
     print(
         f"\nCompiled {sum(len(v) for v in summary.values())} surah file(s) "
-        f"across {len(summary)} riwaya(t)."
+        f"across {len(summary)} riwaya(t) and updated meta/review_progress.json."
     )
     return 0
 
