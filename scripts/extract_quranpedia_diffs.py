@@ -78,6 +78,8 @@ def clean_display_word(word: str) -> str:
     s = s.replace("ي\u0670", "ى\u0670")
     # سكون مجمع الملك فهد -> سكون قياسي
     s = s.replace("\u06e1", "\u0652")
+    # إزالة رمز التنوين المتتابع في KFGQPC (ًۭ ٌۭ ٍۭ) مع الإبقاء على ميم الإقلاب الحقيقية
+    s = re.sub(r"([\u064b\u064c\u064d])\u06ed", r"\1", s)
     # إزالة أي بقايا غير قياسية من Arabic Extended-A/B
     s = re.sub(r"[\u0870-\u08ff]", "", s)
     return unicodedata.normalize("NFC", s.strip())
