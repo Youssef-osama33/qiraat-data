@@ -44,10 +44,10 @@ def test_hafs_base_structure_continuity_and_totals() -> None:
     base_dir = ROOT / "text" / "hafs_base"
     index = json.loads((base_dir / "index.json").read_text(encoding="utf-8"))
 
-    assert index["surah_count"] == 38
-    assert index["total_ayahs"] == 571
+    assert index["surah_count"] == 114
+    assert index["total_ayahs"] == 6236
     surah_ids = [s["surah_id"] for s in index["surahs"]]
-    assert surah_ids == [1, *range(78, 115)]
+    assert surah_ids == list(range(1, 115))
 
     actual_total_ayahs = 0
     actual_total_words = 0
@@ -186,7 +186,6 @@ def test_rendered_mirror_and_school_segmentation() -> None:
         expected_map.setdefault(riwaya_id, []).append(int(filename.removesuffix(".json")))
     assert rendered_index["riwayat"] == expected_map
 
-    # Generic invariants across every rendered file
     for riwaya_id, filename in sorted(rendered_pairs):
         rendered = json.loads((rendered_dir / riwaya_id / filename).read_text(encoding="utf-8"))
         base = json.loads((base_dir / filename).read_text(encoding="utf-8"))
@@ -200,7 +199,6 @@ def test_rendered_mirror_and_school_segmentation() -> None:
                 range(1, len(ayah["words"]) + 1)
             )
 
-    # Spot check: Warsh Al-Fatihah (madani_2 -> unnumbered basmalah, Ayah 3 = مَلِكِ, split at 1:7:4)
     warsh = json.loads((rendered_dir / "warsh_azraq" / "001.json").read_text(encoding="utf-8"))
     assert warsh["verse_count_school"] == "madani_2"
     assert warsh["ayah_count"] == 7
@@ -213,7 +211,6 @@ def test_rendered_mirror_and_school_segmentation() -> None:
     assert warsh["ayahs"][5]["words"][-1]["loc"] == "1:7:4"
     assert warsh["ayahs"][6]["words"][0]["loc"] == "1:7:5"
 
-    # Spot check: Qaloon Al-Fatihah (madani_1 -> meem_jam_silah on Ayah 6 last word & Ayah 7 word 3)
     qaloon = json.loads((rendered_dir / "qaloon" / "001.json").read_text(encoding="utf-8"))
     assert qaloon["verse_count_school"] == "madani_1"
     assert qaloon["basmalah"] is not None
@@ -227,7 +224,6 @@ def test_compile_all_surahs_across_all_schools() -> None:
     schools = vc["schools"]
     vc_by_surah = {s["surah_id"]: s for s in vc["surahs"]}
 
-    # Exhaustive 38 surahs x 6 schools = 228 segmentation checks
     for sid, surah_vc in vc_by_surah.items():
         base_surah = json.loads((base_dir / f"{sid:03d}.json").read_text(encoding="utf-8"))
         base_locs = [w["loc"] for a in base_surah["ayahs"] for w in a["words"]]
@@ -253,7 +249,6 @@ def test_compile_all_surahs_across_all_schools() -> None:
                 assert "basmalah" in out
                 assert out["ayahs"][0]["kufi_ayahs"] == [2]
 
-    # Targeted verification of merge, split, and combined merge+split cases
     qariah = json.loads((base_dir / "101.json").read_text(encoding="utf-8"))
     qariah_shami = compile_surah(
         qariah,
