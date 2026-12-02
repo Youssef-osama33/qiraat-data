@@ -104,12 +104,23 @@ def apply_inbox(
             note = clean_str(e.get("reviewer_notes", ""))
 
             # 1. عملية حذف صريحة
+            # 1. عملية حذف صريحة (تستهدف loc + category إن وُجدت، وإلا كل مدخلات loc)
             if DELETE_NOTE_RE.match(note):
+                target_cat = e.get("category")
                 before = len(entries)
-                entries = [x for x in entries if x["loc"] != loc]
-                removed = before - len(entries)
-                stats["deleted"] += removed
+                if target_cat:
+                    filtered = [
+                        x for x in entries
+                        if not (x["loc"] == loc and x["category"] == target_cat)
+                    ]
+                    if len(filtered) == before:
+                        filtered = [x for x in entries if x["loc"] != loc]
+                else:
+                    filtered = [x for x in entries if x["loc"] != loc]
+                entries = filtered
+                stats["deleted"] += before - len(entries)
                 continue
+
 
             # 2. إضافة أو تحديث
             canonical_base = base_words[loc]
