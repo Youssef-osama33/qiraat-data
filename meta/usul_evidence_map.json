@@ -45,6 +45,14 @@
   ],
   "usul_rules": [
     {
+      "id": "shat_ha_damir_damm",
+      "poem": "shatibiyyah",
+      "tags": ["ha_damir_damm"],
+      "expected_bayt": null,
+      "match_all": ["عليهم", "اليهم", "حمزه", "بضم"],
+      "description": "ضم هاء عليهم وإليهم ولديهم لحمزة"
+    },
+    {
       "id": "shat_meem_jam_silah",
       "poem": "shatibiyyah",
       "tags": ["meem_jam_silah"],
@@ -59,6 +67,14 @@
       "expected_bayt": null,
       "match_all": ["ضمها", "ساكن", "فتي", "العلا"],
       "description": "كسر ميم الجمع بعد الهاء المكسورة قبل ساكن (أبو عمرو)"
+    },
+    {
+      "id": "shat_ha_meem_damm_before_sakin",
+      "poem": "shatibiyyah",
+      "tags": ["ha_meem_damm_before_sakin"],
+      "expected_bayt": null,
+      "match_all": ["الوصل", "كسر", "الهاء", "شمللا"],
+      "description": "ضم الهاء والميم قبل الساكن لحمزة والكسائي"
     },
     {
       "id": "shat_ishmam_sad_zay",
@@ -151,7 +167,7 @@
       "riwayat": ["khalaf_hamzah", "khallad", "abu_harith", "duri_kisai"],
       "surahs": [79, 80, 87, 91, 92, 93, 96],
       "expected_bayt": null,
-      "match_all": ["الشمس", "والاعلي", "والليل", "والضحي"],
+      "match_all": ["امالاه", "اواخر", "بطه", "النجم"],
       "description": "إمالة رؤوس الآي في السور الإحدى عشرة (حمزة والكسائي)"
     },
     {
@@ -168,7 +184,7 @@
       "tags": ["taqlil"],
       "riwayat": ["warsh_azraq"],
       "expected_bayt": null,
-      "match_all": ["ورش", "بين", "اراكهم"],
+      "match_all": ["ورش", "بين", "ذوات", "الخلف"],
       "description": "تقليل ذوات الراء وذوات الياء (ورش)"
     },
     {
@@ -185,8 +201,16 @@
       "poem": "shatibiyyah",
       "tags": ["taqlil"],
       "expected_bayt": null,
-      "match_all": ["ورش", "بين", "اراكهم"],
+      "match_all": ["ورش", "بين", "ذوات", "الخلف"],
       "description": "باب التقليل (بين بين)"
+    },
+    {
+      "id": "shat_ra_tafkhim_istila",
+      "poem": "shatibiyyah",
+      "tags": ["ra_tafkhim_istila"],
+      "expected_bayt": null,
+      "match_all": ["فصلا", "ساكنا", "الاستعلا", "الخا"],
+      "description": "استثناء حرف الاستعلاء في باب الراءات"
     },
     {
       "id": "shat_sakt_al_shay",
@@ -279,12 +303,12 @@
       "description": "صلة ميم الجمع لأبي جعفر"
     },
     {
-      "id": "durrah_ha_meem_damm_before_sakin",
+      "id": "durrah_ha_meem_before_sakin",
       "poem": "durrah",
-      "tags": ["ha_meem_damm_before_sakin"],
+      "tags": ["ha_meem_damm_before_sakin", "meem_kasr_before_sakin"],
       "expected_bayt": 13,
       "match_all": ["اتبعا", "حز", "اصله"],
-      "description": "إتباع ميم الجمع ضم الهاء قبل الساكن ليعقوب"
+      "description": "إتباع ميم الجمع حركة الهاء قبل الساكن ليعقوب وموافقة الأصل"
     },
     {
       "id": "durrah_ha_damir_damm",
@@ -365,6 +389,14 @@
       "expected_bayt": 56,
       "match_all": ["وتثبت", "الحالين", "يتقي"],
       "description": "إثبات الياءات الزوائد في الحالين ليعقوب"
+    },
+    {
+      "id": "durrah_ishmam_kasrah_damm",
+      "poem": "durrah",
+      "tags": ["ishmam_kasrah_damm"],
+      "expected_bayt": 62,
+      "match_all": ["واشمما", "طلا"],
+      "description": "إشمام الكسرة ضماً لرويس (قيل وجيء وبابها)"
     }
   ],
   "farsh_rules": [
@@ -373,7 +405,7 @@
       "poem": "shatibiyyah",
       "surah": 1,
       "base_contains": ["ملك", "مالك"],
-      "expected_bayt": null,
+      "expected_bayt": 107,
       "match_all": ["مالك", "الدين", "راويه", "ناصر"],
       "description": "فرش سورة الفاتحة: مالك / ملك"
     },
@@ -382,9 +414,9 @@
       "poem": "shatibiyyah",
       "surah": 1,
       "base_contains": ["صرط", "صراط"],
-      "expected_bayt": null,
-      "match_all": ["سراط", "لقنبلا"],
-      "description": "فرش سورة الفاتحة: الصراط بالسين لقنبل"
+      "expected_bayt": 107,
+      "match_all": ["مالك", "الدين", "راويه", "ناصر"],
+      "description": "فرش سورة الفاتحة: الصراط بالسين لقنبل (عجز بيت 107)"
     },
     {
       "id": "durrah_001_malik",
@@ -419,7 +451,7 @@
       "surah": 79,
       "base_contains": ["نخره", "تزكي", "منذر"],
       "expected_bayt": 228,
-      "match_all": ["تزكي", "ناخره", "منذر"],
+      "match_all": ["تزكي", "ناخره", "قتلت"],
       "description": "الدرة — سورة النازعات"
     },
     {
@@ -428,7 +460,7 @@
       "surah": 80,
       "base_contains": ["يزكي", "تزكي", "تصدي"],
       "expected_bayt": 228,
-      "match_all": ["تزكي", "ناخره", "منذر"],
+      "match_all": ["تزكي", "ناخره", "قتلت"],
       "description": "الدرة — سورة عبس"
     },
     {
@@ -482,7 +514,7 @@
       "surah": 85,
       "base_contains": ["محفوظ", "مجيد"],
       "expected_bayt": 230,
-      "match_all": ["البروج", "كحفص"],
+      "match_all": ["ونضره", "بروج", "كحفص"],
       "description": "الدرة — سورة البروج"
     },
     {
