@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "riwaya_id": "shubah",
+    "surah_id": 2,
+    "file": "diffs/shubah/002.json",
+    "entry": {
+      "loc": "2:98:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَمِيكَىٰلَ",
+      "variants": [
+        {
+          "text": "وَمِيكَـٰٓئِيلَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 471,
+        "bayt_text": "وَدَعْ يَاءَ مِيكَائِيلَ وَالْهَمْزَ قَبْلَهُ ... عَلَى حُجَّةٍ وَالْيَاءُ يُحْذَفُ أَجْمَلَا"
+      },
+      "status": "verified",
+      "reviewer_notes": "قراءة شعبة بإثبات الهمزة المكسورة وبعدها ياء مع المد المتصل (ميكائيل)، بخلاف حفص وأبي عمرو (ميكال) ونافع (ميكائل)."
+    }
+  }
+]
