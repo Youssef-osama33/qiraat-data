@@ -15,7 +15,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 BASE_DIR = ROOT / "text" / "hafs_base"
 DIFFS_DIR = ROOT / "diffs"
-USER_AGENT = "qiraat-data-extractor/0.2.1 (+https://github.com/Youssef-osama33/qiraat-data)"
+USER_AGENT = "qiraat-data-extractor/0.3.0 (+https://github.com/Youssef-osama33/qiraat-data)"
 AUTO_NOTE_MARKER = "Auto-extracted draft from Quranpedia"
 
 RIWAYA_MUSHAF_MAP: dict[str, int] = {
@@ -28,17 +28,11 @@ RIWAYA_MUSHAF_MAP: dict[str, int] = {
     "susi": 10,
 }
 
-# رموز ممنوعة في validate.py
 FORBIDDEN_CHARS_RE = re.compile(r"[\u200b\ufeff\u200e\u200f\u00a0]")
-# علامات الوقف والسجدة فقط — مع الإبقاء على U+06DC (السين الصغيرة فوق الصاد لقنبل)
 WAQF_AND_ORNAMENTS_RE = re.compile(r"[\u06d6-\u06db\u06de\u06e9\u08cc]")
-# همزة الوصل في خطوط ورش وقالون والسوسي (Arabic Extended-B)
 EXT_B_WASL_RE = re.compile(r"[\u0870-\u087f][\u06ec\u065c]?")
-# همزة الوصل في خط الدوري (ا + حركة اختيارية + ۬ أو ۪)
 DURI_WASL_RE = re.compile(r"((?:^|[وفبكل][\u064e-\u0650]?))ا[\u064e-\u0650]?[\u06ec\u06ea]")
-# فتحة على ألف الوصل قبل اللام في الدوري (مثل كَاَلْفَرَاشِ -> كَٱلْفَرَاشِ)
 DURI_AL_WASL_RE = re.compile(r"((?:^|[وفبكل][\u064e-\u0650]?))ا[\u064e-\u0650](?=ل)")
-# هيكل الكلمات التي يسقط فيها الخط المغربي الفتحة والشدّة على اللام رسماً فقط
 MAGHRIBI_LAM_SKELETONS = {
     "الله", "والله", "فالله", "بالله", "تالله", "لله", "ولله", "فلله",
     "الذي", "والذي", "فالذي", "كالذي", "بالذي", "للذي",
@@ -46,7 +40,6 @@ MAGHRIBI_LAM_SKELETONS = {
     "التي", "والتي", "فالتي", "بالتي", "للتي",
     "اليل", "واليل", "فاليل", "باليل", "الليل", "والليل", "بالليل", "كالليل",
 }
-# حركات وتشكيل عام لاستخراج الهيكل الساكن للمحاذاة
 HARAKAT_RE = re.compile(
     r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u08d3-\u08ff\u0640]"
 )
@@ -69,24 +62,18 @@ def clean_display_word(word: str) -> str:
     s = EXT_B_WASL_RE.sub("ٱ", s)
     s = DURI_WASL_RE.sub(r"\1ٱ", s)
     s = DURI_AL_WASL_RE.sub(r"\1ٱ", s)
-    # التنوين المتتابع في خطوط مجمع الملك فهد (U+08F0..F2، وU+0657 فتح، وU+065E ضم) -> تنوين قياسي
     s = s.replace("\u08f0", "\u064b").replace("\u08f1", "\u064c").replace("\u08f2", "\u064d")
-    s = s.replace("\u0657", "\u064b")  # تنوين فتح متتابع في مصحفي الدوري وقنبل
-    s = s.replace("\u065e", "\u064c")  # تنوين ضم متتابع في مصحفي الدوري وقنبل
-    # ياء أردية -> ألف مقصورة، وياء متبوعة بألف خنجرية في الخط المغربي -> ىٰ
+    s = s.replace("\u0657", "\u064b")
+    s = s.replace("\u065e", "\u064c")
     s = s.replace("\u06d2", "ى")
     s = s.replace("ي\u0670", "ى\u0670")
-    # سكون مجمع الملك فهد -> سكون قياسي
     s = s.replace("\u06e1", "\u0652")
-    # إزالة رمز التنوين المتتابع في KFGQPC (ًۭ ٌۭ ٍۭ) مع الإبقاء على ميم الإقلاب الحقيقية
     s = re.sub(r"([\u064b\u064c\u064d])\u06ed", r"\1", s)
-    # إزالة أي بقايا غير قياسية من Arabic Extended-A/B
     s = re.sub(r"[\u0870-\u08ff]", "", s)
     return unicodedata.normalize("NFC", s.strip())
 
 
 def skeleton_key(word: str) -> str:
-    """هيكل صوامت الكلمة للمحاذاة الآمنة بين الروايات رغم اختلاف التشكيل أو عدّ الآي."""
     s = clean_display_word(word)
     s = HARAKAT_RE.sub("", s)
     s = (
@@ -103,25 +90,25 @@ def skeleton_key(word: str) -> str:
 
 
 def strict_compare_key(word: str, context_base: str = "") -> str:
-    """مفتاح مقارنة يعزل فروق الخط الصرفة مع الحفاظ على فروق القراءة."""
+    """مفتاح مقارنة يعزل فروق الخط الصرفة مع الحفاظ التام على فروق القراءة."""
     s = clean_display_word(word)
-    # توحيد رمز الكسرتين/الصلة المتتابع U+0656 حسب سياق الكلمة الأصلية
     if "\u0656" in s:
         if "\u064d" in context_base:
             s = s.replace("\u0656", "\u064d")
         elif "\u06e6" in context_base:
             s = s.replace("\u0656", "\u0650\u06e6")
-    # توحيد موضع تنوين الفتح في الخط المغربي (مِهَٰداً -> مِهَٰدًا، حَبّاً -> حَبًّا) ثم إعادة ترتيب NFC
     s = s.replace("ا\u064b", "\u064bا").replace("ى\u064b", "\u064bى")
     s = unicodedata.normalize("NFC", s)
-    # فكّ آ الناتجة عن NFC إلى (ا + مدّ) لتوحيد التعامل مع المدّ المنفصل والمتصل
     s = s.replace("\u0622", "ا\u0653")
-    # توحيد همزة الوصل مع الألف العارية
     s = s.replace("ٱ", "ا")
-    # إزالة التطويل وعلامات الإقلاب الطرفية والصفر المستدير والسكون
     s = s.replace("\u0640", "")
+    # توحيد الألف الخنجرية (مَٰلِكِ == مٰلِكِ) مع الإبقاء على الألف الخنجرية نفسها لعدم خلط مٰلك مع مَلك
+    s = s.replace("\u064e\u0670", "\u0670")
+    # توحيد الألف المقصورة المتطرفة بعد الفتحة دون علامة إمالة/تقليل (مُوسَىٰ == مُوسَى)
+    s = re.sub(r"(\u064eى)\u0670$", r"\1", s)
+    # توحيد الياء المتطرفة بعد الكسرة بين الرسم العثماني (فِى) والمنقوط (فِي)
+    s = re.sub(r"([\u0650\u064d])\u0649$", r"\1\u064a", s)
     s = s.replace("\u06e2", "")
-    # الإبقاء على U+06ED إن سبق الألف المقصورة (علامة تقليل في خط الدوري) وإزالته إن كان إقلاباً/متتابعاً
     s = re.sub(r"\u06ed(?!ى)", "", s)
     s = s.replace("\u06df", "").replace("\u06e0", "")
     s = s.replace("\u0652", "")
@@ -129,7 +116,6 @@ def strict_compare_key(word: str, context_base: str = "") -> str:
 
 
 def is_orthographic_noise(base_uthmani: str, rw_tok: str) -> bool:
-    """استبعاد الفروق الخطية الصرفة (تطابق مفتاح المقارنة أو سقوط فتحة وشدّة اللام في الخط المغربي)."""
     b_clean = clean_display_word(base_uthmani)
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(rw_tok, b_clean)
@@ -146,17 +132,21 @@ def is_orthographic_noise(base_uthmani: str, rw_tok: str) -> bool:
 def classify_entry(
     riwaya_id: str, base_uthmani: str, rw_tok: str
 ) -> tuple[str, list[str]]:
-    """تصنيف أولي تلقائي بين الأصول الواضحة والفرش (يبقى status=draft للمراجعة)."""
+    """تصنيف دقيق للأصول الواضحة مقابل الفرش (يبقى status=draft للمراجعة)."""
     b_clean = clean_display_word(base_uthmani)
     r_clean = clean_display_word(rw_tok)
     b_key = strict_compare_key(b_clean, b_clean)
     r_key = strict_compare_key(r_clean, b_clean)
 
-    # 1. قصر المد المنفصل أو صلة كبرى (حذف علامة المدّ في آخر الكلمة فقط)
-    if b_key.endswith("\u0653") and b_key[:-1] == r_key:
+    # 1. قصر المد المنفصل أو الصلة الكبرى (حذف علامة المدّ ٓ سواء في آخر الكلمة أو قبل الألف الفارقة أو وسطها)
+    if "\u0653" in b_key and b_key.replace("\u0653", "") == r_key:
         return "usul", ["madd_munfasil_qasr"]
 
-    # 2. صلة ميم الجمع (الصغرى والكبرى قبل الهمز مثل عَلَيْهِمُۥ ووَخَلَقْنَٰكُمُۥٓ)
+    # 2. مدّ البدل واللين المهموز لورش (إضافة علامة المدّ ٓ فقط)
+    if riwaya_id == "warsh_azraq" and "\u0653" in r_key and r_key.replace("\u0653", "") == b_key:
+        return "usul", ["madd_badal"]
+
+    # 3. صلة ميم الجمع (الصغرى والكبرى)
     if b_key.endswith("م") and r_key in (
         b_key + "\u064f\u06e5",
         b_key + "\u064f\u06e5\u0653",
@@ -165,17 +155,27 @@ def classify_entry(
     ):
         return "usul", ["meem_jam_silah"]
 
-    # 3. النقل في ورش (مثل ٱلْأَرْضَ -> ٱلَارْضَ، ٱلْإِنسَٰنِ -> ٱلِانسَٰنِ)
+    # 4. صلة هاء الكناية لابن كثير (البزي وقنبل: فِيهِۦ، عَلَيْهِۦ، مِنْهُۥ)
+    if riwaya_id in ("bazzi", "qunbul"):
+        if re.search(r"ه[\u0650\u064f]$", b_key) and r_key in (
+            b_key + "\u06e6",
+            b_key + "\u06e6\u0653",
+            b_key + "\u06e5",
+            b_key + "\u06e5\u0653",
+        ):
+            return "usul", ["ha_kinayah_silah"]
+
+    # 5. النقل في ورش
     if riwaya_id == "warsh_azraq":
         if re.search(r"ل\u0652?[أإ]", b_clean) and not re.search(r"[أإ]", r_clean):
             return "usul", ["naql"]
 
-    # 4. إبدال الهمز الساكن (ورش والسوسي مثل يُؤْمِنُونَ -> يُومِنُونَ، مَأْكُولٍ -> مَاكُولٍ)
+    # 6. إبدال الهمز الساكن (ورش والسوسي)
     if riwaya_id in ("warsh_azraq", "susi"):
         if re.search(r"[أؤئ]\u0652", b_clean) and not re.search(r"[أؤئ]", r_clean):
             return "usul", ["ibdal"]
 
-    # 5. الإمالة والتقليل حسب اصطلاح كل مصحف من مصاحف مجمع الملك فهد
+    # 7. الإمالة والتقليل حسب اصطلاح كل مصحف من مصاحف مجمع الملك فهد
     if riwaya_id == "duri_abu_amr":
         if "\u06ea" in r_key and "\u06ea" not in b_key:
             return "usul", ["imalah"]
@@ -194,11 +194,22 @@ def classify_entry(
     ):
         return "usul", ["imalah"]
 
+    # 8. التسهيل (دائرة مطموسة عليا U+06EC في الكلمة دون حفص)
+    if "\u06ec" in r_key and "\u06ec" not in b_key:
+        return "usul", ["tashil"]
+
+    # 9. الإدغام الكبير للسوسي (إسكان آخر الكلمة أو تشديد أولها فقط مع تطابق الباقي)
+    if riwaya_id == "susi":
+        if re.sub(r"[\u064e-\u0650]$", "", b_key) == re.sub(r"[\u064e-\u0650]$", "", r_key):
+            if b_key[-1] in "\u064e\u064f\u0650" and r_key[-1] not in "\u064e\u064f\u0650":
+                return "usul", ["idgham_kabir"]
+        if len(r_key) >= 2 and "\u0651" in r_key[:3] and r_key.replace("\u0651", "", 1) == b_key:
+            return "usul", ["idgham_kabir"]
+
     return "farsh", []
 
 
 def finalize_variant_text(base_uthmani: str, rw_tok: str) -> str:
-    """ضبط عرض الكلمة النهائية عند الحفظ."""
     s = clean_display_word(rw_tok)
     if "\u0656" in s and "\u064d" in base_uthmani:
         s = s.replace("\u0656", "\u064d")
@@ -206,7 +217,6 @@ def finalize_variant_text(base_uthmani: str, rw_tok: str) -> str:
 
 
 def is_auto_draft_file(path: Path) -> bool:
-    """يتحقق أن الملف مسودة مولّدة آلياً بالكامل لحماية الملفات المحررة يدوياً أو المراجَعة."""
     try:
         doc = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
@@ -242,7 +252,6 @@ def tokenize_surah_text(mushaf_data: dict[str, Any], surah_id: int) -> list[str]
             if t:
                 tokens.append(t)
 
-    # إزالة البسملة المدرجة خطأً في مطلع آية 1 لغير الفاتحة في المصدر (مثل سورة القدر 97 في قنبل)
     if surah_id != 1 and len(tokens) >= 4:
         if [skeleton_key(t) for t in tokens[:4]] == ["بسم", "الله", "الرحمن", "الرحيم"]:
             tokens = tokens[4:]
@@ -387,7 +396,7 @@ def main() -> int:
     parser.add_argument(
         "--overwrite-drafts",
         action="store_true",
-        help="Safely overwrite existing auto-extracted draft files while preserving curated/reviewed files.",
+        help="Safely overwrite existing auto-extracted draft files while preserving curated/reviewed files and Surah 1.",
     )
     args = parser.parse_args()
 
@@ -429,7 +438,6 @@ def main() -> int:
         usul_count = 0
         total_warnings: list[str] = []
         rare_chars: Counter[str] = Counter()
-        samples: dict[int, list[dict[str, Any]]] = {}
 
         for sid in surah_ids:
             r_tokens = tokenize_surah_text(mushaf, sid)
@@ -452,15 +460,14 @@ def main() -> int:
                         rare_chars[f"U+{cp:04X}"] += 1
 
             total_warnings.extend(warns)
-            if sid in (1, 78):
-                samples[sid] = entries
 
             if args.write:
                 out_dir = DIFFS_DIR / riwaya_id
                 out_dir.mkdir(parents=True, exist_ok=True)
                 out_file = out_dir / f"{sid:03d}.json"
                 if out_file.exists():
-                    if not (args.overwrite_drafts and is_auto_draft_file(out_file)):
+                    # حماية تامة لسورة الفاتحة ولكل ملف محرّر يدوياً أو مراجَع
+                    if sid == 1 or not (args.overwrite_drafts and is_auto_draft_file(out_file)):
                         preserved_count += 1
                         continue
                 payload = {
@@ -479,15 +486,8 @@ def main() -> int:
         total = farsh_count + usul_count
         top_rare = ", ".join(f"{k}:{v}" for k, v in rare_chars.most_common(5)) or "NONE"
         print(
-            f"\n=== {riwaya_id} (mushafs-{mid}) | total={total} (farsh={farsh_count}, usul={usul_count}) | warnings={len(total_warnings)} | rare=[{top_rare}] ==="
+            f"=== {riwaya_id} (mushafs-{mid}) | total={total} (farsh={farsh_count}, usul={usul_count}) | warnings={len(total_warnings)} | rare=[{top_rare}] ==="
         )
-        for sid in (1, 78):
-            s_entries = samples.get(sid, [])
-            preview = ", ".join(
-                f"{e['loc']}[{e['category'][0]}]({e['base_text']}->{e['variants'][0]['text']})"
-                for e in s_entries[:6]
-            )
-            print(f"  s{sid:03d} ({len(s_entries)}): {preview or 'NONE'}")
 
     if args.write:
         print(f"\nDone: wrote {written_count} file(s), preserved {preserved_count} curated/existing file(s).")
