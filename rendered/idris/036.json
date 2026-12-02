@@ -281,7 +281,7 @@
       "kufi_ayahs": [
         8
       ],
-      "text_uthmani": "إِنَّا جَعَلْنَا فِىٓ أَعْنَـٰقِهِمْ أَغْلَـٰلًا فَهِىَ إِلَى ٱلْأَذْقَانِ فَهُم مُّقْمَحُونَ",
+      "text_uthmani": "إِنَّا جَعَلْنَا فِىٓ أَعْنَـٰقِهِمْ أَغْلَـٰلًا فَهِىَ إِلَى ٱلْۜأَذْقَانِ فَهُم مُّقْمَحُونَ",
       "words": [
         {
           "w": 1,
@@ -335,9 +335,24 @@
         {
           "w": 8,
           "loc": "36:8:8",
-          "text": "ٱلْأَذْقَانِ",
+          "text": "ٱلْۜأَذْقَانِ",
           "imlaei_base": "الأذقان",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَذْقَانِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -611,7 +626,7 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "إِنَّا نَحْنُ نُحْىِ ٱلْمَوْتَىٰ وَنَكْتُبُ مَا قَدَّمُوا۟ وَءَاثَـٰرَهُمْ ۚ وَكُلَّ شَىْءٍ أَحْصَيْنَـٰهُ فِىٓ إِمَامٍۢ مُّبِينٍۢ",
+      "text_uthmani": "إِنَّا نَحْنُ نُحْىِ ٱلْمَوْتَىٰ وَنَكْتُبُ مَا قَدَّمُوا۟ وَءَاثَـٰرَهُمْ ۚ وَكُلَّ شَىْۜءٍ أَحْصَيْنَـٰهُ فِىٓ إِمَامٍۢ مُّبِينٍۢ",
       "words": [
         {
           "w": 1,
@@ -679,9 +694,24 @@
         {
           "w": 10,
           "loc": "36:12:10",
-          "text": "شَىْءٍ",
+          "text": "شَىْۜءٍ",
           "imlaei_base": "شيء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_shay"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "شَىْۜءٍ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_shay"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 11,
@@ -899,7 +929,7 @@
       "kufi_ayahs": [
         15
       ],
-      "text_uthmani": "قَالُوا۟ مَآ أَنتُمْ إِلَّا بَشَرٌ مِّثْلُنَا وَمَآ أَنزَلَ ٱلرَّحْمَـٰنُ مِن شَىْءٍ إِنْ أَنتُمْ إِلَّا تَكْذِبُونَ",
+      "text_uthmani": "قَالُوا۟ مَآ أَنتُمْ إِلَّا بَشَرٌ مِّثْلُنَا وَمَآ أَنزَلَ ٱلرَّحْمَـٰنُ مِن شَىْۜءٍ إِنْ أَنتُمْ إِلَّا تَكْذِبُونَ",
       "words": [
         {
           "w": 1,
@@ -974,9 +1004,24 @@
         {
           "w": 11,
           "loc": "36:15:11",
-          "text": "شَىْءٍ",
+          "text": "شَىْۜءٍ",
           "imlaei_base": "شيء",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_shay"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "شَىْۜءٍ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_shay"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 12,
@@ -2229,7 +2274,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "وَءَايَةٌ لَّهُمُ ٱلْأَرْضُ ٱلْمَيْتَةُ أَحْيَيْنَـٰهَا وَأَخْرَجْنَا مِنْهَا حَبًّا فَمِنْهُ يَأْكُلُونَ",
+      "text_uthmani": "وَءَايَةٌ لَّهُمُ ٱلْۜأَرْضُ ٱلْمَيْتَةُ أَحْيَيْنَـٰهَا وَأَخْرَجْنَا مِنْهَا حَبًّا فَمِنْهُ يَأْكُلُونَ",
       "words": [
         {
           "w": 1,
@@ -2248,9 +2293,24 @@
         {
           "w": 3,
           "loc": "36:33:3",
-          "text": "ٱلْأَرْضُ",
+          "text": "ٱلْۜأَرْضُ",
           "imlaei_base": "الأرض",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَرْضُ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -2477,7 +2537,7 @@
       "kufi_ayahs": [
         36
       ],
-      "text_uthmani": "سُبْحَـٰنَ ٱلَّذِى خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا مِمَّا تُنۢبِتُ ٱلْأَرْضُ وَمِنْ أَنفُسِهِمْ وَمِمَّا لَا يَعْلَمُونَ",
+      "text_uthmani": "سُبْحَـٰنَ ٱلَّذِى خَلَقَ ٱلْۜأَزْوَٰجَ كُلَّهَا مِمَّا تُنۢبِتُ ٱلْۜأَرْضُ وَمِنْ أَنفُسِهِمْ وَمِمَّا لَا يَعْلَمُونَ",
       "words": [
         {
           "w": 1,
@@ -2503,9 +2563,24 @@
         {
           "w": 4,
           "loc": "36:36:4",
-          "text": "ٱلْأَزْوَٰجَ",
+          "text": "ٱلْۜأَزْوَٰجَ",
           "imlaei_base": "الأزواج",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَزْوَٰجَ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -2531,9 +2606,24 @@
         {
           "w": 8,
           "loc": "36:36:8",
-          "text": "ٱلْأَرْضُ",
+          "text": "ٱلْۜأَرْضُ",
           "imlaei_base": "الأرض",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَرْضُ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -3655,7 +3745,7 @@
       "kufi_ayahs": [
         51
       ],
-      "text_uthmani": "وَنُفِخَ فِى ٱلصُّورِ فَإِذَا هُم مِّنَ ٱلْأَجْدَاثِ إِلَىٰ رَبِّهِمْ يَنسِلُونَ",
+      "text_uthmani": "وَنُفِخَ فِى ٱلصُّورِ فَإِذَا هُم مِّنَ ٱلْۜأَجْدَاثِ إِلَىٰ رَبِّهِمْ يَنسِلُونَ",
       "words": [
         {
           "w": 1,
@@ -3702,9 +3792,24 @@
         {
           "w": 7,
           "loc": "36:51:7",
-          "text": "ٱلْأَجْدَاثِ",
+          "text": "ٱلْۜأَجْدَاثِ",
           "imlaei_base": "الأجداث",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَجْدَاثِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 8,
@@ -4065,7 +4170,7 @@
       "kufi_ayahs": [
         56
       ],
-      "text_uthmani": "هُمْ وَأَزْوَٰجُهُمْ فِى ظُلَلٍ عَلَى ٱلْأَرَآئِكِ مُتَّكِـُٔونَ",
+      "text_uthmani": "هُمْ وَأَزْوَٰجُهُمْ فِى ظُلَلٍ عَلَى ٱلْۜأَرَآئِكِ مُتَّكِـُٔونَ",
       "words": [
         {
           "w": 1,
@@ -4115,9 +4220,24 @@
         {
           "w": 6,
           "loc": "36:56:6",
-          "text": "ٱلْأَرَآئِكِ",
+          "text": "ٱلْۜأَرَآئِكِ",
           "imlaei_base": "الأرائك",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَرَآئِكِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -4658,7 +4778,7 @@
       "kufi_ayahs": [
         66
       ],
-      "text_uthmani": "وَلَوْ نَشَآءُ لَطَمَسْنَا عَلَىٰٓ أَعْيُنِهِمْ فَٱسْتَبَقُوا۟ ٱلصِّرَٰطَ فَأَنَّىٰ يُبْصِرُونَ",
+      "text_uthmani": "وَلَوْ نَشَآءُ لَطَمَسْنَا عَلَىٰٓ أَعْيُنِهِمْ فَٱسْتَبَقُوا۟ ٱلصِّرَٰطَ فَأَنَّ۪ىٰ يُبْصِرُونَ",
       "words": [
         {
           "w": 1,
@@ -4712,7 +4832,7 @@
         {
           "w": 8,
           "loc": "36:66:8",
-          "text": "فَأَنَّىٰ",
+          "text": "فَأَنَّ۪ىٰ",
           "imlaei_base": "فأنى",
           "diff_applied": true,
           "usul_tags": [
@@ -4721,8 +4841,8 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "فَأَنَّىٰ",
+              "op": "replace",
+              "text": "فَأَنَّ۪ىٰ",
               "condition": "always",
               "usul_tags": [
                 "imalah"
@@ -5438,7 +5558,7 @@
       "kufi_ayahs": [
         77
       ],
-      "text_uthmani": "أَوَلَمْ يَرَ ٱلْإِنسَـٰنُ أَنَّا خَلَقْنَـٰهُ مِن نُّطْفَةٍۢ فَإِذَا هُوَ خَصِيمٌ مُّبِينٌ",
+      "text_uthmani": "أَوَلَمْ يَرَ ٱلْۜإِنسَـٰنُ أَنَّا خَلَقْنَـٰهُ مِن نُّطْفَةٍۢ فَإِذَا هُوَ خَصِيمٌ مُّبِينٌ",
       "words": [
         {
           "w": 1,
@@ -5457,9 +5577,24 @@
         {
           "w": 3,
           "loc": "36:77:3",
-          "text": "ٱلْإِنسَـٰنُ",
+          "text": "ٱلْۜإِنسَـٰنُ",
           "imlaei_base": "الإنسان",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜإِنسَـٰنُ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -5689,7 +5824,7 @@
       "kufi_ayahs": [
         80
       ],
-      "text_uthmani": "ٱلَّذِى جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلْأَخْضَرِ نَارًا فَإِذَآ أَنتُم مِّنْهُ تُوقِدُونَ",
+      "text_uthmani": "ٱلَّذِى جَعَلَ لَكُم مِّنَ ٱلشَّجَرِ ٱلْۜأَخْضَرِ نَارًا فَإِذَآ أَنتُم مِّنْهُ تُوقِدُونَ",
       "words": [
         {
           "w": 1,
@@ -5729,9 +5864,24 @@
         {
           "w": 6,
           "loc": "36:80:6",
-          "text": "ٱلْأَخْضَرِ",
+          "text": "ٱلْۜأَخْضَرِ",
           "imlaei_base": "الأخضر",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَخْضَرِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -5775,7 +5925,7 @@
       "kufi_ayahs": [
         81
       ],
-      "text_uthmani": "أَوَلَيْسَ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِقَـٰدِرٍ عَلَىٰٓ أَن يَخْلُقَ مِثْلَهُم ۚ بَلَىٰ وَهُوَ ٱلْخَلَّـٰقُ ٱلْعَلِيمُ",
+      "text_uthmani": "أَوَلَيْسَ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْۜأَرْضَ بِقَـٰدِرٍ عَلَىٰٓ أَن يَخْلُقَ مِثْلَهُم ۚ بَلَىٰ وَهُوَ ٱلْخَلَّـٰقُ ٱلْعَلِيمُ",
       "words": [
         {
           "w": 1,
@@ -5808,9 +5958,24 @@
         {
           "w": 5,
           "loc": "36:81:5",
-          "text": "وَٱلْأَرْضَ",
+          "text": "وَٱلْۜأَرْضَ",
           "imlaei_base": "والأرض",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَٱلْۜأَرْضَ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,

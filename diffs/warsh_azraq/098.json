@@ -215,18 +215,20 @@
     {
       "loc": "98:8:21",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "رَبَّهُۥ",
       "variants": [
         {
           "text": "رَبَّهُۥٓ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_badal"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 170,
         "bayt_text": ""
       },
       "status": "draft",

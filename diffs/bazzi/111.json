@@ -71,18 +71,20 @@
     {
       "loc": "111:2:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "عَنْهُ",
       "variants": [
         {
           "text": "عَنْهُۥ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ha_kinayah_silah"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 158,
         "bayt_text": ""
       },
       "status": "draft",

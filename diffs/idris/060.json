@@ -111,6 +111,28 @@
       "reviewer_notes": "(إِسْوَةٌ) بكسر الهمزة"
     },
     {
+      "loc": "60:6:12",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْـَٔاخِرَ ۚ",
+      "variants": [
+        {
+          "text": "ٱلْۜـَٔاخِرَ ۚ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
       "loc": "60:10:5",
       "op": "feature_only",
       "category": "usul",
@@ -133,6 +155,28 @@
       "reviewer_notes": "إمالة الألف ومدها 4 حركات"
     },
     {
+      "loc": "60:11:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "شَىْءٌ",
+      "variants": [
+        {
+          "text": "شَىْۜءٌ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_shay"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على (شيء) لإدريس عن خلف العاشر"
+    },
+    {
       "loc": "60:12:4",
       "op": "feature_only",
       "category": "usul",
@@ -153,6 +197,28 @@
       },
       "status": "draft",
       "reviewer_notes": "إمالة الألف ومدها 4 حركات"
+    },
+    {
+      "loc": "60:13:13",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْـَٔاخِرَةِ",
+      "variants": [
+        {
+          "text": "ٱلْۜـَٔاخِرَةِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
     }
   ]
 }

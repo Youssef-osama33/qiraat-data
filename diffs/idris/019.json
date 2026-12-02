@@ -73,12 +73,12 @@
     },
     {
       "loc": "19:8:3",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "أَنَّىٰ",
       "variants": [
         {
-          "text": "أَنَّىٰ",
+          "text": "أَنَّ۪ىٰ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -306,6 +306,72 @@
       "reviewer_notes": "(قَوْلُ) برفع اللام"
     },
     {
+      "loc": "19:37:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْأَحْزَابُ",
+      "variants": [
+        {
+          "text": "ٱلْۜأَحْزَابُ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
+      "loc": "19:39:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْأَمْرُ",
+      "variants": [
+        {
+          "text": "ٱلْۜأَمْرُ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
+      "loc": "19:40:4",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْأَرْضَ",
+      "variants": [
+        {
+          "text": "ٱلْۜأَرْضَ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
       "loc": "19:42:15",
       "op": "feature_only",
       "category": "usul",
@@ -440,6 +506,28 @@
       "reviewer_notes": "(رَبِّى) بإسكان الياء ومدها 4 حركات"
     },
     {
+      "loc": "19:52:5",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْأَيْمَنِ",
+      "variants": [
+        {
+          "text": "ٱلْۜأَيْمَنِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
       "loc": "19:58:18",
       "op": "feature_only",
       "category": "farsh",
@@ -462,6 +550,50 @@
       "reviewer_notes": "بتحقيق الهمزة الثانية ومد المتصل 4 حركات"
     },
     {
+      "loc": "19:65:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَٱلْأَرْضِ",
+      "variants": [
+        {
+          "text": "وَٱلْۜأَرْضِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
+      "loc": "19:66:2",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْإِنسَـٰنُ",
+      "variants": [
+        {
+          "text": "ٱلْۜإِنسَـٰنُ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
       "loc": "19:67:2",
       "op": "replace",
       "category": "farsh",
@@ -480,6 +612,28 @@
       },
       "status": "draft",
       "reviewer_notes": "(يَذَّكَّرُ) بفتح الذال والكاف وتشديدهما"
+    },
+    {
+      "loc": "19:67:3",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْإِنسَـٰنُ",
+      "variants": [
+        {
+          "text": "ٱلْۜإِنسَـٰنُ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
     },
     {
       "loc": "19:68:8",
@@ -606,6 +760,50 @@
       },
       "status": "draft",
       "reviewer_notes": "(يَنْفَطِرْنَ) بياء مفتوحة منونة ساكنة ثم فاء مفتوحة وبطاء مكسورة مخففة مع ترقيق الراء الساكنة"
+    },
+    {
+      "loc": "19:90:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "ٱلْأَرْضُ",
+      "variants": [
+        {
+          "text": "ٱلْۜأَرْضُ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
+    },
+    {
+      "loc": "19:93:6",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "وَٱلْأَرْضِ",
+      "variants": [
+        {
+          "text": "وَٱلْۜأَرْضِ",
+          "condition": "always",
+          "usul_tags": [
+            "sakt_al"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "وجه السكت على لام التعريف قبل الهمز لإدريس عن خلف العاشر"
     }
   ]
 }

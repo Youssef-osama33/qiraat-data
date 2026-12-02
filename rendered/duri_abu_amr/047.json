@@ -3422,7 +3422,7 @@
       "kufi_ayahs": [
         30
       ],
-      "text_uthmani": "وَلَوْ نَشَآءُ لَأَرَيْنَـٰكَهُمْ فَلَعَرَفْتَهُم بِسِيمٰۭهُمْ وَلَتَعْرِفَنَّهُمْ فِى لَحْنِ ٱلْقَوْلِ ۚ وَٱللَّهُ يَعْلَمُ أَعْمَـٰلَكُمْ",
+      "text_uthmani": "وَلَوْ نَشَآءُ لَأَرَيْنَـٰكَهُمْ فَلَعَرَفْتَهُم بِسِيمَـٰهُمْ ۚ وَلَتَعْرِفَنَّهُمْ فِى لَحْنِ ٱلْقَوْلِ ۚ وَٱللَّهُ يَعْلَمُ أَعْمَـٰلَكُمْ",
       "words": [
         {
           "w": 1,
@@ -3455,19 +3455,9 @@
         {
           "w": 5,
           "loc": "47:30:5",
-          "text": "بِسِيمٰۭهُمْ",
+          "text": "بِسِيمَـٰهُمْ ۚ",
           "imlaei_base": "بسيماهم",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "بِسِيمٰۭهُمْ",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 6,
@@ -4201,13 +4191,18 @@
           "text": "هَٰٓا۬نتُمْ",
           "imlaei_base": "ها أنتم",
           "diff_applied": true,
+          "usul_tags": [
+            "tashil"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "هَٰٓا۬نتُمْ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "tashil"
+              ],
               "status": "draft"
             }
           ]

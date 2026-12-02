@@ -205,18 +205,20 @@
     {
       "loc": "92:9:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَكَذَّبَ",
       "variants": [
         {
           "text": "وَكَذَّب",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_kabir"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 115,
         "bayt_text": ""
       },
       "status": "draft",

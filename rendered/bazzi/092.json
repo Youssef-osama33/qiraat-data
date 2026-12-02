@@ -101,18 +101,13 @@
           "text": "وَٱلْأُنثَىٰ",
           "imlaei_base": "والأنثى",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "وَٱلْأُنثَىٰ",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -357,13 +352,18 @@
           "text": "عَنْهُۥ",
           "imlaei_base": "عنه",
           "diff_applied": true,
+          "usul_tags": [
+            "ha_kinayah_silah"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "عَنْهُۥ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "ha_kinayah_silah"
+              ],
               "status": "draft"
             }
           ]
@@ -733,18 +733,13 @@
           "text": "تُجْزَىٰ",
           "imlaei_base": "تجزى",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "تُجْزَىٰ",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

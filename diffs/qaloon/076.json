@@ -169,18 +169,20 @@
     {
       "loc": "76:21:6",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَحُلُّوٓا۟",
       "variants": [
         {
           "text": "وَحُلُّواْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 168,
         "bayt_text": ""
       },
       "status": "draft",

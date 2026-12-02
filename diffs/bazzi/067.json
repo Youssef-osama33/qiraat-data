@@ -693,20 +693,18 @@
     {
       "loc": "67:22:6",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَهْدَىٰٓ",
       "variants": [
         {
           "text": "أَهْدَىٰ",
           "condition": "always",
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 168,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -779,18 +777,20 @@
     {
       "loc": "67:24:7",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَإِلَيْهِ",
       "variants": [
         {
           "text": "وَإِلَيْهِۦ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ha_kinayah_silah"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 158,
         "bayt_text": ""
       },
       "status": "draft",
@@ -843,18 +843,20 @@
     {
       "loc": "67:27:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "رَأَوْهُ",
       "variants": [
         {
           "text": "رَأَوْهُۥ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ha_kinayah_silah"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 158,
         "bayt_text": ""
       },
       "status": "draft",
@@ -907,18 +909,20 @@
     {
       "loc": "67:29:6",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَعَلَيْهِ",
       "variants": [
         {
           "text": "وَعَلَيْهِۦ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ha_kinayah_silah"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 158,
         "bayt_text": ""
       },
       "status": "draft",

@@ -235,31 +235,11 @@
     {
       "loc": "89:27:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "يَـٰٓأَيَّتُهَا",
       "variants": [
         {
           "text": "يَٰأَيَّتُهَا",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "89:28:1",
-      "op": "replace",
-      "category": "usul",
-      "base_text": "ٱرْجِعِىٓ",
-      "variants": [
-        {
-          "text": "ٱرْجِعِى",
           "condition": "always",
           "usul_tags": [
             "madd_munfasil_qasr"
@@ -269,6 +249,26 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
+    },
+    {
+      "loc": "89:28:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱرْجِعِىٓ",
+      "variants": [
+        {
+          "text": "ٱرْجِعِى",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

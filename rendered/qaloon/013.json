@@ -938,18 +938,13 @@
           "text": "فِى",
           "imlaei_base": "في",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "فِى",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -3397,18 +3392,13 @@
           "text": "أَعْمَىٰ",
           "imlaei_base": "أعمى",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "أَعْمَىٰ",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -4441,18 +4431,13 @@
           "text": "وَيَهْدِى",
           "imlaei_base": "ويهدي",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "وَيَهْدِى",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -4658,18 +4643,13 @@
           "text": "فِى",
           "imlaei_base": "في",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "فِى",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -5066,13 +5046,18 @@
           "text": "ءَامَنُواْ",
           "imlaei_base": "آمنوا",
           "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ءَامَنُواْ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
               "status": "draft"
             }
           ]

@@ -7,18 +7,20 @@
     {
       "loc": "73:1:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "يَـٰٓأَيُّهَا",
       "variants": [
         {
           "text": "يَٰأَيُّهَا",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 168,
         "bayt_text": ""
       },
       "status": "draft",

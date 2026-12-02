@@ -29,18 +29,20 @@
     {
       "loc": "90:1:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "أُقْسِمُ",
       "variants": [
         {
           "text": "أُقْسِم",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_kabir"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 115,
         "bayt_text": ""
       },
       "status": "draft",

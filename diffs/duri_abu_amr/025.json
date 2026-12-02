@@ -149,18 +149,20 @@
     {
       "loc": "25:17:9",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ءَأَنتُمْ",
       "variants": [
         {
           "text": "ءَٰا۬نتُمْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "tashil"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 182,
         "bayt_text": ""
       },
       "status": "draft",

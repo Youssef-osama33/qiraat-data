@@ -1977,18 +1977,20 @@
     {
       "loc": "43:81:6",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "فَأَنَا۠",
       "variants": [
         {
           "text": "فَأَنَآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_badal"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 170,
         "bayt_text": ""
       },
       "status": "draft",

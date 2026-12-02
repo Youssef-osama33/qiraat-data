@@ -9631,13 +9631,18 @@
           "text": "ءَٰا۬لِدُ",
           "imlaei_base": "أألد",
           "diff_applied": true,
+          "usul_tags": [
+            "tashil"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "ءَٰا۬لِدُ",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "tashil"
+              ],
               "status": "draft"
             }
           ]
@@ -11409,7 +11414,7 @@
       "kufi_ayahs": [
         87
       ],
-      "text_uthmani": "قَالُوا۟ يَـٰشُعَيْبُ أَصَلَوَٰتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ ءَابَآؤُنَآ أَوْ أَن نَّفْعَلَ فِىٓ أَمْوَٰلِنَا مَا نَشَـٰٓؤُا۟ ۖ ٱنَّكَ لَأَنتَ ٱلْحَلِيمُ ٱلرَّشِيدُ",
+      "text_uthmani": "قَالُوا۟ يَـٰشُعَيْبُ أَصَلَوٰتُكَ تَأْمُرُكَ أَن نَّتْرُكَ مَا يَعْبُدُ ءَابَآؤُنَآ أَوْ أَن نَّفْعَلَ فِىٓ أَمْوَٰلِنَا مَا نَشَـٰٓؤُا۟ ۖ ٱنَّكَ لَأَنتَ ٱلْحَلِيمُ ٱلرَّشِيدُ",
       "words": [
         {
           "w": 1,
@@ -11428,19 +11433,9 @@
         {
           "w": 3,
           "loc": "11:87:3",
-          "text": "أَصَلَوَٰتُكَ",
+          "text": "أَصَلَوٰتُكَ",
           "imlaei_base": "أصلاتك",
-          "diff_applied": true,
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "replace",
-              "text": "أَصَلَوَٰتُكَ",
-              "condition": "always",
-              "usul_tags": [],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,

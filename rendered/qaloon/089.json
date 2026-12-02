@@ -1279,13 +1279,18 @@
           "text": "يَٰأَيَّتُهَا",
           "imlaei_base": "يا أيتها",
           "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
           "variants": [
             {
-              "category": "farsh",
+              "category": "usul",
               "op": "replace",
               "text": "يَٰأَيَّتُهَا",
               "condition": "always",
-              "usul_tags": [],
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
               "status": "draft"
             }
           ]
@@ -1319,18 +1324,13 @@
           "text": "ٱرْجِعِى",
           "imlaei_base": "ارجعي",
           "diff_applied": true,
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "ٱرْجِعِى",
               "condition": "always",
-              "usul_tags": [
-                "madd_munfasil_qasr"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

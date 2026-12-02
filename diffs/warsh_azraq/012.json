@@ -2971,18 +2971,20 @@
     {
       "loc": "12:69:10",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "أَنَا۠",
       "variants": [
         {
           "text": "أَنَآ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_badal"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 170,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2991,18 +2993,20 @@
     {
       "loc": "12:70:11",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "مُؤَذِّنٌ",
       "variants": [
         {
           "text": "مُوَ۬ذِّنٌ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "tashil"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 182,
         "bayt_text": ""
       },
       "status": "draft",

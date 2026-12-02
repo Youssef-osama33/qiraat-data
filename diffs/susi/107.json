@@ -7,18 +7,20 @@
     {
       "loc": "107:1:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "يُكَذِّبُ",
       "variants": [
         {
           "text": "يُكَذِّب",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_kabir"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 115,
         "bayt_text": ""
       },
       "status": "draft",
@@ -27,18 +29,20 @@
     {
       "loc": "107:1:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "بِٱلدِّينِ",
       "variants": [
         {
           "text": "بِّالدِّينِ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_kabir"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 115,
         "bayt_text": ""
       },
       "status": "draft",

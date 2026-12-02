@@ -580,7 +580,7 @@
       "kufi_ayahs": [
         15
       ],
-      "text_uthmani": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَـٰتُنَا قَالَ أَسَـٰطِيرُ ٱلْأَوَّلِينَ",
+      "text_uthmani": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَـٰتُنَا قَالَ أَسَـٰطِيرُ ٱلْۜأَوَّلِينَ",
       "words": [
         {
           "w": 1,
@@ -627,9 +627,24 @@
         {
           "w": 7,
           "loc": "68:15:7",
-          "text": "ٱلْأَوَّلِينَ",
+          "text": "ٱلْۜأَوَّلِينَ",
           "imlaei_base": "الأولين",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜأَوَّلِينَ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1415,7 +1430,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "كَذَٰلِكَ ٱلْعَذَابُ ۖ وَلَعَذَابُ ٱلْـَٔاخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا۟ يَعْلَمُونَ",
+      "text_uthmani": "كَذَٰلِكَ ٱلْعَذَابُ ۖ وَلَعَذَابُ ٱلْۜـَٔاخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا۟ يَعْلَمُونَ",
       "words": [
         {
           "w": 1,
@@ -1441,9 +1456,24 @@
         {
           "w": 4,
           "loc": "68:33:4",
-          "text": "ٱلْـَٔاخِرَةِ",
+          "text": "ٱلْۜـَٔاخِرَةِ",
           "imlaei_base": "الآخرة",
-          "diff_applied": false
+          "diff_applied": true,
+          "usul_tags": [
+            "sakt_al"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْۜـَٔاخِرَةِ",
+              "condition": "always",
+              "usul_tags": [
+                "sakt_al"
+              ],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,

@@ -901,18 +901,20 @@
     {
       "loc": "67:27:4",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "سِيٓـَٔتْ",
       "variants": [
         {
           "text": "س۬يٓـَٔتْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "tashil"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 182,
         "bayt_text": ""
       },
       "status": "draft",

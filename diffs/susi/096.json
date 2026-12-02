@@ -7,18 +7,20 @@
     {
       "loc": "96:4:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "عَلَّمَ",
       "variants": [
         {
           "text": "عَلَّم",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "idgham_kabir"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 115,
         "bayt_text": ""
       },
       "status": "draft",

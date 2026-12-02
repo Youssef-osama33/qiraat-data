@@ -7,18 +7,20 @@
     {
       "loc": "2:6:6",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ءَأَنذَرْتَهُمْ",
       "variants": [
         {
           "text": "ءَٰا۬نذَرْتَهُمْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "tashil"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 182,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2615,18 +2617,20 @@
     {
       "loc": "2:140:14",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ءَأَنتُمْ",
       "variants": [
         {
           "text": "ءَٰا۬نتُمْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "tashil"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 182,
         "bayt_text": ""
       },
       "status": "draft",
@@ -5924,26 +5928,6 @@
       "variants": [
         {
           "text": "يَحْسِبُهُمُ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "2:273:18",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "بِسِيمَـٰهُمْ",
-      "variants": [
-        {
-          "text": "بِسِيمٰۭهُمْ",
           "condition": "always",
           "usul_tags": []
         }

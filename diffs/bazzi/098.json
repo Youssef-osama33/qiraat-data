@@ -29,18 +29,20 @@
     {
       "loc": "98:5:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "أُمِرُوٓا۟",
       "variants": [
         {
           "text": "أُمِرُواْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 168,
         "bayt_text": ""
       },
       "status": "draft",
@@ -203,18 +205,20 @@
     {
       "loc": "98:8:17",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "عَنْهُ ۚ",
       "variants": [
         {
           "text": "عَنْهُۥ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "ha_kinayah_silah"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 158,
         "bayt_text": ""
       },
       "status": "draft",

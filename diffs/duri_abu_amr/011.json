@@ -1303,18 +1303,20 @@
     {
       "loc": "11:72:3",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "ءَأَلِدُ",
       "variants": [
         {
           "text": "ءَٰا۬لِدُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "tashil"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 182,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1552,26 +1554,6 @@
       "variants": [
         {
           "text": "وَإِنِّيَ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-6); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "11:87:3",
-      "op": "replace",
-      "category": "farsh",
-      "base_text": "أَصَلَوٰتُكَ",
-      "variants": [
-        {
-          "text": "أَصَلَوَٰتُكَ",
           "condition": "always",
           "usul_tags": []
         }

@@ -27,31 +27,11 @@
     {
       "loc": "38:4:1",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "وَعَجِبُوٓا۟",
       "variants": [
         {
           "text": "وَعَجِبُواْ",
-          "condition": "always",
-          "usul_tags": []
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
-    },
-    {
-      "loc": "38:6:7",
-      "op": "replace",
-      "category": "usul",
-      "base_text": "عَلَىٰٓ",
-      "variants": [
-        {
-          "text": "عَلَىٰ",
           "condition": "always",
           "usul_tags": [
             "madd_munfasil_qasr"
@@ -61,6 +41,26 @@
       "evidence": {
         "poem": "shatibiyyah",
         "bayt_number": 168,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-7); pending Shatibiyyah verification."
+    },
+    {
+      "loc": "38:6:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "عَلَىٰٓ",
+      "variants": [
+        {
+          "text": "عَلَىٰ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -279,18 +279,20 @@
     {
       "loc": "38:29:5",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "لِّيَدَّبَّرُوٓا۟",
       "variants": [
         {
           "text": "لِّيَدَّبَّرُواْ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 168,
         "bayt_text": ""
       },
       "status": "draft",
@@ -697,20 +699,18 @@
     {
       "loc": "38:69:7",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلْأَعْلَىٰٓ",
       "variants": [
         {
           "text": "ٱلْأَعْلَىٰ",
           "condition": "always",
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 168,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -805,18 +805,20 @@
     {
       "loc": "38:75:2",
       "op": "replace",
-      "category": "farsh",
+      "category": "usul",
       "base_text": "يَـٰٓإِبْلِيسُ",
       "variants": [
         {
           "text": "يَٰإِبْلِيسُ",
           "condition": "always",
-          "usul_tags": []
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": null,
+        "bayt_number": 168,
         "bayt_text": ""
       },
       "status": "draft",
@@ -845,20 +847,18 @@
     {
       "loc": "38:79:3",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "فَأَنظِرْنِىٓ",
       "variants": [
         {
           "text": "فَأَنظِرْنِى",
           "condition": "always",
-          "usul_tags": [
-            "madd_munfasil_qasr"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 168,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
