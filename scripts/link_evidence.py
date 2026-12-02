@@ -13,7 +13,7 @@ DIFFS_DIR = ROOT / "diffs"
 POEMS_DIR = ROOT / "meta" / "poems"
 MAP_FILE = ROOT / "meta" / "usul_evidence_map.json"
 
-TARGET_SURAHS = {1, *range(78, 115)}
+TARGET_SURAHS = set(range(1, 115))
 
 DIACRITICS_RE = re.compile(r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
 NON_AR_RE = re.compile(r"[^\u0621-\u064a\s]")
@@ -77,7 +77,6 @@ def resolve_rule(rule: dict[str, Any], poems: dict[str, dict[str, Any]]) -> tupl
         nums = [m["number"] for m in matches[:5]]
         return None, f"AMBIGUOUS({nums})"
 
-    # لم يطابق النص؛ نتحقق من expected_bayt فقط إذا كان موجوداً
     if expected is not None and int(expected) in poem["by_num"]:
         return poem["by_num"][int(expected)], "FALLBACK_EXPECTED_CHECK_TEXT"
 
@@ -256,7 +255,6 @@ def main() -> int:
                         encoding="utf-8",
                     )
 
-    # بناء التقرير
     lines: list[str] = []
     mode_label = "DRY RUN (no files modified)" if args.dry_run else "APPLIED"
     lines.append(f"## Evidence Linking Report ({mode_label})")
