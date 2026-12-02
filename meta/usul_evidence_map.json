@@ -22,381 +22,782 @@
     "idris": "durrah"
   },
   "note_tag_inference": [
-    { "pattern": "صلة\\s*ميم", "tag": "meem_jam_silah" },
-    { "pattern": "قصر\\s*(?:ال)?منفصل", "tag": "madd_munfasil_qasr" },
-    { "pattern": "إدغام\\s*كبير", "tag": "idgham_kabir" },
-    { "pattern": "إدغام\\s*بلا\\s*غنة|ترك\\s*الغنة", "tag": "idgham_bila_ghunnah" },
-    { "pattern": "إدغام", "tag": "idgham_mutaqaribayn" },
-    { "pattern": "تقليل|بين\\s*بين", "tag": "taqlil" },
-    { "pattern": "إمالة", "tag": "imalah" },
-    { "pattern": "سكت\\s*على\\s*(?:ال|لام)", "tag": "sakt_al" },
-    { "pattern": "سكت", "tag": "sakt" },
-    { "pattern": "إشمام\\s*الصاد", "tag": "ishmam_sad_zay" },
-    { "pattern": "إشمام", "tag": "ishmam_kasrah_damm" },
-    { "pattern": "تسهيل", "tag": "tashil" },
-    { "pattern": "إدخال", "tag": "idkhal" },
-    { "pattern": "نقل", "tag": "naql" },
-    { "pattern": "إبدال", "tag": "ibdal" },
-    { "pattern": "إخفاء.*(?:الغين|الخاء)", "tag": "ikhfa_ghayn_kha" },
-    { "pattern": "وقف\\s*حمزة", "tag": "waqf_hamzah" },
-    { "pattern": "هاء\\s*الضمير|ضم\\s*الهاء", "tag": "ha_damir_damm" },
-    { "pattern": "ياء\\s*الإضافة", "tag": "ya_idafah_fath" },
-    { "pattern": "الياء\\s*الزائدة|ياءات\\s*الزوائد", "tag": "ya_zawaid_ithbat" }
+    {
+      "pattern": "صلة\\s*ميم",
+      "tag": "meem_jam_silah"
+    },
+    {
+      "pattern": "قصر\\s*(?:ال)?منفصل",
+      "tag": "madd_munfasil_qasr"
+    },
+    {
+      "pattern": "إدغام\\s*كبير",
+      "tag": "idgham_kabir"
+    },
+    {
+      "pattern": "إدغام\\s*بلا\\s*غنة|ترك\\s*الغنة",
+      "tag": "idgham_bila_ghunnah"
+    },
+    {
+      "pattern": "إدغام",
+      "tag": "idgham_mutaqaribayn"
+    },
+    {
+      "pattern": "تقليل|بين\\s*بين",
+      "tag": "taqlil"
+    },
+    {
+      "pattern": "إمالة",
+      "tag": "imalah"
+    },
+    {
+      "pattern": "سكت\\s*على\\s*(?:ال|لام)",
+      "tag": "sakt_al"
+    },
+    {
+      "pattern": "سكت",
+      "tag": "sakt"
+    },
+    {
+      "pattern": "إشمام\\s*الصاد",
+      "tag": "ishmam_sad_zay"
+    },
+    {
+      "pattern": "إشمام",
+      "tag": "ishmam_kasrah_damm"
+    },
+    {
+      "pattern": "تسهيل",
+      "tag": "tashil"
+    },
+    {
+      "pattern": "إدخال",
+      "tag": "idkhal"
+    },
+    {
+      "pattern": "نقل",
+      "tag": "naql"
+    },
+    {
+      "pattern": "إبدال",
+      "tag": "ibdal"
+    },
+    {
+      "pattern": "إخفاء.*(?:الغين|الخاء)",
+      "tag": "ikhfa_ghayn_kha"
+    },
+    {
+      "pattern": "وقف\\s*حمزة",
+      "tag": "waqf_hamzah"
+    },
+    {
+      "pattern": "هاء\\s*الضمير|ضم\\s*الهاء",
+      "tag": "ha_damir_damm"
+    },
+    {
+      "pattern": "ياء\\s*الإضافة",
+      "tag": "ya_idafah_fath"
+    },
+    {
+      "pattern": "الياء\\s*الزائدة|ياءات\\s*الزوائد",
+      "tag": "ya_zawaid_ithbat"
+    }
   ],
   "usul_rules": [
     {
       "id": "shat_ha_damir_damm",
       "poem": "shatibiyyah",
-      "tags": ["ha_damir_damm"],
+      "tags": [
+        "ha_damir_damm"
+      ],
       "expected_bayt": null,
-      "match_all": ["عليهم", "اليهم", "حمزه", "بضم"],
+      "match_all": [
+        "عليهم",
+        "اليهم",
+        "حمزه",
+        "بضم"
+      ],
       "description": "ضم هاء عليهم وإليهم ولديهم لحمزة"
     },
     {
       "id": "shat_meem_jam_silah",
       "poem": "shatibiyyah",
-      "tags": ["meem_jam_silah"],
+      "tags": [
+        "meem_jam_silah"
+      ],
       "expected_bayt": null,
-      "match_all": ["ميم", "الجمع", "محرك", "دراكا"],
+      "match_all": [
+        "ميم",
+        "الجمع",
+        "محرك",
+        "دراكا"
+      ],
       "description": "صلة ميم الجمع قبل محرك (ابن كثير وقالون)"
     },
     {
       "id": "shat_meem_kasr_before_sakin",
       "poem": "shatibiyyah",
-      "tags": ["meem_kasr_before_sakin"],
+      "tags": [
+        "meem_kasr_before_sakin"
+      ],
       "expected_bayt": null,
-      "match_all": ["ضمها", "ساكن", "فتي", "العلا"],
+      "match_all": [
+        "ضمها",
+        "ساكن",
+        "فتي",
+        "العلا"
+      ],
       "description": "كسر ميم الجمع بعد الهاء المكسورة قبل ساكن (أبو عمرو)"
     },
     {
       "id": "shat_ha_meem_damm_before_sakin",
       "poem": "shatibiyyah",
-      "tags": ["ha_meem_damm_before_sakin"],
+      "tags": [
+        "ha_meem_damm_before_sakin"
+      ],
       "expected_bayt": null,
-      "match_all": ["الوصل", "كسر", "الهاء", "شمللا"],
+      "match_all": [
+        "الوصل",
+        "كسر",
+        "الهاء",
+        "شمللا"
+      ],
       "description": "ضم الهاء والميم قبل الساكن لحمزة والكسائي"
     },
     {
       "id": "shat_ishmam_sad_zay",
       "poem": "shatibiyyah",
-      "tags": ["ishmam_sad_zay"],
+      "tags": [
+        "ishmam_sad_zay"
+      ],
       "expected_bayt": null,
-      "match_all": ["الصاد", "زايا", "خلف", "لخلاد"],
+      "match_all": [
+        "الصاد",
+        "زايا",
+        "خلف",
+        "لخلاد"
+      ],
       "description": "إشمام الصاد زاياً (خلف وخلاد)"
     },
     {
       "id": "shat_ishmam_kasrah_damm",
       "poem": "shatibiyyah",
-      "tags": ["ishmam_kasrah_damm"],
+      "tags": [
+        "ishmam_kasrah_damm"
+      ],
       "expected_bayt": null,
-      "match_all": ["قيل", "غيض", "ضما"],
+      "match_all": [
+        "قيل",
+        "غيض",
+        "ضما"
+      ],
       "description": "إشمام الكسرة ضماً (الكسائي وهشام)"
     },
     {
       "id": "shat_madd_munfasil_qasr",
       "poem": "shatibiyyah",
-      "tags": ["madd_munfasil_qasr"],
+      "tags": [
+        "madd_munfasil_qasr"
+      ],
       "expected_bayt": null,
-      "match_all": ["ينفصل", "فالقصر", "بادره", "طالبا"],
+      "match_all": [
+        "ينفصل",
+        "فالقصر",
+        "بادره",
+        "طالبا"
+      ],
       "description": "قصر المد المنفصل (قالون وابن كثير وأبو عمرو)"
     },
     {
       "id": "shat_idgham_kabir",
       "poem": "shatibiyyah",
-      "tags": ["idgham_kabir"],
+      "tags": [
+        "idgham_kabir"
+      ],
       "expected_bayt": null,
-      "match_all": ["الادغام", "الكبير", "قطبه"],
+      "match_all": [
+        "الادغام",
+        "الكبير",
+        "قطبه"
+      ],
       "description": "باب الإدغام الكبير (السوسي)"
     },
     {
       "id": "shat_idgham_bila_ghunnah",
       "poem": "shatibiyyah",
-      "tags": ["idgham_bila_ghunnah"],
+      "tags": [
+        "idgham_bila_ghunnah"
+      ],
       "expected_bayt": null,
-      "match_all": ["بينمو", "غنه", "خلف"],
+      "match_all": [
+        "بينمو",
+        "غنه",
+        "خلف"
+      ],
       "description": "إدغام النون الساكنة والتنوين في الواو والياء بلا غنة (خلف عن حمزة)"
     },
     {
       "id": "shat_idgham_idh",
       "poem": "shatibiyyah",
-      "tags": ["idgham_mutaqaribayn"],
-      "base_contains": ["اذ"],
+      "tags": [
+        "idgham_mutaqaribayn"
+      ],
+      "base_contains": [
+        "اذ"
+      ],
       "expected_bayt": null,
-      "match_all": ["تمشت", "زينب"],
+      "match_all": [
+        "تمشت",
+        "زينب"
+      ],
       "description": "إدغام ذال إذ"
     },
     {
       "id": "shat_idgham_qad",
       "poem": "shatibiyyah",
-      "tags": ["idgham_mutaqaribayn"],
-      "base_contains": ["قد"],
+      "tags": [
+        "idgham_mutaqaribayn"
+      ],
+      "base_contains": [
+        "قد"
+      ],
       "expected_bayt": null,
-      "match_all": ["سحبت", "ذيلا"],
+      "match_all": [
+        "سحبت",
+        "ذيلا"
+      ],
       "description": "إدغام دال قد"
     },
     {
       "id": "shat_idgham_hal_bal",
       "poem": "shatibiyyah",
-      "tags": ["idgham_mutaqaribayn"],
-      "base_contains": ["هل", "بل"],
+      "tags": [
+        "idgham_mutaqaribayn"
+      ],
+      "base_contains": [
+        "هل",
+        "بل"
+      ],
       "expected_bayt": null,
-      "match_all": ["بل", "وهل", "تروي", "زينب"],
+      "match_all": [
+        "بل",
+        "وهل",
+        "تروي",
+        "زينب"
+      ],
       "description": "إدغام لام هل وبل"
     },
     {
       "id": "shat_idgham_mutaqaribayn_general",
       "poem": "shatibiyyah",
-      "tags": ["idgham_mutaqaribayn"],
+      "tags": [
+        "idgham_mutaqaribayn"
+      ],
       "expected_bayt": null,
-      "match_all": ["باء", "الجزم", "الفاء"],
+      "match_all": [
+        "باء",
+        "الجزم",
+        "الفاء"
+      ],
       "description": "باب حروف قربت مخارجها"
     },
     {
       "id": "shat_imalah_abu_amr_ra",
       "poem": "shatibiyyah",
-      "tags": ["imalah"],
-      "riwayat": ["duri_abu_amr", "susi"],
+      "tags": [
+        "imalah"
+      ],
+      "riwayat": [
+        "duri_abu_amr",
+        "susi"
+      ],
       "expected_bayt": null,
-      "match_all": ["الفات", "طرف", "حميدا"],
+      "match_all": [
+        "الفات",
+        "طرف",
+        "حميدا"
+      ],
       "description": "إمالة الألف قبل الراء المتطرفة المكسورة (أبو عمرو)"
     },
     {
       "id": "shat_imalah_ruus_al_ay",
       "poem": "shatibiyyah",
-      "tags": ["imalah"],
-      "riwayat": ["khalaf_hamzah", "khallad", "abu_harith", "duri_kisai"],
-      "surahs": [79, 80, 87, 91, 92, 93, 96],
+      "tags": [
+        "imalah"
+      ],
+      "riwayat": [
+        "khalaf_hamzah",
+        "khallad",
+        "abu_harith",
+        "duri_kisai"
+      ],
+      "surahs": [
+        79,
+        80,
+        87,
+        91,
+        92,
+        93,
+        96
+      ],
       "expected_bayt": null,
-      "match_all": ["امالاه", "اواخر", "بطه", "النجم"],
+      "match_all": [
+        "امالاه",
+        "اواخر",
+        "بطه",
+        "النجم"
+      ],
       "description": "إمالة رؤوس الآي في السور الإحدى عشرة (حمزة والكسائي)"
     },
     {
       "id": "shat_imalah_hamzah_kisai",
       "poem": "shatibiyyah",
-      "tags": ["imalah"],
+      "tags": [
+        "imalah"
+      ],
       "expected_bayt": null,
-      "match_all": ["امالا", "ذوات", "تاصلا"],
+      "match_all": [
+        "امالا",
+        "ذوات",
+        "تاصلا"
+      ],
       "description": "إمالة ذوات الياء (حمزة والكسائي)"
     },
     {
       "id": "shat_taqlil_warsh",
       "poem": "shatibiyyah",
-      "tags": ["taqlil"],
-      "riwayat": ["warsh_azraq"],
+      "tags": [
+        "taqlil"
+      ],
+      "riwayat": [
+        "warsh_azraq"
+      ],
       "expected_bayt": null,
-      "match_all": ["ورش", "بين", "ذوات", "الخلف"],
+      "match_all": [
+        "ورش",
+        "بين",
+        "ذوات",
+        "الخلف"
+      ],
       "description": "تقليل ذوات الراء وذوات الياء (ورش)"
     },
     {
       "id": "shat_taqlil_abu_amr",
       "poem": "shatibiyyah",
-      "tags": ["taqlil"],
-      "riwayat": ["duri_abu_amr", "susi"],
+      "tags": [
+        "taqlil"
+      ],
+      "riwayat": [
+        "duri_abu_amr",
+        "susi"
+      ],
       "expected_bayt": null,
-      "match_all": ["فعلي", "للبصري"],
+      "match_all": [
+        "فعلي",
+        "للبصري"
+      ],
       "description": "تقليل وزن فعلى ورؤوس الآي (أبو عمرو)"
     },
     {
       "id": "shat_taqlil_general",
       "poem": "shatibiyyah",
-      "tags": ["taqlil"],
+      "tags": [
+        "taqlil"
+      ],
       "expected_bayt": null,
-      "match_all": ["ورش", "بين", "ذوات", "الخلف"],
+      "match_all": [
+        "ورش",
+        "بين",
+        "ذوات",
+        "الخلف"
+      ],
       "description": "باب التقليل (بين بين)"
     },
     {
       "id": "shat_ra_tafkhim_istila",
       "poem": "shatibiyyah",
-      "tags": ["ra_tafkhim_istila"],
+      "tags": [
+        "ra_tafkhim_istila"
+      ],
       "expected_bayt": null,
-      "match_all": ["فصلا", "ساكنا", "الاستعلا", "الخا"],
+      "match_all": [
+        "فصلا",
+        "ساكنا",
+        "الاستعلا",
+        "الخا"
+      ],
       "description": "استثناء حرف الاستعلاء في باب الراءات"
     },
     {
       "id": "shat_sakt_al_shay",
       "poem": "shatibiyyah",
-      "tags": ["sakt_al", "sakt_shay"],
+      "tags": [
+        "sakt_al",
+        "sakt_shay"
+      ],
       "expected_bayt": null,
-      "match_all": ["يسكت", "للتعريف", "حمزه"],
+      "match_all": [
+        "يسكت",
+        "للتعريف",
+        "حمزه"
+      ],
       "description": "السكت على (ال) و(شيء) لحمزة"
     },
     {
       "id": "shat_sakt_mafsul",
       "poem": "shatibiyyah",
-      "tags": ["sakt_mafsul", "sakt"],
+      "tags": [
+        "sakt_mafsul",
+        "sakt"
+      ],
       "expected_bayt": null,
-      "match_all": ["حمزه", "خلف", "سكتا", "مقللا"],
+      "match_all": [
+        "حمزه",
+        "خلف",
+        "سكتا",
+        "مقللا"
+      ],
       "description": "السكت على الساكن قبل الهمز (خلف عن حمزة)"
     },
     {
       "id": "shat_naql_warsh",
       "poem": "shatibiyyah",
-      "tags": ["naql"],
+      "tags": [
+        "naql"
+      ],
       "expected_bayt": null,
-      "match_all": ["حرك", "لورش", "ساكن", "مسهلا"],
+      "match_all": [
+        "حرك",
+        "لورش",
+        "ساكن",
+        "مسهلا"
+      ],
       "description": "نقل حركة الهمزة إلى الساكن قبلها (ورش)"
     },
     {
       "id": "shat_ibdal_susi",
       "poem": "shatibiyyah",
-      "tags": ["ibdal"],
-      "riwayat": ["susi"],
+      "tags": [
+        "ibdal"
+      ],
+      "riwayat": [
+        "susi"
+      ],
       "expected_bayt": null,
-      "match_all": ["للسوسي", "مسكن", "مجزوم"],
+      "match_all": [
+        "للسوسي",
+        "مسكن",
+        "مجزوم"
+      ],
       "description": "إبدال الهمز الساكن (السوسي)"
     },
     {
       "id": "shat_ibdal_warsh",
       "poem": "shatibiyyah",
-      "tags": ["ibdal"],
+      "tags": [
+        "ibdal"
+      ],
       "expected_bayt": null,
-      "match_all": ["سكنت", "الفعل", "ورش", "مبدلا"],
+      "match_all": [
+        "سكنت",
+        "الفعل",
+        "ورش",
+        "مبدلا"
+      ],
       "description": "إبدال الهمز الساكن فاء للكلمة (ورش)"
     },
     {
       "id": "shat_tashil",
       "poem": "shatibiyyah",
-      "tags": ["tashil"],
+      "tags": [
+        "tashil"
+      ],
       "expected_bayt": null,
-      "match_all": ["تسهيل", "اخري", "همزتين", "بكلمه"],
+      "match_all": [
+        "تسهيل",
+        "اخري",
+        "همزتين",
+        "بكلمه"
+      ],
       "description": "تسهيل الهمزة الثانية من كلمة"
     },
     {
       "id": "shat_idkhal",
       "poem": "shatibiyyah",
-      "tags": ["idkhal"],
+      "tags": [
+        "idkhal"
+      ],
       "expected_bayt": null,
-      "match_all": ["مدك", "الفتح", "والكسر", "حجه"],
+      "match_all": [
+        "مدك",
+        "الفتح",
+        "والكسر",
+        "حجه"
+      ],
       "description": "إدخال ألف بين الهمزتين"
     },
     {
       "id": "shat_waqf_hamzah",
       "poem": "shatibiyyah",
-      "tags": ["waqf_hamzah"],
+      "tags": [
+        "waqf_hamzah"
+      ],
       "expected_bayt": null,
-      "match_all": ["حمزه", "الوقف", "سهل", "تطرف"],
+      "match_all": [
+        "حمزه",
+        "الوقف",
+        "سهل",
+        "تطرف"
+      ],
       "description": "باب وقف حمزة وهشام على الهمز"
     },
     {
       "id": "shat_ya_idafah_fath",
       "poem": "shatibiyyah",
-      "tags": ["ya_idafah_fath"],
+      "tags": [
+        "ya_idafah_fath"
+      ],
       "expected_bayt": null,
-      "match_all": ["بلام", "الفعل", "اضافه", "فتشكلا"],
+      "match_all": [
+        "بلام",
+        "الفعل",
+        "اضافه",
+        "فتشكلا"
+      ],
       "description": "باب ياءات الإضافة"
     },
     {
       "id": "shat_ya_zawaid_ithbat",
       "poem": "shatibiyyah",
-      "tags": ["ya_zawaid_ithbat"],
+      "tags": [
+        "ya_zawaid_ithbat"
+      ],
       "expected_bayt": null,
-      "match_all": ["تسمي", "زوايدا", "المصاحف", "معزلا"],
+      "match_all": [
+        "تسمي",
+        "زوايدا",
+        "المصاحف",
+        "معزلا"
+      ],
       "description": "باب ياءات الزوائد"
     },
-
     {
       "id": "durrah_meem_jam_silah",
       "poem": "durrah",
-      "tags": ["meem_jam_silah"],
+      "tags": [
+        "meem_jam_silah"
+      ],
       "expected_bayt": 13,
-      "match_all": ["وصل", "ميم", "الجمع", "اصل"],
+      "match_all": [
+        "وصل",
+        "ميم",
+        "الجمع",
+        "اصل"
+      ],
       "description": "صلة ميم الجمع لأبي جعفر"
     },
     {
       "id": "durrah_ha_meem_before_sakin",
       "poem": "durrah",
-      "tags": ["ha_meem_damm_before_sakin", "meem_kasr_before_sakin"],
+      "tags": [
+        "ha_meem_damm_before_sakin",
+        "meem_kasr_before_sakin"
+      ],
       "expected_bayt": 13,
-      "match_all": ["اتبعا", "حز", "اصله"],
+      "match_all": [
+        "اتبعا",
+        "حز",
+        "اصله"
+      ],
       "description": "إتباع ميم الجمع حركة الهاء قبل الساكن ليعقوب وموافقة الأصل"
     },
     {
       "id": "durrah_ha_damir_damm",
       "poem": "durrah",
-      "tags": ["ha_damir_damm"],
+      "tags": [
+        "ha_damir_damm"
+      ],
       "expected_bayt": 11,
-      "match_all": ["والضم", "الهاء", "حللا"],
+      "match_all": [
+        "والضم",
+        "الهاء",
+        "حللا"
+      ],
       "description": "ضم هاء الضمير بعد الياء الساكنة ليعقوب"
     },
     {
       "id": "durrah_idgham_kabir",
       "poem": "durrah",
-      "tags": ["idgham_kabir"],
+      "tags": [
+        "idgham_kabir"
+      ],
       "expected_bayt": 14,
-      "match_all": ["وبالصاحب", "ادغم", "حط"],
+      "match_all": [
+        "وبالصاحب",
+        "ادغم",
+        "حط"
+      ],
       "description": "باب الإدغام الكبير في الدرة"
     },
     {
       "id": "durrah_madd_munfasil_qasr",
       "poem": "durrah",
-      "tags": ["madd_munfasil_qasr"],
+      "tags": [
+        "madd_munfasil_qasr"
+      ],
       "expected_bayt": 22,
-      "match_all": ["ومدهم", "وسط", "انفصل", "اقصرن"],
+      "match_all": [
+        "ومدهم",
+        "وسط",
+        "انفصل",
+        "اقصرن"
+      ],
       "description": "قصر المد المنفصل لأبي جعفر ويعقوب"
     },
     {
       "id": "durrah_tashil_idkhal",
       "poem": "durrah",
-      "tags": ["tashil", "idkhal"],
+      "tags": [
+        "tashil",
+        "idkhal"
+      ],
       "expected_bayt": 23,
-      "match_all": ["لثانيهما", "حقق", "يمين", "وسهلن"],
+      "match_all": [
+        "لثانيهما",
+        "حقق",
+        "يمين",
+        "وسهلن"
+      ],
       "description": "تسهيل الهمزة الثانية والإدخال في الدرة"
     },
     {
       "id": "durrah_ibdal",
       "poem": "durrah",
-      "tags": ["ibdal"],
+      "tags": [
+        "ibdal"
+      ],
       "expected_bayt": 28,
-      "match_all": ["وساكنه", "حقق", "حماه", "وابدلن"],
+      "match_all": [
+        "وساكنه",
+        "حقق",
+        "حماه",
+        "وابدلن"
+      ],
       "description": "إبدال الهمز الساكن لأبي جعفر"
     },
     {
       "id": "durrah_idgham_mutaqaribayn",
       "poem": "durrah",
-      "tags": ["idgham_mutaqaribayn"],
+      "tags": [
+        "idgham_mutaqaribayn"
+      ],
       "expected_bayt": 38,
-      "match_all": ["واظهر", "اذ", "قد", "مونث"],
+      "match_all": [
+        "واظهر",
+        "اذ",
+        "قد",
+        "مونث"
+      ],
       "description": "باب الإدغام الصغير في الدرة"
     },
     {
       "id": "durrah_ikhfa_ghayn_kha",
       "poem": "durrah",
-      "tags": ["ikhfa_ghayn_kha", "idgham_bila_ghunnah"],
+      "tags": [
+        "ikhfa_ghayn_kha",
+        "idgham_bila_ghunnah"
+      ],
       "expected_bayt": 42,
-      "match_all": ["وغنه", "والواو", "فز"],
+      "match_all": [
+        "وغنه",
+        "والواو",
+        "فز"
+      ],
       "description": "إخفاء النون عند الخاء والغين لأبي جعفر والغنة لخلف العاشر"
     },
     {
       "id": "durrah_imalah",
       "poem": "durrah",
-      "tags": ["imalah", "taqlil"],
+      "tags": [
+        "imalah",
+        "taqlil"
+      ],
       "expected_bayt": 43,
-      "match_all": ["وبالفتح", "قهار", "البوار"],
+      "match_all": [
+        "وبالفتح",
+        "قهار",
+        "البوار"
+      ],
       "description": "باب الفتح والإمالة في الدرة"
     },
     {
       "id": "durrah_ya_idafah_fath",
       "poem": "durrah",
-      "tags": ["ya_idafah_fath"],
+      "tags": [
+        "ya_idafah_fath"
+      ],
       "expected_bayt": 52,
-      "match_all": ["كقالون", "دين", "سكن"],
+      "match_all": [
+        "كقالون",
+        "دين",
+        "سكن"
+      ],
       "description": "باب ياءات الإضافة في الدرة"
     },
     {
       "id": "durrah_ya_zawaid_ithbat",
       "poem": "durrah",
-      "tags": ["ya_zawaid_ithbat"],
+      "tags": [
+        "ya_zawaid_ithbat"
+      ],
       "expected_bayt": 56,
-      "match_all": ["وتثبت", "الحالين", "يتقي"],
+      "match_all": [
+        "وتثبت",
+        "الحالين",
+        "يتقي"
+      ],
       "description": "إثبات الياءات الزوائد في الحالين ليعقوب"
     },
     {
-      "id": "durrah_ishmam_kasrah_damm",
+      "id": "durrah_sakt_fawatih",
       "poem": "durrah",
-      "tags": ["ishmam_kasrah_damm"],
-      "expected_bayt": 62,
-      "match_all": ["واشمما", "طلا"],
-      "description": "إشمام الكسرة ضماً لرويس (قيل وجيء وبابها)"
+      "tags": [
+        "sakt"
+      ],
+      "riwayat": [
+        "ibn_wardan",
+        "ibn_jammaz"
+      ],
+      "match_all": [
+        "التهجي",
+        "بسكت"
+      ],
+      "expected_bayt": 62
+    },
+    {
+      "id": "shat_ha_damir_iskan",
+      "poem": "shatibiyyah",
+      "tags": [
+        "ha_damir_iskan"
+      ],
+      "match_all": [
+        "وسكن",
+        "يؤده",
+        "نوله"
+      ],
+      "expected_bayt": 159
+    },
+    {
+      "id": "durrah_ha_damir_iskan",
+      "poem": "durrah",
+      "tags": [
+        "ha_damir_iskan"
+      ],
+      "match_all": [
+        "وسكن",
+        "يؤده"
+      ],
+      "expected_bayt": 18
     }
   ],
   "farsh_rules": [
@@ -404,225 +805,399 @@
       "id": "shat_001_malik",
       "poem": "shatibiyyah",
       "surah": 1,
-      "base_contains": ["ملك", "مالك"],
+      "base_contains": [
+        "ملك",
+        "مالك"
+      ],
       "expected_bayt": 107,
-      "match_all": ["مالك", "الدين", "راويه", "ناصر"],
+      "match_all": [
+        "مالك",
+        "الدين",
+        "راويه",
+        "ناصر"
+      ],
       "description": "فرش سورة الفاتحة: مالك / ملك"
     },
     {
       "id": "shat_001_sirat",
       "poem": "shatibiyyah",
       "surah": 1,
-      "base_contains": ["صرط", "صراط"],
+      "base_contains": [
+        "صرط",
+        "صراط"
+      ],
       "expected_bayt": 107,
-      "match_all": ["مالك", "الدين", "راويه", "ناصر"],
+      "match_all": [
+        "مالك",
+        "الدين",
+        "راويه",
+        "ناصر"
+      ],
       "description": "فرش سورة الفاتحة: الصراط بالسين لقنبل (عجز بيت 107)"
     },
     {
       "id": "durrah_001_malik",
       "poem": "durrah",
       "surah": 1,
-      "base_contains": ["ملك", "مالك"],
+      "base_contains": [
+        "ملك",
+        "مالك"
+      ],
       "expected_bayt": 10,
-      "match_all": ["ومالك", "حز", "فز"],
+      "match_all": [
+        "ومالك",
+        "حز",
+        "فز"
+      ],
       "description": "الدرة — الفاتحة: مالك ليعقوب وخلف العاشر"
     },
     {
       "id": "durrah_001_sirat_alayhim",
       "poem": "durrah",
       "surah": 1,
-      "base_contains": ["صرط", "صراط", "عليهم"],
+      "base_contains": [
+        "صرط",
+        "صراط",
+        "عليهم"
+      ],
       "expected_bayt": 11,
-      "match_all": ["وبالسين", "طب", "عليهم"],
+      "match_all": [
+        "وبالسين",
+        "طب",
+        "عليهم"
+      ],
       "description": "الدرة — الفاتحة: السراط لرويس وكسر عليهم لخلف"
     },
     {
       "id": "durrah_078_naba",
       "poem": "durrah",
       "surah": 78,
-      "base_contains": ["لبثين", "لابثين", "رب", "الرحمن"],
+      "base_contains": [
+        "لبثين",
+        "لابثين",
+        "رب",
+        "الرحمن"
+      ],
       "expected_bayt": 227,
-      "match_all": ["لابثين", "رب", "والرحمن"],
+      "match_all": [
+        "لابثين",
+        "رب",
+        "والرحمن"
+      ],
       "description": "الدرة — سورة النبأ"
     },
     {
       "id": "durrah_079_naziat",
       "poem": "durrah",
       "surah": 79,
-      "base_contains": ["نخره", "تزكي", "منذر"],
+      "base_contains": [
+        "نخره",
+        "تزكي",
+        "منذر"
+      ],
       "expected_bayt": 228,
-      "match_all": ["تزكي", "ناخره", "قتلت"],
+      "match_all": [
+        "تزكي",
+        "ناخره",
+        "قتلت"
+      ],
       "description": "الدرة — سورة النازعات"
     },
     {
       "id": "durrah_080_abasa",
       "poem": "durrah",
       "surah": 80,
-      "base_contains": ["يزكي", "تزكي", "تصدي"],
+      "base_contains": [
+        "يزكي",
+        "تزكي",
+        "تصدي"
+      ],
       "expected_bayt": 228,
-      "match_all": ["تزكي", "ناخره", "قتلت"],
+      "match_all": [
+        "تزكي",
+        "ناخره",
+        "قتلت"
+      ],
       "description": "الدرة — سورة عبس"
     },
     {
       "id": "durrah_081_takwir_a",
       "poem": "durrah",
       "surah": 81,
-      "base_contains": ["قتلت", "سعرت"],
+      "base_contains": [
+        "قتلت",
+        "سعرت"
+      ],
       "expected_bayt": 228,
-      "match_all": ["قتلت", "شدد", "سعرت"],
+      "match_all": [
+        "قتلت",
+        "شدد",
+        "سعرت"
+      ],
       "description": "الدرة — سورة التكوير (قتلت / سعرت)"
     },
     {
       "id": "durrah_081_takwir_b",
       "poem": "durrah",
       "surah": 81,
-      "base_contains": ["نشرت", "بضنين", "ضنين"],
+      "base_contains": [
+        "نشرت",
+        "بضنين",
+        "ضنين"
+      ],
       "expected_bayt": 229,
-      "match_all": ["نشرت", "خفف", "ظنين"],
+      "match_all": [
+        "نشرت",
+        "خفف",
+        "ظنين"
+      ],
       "description": "الدرة — سورة التكوير (نشرت / بضنين)"
     },
     {
       "id": "durrah_083_mutaffifin_a",
       "poem": "durrah",
       "surah": 83,
-      "base_contains": ["تكذب", "تعرف"],
+      "base_contains": [
+        "تكذب",
+        "تعرف"
+      ],
       "expected_bayt": 229,
-      "match_all": ["تكذب", "غيبا", "وتعرف"],
+      "match_all": [
+        "تكذب",
+        "غيبا",
+        "وتعرف"
+      ],
       "description": "الدرة — سورة المطففين (تكذب / تعرف)"
     },
     {
       "id": "durrah_083_mutaffifin_b",
       "poem": "durrah",
       "surah": 83,
-      "base_contains": ["نضره"],
+      "base_contains": [
+        "نضره"
+      ],
       "expected_bayt": 230,
-      "match_all": ["ونضره", "حز", "يصلي"],
+      "match_all": [
+        "ونضره",
+        "حز",
+        "يصلي"
+      ],
       "description": "الدرة — سورة المطففين (نضرة)"
     },
     {
       "id": "durrah_084_inshiqaq",
       "poem": "durrah",
       "surah": 84,
-      "base_contains": ["يصلي", "ويصلي"],
+      "base_contains": [
+        "يصلي",
+        "ويصلي"
+      ],
       "expected_bayt": 230,
-      "match_all": ["ونضره", "حز", "يصلي"],
+      "match_all": [
+        "ونضره",
+        "حز",
+        "يصلي"
+      ],
       "description": "الدرة — سورة الانشقاق (يصلى)"
     },
     {
       "id": "durrah_085_buruj",
       "poem": "durrah",
       "surah": 85,
-      "base_contains": ["محفوظ", "مجيد"],
+      "base_contains": [
+        "محفوظ",
+        "مجيد"
+      ],
       "expected_bayt": 230,
-      "match_all": ["ونضره", "بروج", "كحفص"],
+      "match_all": [
+        "ونضره",
+        "بروج",
+        "كحفص"
+      ],
       "description": "الدرة — سورة البروج"
     },
     {
       "id": "durrah_087_ala",
       "poem": "durrah",
       "surah": 87,
-      "base_contains": ["توثرون"],
+      "base_contains": [
+        "توثرون"
+      ],
       "expected_bayt": 230,
-      "match_all": ["يوثروا", "خاطبا", "حلا"],
+      "match_all": [
+        "يوثروا",
+        "خاطبا",
+        "حلا"
+      ],
       "description": "الدرة — سورة الأعلى (تؤثرون)"
     },
     {
       "id": "durrah_088_musaytir",
       "poem": "durrah",
       "surah": 88,
-      "base_contains": ["بمصيطر", "بمسيطر"],
+      "base_contains": [
+        "بمصيطر",
+        "بمسيطر"
+      ],
       "expected_bayt": 211,
-      "match_all": ["والصاد", "بمصيطر"],
+      "match_all": [
+        "والصاد",
+        "بمصيطر"
+      ],
       "description": "الدرة — سورة الغاشية (بمصيطر)"
     },
     {
       "id": "durrah_088_ghashiyah",
       "poem": "durrah",
       "surah": 88,
-      "base_contains": ["تسمع", "لغيه", "ايابهم"],
+      "base_contains": [
+        "تسمع",
+        "لغيه",
+        "ايابهم"
+      ],
       "expected_bayt": 231,
-      "match_all": ["ويسمع", "كالكوف", "وايابهم"],
+      "match_all": [
+        "ويسمع",
+        "كالكوف",
+        "وايابهم"
+      ],
       "description": "الدرة — سورة الغاشية (تسمع / إيابهم)"
     },
     {
       "id": "durrah_089_fajr_a",
       "poem": "durrah",
       "surah": 89,
-      "base_contains": ["فقدر"],
+      "base_contains": [
+        "فقدر"
+      ],
       "expected_bayt": 231,
-      "match_all": ["وايابهم", "فقدر", "اعملا"],
+      "match_all": [
+        "وايابهم",
+        "فقدر",
+        "اعملا"
+      ],
       "description": "الدرة — سورة الفجر (فقدر)"
     },
     {
       "id": "durrah_089_fajr_b",
       "poem": "durrah",
       "surah": 89,
-      "base_contains": ["تحضون", "يعذب", "يوثق"],
+      "base_contains": [
+        "تحضون",
+        "يعذب",
+        "يوثق"
+      ],
       "expected_bayt": 232,
-      "match_all": ["تحضون", "يعذب", "يوثق"],
+      "match_all": [
+        "تحضون",
+        "يعذب",
+        "يوثق"
+      ],
       "description": "الدرة — سورة الفجر (تحضون / يعذب / يوثق)"
     },
     {
       "id": "durrah_090_balad_a",
       "poem": "durrah",
       "surah": 90,
-      "base_contains": ["فك", "اطعم", "اطعام"],
+      "base_contains": [
+        "فك",
+        "اطعم",
+        "اطعام"
+      ],
       "expected_bayt": 232,
-      "match_all": ["فك", "اطعام", "كحفص"],
+      "match_all": [
+        "فك",
+        "اطعام",
+        "كحفص"
+      ],
       "description": "الدرة — سورة البلد (فك / إطعام)"
     },
     {
       "id": "durrah_090_balad_b",
       "poem": "durrah",
       "surah": 90,
-      "base_contains": ["لبدا"],
+      "base_contains": [
+        "لبدا"
+      ],
       "expected_bayt": 233,
-      "match_all": ["لبدا", "البريه"],
+      "match_all": [
+        "لبدا",
+        "البريه"
+      ],
       "description": "الدرة — سورة البلد (لبدا)"
     },
     {
       "id": "durrah_097_qadr",
       "poem": "durrah",
       "surah": 97,
-      "base_contains": ["مطلع"],
+      "base_contains": [
+        "مطلع"
+      ],
       "expected_bayt": 233,
-      "match_all": ["ومطلع", "فاكسر", "فز"],
+      "match_all": [
+        "ومطلع",
+        "فاكسر",
+        "فز"
+      ],
       "description": "الدرة — سورة القدر (مطلع)"
     },
     {
       "id": "durrah_098_bayyinah",
       "poem": "durrah",
       "surah": 98,
-      "base_contains": ["البريه"],
+      "base_contains": [
+        "البريه"
+      ],
       "expected_bayt": 233,
-      "match_all": ["لبدا", "البريه"],
+      "match_all": [
+        "لبدا",
+        "البريه"
+      ],
       "description": "الدرة — سورة البينة (البرية)"
     },
     {
       "id": "durrah_104_humazah",
       "poem": "durrah",
       "surah": 104,
-      "base_contains": ["جمع"],
+      "base_contains": [
+        "جمع"
+      ],
       "expected_bayt": 233,
-      "match_all": ["وجمع", "ثقلا"],
+      "match_all": [
+        "وجمع",
+        "ثقلا"
+      ],
       "description": "الدرة — سورة الهمزة (جمع)"
     },
     {
       "id": "durrah_106_quraysh",
       "poem": "durrah",
       "surah": 106,
-      "base_contains": ["لايلف", "الفهم", "ايلفهم"],
+      "base_contains": [
+        "لايلف",
+        "الفهم",
+        "ايلفهم"
+      ],
       "expected_bayt": 234,
-      "match_all": ["ليلاف", "الافهم"],
+      "match_all": [
+        "ليلاف",
+        "الافهم"
+      ],
       "description": "الدرة — سورة قريش (لإيلاف / إيلافهم)"
     },
     {
       "id": "durrah_112_ikhlas",
       "poem": "durrah",
       "surah": 112,
-      "base_contains": ["كفوا"],
+      "base_contains": [
+        "كفوا"
+      ],
       "expected_bayt": 234,
-      "match_all": ["وكفوا", "سكون", "الفاء"],
+      "match_all": [
+        "وكفوا",
+        "سكون",
+        "الفاء"
+      ],
       "description": "الدرة — سورة الإخلاص (كفوا)"
     }
   ]

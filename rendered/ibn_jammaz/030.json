@@ -5,14 +5,16 @@
   "verse_count_school": "madani_2",
   "surah_id": 30,
   "name_ar": "الروم",
-  "ayah_count": 60,
+  "ayah_count": 59,
   "ayahs": [
     {
       "ayah_number": 1,
       "kufi_ayahs": [
-        1
+        1,
+        2,
+        3
       ],
-      "text_uthmani": "الٓمٓ",
+      "text_uthmani": "الٓمٓ غُلِبَتِ ٱلرُّومُ فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ",
       "words": [
         {
           "w": 1,
@@ -35,90 +37,72 @@
               "status": "draft"
             }
           ]
-        }
-      ]
-    },
-    {
-      "ayah_number": 2,
-      "kufi_ayahs": [
-        2
-      ],
-      "text_uthmani": "غُلِبَتِ ٱلرُّومُ",
-      "words": [
+        },
         {
-          "w": 1,
+          "w": 2,
           "loc": "30:2:1",
           "text": "غُلِبَتِ",
           "imlaei_base": "غلبت",
           "diff_applied": false
         },
         {
-          "w": 2,
+          "w": 3,
           "loc": "30:2:2",
           "text": "ٱلرُّومُ",
           "imlaei_base": "الروم",
           "diff_applied": false
-        }
-      ]
-    },
-    {
-      "ayah_number": 3,
-      "kufi_ayahs": [
-        3
-      ],
-      "text_uthmani": "فِىٓ أَدْنَى ٱلْأَرْضِ وَهُم مِّنۢ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ",
-      "words": [
+        },
         {
-          "w": 1,
+          "w": 4,
           "loc": "30:3:1",
           "text": "فِىٓ",
           "imlaei_base": "في",
           "diff_applied": false
         },
         {
-          "w": 2,
+          "w": 5,
           "loc": "30:3:2",
           "text": "أَدْنَى",
           "imlaei_base": "أدنى",
           "diff_applied": false
         },
         {
-          "w": 3,
+          "w": 6,
           "loc": "30:3:3",
           "text": "ٱلْأَرْضِ",
           "imlaei_base": "الأرض",
           "diff_applied": false
         },
         {
-          "w": 4,
+          "w": 7,
           "loc": "30:3:4",
           "text": "وَهُم",
           "imlaei_base": "وهم",
           "diff_applied": false
         },
         {
-          "w": 5,
+          "w": 8,
           "loc": "30:3:5",
           "text": "مِّنۢ",
           "imlaei_base": "من",
           "diff_applied": false
         },
         {
-          "w": 6,
+          "w": 9,
           "loc": "30:3:6",
           "text": "بَعْدِ",
           "imlaei_base": "بعد",
           "diff_applied": false
         },
         {
-          "w": 7,
+          "w": 10,
           "loc": "30:3:7",
           "text": "غَلَبِهِمْ",
           "imlaei_base": "غلبهم",
           "diff_applied": false
         },
         {
-          "w": 8,
+          "w": 11,
           "loc": "30:3:8",
           "text": "سَيَغْلِبُونَ",
           "imlaei_base": "سيغلبون",
@@ -127,11 +111,11 @@
       ]
     },
     {
-      "ayah_number": 4,
+      "ayah_number": 2,
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "فِى بِضْعِ سِنِينَ ۗ لِلَّهِ ٱلْأَمْرُ مِن قَبْلُ وَمِنۢ بَعْدُ ۚ وَيَوْمَئِذٍۢ يَفْرَحُ ٱلْمُؤْمِنُونَ",
+      "text_uthmani": "فِى بِضْعِ سِنِينَ ۗ",
       "words": [
         {
           "w": 1,
@@ -153,65 +137,74 @@
           "text": "سِنِينَ ۗ",
           "imlaei_base": "سنين",
           "diff_applied": false
-        },
+        }
+      ]
+    },
+    {
+      "ayah_number": 3,
+      "kufi_ayahs": [
+        4
+      ],
+      "text_uthmani": "لِلَّهِ ٱلْأَمْرُ مِن قَبْلُ وَمِنۢ بَعْدُ ۚ وَيَوْمَئِذٍۢ يَفْرَحُ ٱلْمُؤْمِنُونَ",
+      "words": [
         {
-          "w": 4,
+          "w": 1,
           "loc": "30:4:4",
           "text": "لِلَّهِ",
           "imlaei_base": "لله",
           "diff_applied": false
         },
         {
-          "w": 5,
+          "w": 2,
           "loc": "30:4:5",
           "text": "ٱلْأَمْرُ",
           "imlaei_base": "الأمر",
           "diff_applied": false
         },
         {
-          "w": 6,
+          "w": 3,
           "loc": "30:4:6",
           "text": "مِن",
           "imlaei_base": "من",
           "diff_applied": false
         },
         {
-          "w": 7,
+          "w": 4,
           "loc": "30:4:7",
           "text": "قَبْلُ",
           "imlaei_base": "قبل",
           "diff_applied": false
         },
         {
-          "w": 8,
+          "w": 5,
           "loc": "30:4:8",
           "text": "وَمِنۢ",
           "imlaei_base": "ومن",
           "diff_applied": false
         },
         {
-          "w": 9,
+          "w": 6,
           "loc": "30:4:9",
           "text": "بَعْدُ ۚ",
           "imlaei_base": "بعد",
           "diff_applied": false
         },
         {
-          "w": 10,
+          "w": 7,
           "loc": "30:4:10",
           "text": "وَيَوْمَئِذٍۢ",
           "imlaei_base": "ويومئذ",
           "diff_applied": false
         },
         {
-          "w": 11,
+          "w": 8,
           "loc": "30:4:11",
           "text": "يَفْرَحُ",
           "imlaei_base": "يفرح",
           "diff_applied": false
         },
         {
-          "w": 12,
+          "w": 9,
           "loc": "30:4:12",
           "text": "ٱلْمُؤْمِنُونَ",
           "imlaei_base": "المؤمنون",
@@ -220,7 +213,7 @@
       ]
     },
     {
-      "ayah_number": 5,
+      "ayah_number": 4,
       "kufi_ayahs": [
         5
       ],
@@ -285,7 +278,7 @@
       ]
     },
     {
-      "ayah_number": 6,
+      "ayah_number": 5,
       "kufi_ayahs": [
         6
       ],
@@ -371,7 +364,7 @@
       ]
     },
     {
-      "ayah_number": 7,
+      "ayah_number": 6,
       "kufi_ayahs": [
         7
       ],
@@ -450,7 +443,7 @@
       ]
     },
     {
-      "ayah_number": 8,
+      "ayah_number": 7,
       "kufi_ayahs": [
         8
       ],
@@ -613,7 +606,7 @@
       ]
     },
     {
-      "ayah_number": 9,
+      "ayah_number": 8,
       "kufi_ayahs": [
         9
       ],
@@ -876,7 +869,7 @@
       ]
     },
     {
-      "ayah_number": 10,
+      "ayah_number": 9,
       "kufi_ayahs": [
         10
       ],
@@ -996,7 +989,7 @@
       ]
     },
     {
-      "ayah_number": 11,
+      "ayah_number": 10,
       "kufi_ayahs": [
         11
       ],
@@ -1061,7 +1054,7 @@
       ]
     },
     {
-      "ayah_number": 12,
+      "ayah_number": 11,
       "kufi_ayahs": [
         12
       ],
@@ -1105,7 +1098,7 @@
       ]
     },
     {
-      "ayah_number": 13,
+      "ayah_number": 12,
       "kufi_ayahs": [
         13
       ],
@@ -1177,7 +1170,7 @@
       ]
     },
     {
-      "ayah_number": 14,
+      "ayah_number": 13,
       "kufi_ayahs": [
         14
       ],
@@ -1221,7 +1214,7 @@
       ]
     },
     {
-      "ayah_number": 15,
+      "ayah_number": 14,
       "kufi_ayahs": [
         15
       ],
@@ -1293,7 +1286,7 @@
       ]
     },
     {
-      "ayah_number": 16,
+      "ayah_number": 15,
       "kufi_ayahs": [
         16
       ],
@@ -1379,7 +1372,7 @@
       ]
     },
     {
-      "ayah_number": 17,
+      "ayah_number": 16,
       "kufi_ayahs": [
         17
       ],
@@ -1430,7 +1423,7 @@
       ]
     },
     {
-      "ayah_number": 18,
+      "ayah_number": 17,
       "kufi_ayahs": [
         18
       ],
@@ -1495,7 +1488,7 @@
       ]
     },
     {
-      "ayah_number": 19,
+      "ayah_number": 18,
       "kufi_ayahs": [
         19
       ],
@@ -1602,7 +1595,7 @@
       ]
     },
     {
-      "ayah_number": 20,
+      "ayah_number": 19,
       "kufi_ayahs": [
         20
       ],
@@ -1703,7 +1696,7 @@
       ]
     },
     {
-      "ayah_number": 21,
+      "ayah_number": 20,
       "kufi_ayahs": [
         21
       ],
@@ -1852,7 +1845,7 @@
       ]
     },
     {
-      "ayah_number": 22,
+      "ayah_number": 21,
       "kufi_ayahs": [
         22
       ],
@@ -1962,7 +1955,7 @@
       ]
     },
     {
-      "ayah_number": 23,
+      "ayah_number": 22,
       "kufi_ayahs": [
         23
       ],
@@ -2069,7 +2062,7 @@
       ]
     },
     {
-      "ayah_number": 24,
+      "ayah_number": 23,
       "kufi_ayahs": [
         24
       ],
@@ -2225,7 +2218,7 @@
       ]
     },
     {
-      "ayah_number": 25,
+      "ayah_number": 24,
       "kufi_ayahs": [
         25
       ],
@@ -2346,7 +2339,7 @@
       ]
     },
     {
-      "ayah_number": 26,
+      "ayah_number": 25,
       "kufi_ayahs": [
         26
       ],
@@ -2411,7 +2404,7 @@
       ]
     },
     {
-      "ayah_number": 27,
+      "ayah_number": 26,
       "kufi_ayahs": [
         27
       ],
@@ -2546,7 +2539,7 @@
       ]
     },
     {
-      "ayah_number": 28,
+      "ayah_number": 27,
       "kufi_ayahs": [
         28
       ],
@@ -2744,7 +2737,7 @@
       ]
     },
     {
-      "ayah_number": 29,
+      "ayah_number": 28,
       "kufi_ayahs": [
         29
       ],
@@ -2865,7 +2858,7 @@
       ]
     },
     {
-      "ayah_number": 30,
+      "ayah_number": 29,
       "kufi_ayahs": [
         30
       ],
@@ -3028,7 +3021,7 @@
       ]
     },
     {
-      "ayah_number": 31,
+      "ayah_number": 30,
       "kufi_ayahs": [
         31
       ],
@@ -3100,7 +3093,7 @@
       ]
     },
     {
-      "ayah_number": 32,
+      "ayah_number": 31,
       "kufi_ayahs": [
         32
       ],
@@ -3201,7 +3194,7 @@
       ]
     },
     {
-      "ayah_number": 33,
+      "ayah_number": 32,
       "kufi_ayahs": [
         33
       ],
@@ -3336,7 +3329,7 @@
       ]
     },
     {
-      "ayah_number": 34,
+      "ayah_number": 33,
       "kufi_ayahs": [
         34
       ],
@@ -3387,7 +3380,7 @@
       ]
     },
     {
-      "ayah_number": 35,
+      "ayah_number": 34,
       "kufi_ayahs": [
         35
       ],
@@ -3481,7 +3474,7 @@
       ]
     },
     {
-      "ayah_number": 36,
+      "ayah_number": 35,
       "kufi_ayahs": [
         36
       ],
@@ -3610,7 +3603,7 @@
       ]
     },
     {
-      "ayah_number": 37,
+      "ayah_number": 36,
       "kufi_ayahs": [
         37
       ],
@@ -3724,7 +3717,7 @@
       ]
     },
     {
-      "ayah_number": 38,
+      "ayah_number": 37,
       "kufi_ayahs": [
         38
       ],
@@ -3845,7 +3838,7 @@
       ]
     },
     {
-      "ayah_number": 39,
+      "ayah_number": 38,
       "kufi_ayahs": [
         39
       ],
@@ -4048,7 +4041,7 @@
       ]
     },
     {
-      "ayah_number": 40,
+      "ayah_number": 39,
       "kufi_ayahs": [
         40
       ],
@@ -4226,7 +4219,7 @@
       ]
     },
     {
-      "ayah_number": 41,
+      "ayah_number": 40,
       "kufi_ayahs": [
         41
       ],
@@ -4355,7 +4348,7 @@
       ]
     },
     {
-      "ayah_number": 42,
+      "ayah_number": 41,
       "kufi_ayahs": [
         42
       ],
@@ -4462,7 +4455,7 @@
       ]
     },
     {
-      "ayah_number": 43,
+      "ayah_number": 42,
       "kufi_ayahs": [
         43
       ],
@@ -4598,7 +4591,7 @@
       ]
     },
     {
-      "ayah_number": 44,
+      "ayah_number": 43,
       "kufi_ayahs": [
         44
       ],
@@ -4670,7 +4663,7 @@
       ]
     },
     {
-      "ayah_number": 45,
+      "ayah_number": 44,
       "kufi_ayahs": [
         45
       ],
@@ -4756,7 +4749,7 @@
       ]
     },
     {
-      "ayah_number": 46,
+      "ayah_number": 45,
       "kufi_ayahs": [
         46
       ],
@@ -4884,7 +4877,7 @@
       ]
     },
     {
-      "ayah_number": 47,
+      "ayah_number": 46,
       "kufi_ayahs": [
         47
       ],
@@ -5034,7 +5027,7 @@
       ]
     },
     {
-      "ayah_number": 48,
+      "ayah_number": 47,
       "kufi_ayahs": [
         48
       ],
@@ -5249,7 +5242,7 @@
       ]
     },
     {
-      "ayah_number": 49,
+      "ayah_number": 48,
       "kufi_ayahs": [
         49
       ],
@@ -5343,7 +5336,7 @@
       ]
     },
     {
-      "ayah_number": 50,
+      "ayah_number": 49,
       "kufi_ayahs": [
         50
       ],
@@ -5495,7 +5488,7 @@
       ]
     },
     {
-      "ayah_number": 51,
+      "ayah_number": 50,
       "kufi_ayahs": [
         51
       ],
@@ -5567,7 +5560,7 @@
       ]
     },
     {
-      "ayah_number": 52,
+      "ayah_number": 51,
       "kufi_ayahs": [
         52
       ],
@@ -5668,7 +5661,7 @@
       ]
     },
     {
-      "ayah_number": 53,
+      "ayah_number": 52,
       "kufi_ayahs": [
         53
       ],
@@ -5775,7 +5768,7 @@
       ]
     },
     {
-      "ayah_number": 54,
+      "ayah_number": 53,
       "kufi_ayahs": [
         54
       ],
@@ -5992,7 +5985,7 @@
       ]
     },
     {
-      "ayah_number": 55,
+      "ayah_number": 54,
       "kufi_ayahs": [
         55
       ],
@@ -6085,7 +6078,7 @@
       ]
     },
     {
-      "ayah_number": 56,
+      "ayah_number": 55,
       "kufi_ayahs": [
         56
       ],
@@ -6251,7 +6244,7 @@
       ]
     },
     {
-      "ayah_number": 57,
+      "ayah_number": 56,
       "kufi_ayahs": [
         57
       ],
@@ -6333,7 +6326,7 @@
       ]
     },
     {
-      "ayah_number": 58,
+      "ayah_number": 57,
       "kufi_ayahs": [
         58
       ],
@@ -6475,7 +6468,7 @@
       ]
     },
     {
-      "ayah_number": 59,
+      "ayah_number": 58,
       "kufi_ayahs": [
         59
       ],
@@ -6540,7 +6533,7 @@
       ]
     },
     {
-      "ayah_number": 60,
+      "ayah_number": 59,
       "kufi_ayahs": [
         60
       ],

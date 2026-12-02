@@ -54,22 +54,177 @@
     },
     {
       "surah_id": 2,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 286,
-        "madani_1": 286,
-        "madani_2": 286,
-        "makki": 286,
-        "basri": 286,
-        "shami": 286
+        "madani_1": 285,
+        "madani_2": 285,
+        "makki": 285,
+        "basri": 287,
+        "shami": 285
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "2:1:1",
+          "phrase": "الٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "2:10:9",
+          "phrase": "أَلِيمٌۢ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "2:11:11",
+          "phrase": "مُصْلِحُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "2:114:21",
+          "phrase": "خَآئِفِينَ ۚ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "2:197:29",
+          "phrase": "ٱلْأَلْبَـٰبِ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki"
+          ]
+        },
+        {
+          "loc": "2:200:24",
+          "phrase": "خَلَـٰقٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "2:219:17",
+          "phrase": "يُنفِقُونَ",
+          "counted_by": [
+            "madani_1",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "2:219:26",
+          "phrase": "تَتَفَكَّرُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "2:235:26",
+          "phrase": "مَّعْرُوفًا ۚ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "2:255:7",
+          "phrase": "ٱلْقَيُّومُ ۚ",
+          "counted_by": [
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "shami"
+          ]
+        },
+        {
+          "loc": "2:257:9",
+          "phrase": "ٱلنُّورِ ۖ",
+          "counted_by": [
+            "madani_1"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 3,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 200,
         "madani_1": 200,
@@ -78,124 +233,651 @@
         "basri": 200,
         "shami": 200
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "3:1:1",
+          "phrase": "الٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "3:3:11",
+          "phrase": "وَٱلْإِنجِيلَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "3:4:6",
+          "phrase": "ٱلْفُرْقَانَ ۗ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "3:48:5",
+          "phrase": "وَٱلْإِنجِيلَ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "3:49:4",
+          "phrase": "إِسْرَٰٓءِيلَ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "3:92:7",
+          "phrase": "تُحِبُّونَ ۚ",
+          "counted_by": [
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "basri"
+          ]
+        },
+        {
+          "loc": "3:97:5",
+          "phrase": "إِبْرَٰهِيمَ ۖ",
+          "counted_by": [
+            "madani_1",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 4,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 176,
-        "madani_1": 176,
-        "madani_2": 176,
-        "makki": 176,
-        "basri": 176,
-        "shami": 176
+        "madani_1": 175,
+        "madani_2": 175,
+        "makki": 175,
+        "basri": 175,
+        "shami": 177
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "4:44:14",
+          "phrase": "ٱلسَّبِيلَ",
+          "counted_by": [
+            "kufi",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "4:173:17",
+          "phrase": "أَلِيمًا",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 5,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 120,
-        "madani_1": 120,
-        "madani_2": 120,
-        "makki": 120,
-        "basri": 120,
-        "shami": 120
+        "madani_1": 122,
+        "madani_2": 122,
+        "makki": 122,
+        "basri": 123,
+        "shami": 122
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "5:1:5",
+          "phrase": "بِٱلْعُقُودِ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "5:15:16",
+          "phrase": "كَثِيرٍۢ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "5:23:15",
+          "phrase": "غَـٰلِبُونَ ۚ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 6,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 165,
-        "madani_1": 165,
-        "madani_2": 165,
-        "makki": 165,
-        "basri": 165,
-        "shami": 165
+        "madani_1": 167,
+        "madani_2": 167,
+        "makki": 167,
+        "basri": 166,
+        "shami": 166
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "6:1:9",
+          "phrase": "وَٱلنُّورَ ۖ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "6:66:9",
+          "phrase": "بِوَكِيلٍۢ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "6:73:10",
+          "phrase": "فَيَكُونُ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "6:161:7",
+          "phrase": "مُّسْتَقِيمٍۢ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 7,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 206,
         "madani_1": 206,
         "madani_2": 206,
         "makki": 206,
-        "basri": 206,
-        "shami": 206
+        "basri": 205,
+        "shami": 205
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "7:1:1",
+          "phrase": "الٓمٓصٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "7:29:13",
+          "phrase": "ٱلدِّينَ ۚ",
+          "counted_by": [
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "7:29:16",
+          "phrase": "تَعُودُونَ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "7:38:13",
+          "phrase": "ٱلنَّارِ ۖ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "7:137:18",
+          "phrase": "إِسْرَٰٓءِيلَ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 8,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 75,
-        "madani_1": 75,
-        "madani_2": 75,
-        "makki": 75,
-        "basri": 75,
-        "shami": 75
+        "madani_1": 76,
+        "madani_2": 76,
+        "makki": 76,
+        "basri": 76,
+        "shami": 77
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "8:36:16",
+          "phrase": "يُغْلَبُونَ ۗ",
+          "counted_by": [
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "8:42:21",
+          "phrase": "مَفْعُولًا",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "8:62:12",
+          "phrase": "وَبِٱلْمُؤْمِنِينَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 9,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 129,
-        "madani_1": 129,
-        "madani_2": 129,
-        "makki": 129,
-        "basri": 129,
-        "shami": 129
+        "madani_1": 130,
+        "madani_2": 130,
+        "makki": 130,
+        "basri": 130,
+        "shami": 130
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "9:3:14",
+          "phrase": "ٱلْمُشْرِكِينَ ۙ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "9:39:5",
+          "phrase": "أَلِيمًا",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "9:70:10",
+          "phrase": "وَثَمُودَ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 10,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 109,
         "madani_1": 109,
         "madani_2": 109,
         "makki": 109,
         "basri": 109,
-        "shami": 109
+        "shami": 110
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "10:22:34",
+          "phrase": "ٱلدِّينَ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "10:22:41",
+          "phrase": "ٱلشَّـٰكِرِينَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "10:57:11",
+          "phrase": "ٱلصُّدُورِ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 11,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 123,
-        "madani_1": 123,
-        "madani_2": 123,
-        "makki": 123,
-        "basri": 123,
-        "shami": 123
+        "madani_1": 122,
+        "madani_2": 121,
+        "makki": 121,
+        "basri": 121,
+        "shami": 122
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "11:54:16",
+          "phrase": "تُشْرِكُونَ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "11:74:11",
+          "phrase": "لُوطٍ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "11:82:11",
+          "phrase": "سِجِّيلٍۢ",
+          "counted_by": [
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "11:82:12",
+          "phrase": "مَّنضُودٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "11:86:7",
+          "phrase": "مُّؤْمِنِينَ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "11:118:10",
+          "phrase": "مُخْتَلِفِينَ",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "11:121:9",
+          "phrase": "عَـٰمِلُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 12,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 111,
         "madani_1": 111,
@@ -208,36 +890,206 @@
     },
     {
       "surah_id": 13,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 43,
-        "madani_1": 43,
-        "madani_2": 43,
-        "makki": 43,
-        "basri": 43,
-        "shami": 43
+        "madani_1": 44,
+        "madani_2": 44,
+        "makki": 44,
+        "basri": 45,
+        "shami": 47
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "13:5:11",
+          "phrase": "جَدِيدٍ ۗ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "13:16:23",
+          "phrase": "وَٱلْبَصِيرُ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "13:16:28",
+          "phrase": "وَٱلنُّورُ ۗ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "13:18:23",
+          "phrase": "ٱلْحِسَابِ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "13:23:15",
+          "phrase": "بَابٍۢ",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 14,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 52,
-        "madani_1": 52,
-        "madani_2": 52,
-        "makki": 52,
-        "basri": 52,
-        "shami": 52
+        "madani_1": 54,
+        "madani_2": 54,
+        "makki": 54,
+        "basri": 51,
+        "shami": 55
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "14:1:10",
+          "phrase": "ٱلنُّورِ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri"
+          ]
+        },
+        {
+          "loc": "14:5:11",
+          "phrase": "ٱلنُّورِ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri"
+          ]
+        },
+        {
+          "loc": "14:9:10",
+          "phrase": "وَثَمُودَ ۛ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "shami"
+          ]
+        },
+        {
+          "loc": "14:19:14",
+          "phrase": "جَدِيدٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "14:24:15",
+          "phrase": "ٱلسَّمَآءِ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1"
+          ]
+        },
+        {
+          "loc": "14:33:9",
+          "phrase": "وَٱلنَّهَارَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "14:42:7",
+          "phrase": "ٱلظَّـٰلِمُونَ ۚ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 15,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 99,
         "madani_1": 99,
@@ -250,8 +1102,8 @@
     },
     {
       "surah_id": 16,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 128,
         "madani_1": 128,
@@ -264,120 +1116,758 @@
     },
     {
       "surah_id": 17,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 111,
-        "madani_1": 111,
-        "madani_2": 111,
-        "makki": 111,
-        "basri": 111,
-        "shami": 111
-      },
-      "differences": []
-    },
-    {
-      "surah_id": 18,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
-      "totals": {
-        "kufi": 110,
         "madani_1": 110,
         "madani_2": 110,
         "makki": 110,
         "basri": 110,
         "shami": 110
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "17:107:18",
+          "phrase": "سُجَّدًا",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
+    },
+    {
+      "surah_id": 18,
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
+      "totals": {
+        "kufi": 110,
+        "madani_1": 105,
+        "madani_2": 105,
+        "makki": 105,
+        "basri": 111,
+        "shami": 106
+      },
+      "differences": [
+        {
+          "loc": "18:13:11",
+          "phrase": "هُدًى",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "18:22:22",
+          "phrase": "قَلِيلٌ ۗ",
+          "counted_by": [
+            "madani_2"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "18:23:7",
+          "phrase": "غَدًا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "18:32:14",
+          "phrase": "زَرْعًا",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki"
+          ]
+        },
+        {
+          "loc": "18:35:12",
+          "phrase": "أَبَدًا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "shami"
+          ]
+        },
+        {
+          "loc": "18:84:10",
+          "phrase": "سَبَبًا",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki"
+          ]
+        },
+        {
+          "loc": "18:85:2",
+          "phrase": "سَبَبًا",
+          "counted_by": [
+            "kufi",
+            "basri"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "18:86:13",
+          "phrase": "قَوْمًا ۗ",
+          "counted_by": [
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "18:89:3",
+          "phrase": "سَبَبًا",
+          "counted_by": [
+            "kufi",
+            "basri"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "18:92:3",
+          "phrase": "سَبَبًا",
+          "counted_by": [
+            "kufi",
+            "basri"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "18:103:5",
+          "phrase": "أَعْمَـٰلًا",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 19,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 98,
         "madani_1": 98,
-        "madani_2": 98,
-        "makki": 98,
+        "madani_2": 99,
+        "makki": 99,
         "basri": 98,
         "shami": 98
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "19:1:1",
+          "phrase": "كٓهيعٓصٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "19:41:4",
+          "phrase": "إِبْرَٰهِيمَ ۚ",
+          "counted_by": [
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "19:75:9",
+          "phrase": "مَدًّا ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 20,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 135,
-        "madani_1": 135,
-        "madani_2": 135,
-        "makki": 135,
-        "basri": 135,
-        "shami": 135
+        "madani_1": 134,
+        "madani_2": 134,
+        "makki": 134,
+        "basri": 132,
+        "shami": 140
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "20:1:1",
+          "phrase": "طه",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:33:3",
+          "phrase": "كَثِيرًا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:34:2",
+          "phrase": "كَثِيرًا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:39:19",
+          "phrase": "مِّنِّى",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:40:17",
+          "phrase": "تَحْزَنَ ۚ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:40:24",
+          "phrase": "فُتُونًا ۚ",
+          "counted_by": [
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "20:40:29",
+          "phrase": "مَدْيَنَ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:41:2",
+          "phrase": "لِنَفْسِى",
+          "counted_by": [
+            "kufi",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:47:9",
+          "phrase": "إِسْرَٰٓءِيلَ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:77:4",
+          "phrase": "مُوسَىٰٓ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "20:78:8",
+          "phrase": "غَشِيَهُمْ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:86:6",
+          "phrase": "أَسِفًا ۚ",
+          "counted_by": [
+            "madani_1",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:86:13",
+          "phrase": "حَسَنًا ۚ",
+          "counted_by": [
+            "madani_2"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:87:15",
+          "phrase": "ٱلسَّامِرِىُّ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "20:88:11",
+          "phrase": "مُوسَىٰ",
+          "counted_by": [
+            "madani_1",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:88:12",
+          "phrase": "فَنَسِىَ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki"
+          ]
+        },
+        {
+          "loc": "20:89:6",
+          "phrase": "قَوْلًا",
+          "counted_by": [
+            "madani_2"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:92:7",
+          "phrase": "ضَلُّوٓا۟",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "20:106:3",
+          "phrase": "صَفْصَفًا",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "20:123:11",
+          "phrase": "هُدًى",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "20:131:12",
+          "phrase": "ٱلدُّنْيَا",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 21,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 112,
-        "madani_1": 112,
-        "madani_2": 112,
-        "makki": 112,
-        "basri": 112,
-        "shami": 112
+        "madani_1": 111,
+        "madani_2": 111,
+        "makki": 111,
+        "basri": 111,
+        "shami": 111
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "21:66:11",
+          "phrase": "يَضُرُّكُمْ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 22,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 78,
-        "madani_1": 78,
-        "madani_2": 78,
-        "makki": 78,
-        "basri": 78,
-        "shami": 78
+        "madani_1": 76,
+        "madani_2": 76,
+        "makki": 77,
+        "basri": 75,
+        "shami": 74
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "22:19:17",
+          "phrase": "ٱلْحَمِيمُ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "22:20:6",
+          "phrase": "وَٱلْجُلُودُ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "22:42:9",
+          "phrase": "وَثَمُودُ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "22:43:4",
+          "phrase": "لُوطٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "22:78:20",
+          "phrase": "ٱلْمُسْلِمِينَ",
+          "counted_by": [
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 23,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 118,
-        "madani_1": 118,
-        "madani_2": 118,
-        "makki": 118,
-        "basri": 118,
-        "shami": 118
+        "madani_1": 119,
+        "madani_2": 119,
+        "makki": 119,
+        "basri": 119,
+        "shami": 119
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "23:45:5",
+          "phrase": "هَـٰرُونَ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 24,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 64,
-        "madani_1": 64,
-        "madani_2": 64,
-        "makki": 64,
+        "madani_1": 62,
+        "madani_2": 62,
+        "makki": 62,
         "basri": 64,
         "shami": 64
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "24:36:14",
+          "phrase": "وَٱلْـَٔاصَالِ",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "24:43:38",
+          "phrase": "بِٱلْأَبْصَـٰرِ",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 25,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 77,
         "madani_1": 77,
@@ -390,36 +1880,122 @@
     },
     {
       "surah_id": 26,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 227,
         "madani_1": 227,
-        "madani_2": 227,
-        "makki": 227,
-        "basri": 227,
+        "madani_2": 226,
+        "makki": 226,
+        "basri": 226,
         "shami": 227
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "26:1:1",
+          "phrase": "طسٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "26:49:14",
+          "phrase": "تَعْلَمُونَ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "26:92:6",
+          "phrase": "تَعْبُدُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "26:210:4",
+          "phrase": "ٱلشَّيَـٰطِينُ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 27,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 93,
-        "madani_1": 93,
-        "madani_2": 93,
-        "makki": 93,
-        "basri": 93,
-        "shami": 93
+        "madani_1": 95,
+        "madani_2": 95,
+        "makki": 95,
+        "basri": 94,
+        "shami": 94
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "27:33:7",
+          "phrase": "شَدِيدٍۢ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "27:44:17",
+          "phrase": "قَوَارِيرَ ۗ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 28,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 88,
         "madani_1": 88,
@@ -428,12 +2004,41 @@
         "basri": 88,
         "shami": 88
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "28:1:1",
+          "phrase": "طسٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "28:23:10",
+          "phrase": "يَسْقُونَ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 29,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 69,
         "madani_1": 69,
@@ -442,54 +2047,212 @@
         "basri": 69,
         "shami": 69
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "29:1:1",
+          "phrase": "الٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "29:29:5",
+          "phrase": "ٱلسَّبِيلَ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "29:65:9",
+          "phrase": "ٱلدِّينَ",
+          "counted_by": [
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 30,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 60,
         "madani_1": 60,
-        "madani_2": 60,
-        "makki": 60,
+        "madani_2": 59,
+        "makki": 59,
         "basri": 60,
         "shami": 60
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "30:1:1",
+          "phrase": "الٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "30:2:2",
+          "phrase": "ٱلرُّومُ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "30:4:3",
+          "phrase": "سِنِينَ ۗ",
+          "counted_by": [
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1"
+          ]
+        },
+        {
+          "loc": "30:55:5",
+          "phrase": "ٱلْمُجْرِمُونَ",
+          "counted_by": [
+            "madani_1"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 31,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 34,
-        "madani_1": 34,
-        "madani_2": 34,
-        "makki": 34,
+        "madani_1": 33,
+        "madani_2": 33,
+        "makki": 33,
         "basri": 34,
         "shami": 34
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "31:1:1",
+          "phrase": "الٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "31:32:9",
+          "phrase": "ٱلدِّينَ",
+          "counted_by": [
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 32,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 30,
         "madani_1": 30,
         "madani_2": 30,
         "makki": 30,
-        "basri": 30,
+        "basri": 29,
         "shami": 30
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "32:1:1",
+          "phrase": "الٓمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "32:10:9",
+          "phrase": "جَدِيدٍ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 33,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 73,
         "madani_1": 73,
@@ -502,204 +2265,848 @@
     },
     {
       "surah_id": 34,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 54,
         "madani_1": 54,
         "madani_2": 54,
         "makki": 54,
         "basri": 54,
-        "shami": 54
+        "shami": 55
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "34:15:10",
+          "phrase": "وَشِمَالٍۢ ۖ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 35,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 45,
         "madani_1": 45,
-        "madani_2": 45,
+        "madani_2": 46,
         "makki": 45,
         "basri": 45,
-        "shami": 45
+        "shami": 46
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "35:7:5",
+          "phrase": "شَدِيدٌ ۖ",
+          "counted_by": [
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "35:16:6",
+          "phrase": "جَدِيدٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "35:19:4",
+          "phrase": "وَٱلْبَصِيرُ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "35:20:4",
+          "phrase": "ٱلنُّورُ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "35:22:16",
+          "phrase": "ٱلْقُبُورِ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "35:41:7",
+          "phrase": "تَزُولَا ۚ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        },
+        {
+          "loc": "35:43:21",
+          "phrase": "تَبْدِيلًا ۖ",
+          "counted_by": [
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 36,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 83,
-        "madani_1": 83,
-        "madani_2": 83,
-        "makki": 83,
-        "basri": 83,
-        "shami": 83
+        "madani_1": 82,
+        "madani_2": 82,
+        "makki": 82,
+        "basri": 82,
+        "shami": 82
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "36:1:1",
+          "phrase": "يسٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 37,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 182,
-        "madani_1": 182,
+        "madani_1": 181,
         "madani_2": 182,
         "makki": 182,
-        "basri": 182,
+        "basri": 181,
         "shami": 182
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "37:22:7",
+          "phrase": "يَعْبُدُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "37:167:3",
+          "phrase": "لَيَقُولُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 38,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 88,
-        "madani_1": 88,
-        "madani_2": 88,
-        "makki": 88,
-        "basri": 88,
-        "shami": 88
+        "madani_1": 86,
+        "madani_2": 86,
+        "makki": 86,
+        "basri": 85,
+        "shami": 86
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "38:1:4",
+          "phrase": "ٱلذِّكْرِ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "38:37:4",
+          "phrase": "وَغَوَّاصٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "38:84:4",
+          "phrase": "أَقُولُ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 39,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 75,
-        "madani_1": 75,
-        "madani_2": 75,
-        "makki": 75,
-        "basri": 75,
-        "shami": 75
+        "madani_1": 72,
+        "madani_2": 72,
+        "makki": 72,
+        "basri": 72,
+        "shami": 73
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "39:3:25",
+          "phrase": "يَخْتَلِفُونَ ۗ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "39:11:9",
+          "phrase": "ٱلدِّينَ",
+          "counted_by": [
+            "kufi",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "39:14:6",
+          "phrase": "دِينِى",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "39:17:12",
+          "phrase": "عِبَادِ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki"
+          ]
+        },
+        {
+          "loc": "39:20:14",
+          "phrase": "ٱلْأَنْهَـٰرُ ۖ",
+          "counted_by": [
+            "madani_1",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "39:36:15",
+          "phrase": "هَادٍۢ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "39:39:9",
+          "phrase": "تَعْلَمُونَ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 40,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 85,
-        "madani_1": 85,
-        "madani_2": 85,
-        "makki": 85,
-        "basri": 85,
-        "shami": 85
+        "madani_1": 84,
+        "madani_2": 84,
+        "makki": 84,
+        "basri": 82,
+        "shami": 86
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "40:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "40:15:16",
+          "phrase": "ٱلتَّلَاقِ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        },
+        {
+          "loc": "40:16:3",
+          "phrase": "بَـٰرِزُونَ ۖ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "40:18:8",
+          "phrase": "كَـٰظِمِينَ ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "40:53:8",
+          "phrase": "ٱلْكِتَـٰبَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "basri"
+          ]
+        },
+        {
+          "loc": "40:58:4",
+          "phrase": "وَٱلْبَصِيرُ",
+          "counted_by": [
+            "madani_2",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "40:71:6",
+          "phrase": "يُسْحَبُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "40:72:2",
+          "phrase": "ٱلْحَمِيمِ",
+          "counted_by": [
+            "madani_1",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "40:73:7",
+          "phrase": "تُشْرِكُونَ",
+          "counted_by": [
+            "kufi",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 41,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 54,
-        "madani_1": 54,
-        "madani_2": 54,
-        "makki": 54,
-        "basri": 54,
-        "shami": 54
-      },
-      "differences": []
-    },
-    {
-      "surah_id": 42,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
-      "totals": {
-        "kufi": 53,
         "madani_1": 53,
         "madani_2": 53,
         "makki": 53,
-        "basri": 53,
-        "shami": 53
+        "basri": 52,
+        "shami": 52
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "41:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "41:13:9",
+          "phrase": "وَثَمُودَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "basri",
+            "shami"
+          ]
+        }
+      ]
+    },
+    {
+      "surah_id": 42,
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
+      "totals": {
+        "kufi": 53,
+        "madani_1": 50,
+        "madani_2": 50,
+        "makki": 50,
+        "basri": 50,
+        "shami": 50
+      },
+      "differences": [
+        {
+          "loc": "42:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "42:2:1",
+          "phrase": "عٓسٓقٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "42:32:6",
+          "phrase": "كَٱلْأَعْلَـٰمِ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 43,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 89,
         "madani_1": 89,
         "madani_2": 89,
         "makki": 89,
         "basri": 89,
-        "shami": 89
+        "shami": 88
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "43:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "43:52:8",
+          "phrase": "مَهِينٌ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 44,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 59,
-        "madani_1": 59,
-        "madani_2": 59,
-        "makki": 59,
-        "basri": 59,
-        "shami": 59
+        "madani_1": 56,
+        "madani_2": 56,
+        "makki": 56,
+        "basri": 57,
+        "shami": 56
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "44:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "44:34:3",
+          "phrase": "لَيَقُولُونَ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "44:43:3",
+          "phrase": "ٱلزَّقُّومِ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "44:45:4",
+          "phrase": "ٱلْبُطُونِ",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 45,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 37,
-        "madani_1": 37,
-        "madani_2": 37,
-        "makki": 37,
-        "basri": 37,
-        "shami": 37
+        "madani_1": 36,
+        "madani_2": 36,
+        "makki": 36,
+        "basri": 36,
+        "shami": 36
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "45:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 46,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 35,
-        "madani_1": 35,
-        "madani_2": 35,
-        "makki": 35,
-        "basri": 35,
-        "shami": 35
+        "madani_1": 34,
+        "madani_2": 34,
+        "makki": 34,
+        "basri": 34,
+        "shami": 34
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "46:1:1",
+          "phrase": "حمٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 47,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 38,
-        "madani_1": 38,
-        "madani_2": 38,
-        "makki": 38,
-        "basri": 38,
-        "shami": 38
+        "madani_1": 39,
+        "madani_2": 39,
+        "makki": 39,
+        "basri": 40,
+        "shami": 39
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "47:4:20",
+          "phrase": "أَوْزَارَهَا ۚ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "47:15:22",
+          "phrase": "لِّلشَّـٰرِبِينَ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 48,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 29,
         "madani_1": 29,
@@ -712,8 +3119,8 @@
     },
     {
       "surah_id": 49,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 18,
         "madani_1": 18,
@@ -726,8 +3133,8 @@
     },
     {
       "surah_id": 50,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 45,
         "madani_1": 45,
@@ -740,8 +3147,8 @@
     },
     {
       "surah_id": 51,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 60,
         "madani_1": 60,
@@ -754,36 +3161,108 @@
     },
     {
       "surah_id": 52,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 49,
-        "madani_1": 49,
-        "madani_2": 49,
-        "makki": 49,
-        "basri": 49,
+        "madani_1": 47,
+        "madani_2": 47,
+        "makki": 47,
+        "basri": 48,
         "shami": 49
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "52:1:1",
+          "phrase": "وَٱلطُّورِ",
+          "counted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ]
+        },
+        {
+          "loc": "52:13:6",
+          "phrase": "دَعًّا",
+          "counted_by": [
+            "kufi",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 53,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 62,
-        "madani_1": 62,
-        "madani_2": 62,
-        "makki": 62,
-        "basri": 62,
-        "shami": 62
+        "madani_1": 61,
+        "madani_2": 61,
+        "makki": 61,
+        "basri": 61,
+        "shami": 61
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "53:28:16",
+          "phrase": "شَيْـًٔا",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "53:29:4",
+          "phrase": "تَوَلَّىٰ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "53:29:11",
+          "phrase": "ٱلدُّنْيَا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 54,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 55,
         "madani_1": 55,
@@ -796,64 +3275,376 @@
     },
     {
       "surah_id": 55,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 78,
-        "madani_1": 78,
-        "madani_2": 78,
-        "makki": 78,
-        "basri": 78,
+        "madani_1": 77,
+        "madani_2": 77,
+        "makki": 77,
+        "basri": 76,
         "shami": 78
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "55:1:1",
+          "phrase": "ٱلرَّحْمَـٰنُ",
+          "counted_by": [
+            "kufi",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "55:3:2",
+          "phrase": "ٱلْإِنسَـٰنَ",
+          "counted_by": [
+            "kufi",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "55:10:3",
+          "phrase": "لِلْأَنَامِ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "makki"
+          ]
+        },
+        {
+          "loc": "55:35:5",
+          "phrase": "نَّارٍۢ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "55:43:6",
+          "phrase": "ٱلْمُجْرِمُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 56,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 96,
-        "madani_1": 96,
-        "madani_2": 96,
-        "makki": 96,
-        "basri": 96,
-        "shami": 96
+        "madani_1": 99,
+        "madani_2": 99,
+        "makki": 99,
+        "basri": 97,
+        "shami": 99
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "56:8:2",
+          "phrase": "ٱلْمَيْمَنَةِ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "56:9:2",
+          "phrase": "ٱلْمَشْـَٔمَةِ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "56:15:3",
+          "phrase": "مَّوْضُونَةٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "56:18:2",
+          "phrase": "وَأَبَارِيقَ",
+          "counted_by": [
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "56:22:2",
+          "phrase": "عِينٌ",
+          "counted_by": [
+            "kufi",
+            "madani_1"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "56:25:6",
+          "phrase": "تَأْثِيمًا",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki"
+          ]
+        },
+        {
+          "loc": "56:27:2",
+          "phrase": "ٱلْيَمِينِ",
+          "counted_by": [
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "56:35:3",
+          "phrase": "إِنشَآءً",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ],
+          "omitted_by": [
+            "basri"
+          ]
+        },
+        {
+          "loc": "56:41:2",
+          "phrase": "ٱلشِّمَالِ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "56:42:3",
+          "phrase": "وَحَمِيمٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "makki"
+          ]
+        },
+        {
+          "loc": "56:47:2",
+          "phrase": "يَقُولُونَ",
+          "counted_by": [
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "56:49:4",
+          "phrase": "وَٱلْـَٔاخِرِينَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "shami"
+          ]
+        },
+        {
+          "loc": "56:50:1",
+          "phrase": "لَمَجْمُوعُونَ",
+          "counted_by": [
+            "madani_2",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "56:89:2",
+          "phrase": "وَرَيْحَانٌ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 57,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 29,
-        "madani_1": 29,
-        "madani_2": 29,
-        "makki": 29,
+        "madani_1": 28,
+        "madani_2": 28,
+        "makki": 28,
         "basri": 29,
-        "shami": 29
+        "shami": 28
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "57:13:27",
+          "phrase": "ٱلْعَذَابُ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "57:27:11",
+          "phrase": "ٱلْإِنجِيلَ",
+          "counted_by": [
+            "basri"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 58,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 22,
         "madani_1": 22,
-        "madani_2": 22,
-        "makki": 22,
+        "madani_2": 21,
+        "makki": 21,
         "basri": 22,
         "shami": 22
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "58:20:8",
+          "phrase": "ٱلْأَذَلِّينَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 59,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 24,
         "madani_1": 24,
@@ -866,8 +3657,8 @@
     },
     {
       "surah_id": 60,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 13,
         "madani_1": 13,
@@ -880,8 +3671,8 @@
     },
     {
       "surah_id": 61,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 14,
         "madani_1": 14,
@@ -894,8 +3685,8 @@
     },
     {
       "surah_id": 62,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 11,
         "madani_1": 11,
@@ -908,8 +3699,8 @@
     },
     {
       "surah_id": 63,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 11,
         "madani_1": 11,
@@ -922,8 +3713,8 @@
     },
     {
       "surah_id": 64,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 18,
         "madani_1": 18,
@@ -936,22 +3727,65 @@
     },
     {
       "surah_id": 65,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 12,
         "madani_1": 12,
         "madani_2": 12,
         "makki": 12,
-        "basri": 12,
+        "basri": 11,
         "shami": 12
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "65:2:24",
+          "phrase": "ٱلْـَٔاخِرِ ۚ",
+          "counted_by": [
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "65:2:30",
+          "phrase": "مَخْرَجًا",
+          "counted_by": [
+            "kufi",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "65:10:9",
+          "phrase": "ٱلْأَلْبَـٰبِ",
+          "counted_by": [
+            "madani_1"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 66,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 12,
         "madani_1": 12,
@@ -964,22 +3798,37 @@
     },
     {
       "surah_id": 67,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 30,
         "madani_1": 30,
-        "madani_2": 30,
-        "makki": 30,
+        "madani_2": 31,
+        "makki": 31,
         "basri": 30,
         "shami": 30
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "67:9:5",
+          "phrase": "نَذِيرٌ",
+          "counted_by": [
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 68,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 52,
         "madani_1": 52,
@@ -992,50 +3841,151 @@
     },
     {
       "surah_id": 69,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 52,
         "madani_1": 52,
         "madani_2": 52,
         "makki": 52,
-        "basri": 52,
-        "shami": 52
+        "basri": 51,
+        "shami": 51
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "69:1:1",
+          "phrase": "ٱلْحَآقَّةُ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "69:25:5",
+          "phrase": "بِشِمَالِهِۦ",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 70,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 44,
         "madani_1": 44,
         "madani_2": 44,
         "makki": 44,
         "basri": 44,
-        "shami": 44
+        "shami": 43
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "70:4:11",
+          "phrase": "سَنَةٍۢ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri"
+          ],
+          "omitted_by": [
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 71,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 28,
-        "madani_1": 28,
-        "madani_2": 28,
-        "makki": 28,
-        "basri": 28,
-        "shami": 28
+        "madani_1": 30,
+        "madani_2": 30,
+        "makki": 30,
+        "basri": 29,
+        "shami": 29
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "71:23:9",
+          "phrase": "سُوَاعًا",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        },
+        {
+          "loc": "71:23:13",
+          "phrase": "وَنَسْرًا",
+          "counted_by": [
+            "kufi",
+            "madani_2"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "71:24:3",
+          "phrase": "كَثِيرًا ۖ",
+          "counted_by": [
+            "madani_1",
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "71:25:5",
+          "phrase": "نَارًا",
+          "counted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "kufi"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 72,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 28,
         "madani_1": 28,
@@ -1044,54 +3994,170 @@
         "basri": 28,
         "shami": 28
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "72:22:7",
+          "phrase": "أَحَدٌ",
+          "counted_by": [
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "72:22:12",
+          "phrase": "مُلْتَحَدًا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "makki"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 73,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 20,
         "madani_1": 20,
-        "madani_2": 20,
+        "madani_2": 18,
         "makki": 20,
-        "basri": 20,
+        "basri": 19,
         "shami": 20
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "73:1:2",
+          "phrase": "ٱلْمُزَّمِّلُ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2",
+            "makki",
+            "basri"
+          ]
+        },
+        {
+          "loc": "73:15:4",
+          "phrase": "رَسُولًا",
+          "counted_by": [
+            "makki"
+          ],
+          "omitted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri",
+            "shami"
+          ]
+        },
+        {
+          "loc": "73:17:8",
+          "phrase": "شِيبًا",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 74,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 56,
         "madani_1": 56,
-        "madani_2": 56,
-        "makki": 56,
+        "madani_2": 55,
+        "makki": 55,
         "basri": 56,
-        "shami": 56
+        "shami": 55
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "74:40:3",
+          "phrase": "يَتَسَآءَلُونَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "makki",
+            "basri",
+            "shami"
+          ],
+          "omitted_by": [
+            "madani_2"
+          ]
+        },
+        {
+          "loc": "74:41:2",
+          "phrase": "ٱلْمُجْرِمِينَ",
+          "counted_by": [
+            "kufi",
+            "madani_1",
+            "madani_2",
+            "basri"
+          ],
+          "omitted_by": [
+            "makki",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 75,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 40,
-        "madani_1": 40,
-        "madani_2": 40,
-        "makki": 40,
-        "basri": 40,
-        "shami": 40
+        "madani_1": 39,
+        "madani_2": 39,
+        "makki": 39,
+        "basri": 39,
+        "shami": 39
       },
-      "differences": []
+      "differences": [
+        {
+          "loc": "75:16:6",
+          "phrase": "بِهِۦٓ",
+          "counted_by": [
+            "kufi"
+          ],
+          "omitted_by": [
+            "madani_1",
+            "madani_2",
+            "makki",
+            "basri",
+            "shami"
+          ]
+        }
+      ]
     },
     {
       "surah_id": 76,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 31,
         "madani_1": 31,
@@ -1104,8 +4170,8 @@
     },
     {
       "surah_id": 77,
-      "status": "draft",
-      "source": "بانتظار إسناد فروق عدّ الآي للمدارس الست",
+      "status": "reviewed",
+      "source": "البيان في عدّ آي القرآن للداني (عبر quran-ws/qiraat-ayah-map v0.1.0 — الشامي = الدمشقي)",
       "totals": {
         "kufi": 50,
         "madani_1": 50,

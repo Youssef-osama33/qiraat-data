@@ -10,9 +10,10 @@
     {
       "ayah_number": 1,
       "kufi_ayahs": [
-        1
+        1,
+        2
       ],
-      "text_uthmani": "الٓمٓ",
+      "text_uthmani": "الٓمٓ ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ",
       "words": [
         {
           "w": 1,
@@ -20,60 +21,51 @@
           "text": "الٓمٓ",
           "imlaei_base": "الم",
           "diff_applied": false
-        }
-      ]
-    },
-    {
-      "ayah_number": 2,
-      "kufi_ayahs": [
-        2
-      ],
-      "text_uthmani": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ",
-      "words": [
+        },
         {
-          "w": 1,
+          "w": 2,
           "loc": "3:2:1",
           "text": "ٱللَّهُ",
           "imlaei_base": "الله",
           "diff_applied": false
         },
         {
-          "w": 2,
+          "w": 3,
           "loc": "3:2:2",
           "text": "لَآ",
           "imlaei_base": "لا",
           "diff_applied": false
         },
         {
-          "w": 3,
+          "w": 4,
           "loc": "3:2:3",
           "text": "إِلَـٰهَ",
           "imlaei_base": "إله",
           "diff_applied": false
         },
         {
-          "w": 4,
+          "w": 5,
           "loc": "3:2:4",
           "text": "إِلَّا",
           "imlaei_base": "إلا",
           "diff_applied": false
         },
         {
-          "w": 5,
+          "w": 6,
           "loc": "3:2:5",
           "text": "هُوَ",
           "imlaei_base": "هو",
           "diff_applied": false
         },
         {
-          "w": 6,
+          "w": 7,
           "loc": "3:2:6",
           "text": "ٱلْحَىُّ",
           "imlaei_base": "الحي",
           "diff_applied": false
         },
         {
-          "w": 7,
+          "w": 8,
           "loc": "3:2:7",
           "text": "ٱلْقَيُّومُ",
           "imlaei_base": "القيوم",
@@ -82,7 +74,7 @@
       ]
     },
     {
-      "ayah_number": 3,
+      "ayah_number": 2,
       "kufi_ayahs": [
         3
       ],
@@ -183,11 +175,11 @@
       ]
     },
     {
-      "ayah_number": 4,
+      "ayah_number": 3,
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "مِن قَبْلُ هُدًى لِّلنّ۪اسِ وَأَنزَلَ ٱلْفُرْقَانَ ۗ إِنَّ ٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِ ٱللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ ۗ وَٱللَّهُ عَزِيزٌ ذُو ٱنتِقَامٍ",
+      "text_uthmani": "مِن قَبْلُ هُدًى لِّلنّ۪اسِ وَأَنزَلَ ٱلْفُرْقَانَ ۗ",
       "words": [
         {
           "w": 1,
@@ -245,86 +237,95 @@
           "text": "ٱلْفُرْقَانَ ۗ",
           "imlaei_base": "الفرقان",
           "diff_applied": false
-        },
+        }
+      ]
+    },
+    {
+      "ayah_number": 4,
+      "kufi_ayahs": [
+        4
+      ],
+      "text_uthmani": "إِنَّ ٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِ ٱللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ ۗ وَٱللَّهُ عَزِيزٌ ذُو ٱنتِقَامٍ",
+      "words": [
         {
-          "w": 7,
+          "w": 1,
           "loc": "3:4:7",
           "text": "إِنَّ",
           "imlaei_base": "إن",
           "diff_applied": false
         },
         {
-          "w": 8,
+          "w": 2,
           "loc": "3:4:8",
           "text": "ٱلَّذِينَ",
           "imlaei_base": "الذين",
           "diff_applied": false
         },
         {
-          "w": 9,
+          "w": 3,
           "loc": "3:4:9",
           "text": "كَفَرُوا۟",
           "imlaei_base": "كفروا",
           "diff_applied": false
         },
         {
-          "w": 10,
+          "w": 4,
           "loc": "3:4:10",
           "text": "بِـَٔايَـٰتِ",
           "imlaei_base": "بآيات",
           "diff_applied": false
         },
         {
-          "w": 11,
+          "w": 5,
           "loc": "3:4:11",
           "text": "ٱللَّهِ",
           "imlaei_base": "الله",
           "diff_applied": false
         },
         {
-          "w": 12,
+          "w": 6,
           "loc": "3:4:12",
           "text": "لَهُمْ",
           "imlaei_base": "لهم",
           "diff_applied": false
         },
         {
-          "w": 13,
+          "w": 7,
           "loc": "3:4:13",
           "text": "عَذَابٌ",
           "imlaei_base": "عذاب",
           "diff_applied": false
         },
         {
-          "w": 14,
+          "w": 8,
           "loc": "3:4:14",
           "text": "شَدِيدٌ ۗ",
           "imlaei_base": "شديد",
           "diff_applied": false
         },
         {
-          "w": 15,
+          "w": 9,
           "loc": "3:4:15",
           "text": "وَٱللَّهُ",
           "imlaei_base": "والله",
           "diff_applied": false
         },
         {
-          "w": 16,
+          "w": 10,
           "loc": "3:4:16",
           "text": "عَزِيزٌ",
           "imlaei_base": "عزيز",
           "diff_applied": false
         },
         {
-          "w": 17,
+          "w": 11,
           "loc": "3:4:17",
           "text": "ذُو",
           "imlaei_base": "ذو",
           "diff_applied": false
         },
         {
-          "w": 18,
+          "w": 12,
           "loc": "3:4:18",
           "text": "ٱنتِقَامٍ",
           "imlaei_base": "انتقام",
@@ -6759,9 +6760,10 @@
     {
       "ayah_number": 48,
       "kufi_ayahs": [
-        48
+        48,
+        49
       ],
-      "text_uthmani": "وَنُعَلِّمُهُ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْر۪ىٰةَ وَٱلْإِنجِيلَ",
+      "text_uthmani": "وَنُعَلِّمُهُ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْر۪ىٰةَ وَٱلْإِنجِيلَ وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ",
       "words": [
         {
           "w": 1,
@@ -6822,6 +6824,34 @@
           "text": "وَٱلْإِنجِيلَ",
           "imlaei_base": "والإنجيل",
           "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "3:49:1",
+          "text": "وَرَسُولًا",
+          "imlaei_base": "ورسولا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "3:49:2",
+          "text": "إِلَىٰ",
+          "imlaei_base": "إلى",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "3:49:3",
+          "text": "بَنِىٓ",
+          "imlaei_base": "بني",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "3:49:4",
+          "text": "إِسْرَٰٓءِيلَ",
+          "imlaei_base": "إسرائيل",
+          "diff_applied": false
         }
       ]
     },
@@ -6830,52 +6860,24 @@
       "kufi_ayahs": [
         49
       ],
-      "text_uthmani": "وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنِّى قَدْ جِّئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ ۖ أَنِّيَ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِيـُٔ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتۭىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
+      "text_uthmani": "أَنِّى قَدْ جِّئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ ۖ أَنِّيَ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِيـُٔ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتۭىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ",
       "words": [
         {
           "w": 1,
-          "loc": "3:49:1",
-          "text": "وَرَسُولًا",
-          "imlaei_base": "ورسولا",
-          "diff_applied": false
-        },
-        {
-          "w": 2,
-          "loc": "3:49:2",
-          "text": "إِلَىٰ",
-          "imlaei_base": "إلى",
-          "diff_applied": false
-        },
-        {
-          "w": 3,
-          "loc": "3:49:3",
-          "text": "بَنِىٓ",
-          "imlaei_base": "بني",
-          "diff_applied": false
-        },
-        {
-          "w": 4,
-          "loc": "3:49:4",
-          "text": "إِسْرَٰٓءِيلَ",
-          "imlaei_base": "إسرائيل",
-          "diff_applied": false
-        },
-        {
-          "w": 5,
           "loc": "3:49:5",
           "text": "أَنِّى",
           "imlaei_base": "أني",
           "diff_applied": false
         },
         {
-          "w": 6,
+          "w": 2,
           "loc": "3:49:6",
           "text": "قَدْ",
           "imlaei_base": "قد",
           "diff_applied": false
         },
         {
-          "w": 7,
+          "w": 3,
           "loc": "3:49:7",
           "text": "جِّئْتُكُم",
           "imlaei_base": "جئتكم",
@@ -6892,28 +6894,28 @@
           ]
         },
         {
-          "w": 8,
+          "w": 4,
           "loc": "3:49:8",
           "text": "بِـَٔايَةٍۢ",
           "imlaei_base": "بآية",
           "diff_applied": false
         },
         {
-          "w": 9,
+          "w": 5,
           "loc": "3:49:9",
           "text": "مِّن",
           "imlaei_base": "من",
           "diff_applied": false
         },
         {
-          "w": 10,
+          "w": 6,
           "loc": "3:49:10",
           "text": "رَّبِّكُمْ ۖ",
           "imlaei_base": "ربكم",
           "diff_applied": false
         },
         {
-          "w": 11,
+          "w": 7,
           "loc": "3:49:11",
           "text": "أَنِّيَ",
           "imlaei_base": "أني",
@@ -6930,91 +6932,91 @@
           ]
         },
         {
-          "w": 12,
+          "w": 8,
           "loc": "3:49:12",
           "text": "أَخْلُقُ",
           "imlaei_base": "أخلق",
           "diff_applied": false
         },
         {
-          "w": 13,
+          "w": 9,
           "loc": "3:49:13",
           "text": "لَكُم",
           "imlaei_base": "لكم",
           "diff_applied": false
         },
         {
-          "w": 14,
+          "w": 10,
           "loc": "3:49:14",
           "text": "مِّنَ",
           "imlaei_base": "من",
           "diff_applied": false
         },
         {
-          "w": 15,
+          "w": 11,
           "loc": "3:49:15",
           "text": "ٱلطِّينِ",
           "imlaei_base": "الطين",
           "diff_applied": false
         },
         {
-          "w": 16,
+          "w": 12,
           "loc": "3:49:16",
           "text": "كَهَيْـَٔةِ",
           "imlaei_base": "كهيئة",
           "diff_applied": false
         },
         {
-          "w": 17,
+          "w": 13,
           "loc": "3:49:17",
           "text": "ٱلطَّيْرِ",
           "imlaei_base": "الطير",
           "diff_applied": false
         },
         {
-          "w": 18,
+          "w": 14,
           "loc": "3:49:18",
           "text": "فَأَنفُخُ",
           "imlaei_base": "فأنفخ",
           "diff_applied": false
         },
         {
-          "w": 19,
+          "w": 15,
           "loc": "3:49:19",
           "text": "فِيهِ",
           "imlaei_base": "فيه",
           "diff_applied": false
         },
         {
-          "w": 20,
+          "w": 16,
           "loc": "3:49:20",
           "text": "فَيَكُونُ",
           "imlaei_base": "فيكون",
           "diff_applied": false
         },
         {
-          "w": 21,
+          "w": 17,
           "loc": "3:49:21",
           "text": "طَيْرًۢا",
           "imlaei_base": "طيرا",
           "diff_applied": false
         },
         {
-          "w": 22,
+          "w": 18,
           "loc": "3:49:22",
           "text": "بِإِذْنِ",
           "imlaei_base": "بإذن",
           "diff_applied": false
         },
         {
-          "w": 23,
+          "w": 19,
           "loc": "3:49:23",
           "text": "ٱللَّهِ ۖ",
           "imlaei_base": "الله",
           "diff_applied": false
         },
         {
-          "w": 24,
+          "w": 20,
           "loc": "3:49:24",
           "text": "وَأُبْرِيـُٔ",
           "imlaei_base": "وأبرئ",
@@ -7031,28 +7033,28 @@
           ]
         },
         {
-          "w": 25,
+          "w": 21,
           "loc": "3:49:25",
           "text": "ٱلْأَكْمَهَ",
           "imlaei_base": "الأكمه",
           "diff_applied": false
         },
         {
-          "w": 26,
+          "w": 22,
           "loc": "3:49:26",
           "text": "وَٱلْأَبْرَصَ",
           "imlaei_base": "والأبرص",
           "diff_applied": false
         },
         {
-          "w": 27,
+          "w": 23,
           "loc": "3:49:27",
           "text": "وَأُحْىِ",
           "imlaei_base": "وأحيي",
           "diff_applied": false
         },
         {
-          "w": 28,
+          "w": 24,
           "loc": "3:49:28",
           "text": "ٱلْمَوْتۭىٰ",
           "imlaei_base": "الموتى",
@@ -7074,119 +7076,119 @@
           ]
         },
         {
-          "w": 29,
+          "w": 25,
           "loc": "3:49:29",
           "text": "بِإِذْنِ",
           "imlaei_base": "بإذن",
           "diff_applied": false
         },
         {
-          "w": 30,
+          "w": 26,
           "loc": "3:49:30",
           "text": "ٱللَّهِ ۖ",
           "imlaei_base": "الله",
           "diff_applied": false
         },
         {
-          "w": 31,
+          "w": 27,
           "loc": "3:49:31",
           "text": "وَأُنَبِّئُكُم",
           "imlaei_base": "وأنبئكم",
           "diff_applied": false
         },
         {
-          "w": 32,
+          "w": 28,
           "loc": "3:49:32",
           "text": "بِمَا",
           "imlaei_base": "بما",
           "diff_applied": false
         },
         {
-          "w": 33,
+          "w": 29,
           "loc": "3:49:33",
           "text": "تَأْكُلُونَ",
           "imlaei_base": "تأكلون",
           "diff_applied": false
         },
         {
-          "w": 34,
+          "w": 30,
           "loc": "3:49:34",
           "text": "وَمَا",
           "imlaei_base": "وما",
           "diff_applied": false
         },
         {
-          "w": 35,
+          "w": 31,
           "loc": "3:49:35",
           "text": "تَدَّخِرُونَ",
           "imlaei_base": "تدخرون",
           "diff_applied": false
         },
         {
-          "w": 36,
+          "w": 32,
           "loc": "3:49:36",
           "text": "فِى",
           "imlaei_base": "في",
           "diff_applied": false
         },
         {
-          "w": 37,
+          "w": 33,
           "loc": "3:49:37",
           "text": "بُيُوتِكُمْ ۚ",
           "imlaei_base": "بيوتكم",
           "diff_applied": false
         },
         {
-          "w": 38,
+          "w": 34,
           "loc": "3:49:38",
           "text": "إِنَّ",
           "imlaei_base": "إن",
           "diff_applied": false
         },
         {
-          "w": 39,
+          "w": 35,
           "loc": "3:49:39",
           "text": "فِى",
           "imlaei_base": "في",
           "diff_applied": false
         },
         {
-          "w": 40,
+          "w": 36,
           "loc": "3:49:40",
           "text": "ذَٰلِكَ",
           "imlaei_base": "ذلك",
           "diff_applied": false
         },
         {
-          "w": 41,
+          "w": 37,
           "loc": "3:49:41",
           "text": "لَـَٔايَةً",
           "imlaei_base": "لآية",
           "diff_applied": false
         },
         {
-          "w": 42,
+          "w": 38,
           "loc": "3:49:42",
           "text": "لَّكُمْ",
           "imlaei_base": "لكم",
           "diff_applied": false
         },
         {
-          "w": 43,
+          "w": 39,
           "loc": "3:49:43",
           "text": "إِن",
           "imlaei_base": "إن",
           "diff_applied": false
         },
         {
-          "w": 44,
+          "w": 40,
           "loc": "3:49:44",
           "text": "كُنتُم",
           "imlaei_base": "كنتم",
           "diff_applied": false
         },
         {
-          "w": 45,
+          "w": 41,
           "loc": "3:49:45",
           "text": "مُّؤْمِنِينَ",
           "imlaei_base": "مؤمنين",
