@@ -6141,7 +6141,7 @@
       "kufi_ayahs": [
         33
       ],
-      "text_uthmani": "وَلِكُلٍّۢ جَعَلْنَا مَوَٰلِىَ مِمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ ۚ وَٱلَّذِينَ عَقَدَتْ أَيْمَـٰنُكُمْ فَـَٔاتُوهُمْ نَصِيبَهُمْ ۚ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدًا",
+      "text_uthmani": "وَلِكُلٍّۢ جَعَلْنَا مَوَٰلِىَ مِمَّا تَرَكَ ٱلْوَٰلِدَانِ وَٱلْأَقْرَبُونَ ۚ وَٱلَّذِينَ عاقَدَتْ أيمانُكمْ فَـَٔاتُوهُمْ نَصِيبَهُمْ ۚ إِنَّ ٱللَّهَ كَانَ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدًا",
       "words": [
         {
           "w": 1,
@@ -6202,21 +6202,16 @@
         {
           "w": 9,
           "loc": "4:33:9",
-          "text": "عَقَدَتْ",
+          "text": "عاقَدَتْ",
           "imlaei_base": "عقدت",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "عَقَدَتْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "عاقَدَتْ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -6224,9 +6219,19 @@
         {
           "w": 10,
           "loc": "4:33:10",
-          "text": "أَيْمَـٰنُكُمْ",
+          "text": "أيمانُكمْ",
           "imlaei_base": "أيمانكم",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أيمانُكمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 11,
@@ -11255,7 +11260,6 @@
           "imlaei_base": "أن",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -11265,7 +11269,6 @@
               "text": "أنُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -13737,9 +13740,7 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ],
           "variants": [
             {
@@ -13748,9 +13749,7 @@
               "text": "جَآءَهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "imalah",
-                "meem_jam_silah"
+                "imalah"
               ],
               "status": "draft"
             }
@@ -14967,8 +14966,7 @@
           "imlaei_base": "جاءوكم",
           "diff_applied": true,
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ],
           "variants": [
             {
@@ -14977,8 +14975,7 @@
               "text": "جَآءُوكُمْ",
               "condition": "always",
               "usul_tags": [
-                "imalah",
-                "meem_jam_silah"
+                "imalah"
               ],
               "status": "draft"
             }
@@ -14991,8 +14988,7 @@
           "imlaei_base": "حصرت",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -15001,8 +14997,7 @@
               "text": "حَصِرَتْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -24706,7 +24701,6 @@
           "imlaei_base": "يؤتيهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_iskan"
           ],
           "variants": [
@@ -24716,7 +24710,6 @@
               "text": "نؤتيهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_iskan"
               ],
               "status": "draft"
@@ -25248,7 +25241,6 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -25258,7 +25250,6 @@
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"

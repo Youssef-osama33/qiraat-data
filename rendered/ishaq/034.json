@@ -2067,7 +2067,7 @@
       "kufi_ayahs": [
         15
       ],
-      "text_uthmani": "لَقَدْ كَانَ لِسَبَإٍۢ فِى مَسْكَنِهِمْ ءَايَةٌ ۖ جَنَّتَانِ عَن يَمِينٍۢ وَشِمَالٍۢ ۖ كُلُوا۟ مِن رِّزْقِ رَبِّكُمْ وَٱشْكُرُوا۟ لَهُۥ ۚ بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ",
+      "text_uthmani": "لَقَدْ كَانَ لِسَبَإٍۢ فِى مَسْكِنِهِمْ ءَايَةٌ ۖ جَنَّتَانِ عَن يَمِينٍۢ وَشِمَالٍۢ ۖ كُلُوا۟ مِن رِّزْقِ رَبِّكُمْ وَٱشْكُرُوا۟ لَهُۥ ۚ بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ",
       "words": [
         {
           "w": 1,
@@ -2100,21 +2100,16 @@
         {
           "w": 5,
           "loc": "34:15:5",
-          "text": "مَسْكَنِهِمْ",
+          "text": "مَسْكِنِهِمْ",
           "imlaei_base": "مسكنهم",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "مَسْكَنِهِمْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَسْكِنِهِمْ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -3153,7 +3148,7 @@
       "kufi_ayahs": [
         23
       ],
-      "text_uthmani": "وَلَا تَنفَعُ ٱلشَّفَـٰعَةُ عِندَهُۥٓ إِلَّا لِمَنْ أَذِنَ لَهُۥ ۚ حَتَّىٰٓ إِذَا فُزِّعَ عَن قُلُوبِهِمْ قَالُوا۟ مَاذَا قَالَ رَبُّكُمْ ۖ قَالُوا۟ ٱلْحَقَّ ۖ وَهُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
+      "text_uthmani": "وَلَا تَنفَعُ ٱلشَّفَـٰعَةُ عِندَهُۥٓ إِلَّا لِمَنْ أُذِنَ لَهُۥ ۚ حَتَّىٰٓ إِذَا فُزِّعَ عَن قُلُوبِهِمْ قَالُوا۟ مَاذَا قَالَ رَبُّكُمْ ۖ قَالُوا۟ ٱلْحَقَّ ۖ وَهُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
       "words": [
         {
           "w": 1,
@@ -3195,29 +3190,24 @@
           "loc": "34:23:6",
           "text": "لِمَنْ",
           "imlaei_base": "لمن",
-          "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "لِمَنْ",
-              "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 7,
           "loc": "34:23:7",
-          "text": "أَذِنَ",
+          "text": "أُذِنَ",
           "imlaei_base": "أذن",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أُذِنَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 8,
@@ -5313,16 +5303,16 @@
           "imlaei_base": "أهؤلاء",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَهَـٰٓؤُلَآءِ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -5796,7 +5786,6 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -5806,7 +5795,6 @@
               "text": "جَآءَهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"

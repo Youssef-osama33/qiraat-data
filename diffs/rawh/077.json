@@ -6,16 +6,34 @@
   "entries": [
     {
       "loc": "77:6:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "عُذْرًا",
       "variants": [
         {
-          "text": "عُذْرًا",
+          "text": "عُذُرًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُذُرًا أَوْ نُذُرًا إِنَّمَا) بضم الذال في الكلمتين وبتحقيق الهمزتين دون سكت"
+    },
+    {
+      "loc": "77:6:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نُذْرًا",
+      "variants": [
+        {
+          "text": "نُذُرًا",
+          "condition": "always",
+          "usul_tags": []
         }
       ],
       "evidence": {

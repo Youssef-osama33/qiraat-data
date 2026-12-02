@@ -52,20 +52,20 @@
     {
       "loc": "35:3:12",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "يَرْزُقُكُم",
       "variants": [
         {
           "text": "يَرْزُقُكُم",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -418,7 +418,6 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]

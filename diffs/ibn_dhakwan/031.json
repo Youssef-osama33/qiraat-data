@@ -26,21 +26,19 @@
     },
     {
       "loc": "31:6:14",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "هُزُوًا ۚ",
       "variants": [
         {
-          "text": "هُزُوًا ۚ",
+          "text": "هُزُؤًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

@@ -21,7 +21,6 @@
           "imlaei_base": "حم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "حمٓ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -2586,7 +2584,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "وَلِكُلٍّۢ دَرَجَـٰتٌ مِّمَّا عَمِلُوا۟ ۖ وَلِيُوَفِّيَهُمْ أَعْمَـٰلَهُمْ وَهُمْ لَا يُظْلَمُونَ",
+      "text_uthmani": "وَلِكُلٍّۢ دَرَجَـٰتٌ مِّمَّا عَمِلُوا۟ ۖ وَلِنُوَفِّيَهُمْ أَعْمَـٰلَهُمْ وَهُمْ لَا يُظْلَمُونَ",
       "words": [
         {
           "w": 1,
@@ -2619,21 +2617,16 @@
         {
           "w": 5,
           "loc": "46:19:5",
-          "text": "وَلِيُوَفِّيَهُمْ",
+          "text": "وَلِنُوَفِّيَهُمْ",
           "imlaei_base": "وليوفيهم",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَلِيُوَفِّيَهُمْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَلِنُوَفِّيَهُمْ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

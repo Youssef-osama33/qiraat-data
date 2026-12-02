@@ -14,14 +14,13 @@
           "text": "جَآءَهُمْ ۖ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -167,14 +166,13 @@
           "text": "ولدارُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",
@@ -190,14 +188,13 @@
           "text": "الآخرةِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",
@@ -801,15 +798,13 @@
           "text": "جَآءَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1013,15 +1008,13 @@
           "text": "جَآءَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1176,20 +1169,18 @@
     {
       "loc": "6:137:8",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "شُرَكَآؤُهُمْ",
       "variants": [
         {
           "text": "شركآئهمْ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1385,21 +1376,39 @@
     },
     {
       "loc": "6:145:15",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "مَيْتَةً",
       "variants": [
         {
-          "text": "مَيْتَةً",
+          "text": "مَيْتَةٌ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَيْتَةٌ أو) إسكان الياء ورفع التاء وتحقيق الهمزة دون سكت"
+    },
+    {
+      "loc": "6:145:16",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَوْ",
+      "variants": [
+        {
+          "text": "أو",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

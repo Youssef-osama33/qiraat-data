@@ -93,20 +93,18 @@
     {
       "loc": "29:28:5",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "إِنَّكُمْ",
       "variants": [
         {
           "text": "أَئِنَّكُمْ",
           "condition": "always",
-          "usul_tags": [
-            "idkhal"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 195,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -335,8 +333,8 @@
           "text": "عَلَيْهِمْ ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],

@@ -538,8 +538,7 @@
           "diff_applied": true,
           "usul_tags": [
             "tashil",
-            "idkhal",
-            "meem_jam_silah"
+            "idkhal"
           ],
           "variants": [
             {
@@ -549,8 +548,7 @@
               "condition": "always",
               "usul_tags": [
                 "tashil",
-                "idkhal",
-                "meem_jam_silah"
+                "idkhal"
               ],
               "status": "draft"
             }
@@ -2615,7 +2613,6 @@
           "imlaei_base": "عملته",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "ha_damir_damm"
           ],
           "variants": [
@@ -2625,7 +2622,6 @@
               "text": "عَمِلَتْهُ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -4033,16 +4029,16 @@
           "imlaei_base": "مرقدنا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "مَّرْقَدِنَا ۜ ۗ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }

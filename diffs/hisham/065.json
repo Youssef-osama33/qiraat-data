@@ -113,22 +113,20 @@
       "reviewer_notes": "(وَاللآَّئِى) بمد المتصل 4 حركات وبعده همزة محققة ثم ياء ساكنة"
     },
     {
-      "loc": "65:11:20",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "صَـٰلِحًا",
+      "loc": "65:11:21",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُدْخِلْهُ",
       "variants": [
         {
-          "text": "صَـٰلِحًا",
+          "text": "نُدْخِلْهُ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

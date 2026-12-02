@@ -355,16 +355,15 @@
     },
     {
       "loc": "38:63:2",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "سِخْرِيًّا",
       "variants": [
         {
-          "text": "سُخْرِيًّا",
+          "text": "سِخْرِيًّا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],

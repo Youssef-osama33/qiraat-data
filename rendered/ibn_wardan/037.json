@@ -714,26 +714,21 @@
       "kufi_ayahs": [
         16
       ],
-      "text_uthmani": "أَءِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا إِنّا لَمَبْعُوثُونَ",
+      "text_uthmani": "أَآءِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا إِنّا لَمَبْعُوثُونَ",
       "words": [
         {
           "w": 1,
           "loc": "37:16:1",
-          "text": "أَءِذَا",
+          "text": "أَآءِذَا",
           "imlaei_base": "أإذا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَءِذَا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَآءِذَا",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -2497,32 +2492,19 @@
       "kufi_ayahs": [
         53
       ],
-      "text_uthmani": "إِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَدِينُونَ",
+      "text_uthmani": "أَآءِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَآءِنَّا لَمَدِينُونَ",
       "words": [
         {
           "w": 1,
           "loc": "37:53:1",
-          "text": "إِذَا",
+          "text": "أَآءِذَا",
           "imlaei_base": "أإذا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَءِذَا",
-              "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
-              "status": "draft"
-            },
             {
               "category": "farsh",
               "op": "replace",
-              "text": "إِذَا",
+              "text": "أَآءِذَا",
               "condition": "always",
               "usul_tags": [],
               "status": "draft"
@@ -2570,21 +2552,16 @@
         {
           "w": 6,
           "loc": "37:53:6",
-          "text": "أَءِنَّا",
+          "text": "أَآءِنَّا",
           "imlaei_base": "أإنا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَءِنَّا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَآءِنَّا",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -4012,7 +3989,6 @@
           "imlaei_base": "أئفكا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "tashil",
             "naql",
             "idkhal"
@@ -4024,7 +4000,6 @@
               "text": "أَآئِفْكًا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "tashil",
                 "naql",
                 "idkhal"
@@ -5029,7 +5004,6 @@
           "imlaei_base": "الرؤيا",
           "diff_applied": true,
           "usul_tags": [
-            "madd_munfasil_qasr",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -5039,7 +5013,6 @@
               "text": "ٱلرُّءْيَآ ۚ",
               "condition": "always",
               "usul_tags": [
-                "madd_munfasil_qasr",
                 "ya_idafah_fath"
               ],
               "status": "draft"

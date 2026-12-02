@@ -233,7 +233,6 @@
           "text": "هُزُؤًا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -512,21 +511,19 @@
     },
     {
       "loc": "21:89:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَزَكَرِيَّآ",
       "variants": [
         {
-          "text": "وَزَكَرِيَّآ",
+          "text": "وَزَكَرِيَّآءَ",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

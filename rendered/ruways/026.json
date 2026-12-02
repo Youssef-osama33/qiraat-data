@@ -366,7 +366,6 @@
           "imlaei_base": "فسيأتيهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -376,7 +375,6 @@
               "text": "فَسَيَأْتِيهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -2558,8 +2556,7 @@
           "imlaei_base": "أئن",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
@@ -2568,8 +2565,7 @@
               "text": "أَئِنَّ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -5268,7 +5264,6 @@
           "imlaei_base": "وقيل",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ishmam_kasrah_damm"
           ],
           "variants": [
@@ -5278,7 +5273,6 @@
               "text": "وَقِيلَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ishmam_kasrah_damm"
               ],
               "status": "draft"
@@ -7326,7 +7320,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -7337,7 +7330,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -10446,7 +10438,7 @@
       "kufi_ayahs": [
         193
       ],
-      "text_uthmani": "نَزَّلَ بِهِ ٱلرُّوحُ ٱلْأَمِينُ",
+      "text_uthmani": "نَزَّلَ بِهِ الرُّوحَ الأَمِينَ",
       "words": [
         {
           "w": 1,
@@ -10475,21 +10467,16 @@
         {
           "w": 3,
           "loc": "26:193:3",
-          "text": "ٱلرُّوحُ",
+          "text": "الرُّوحَ",
           "imlaei_base": "الروح",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ٱلرُّوحُ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "الرُّوحَ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -10497,9 +10484,19 @@
         {
           "w": 4,
           "loc": "26:193:4",
-          "text": "ٱلْأَمِينُ",
+          "text": "الأَمِينَ",
           "imlaei_base": "الأمين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "الأَمِينَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

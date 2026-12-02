@@ -5,22 +5,20 @@
   "source_poem": "shatibiyyah",
   "entries": [
     {
-      "loc": "77:6:1",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "عُذْرًا",
+      "loc": "77:6:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نُذْرًا",
       "variants": [
         {
-          "text": "عُذْرًا",
+          "text": "نُذُرًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

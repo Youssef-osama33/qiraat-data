@@ -4735,7 +4735,7 @@
       "kufi_ayahs": [
         63
       ],
-      "text_uthmani": "أَتَّخَذْنَاهُمُ سُخْرِيًّا أَمْ زَاغَتْ عَنْهُمُ ٱلْأَبْصَـٰرُ",
+      "text_uthmani": "أَتَّخَذْنَاهُمُ سِخْرِيًّا أَمْ زَاغَتْ عَنْهُمُ ٱلْأَبْصَـٰرُ",
       "words": [
         {
           "w": 1,
@@ -4762,22 +4762,20 @@
         {
           "w": 2,
           "loc": "38:63:2",
-          "text": "سُخْرِيًّا",
+          "text": "سِخْرِيًّا",
           "imlaei_base": "سخريا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "سُخْرِيًّا",
+              "op": "feature_only",
+              "text": "سِخْرِيًّا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "sakt"
               ],
               "status": "draft"
             }

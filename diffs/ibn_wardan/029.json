@@ -206,20 +206,18 @@
     {
       "loc": "29:28:5",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "إِنَّكُمْ",
       "variants": [
         {
           "text": "إِنَّكُمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -258,14 +256,13 @@
           "condition": "always",
           "usul_tags": [
             "tashil",
-            "idkhal",
-            "meem_jam_silah"
+            "idkhal"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 23,
         "bayt_text": ""
       },
       "status": "draft",
@@ -406,20 +403,20 @@
     {
       "loc": "29:39:4",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَلَقَدْ",
       "variants": [
         {
           "text": "وَلَقَدْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -428,20 +425,18 @@
     {
       "loc": "29:39:5",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَهُم",
       "variants": [
         {
           "text": "جَآءَهُمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -556,20 +551,18 @@
     {
       "loc": "29:58:5",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "لَنُبَوِّئَنَّهُم",
       "variants": [
         {
           "text": "لَنُبَوِّيَنَّهُمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -577,21 +570,19 @@
     },
     {
       "loc": "29:60:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَكَأَيِّن",
       "variants": [
         {
-          "text": "وَكَأَيِّن",
+          "text": "وَكَآئِنْ",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

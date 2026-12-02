@@ -881,20 +881,18 @@
     {
       "loc": "6:64:3",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "يُنَجِّيكُم",
       "variants": [
         {
           "text": "يُنَجِّيكمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2067,17 +2065,15 @@
       "reviewer_notes": "(حِصَاده) بكسر الحاء"
     },
     {
-      "loc": "6:143:18",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "ٱلْأُنثَيَيْنِ ۖ",
+      "loc": "6:143:19",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "نَبِّـُٔونِى",
       "variants": [
         {
-          "text": "ٱلْأُنثَيَيْنِ ۖ",
+          "text": "نَبُّونى",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -2134,14 +2130,14 @@
     {
       "loc": "6:145:15",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مَيْتَةً",
       "variants": [
         {
           "text": "مَيْتَةً",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],

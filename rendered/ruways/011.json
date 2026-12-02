@@ -1901,7 +1901,6 @@
           "imlaei_base": "إليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -1911,7 +1910,6 @@
               "text": "إِلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -9243,16 +9241,16 @@
           "imlaei_base": "رأى",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "رَءَآ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -9474,7 +9472,7 @@
       "kufi_ayahs": [
         72
       ],
-      "text_uthmani": "قَالَتْ يَـٰوَيْلَتَىٰٓ ءَاْلِدُ وَأَنَا۠ عَجُوزٌ وَهَـٰذَا بَعْلِى شَيْخًا ۖ إِنَّ هَـٰذَا لَشَىْءٌ عَجِيبٌ",
+      "text_uthmani": "قَالَتْ يَـٰوَيْلَتَىٰٓ ءَأَلِدُ وَأَنَا۠ عَجُوزٌ وَهَـٰذَا بَعْلِى شَيْخًا ۖ إِنَّ هَـٰذَا لَشَىْءٌ عَجِيبٌ",
       "words": [
         {
           "w": 1,
@@ -9508,22 +9506,20 @@
         {
           "w": 3,
           "loc": "11:72:3",
-          "text": "ءَاْلِدُ",
+          "text": "ءَأَلِدُ",
           "imlaei_base": "أألد",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "ءَاْلِدُ",
+              "op": "feature_only",
+              "text": "ءَأَلِدُ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }

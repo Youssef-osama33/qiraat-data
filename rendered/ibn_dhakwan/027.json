@@ -1086,7 +1086,6 @@
           "imlaei_base": "جاءتهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -1096,7 +1095,6 @@
               "text": "جَآءَتْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -5076,7 +5074,7 @@
       "kufi_ayahs": [
         51
       ],
-      "text_uthmani": "فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ مَكْرِهِمْ أَنَّا دَمَّرْنَـٰهُمْ وَقَوْمَهُمْ أَجْمَعِينَ",
+      "text_uthmani": "فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ مَكْرِهِمْ إِنَّا دَمَّرْنَـٰهُمْ وَقَوْمَهُمْ أَجْمَعِينَ",
       "words": [
         {
           "w": 1,
@@ -5111,29 +5109,24 @@
           "loc": "27:51:5",
           "text": "مَكْرِهِمْ",
           "imlaei_base": "مكرهم",
-          "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "مَكْرِهِمْ",
-              "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 6,
           "loc": "27:51:6",
-          "text": "أَنَّا",
+          "text": "إِنَّا",
           "imlaei_base": "أنا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِنَّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 7,
@@ -8809,7 +8802,6 @@
           "imlaei_base": "فزع",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -8819,7 +8811,6 @@
               "text": "فَزَعِ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"

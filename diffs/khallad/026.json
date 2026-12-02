@@ -14,7 +14,6 @@
           "text": "طسٓمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -514,7 +513,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "naql"
           ]
         }
@@ -763,6 +761,26 @@
     },
     {
       "loc": "26:193:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلرُّوحُ",
+      "variants": [
+        {
+          "text": "الرُّوحَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الرُّوحَ الأَمِينَ) بنصب الحاء والنون وإسكان اللام دون سكت عليها وبتحقيق الهمزة"
+    },
+    {
+      "loc": "26:193:3",
       "op": "feature_only",
       "category": "usul",
       "base_text": "ٱلرُّوحُ",
@@ -781,7 +799,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(الرُّوحَ الأَمِينَ) بنصب الحاء والنون وإسكان اللام دون سكت عليها وبتحقيق الهمزة | (الرُّوحَ الأَمِينَ) بنصب الحاء والنون وإسكان اللام مع السكت عليها وتحقيق الهمزة"
+      "reviewer_notes": "(الرُّوحَ الأَمِينَ) بنصب الحاء والنون وإسكان اللام مع السكت عليها وتحقيق الهمزة"
+    },
+    {
+      "loc": "26:193:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْأَمِينُ",
+      "variants": [
+        {
+          "text": "الأَمِينَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الرُّوحَ الأَمِينَ) بنصب الحاء والنون وإسكان اللام دون سكت عليها وبتحقيق الهمزة"
     },
     {
       "loc": "26:197:9",

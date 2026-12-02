@@ -1513,7 +1513,7 @@
       "kufi_ayahs": [
         12
       ],
-      "text_uthmani": "وَإِن نَّكَثُوٓا۟ أَيْمَـٰنَهُم مِّنۢ بَعْدِ عَهْدِهِمْ وَطَعَنُوا۟ فِى دِينِكُمْ فَقَـٰتِلُوٓا۟ أَئمَّةَ ٱلْكُفْرِ ۙ إِنَّهُمْ لَآ أَيْمَـٰنَ لَهُمْ لَعَلَّهُمْ يَنتَهُونَ",
+      "text_uthmani": "وَإِن نَّكَثُوٓا۟ أَيْمَـٰنَهُم مِّنۢ بَعْدِ عَهْدِهِمْ وَطَعَنُوا۟ فِى دِينِكُمْ فَقَـٰتِلُوٓا۟ أَئِمَّةَ ٱلْكُفْرِ ۙ إِنَّهُمْ لَآ أَيْمَـٰنَ لَهُمْ لَعَلَّهُمْ يَنتَهُونَ",
       "words": [
         {
           "w": 1,
@@ -1588,22 +1588,20 @@
         {
           "w": 11,
           "loc": "9:12:11",
-          "text": "أَئمَّةَ",
+          "text": "أَئِمَّةَ",
           "imlaei_base": "أئمة",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "أَئمَّةَ",
+              "op": "feature_only",
+              "text": "أَئِمَّةَ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -15223,7 +15221,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -15233,7 +15230,6 @@
               "text": "عَلَيْهِمْ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -17472,7 +17468,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -17482,7 +17477,6 @@
               "text": "عَلَيْهِمْ ۚ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -17642,7 +17636,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -17652,7 +17645,6 @@
               "text": "عَلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"

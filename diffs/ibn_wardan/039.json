@@ -296,7 +296,6 @@
           "text": "قَلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]
@@ -320,7 +319,6 @@
           "text": "أَفَرَءَيْتُمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]
@@ -359,20 +357,20 @@
     {
       "loc": "39:39:5",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مَكَانَتِكُمْ",
       "variants": [
         {
           "text": "مَكَانَتِكُمْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -555,16 +553,14 @@
     },
     {
       "loc": "39:71:10",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "فُتِحَتْ",
       "variants": [
         {
-          "text": "فُتِحَتْ",
+          "text": "فُتِّحَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -621,16 +617,14 @@
     },
     {
       "loc": "39:73:11",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَفُتِحَتْ",
       "variants": [
         {
-          "text": "وَفُتِحَتْ",
+          "text": "وَفُتِّحَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {

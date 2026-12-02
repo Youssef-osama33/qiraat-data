@@ -21,7 +21,6 @@
           "imlaei_base": "طه",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "طه",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -5874,7 +5872,7 @@
       "kufi_ayahs": [
         80
       ],
-      "text_uthmani": "يَـٰبَنِىٓ إِسْرَٰٓءِيلَ قَدْ أَنجَيْنَـٰكُم مِّنْ عَدُوِّكُمْ وَوَاعَدتُكُمْ جَانِبَ ٱلطُّورِ ٱلْأَيْمَنَ وَنَزَّلْنَا عَلَيْكُمُ ٱلْمَنَّ وَٱلسَّلْوَىٰ",
+      "text_uthmani": "يَـٰبَنِىٓ إِسْرَٰٓءِيلَ قَدْ أَنجَيْتُكُمْ مِّنْ عَدُوِّكُمْ وَوَاعَدتُكُمْ جَانِبَ ٱلطُّورِ ٱلْأَيْمَنَ وَنَزَّلْنَا عَلَيْكُمُ ٱلْمَنَّ وَٱلسَّلْوَىٰ",
       "words": [
         {
           "w": 1,
@@ -5930,9 +5928,19 @@
         {
           "w": 4,
           "loc": "20:80:4",
-          "text": "أَنجَيْنَـٰكُم",
+          "text": "أَنجَيْتُكُمْ",
           "imlaei_base": "أنجيناكم",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَنجَيْتُكُمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 5,
@@ -6686,16 +6694,16 @@
           "imlaei_base": "حملنا",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "حُمِّلْنَآ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }

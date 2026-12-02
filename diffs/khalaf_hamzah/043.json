@@ -14,7 +14,6 @@
           "text": "حمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -79,14 +78,13 @@
           "text": "إِن",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",
@@ -292,6 +290,28 @@
     {
       "loc": "43:34:1",
       "op": "feature_only",
+      "category": "farsh",
+      "base_text": "وَلِبُيُوتِهِمْ",
+      "variants": [
+        {
+          "text": "وَلِبُيُوتِهِمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَلِبِيُوتِهِمْ) بكسر الباء وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "43:34:1",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "وَلِبُيُوتِهِمْ",
       "variants": [
@@ -309,7 +329,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(وَلِبِيُوتِهِمْ) بكسر الباء وإسكان الميم دون سكت عليها | (وَلِبِيُوتِهِمْ) بكسر الباء وإسكان الميم مع السكت عليها"
+      "reviewer_notes": "(وَلِبِيُوتِهِمْ) بكسر الباء وإسكان الميم مع السكت عليها"
     },
     {
       "loc": "43:38:3",

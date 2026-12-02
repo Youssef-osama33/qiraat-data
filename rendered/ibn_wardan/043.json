@@ -227,7 +227,6 @@
           "imlaei_base": "أن",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -237,7 +236,6 @@
               "text": "إِن",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -1095,7 +1093,6 @@
           "imlaei_base": "جزءا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -1105,7 +1102,6 @@
               "text": "جُزًّا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -1454,20 +1450,13 @@
           "text": "أَآؤُشْهِدُوا",
           "imlaei_base": "أشهدوا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil",
-            "idkhal"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "أَآؤُشْهِدُوا",
               "condition": "always",
-              "usul_tags": [
-                "tashil",
-                "idkhal"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -1982,7 +1971,6 @@
           "imlaei_base": "قال",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -1992,7 +1980,6 @@
               "text": "قُلْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -2013,8 +2000,7 @@
           "imlaei_base": "جئتكم",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -2023,8 +2009,7 @@
               "text": "جِينَاكُمُ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }

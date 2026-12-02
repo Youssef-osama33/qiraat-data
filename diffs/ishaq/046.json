@@ -14,7 +14,6 @@
           "text": "حمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -159,16 +158,14 @@
     },
     {
       "loc": "46:19:5",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَلِيُوَفِّيَهُمْ",
       "variants": [
         {
-          "text": "وَلِيُوَفِّيَهُمْ",
+          "text": "وَلِنُوَفِّيَهُمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {

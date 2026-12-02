@@ -102,7 +102,6 @@
           "text": "ويهديهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -255,7 +254,6 @@
           "text": "عَلَيْهِمْ ۛ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -749,20 +747,20 @@
     {
       "loc": "5:61:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءُوكُمْ",
       "variants": [
         {
           "text": "جَآءُوكُمْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1087,20 +1085,20 @@
     {
       "loc": "5:70:10",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَهُمْ",
       "variants": [
         {
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1396,7 +1394,6 @@
           "text": "الأَوَّلِينَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ya_idafah_fath"
           ]
         }
@@ -1517,16 +1514,15 @@
     },
     {
       "loc": "5:116:7",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "ءَأَنتَ",
       "variants": [
         {
-          "text": "ءاْنت",
+          "text": "ءَأَنتَ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],

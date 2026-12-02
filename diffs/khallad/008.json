@@ -14,7 +14,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -37,7 +36,6 @@
           "text": "زَادَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -233,7 +231,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -577,6 +574,28 @@
     {
       "loc": "8:70:8",
       "op": "feature_only",
+      "category": "farsh",
+      "base_text": "ٱلْأَسْرَىٰٓ",
+      "variants": [
+        {
+          "text": "ٱلْأَسْرَىٰٓ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الأَسْرَى إِن) بتحقيق الهمزة مفتوحة دون سكت على اللام الساكنة وبإسكان السين وحذف الألف بعدها وبإمالة الألف بعد الراء ومدها 6 حركات"
+    },
+    {
+      "loc": "8:70:8",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "ٱلْأَسْرَىٰٓ",
       "variants": [
@@ -584,18 +603,17 @@
           "text": "ٱلْأَسْرَىٰٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah"
+            "sakt"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
+        "bayt_number": 226,
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(الأَسْرَى إِن) بتحقيق الهمزة مفتوحة دون سكت على اللام الساكنة وبإسكان السين وحذف الألف بعدها وبإمالة الألف بعد الراء ومدها 6 حركات | (الأَسْرَى) بتحقيق الهمزة مفتوحة مع السكت على اللام الساكنة قبلها وبإسكان السين وحذف الألف بعدها وبإمالة الألف بعد الراء ومدها 6 حركات"
+      "reviewer_notes": "(الأَسْرَى) بتحقيق الهمزة مفتوحة مع السكت على اللام الساكنة قبلها وبإسكان السين وحذف الألف بعدها وبإمالة الألف بعد الراء ومدها 6 حركات"
     },
     {
       "loc": "8:72:24",

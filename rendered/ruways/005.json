@@ -3681,7 +3681,6 @@
           "imlaei_base": "ويهديهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -3691,7 +3690,6 @@
               "text": "ويهديهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -5343,7 +5341,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -5353,7 +5350,6 @@
               "text": "عَلَيْهِمْ ۛ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -11625,16 +11621,16 @@
           "imlaei_base": "جاءوكم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "جَآءُوكُمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -13360,16 +13356,16 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "جَآءَهُمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -19257,7 +19253,6 @@
           "imlaei_base": "الأوليان",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -19267,7 +19262,6 @@
               "text": "الأَوَّلِينَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ya_idafah_fath"
               ],
               "status": "draft"
@@ -20818,7 +20812,7 @@
       "kufi_ayahs": [
         116
       ],
-      "text_uthmani": "وَإِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ءاْنت قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَـٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَـٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّـٰمُ ٱلْغُيُوبِ",
+      "text_uthmani": "وَإِذْ قَالَ ٱللَّهُ يَـٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَـٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَـٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّـٰمُ ٱلْغُيُوبِ",
       "words": [
         {
           "w": 1,
@@ -20865,22 +20859,20 @@
         {
           "w": 7,
           "loc": "5:116:7",
-          "text": "ءاْنت",
+          "text": "ءَأَنتَ",
           "imlaei_base": "أأنت",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "ءاْنت",
+              "op": "feature_only",
+              "text": "ءَأَنتَ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }

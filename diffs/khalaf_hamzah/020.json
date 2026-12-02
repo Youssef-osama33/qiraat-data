@@ -14,7 +14,6 @@
           "text": "طه",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -632,7 +631,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(قَدْ أَنجَيْتُكُمْ) بالسكت على الدال الساكنة وبتاء مضمومة بعد الياء وبحذف الألف وإسكان الميم | (قَدْ أَنجَيْتُكُمْ) دون سكت على الدال وبتاء مضمومة بعد الياء وبحذف الألف وإسكان الميم"
+      "reviewer_notes": "(قَدْ أَنجَيْتُكُمْ) بالسكت على الدال الساكنة وبتاء مضمومة بعد الياء وبحذف الألف وإسكان الميم"
+    },
+    {
+      "loc": "20:80:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَنجَيْنَـٰكُم",
+      "variants": [
+        {
+          "text": "أَنجَيْتُكُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قَدْ أَنجَيْتُكُمْ) دون سكت على الدال وبتاء مضمومة بعد الياء وبحذف الألف وإسكان الميم"
     },
     {
       "loc": "20:80:7",
@@ -719,20 +738,20 @@
     {
       "loc": "20:87:7",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "حُمِّلْنَآ",
       "variants": [
         {
           "text": "حُمِّلْنَآ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

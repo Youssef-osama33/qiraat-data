@@ -28,6 +28,26 @@
     },
     {
       "loc": "5:6:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَأَرْجُلَكُمْ",
+      "variants": [
+        {
+          "text": "وأرجلِكمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وأرجلِكمْ إلى) بكسر اللام وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "5:6:15",
       "op": "feature_only",
       "category": "usul",
       "base_text": "وَأَرْجُلَكُمْ",
@@ -46,7 +66,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(وأرجلِكمْ إلى) بكسر اللام وإسكان الميم دون سكت عليها | (وأرجلِكمْ إلى) بكسر اللام وإسكان الميم مع السكت عليها"
+      "reviewer_notes": "(وأرجلِكمْ إلى) بكسر اللام وإسكان الميم مع السكت عليها"
     },
     {
       "loc": "5:6:29",
@@ -344,8 +364,8 @@
           "text": "عَلَيْهِمْ ۛ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -936,14 +956,13 @@
           "text": "جَآءُوكُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1157,14 +1176,13 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",

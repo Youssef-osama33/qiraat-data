@@ -8435,18 +8435,26 @@
       "kufi_ayahs": [
         114
       ],
-      "text_uthmani": "قَـٰلَ إِن لَّبِثْتُمْ إِلَّا قَلِيلًا ۖ لَّوْ أَنَّكُمْ كُنتُمْ تَعْلَمُونَ",
+      "text_uthmani": "قُلْ إِن لَّبِثْتُمْ إِلَّا قَلِيلًا ۖ لَّوْ أَنَّكُمْ كُنتُمْ تَعْلَمُونَ",
       "words": [
         {
           "w": 1,
           "loc": "23:114:1",
-          "text": "قَـٰلَ",
+          "text": "قُلْ",
           "imlaei_base": "قال",
           "diff_applied": true,
           "usul_tags": [
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "قُلْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",

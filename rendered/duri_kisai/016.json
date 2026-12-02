@@ -712,16 +712,16 @@
           "imlaei_base": "قصد",
           "diff_applied": true,
           "usul_tags": [
-            "ishmam_sad_zay"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "قَصْدُ",
               "condition": "always",
               "usul_tags": [
-                "ishmam_sad_zay"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -2184,7 +2184,6 @@
           "imlaei_base": "ومن",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -2194,7 +2193,6 @@
               "text": "وَمِنْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -5039,7 +5037,7 @@
       "kufi_ayahs": [
         48
       ],
-      "text_uthmani": "أَوَلَمْ يَرَوْا۟ إِلَىٰ مَا خَلَقَ ٱللَّهُ مِن شَىْءٍۢ يَتَفَيَّؤُا۟ ظِلَـٰلُهُۥ عَنِ ٱلْيَمِينِ وَٱلشَّمَآئِلِ سُجَّدًا لِّلَّهِ وَهُمْ دَٰخِرُونَ",
+      "text_uthmani": "أَوَلَمْ تَرَوْا إِلَىٰ مَا خَلَقَ ٱللَّهُ مِن شَىْءٍۢ يَتَفَيَّؤُا۟ ظِلَـٰلُهُۥ عَنِ ٱلْيَمِينِ وَٱلشَّمَآئِلِ سُجَّدًا لِّلَّهِ وَهُمْ دَٰخِرُونَ",
       "words": [
         {
           "w": 1,
@@ -5051,21 +5049,16 @@
         {
           "w": 2,
           "loc": "16:48:2",
-          "text": "يَرَوْا۟",
+          "text": "تَرَوْا",
           "imlaei_base": "يروا",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "يَرَوْا۟",
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَرَوْا",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -9731,7 +9724,6 @@
           "imlaei_base": "إليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -9741,7 +9733,6 @@
               "text": "إِلَيْهُمُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"

@@ -6,21 +6,39 @@
   "entries": [
     {
       "loc": "76:4:4",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "سَلَـٰسِلَا۟",
       "variants": [
         {
-          "text": "سَلَـٰسِلَا۟",
+          "text": "سَلاَسِلاً",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(سَلاَسِلاً وَأَغْلاَلاً) بتنوين اللام بالفتح وبإدغام التنوين في الواو بغنة"
+    },
+    {
+      "loc": "76:4:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَأَغْلَـٰلًا",
+      "variants": [
+        {
+          "text": "وَأَغْلاَلاً",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

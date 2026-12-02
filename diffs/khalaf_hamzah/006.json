@@ -14,14 +14,13 @@
           "text": "جَآءَهُمْ ۖ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -183,6 +182,28 @@
     {
       "loc": "6:23:4",
       "op": "feature_only",
+      "category": "farsh",
+      "base_text": "فِتْنَتُهُمْ",
+      "variants": [
+        {
+          "text": "فِتْنَتُهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(فتنتُهمْ) بالرفع وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "6:23:4",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "فِتْنَتُهُمْ",
       "variants": [
@@ -200,7 +221,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(فتنتُهمْ) بالرفع وإسكان الميم دون سكت عليها | (فتنتُهمْ) بالرفع وإسكان الميم والسكت عليها"
+      "reviewer_notes": "(فتنتُهمْ) بالرفع وإسكان الميم والسكت عليها"
     },
     {
       "loc": "6:23:9",
@@ -476,8 +497,8 @@
           "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -830,7 +851,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(لَئِنْ أَنْجَانا) بالسكت على الساكن قبل الهمز وبألف ممالة بعد الجيم وبعدها نون | (لئنْ أَنْجَانا) بتحقيق الهمزة دون سكت وبألف ممالة بعد الجيم وبعدها نون"
+      "reviewer_notes": "(لَئِنْ أَنْجَانا) بالسكت على الساكن قبل الهمز وبألف ممالة بعد الجيم وبعدها نون"
+    },
+    {
+      "loc": "6:63:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَنجَىٰنَا",
+      "variants": [
+        {
+          "text": "أَنْجَانا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لئنْ أَنْجَانا) بتحقيق الهمزة دون سكت وبألف ممالة بعد الجيم وبعدها نون"
     },
     {
       "loc": "6:71:19",
@@ -1269,15 +1310,14 @@
           "text": "جَآءَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah",
-            "meem_jam_silah"
+            "sakt"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1463,15 +1503,14 @@
           "text": "جَآءَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah",
-            "meem_jam_silah"
+            "sakt"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1610,20 +1649,18 @@
     {
       "loc": "6:137:8",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "شُرَكَآؤُهُمْ",
       "variants": [
         {
           "text": "شركآؤُهمْ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

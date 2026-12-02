@@ -5346,16 +5346,16 @@
           "imlaei_base": "أإنا",
           "diff_applied": true,
           "usul_tags": [
-            "tashil"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَءِنَّا",
               "condition": "always",
               "usul_tags": [
-                "tashil"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -6707,18 +6707,13 @@
           "text": "الرُّيَّا",
           "imlaei_base": "الرؤيا",
           "diff_applied": true,
-          "usul_tags": [
-            "ibdal"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "الرُّيَّا",
               "condition": "always",
-              "usul_tags": [
-                "ibdal"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -11084,7 +11079,7 @@
       "kufi_ayahs": [
         98
       ],
-      "text_uthmani": "ذَٰلِكَ جَزَآؤُهُم بِأَنَّهُمْ كَفَرُوا۟ بِـَٔايَـٰتِنَا وَقَالُوٓا۟ إِذَا كُنَّا عِظَـٰمًا وَرُفَـٰتًا أَءِنَّا لَمَبْعُوثُونَ خَلْقًا جَدِيدًا",
+      "text_uthmani": "ذَٰلِكَ جَزَآؤُهُم بِأَنَّهُمْ كَفَرُوا۟ بِـَٔايَـٰتِنَا وَقَالُوٓا۟ إِذَا كُنَّا عِظَـٰمًا وَرُفَـٰتًا أَاءِنَّا لَمَبْعُوثُونَ خَلْقًا جَدِيدًا",
       "words": [
         {
           "w": 1,
@@ -11169,21 +11164,16 @@
         {
           "w": 11,
           "loc": "17:98:11",
-          "text": "أَءِنَّا",
+          "text": "أَاءِنَّا",
           "imlaei_base": "أإنا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَءِنَّا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَاءِنَّا",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -12015,7 +12005,6 @@
           "imlaei_base": "الآخرة",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ibdal"
           ],
           "variants": [
@@ -12025,7 +12014,6 @@
               "text": "ٱلْـَٔاخِرَةِ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ibdal"
               ],
               "status": "draft"

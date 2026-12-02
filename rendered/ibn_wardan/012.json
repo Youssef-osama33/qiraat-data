@@ -425,7 +425,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "imalah",
             "ibdal"
           ],
           "variants": [
@@ -436,7 +435,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "imalah",
                 "ibdal"
               ],
               "status": "draft"
@@ -9350,7 +9348,6 @@
           "imlaei_base": "مؤذن",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -9360,7 +9357,6 @@
               "text": "مُوَذِّنٌ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -13683,26 +13679,21 @@
       "kufi_ayahs": [
         105
       ],
-      "text_uthmani": "وَكَأَيِّن مِّنْ ءَايَةٍۢ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ يَمُرُّونَ عَلَيْهَا وَهُمْ عَنْهَا مُعْرِضُونَ",
+      "text_uthmani": "وَكَآئِنْ مِّنْ ءَايَةٍۢ فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ يَمُرُّونَ عَلَيْهَا وَهُمْ عَنْهَا مُعْرِضُونَ",
       "words": [
         {
           "w": 1,
           "loc": "12:105:1",
-          "text": "وَكَأَيِّن",
+          "text": "وَكَآئِنْ",
           "imlaei_base": "وكأين",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَكَأَيِّن",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَكَآئِنْ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

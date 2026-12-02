@@ -26,16 +26,14 @@
     },
     {
       "loc": "5:6:15",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَأَرْجُلَكُمْ",
       "variants": [
         {
-          "text": "وَأَرْجُلَكُمْ",
+          "text": "وأرجلِكمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -649,14 +647,13 @@
           "text": "جَآءُوكُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 43,
         "bayt_text": ""
       },
       "status": "draft",
@@ -804,14 +801,13 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 43,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1063,7 +1059,6 @@
           "text": "الأَوَّلِينَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ya_idafah_fath"
           ]
         }

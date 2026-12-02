@@ -598,7 +598,6 @@
           "imlaei_base": "أئنكم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "tashil",
             "idkhal",
             "meem_jam_silah"
@@ -610,7 +609,6 @@
               "text": "أَآئِنَّكُمُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "tashil",
                 "idkhal",
                 "meem_jam_silah"
@@ -4108,7 +4106,7 @@
       "kufi_ayahs": [
         39
       ],
-      "text_uthmani": "وَمِنْ ءَايَـٰتِهِۦٓ أَنَّكَ تَرَى ٱلْأَرْضَ خَـٰشِعَةً فَإِذَآ أَنزَلْنَا عَلَيْهَا ٱلْمَآءَ ٱهْتَزَّتْ وَرَبَتْ ۚ إِنَّ ٱلَّذِىٓ أَحْيَاهَا لَمُحْىِ ٱلْمَوْتَىٰٓ ۚ إِنَّهُۥ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ",
+      "text_uthmani": "وَمِنْ ءَايَـٰتِهِۦٓ أَنَّكَ تَرَى ٱلْأَرْضَ خَـٰشِعَةً فَإِذَآ أَنزَلْنَا عَلَيْهَا ٱلْمَآءَ ٱهْتَزَّتْ وَرَبَأَتْ إِنَّ ٱلَّذِىٓ أَحْيَاهَا لَمُحْىِ ٱلْمَوْتَىٰٓ ۚ إِنَّهُۥ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ",
       "words": [
         {
           "w": 1,
@@ -4190,21 +4188,16 @@
         {
           "w": 12,
           "loc": "41:39:12",
-          "text": "وَرَبَتْ ۚ",
+          "text": "وَرَبَأَتْ",
           "imlaei_base": "وربت",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَرَبَتْ ۚ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَرَبَأَتْ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -6048,7 +6041,6 @@
           "imlaei_base": "قل",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ],
@@ -6059,7 +6051,6 @@
               "text": "قُلْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "tashil",
                 "meem_jam_silah"
               ],

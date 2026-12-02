@@ -292,7 +292,6 @@
           "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -328,22 +327,20 @@
       "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم"
     },
     {
-      "loc": "34:23:6",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "لِمَنْ",
+      "loc": "34:23:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَذِنَ",
       "variants": [
         {
-          "text": "لِمَنْ",
+          "text": "أُذِنَ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -478,20 +475,20 @@
     {
       "loc": "34:40:7",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَهَـٰٓؤُلَآءِ",
       "variants": [
         {
           "text": "أَهَـٰٓؤُلَآءِ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -507,7 +504,6 @@
           "text": "عَلَيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -530,7 +526,6 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }

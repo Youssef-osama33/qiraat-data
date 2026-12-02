@@ -256,7 +256,7 @@
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "مَّا جَعَلَ ٱللَّهُ لِرَجُلٍۢ مِّن قَلْبَيْنِ فِى جَوْفِهِۦ ۚ وَمَا جَعَلَ أَزْوَٰجَكُمُ ٱلَّـٰٓـِٔى تَظَّهَّرُونَ مِنْهُنَّ أُمَّهَـٰتِكُمْ ۚ وَمَا جَعَلَ أَدْعِيَآءَكُمْ أَبْنَآءَكُمْ ۚ ذَٰلِكُمْ قَوْلُكُم بِأَفْوَٰهِكُمْ ۖ وَٱللَّهُ يَقُولُ ٱلْحَقَّ وَهُوَ يَهْدِى ٱلسَّبِيلَ",
+      "text_uthmani": "مَّا جَعَلَ ٱللَّهُ لِرَجُلٍۢ مِّن قَلْبَيْنِ فِى جَوْفِهِۦ ۚ وَمَا جَعَلَ أَزْوَٰجَكُمُ الَّلآءِ تَظَّهَّرُونَ مِنْهُنَّ أُمَّهَـٰتِكُمْ ۚ وَمَا جَعَلَ أَدْعِيَآءَكُمْ أَبْنَآءَكُمْ ۚ ذَٰلِكُمْ قَوْلُكُم بِأَفْوَٰهِكُمْ ۖ وَٱللَّهُ يَقُولُ ٱلْحَقَّ وَهُوَ يَهْدِى ٱلسَّبِيلَ",
       "words": [
         {
           "w": 1,
@@ -338,21 +338,16 @@
         {
           "w": 12,
           "loc": "33:4:12",
-          "text": "ٱلَّـٰٓـِٔى",
+          "text": "الَّلآءِ",
           "imlaei_base": "اللائي",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ٱلَّـٰٓـِٔى",
+              "category": "farsh",
+              "op": "replace",
+              "text": "الَّلآءِ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -1154,16 +1149,16 @@
           "imlaei_base": "إذ",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "إِذْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -4082,7 +4077,6 @@
           "imlaei_base": "يضاعف",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -4092,7 +4086,6 @@
               "text": "يُضَعَّفْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
                 "ya_idafah_fath"
               ],
               "status": "draft"
@@ -7560,8 +7553,7 @@
           "imlaei_base": "يؤذن",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -7570,8 +7562,7 @@
               "text": "يُؤْذَنَ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }
@@ -9570,8 +9561,7 @@
           "imlaei_base": "كبيرا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "madd_munfasil_qasr"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -9580,8 +9570,7 @@
               "text": "كَبِيرًا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "madd_munfasil_qasr"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }

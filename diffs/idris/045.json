@@ -14,7 +14,6 @@
           "text": "حمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -69,16 +68,34 @@
     },
     {
       "loc": "45:9:7",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "هُزُوًا ۚ",
       "variants": [
         {
-          "text": "هُزُوًا ۚ",
+          "text": "هُزْؤًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُزْؤًا أُولئِكَ) بإسكان الزاي وبعدها همزة منونة بالفتح وبتحقيق همزة أولئك دون سكت على الساكن قبلها"
+    },
+    {
+      "loc": "45:9:8",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أُو۟لَـٰٓئِكَ",
+      "variants": [
+        {
+          "text": "أُولئِكَ",
+          "condition": "always",
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -99,7 +116,6 @@
           "text": "أَلِيمٍ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -273,8 +289,7 @@
           "text": "ٱتَّخَذْتُمْ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],

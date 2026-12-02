@@ -21,9 +21,7 @@
           "imlaei_base": "طسم",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt",
-            "imalah"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -32,9 +30,7 @@
               "text": "طسٓمٓ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt",
-                "imalah"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -736,8 +732,7 @@
           "imlaei_base": "عدوا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -746,8 +741,7 @@
               "text": "عَدُوًّا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -4850,7 +4844,7 @@
       "kufi_ayahs": [
         37
       ],
-      "text_uthmani": "وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن تَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
+      "text_uthmani": "وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن يَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
       "words": [
         {
           "w": 1,
@@ -4950,29 +4944,24 @@
           "loc": "28:37:10",
           "text": "وَمَن",
           "imlaei_base": "ومن",
-          "diff_applied": true,
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَمَن",
-              "condition": "always",
-              "usul_tags": [
-                "idgham_mutaqaribayn"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 11,
           "loc": "28:37:11",
-          "text": "تَكُونُ",
+          "text": "يَكُونُ",
           "imlaei_base": "تكون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَكُونُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 12,
@@ -7357,7 +7346,6 @@
           "imlaei_base": "آمنا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "imalah",
             "madd_munfasil_qasr"
           ],
@@ -7368,7 +7356,6 @@
               "text": "ءَامِنًا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
                 "imalah",
                 "madd_munfasil_qasr"
               ],
@@ -8926,7 +8913,6 @@
           "imlaei_base": "بضياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -8936,7 +8922,6 @@
               "text": "بِضِيَآءٍ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"

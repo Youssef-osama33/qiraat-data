@@ -519,8 +519,7 @@
           "imlaei_base": "أأنزل",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
@@ -529,8 +528,7 @@
               "text": "أَءُنزِلَ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -4708,18 +4706,13 @@
           "text": "اتَّخَذْنَاهُمْ",
           "imlaei_base": "أتخذناهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "اتَّخَذْنَاهُمْ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

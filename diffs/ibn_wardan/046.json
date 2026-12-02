@@ -36,7 +36,6 @@
           "text": "أَرَءَيْتُمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]
@@ -104,7 +103,6 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]
@@ -353,22 +351,18 @@
     {
       "loc": "46:20:7",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَذْهَبْتُمْ",
       "variants": [
         {
           "text": "ءَآأَذْهَبْتُمُ",
           "condition": "always",
-          "usul_tags": [
-            "tashil",
-            "idkhal",
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

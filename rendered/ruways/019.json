@@ -28,7 +28,7 @@
       "kufi_ayahs": [
         2
       ],
-      "text_uthmani": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ",
+      "text_uthmani": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآءَ",
       "words": [
         {
           "w": 1,
@@ -61,21 +61,16 @@
         {
           "w": 5,
           "loc": "19:2:5",
-          "text": "زَكَرِيَّآ",
+          "text": "زَكَرِيَّآءَ",
           "imlaei_base": "زكريا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "زَكَرِيَّآ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "زَكَرِيَّآءَ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -901,7 +896,6 @@
           "imlaei_base": "إليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -911,7 +905,6 @@
               "text": "إِلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -1892,7 +1885,6 @@
           "imlaei_base": "من",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr"
           ],
           "variants": [
@@ -1902,7 +1894,6 @@
               "text": "مِن",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "madd_munfasil_qasr"
               ],
               "status": "draft"
@@ -3500,9 +3491,7 @@
           "imlaei_base": "شيئا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt",
-            "madd_munfasil_qasr"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -3511,9 +3500,7 @@
               "text": "شَيْـًٔا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt",
-                "madd_munfasil_qasr"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -4990,7 +4977,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -5000,7 +4986,6 @@
               "text": "عَلَيهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -5748,8 +5733,7 @@
           "imlaei_base": "أإذا",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
@@ -5758,8 +5742,7 @@
               "text": "أَءِذَا",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -6335,7 +6318,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -6345,7 +6327,6 @@
               "text": "عَلَيْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -7286,7 +7267,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -7296,7 +7276,6 @@
               "text": "عَلَيْهِمْ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"

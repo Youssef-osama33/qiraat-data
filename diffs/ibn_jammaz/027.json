@@ -115,20 +115,18 @@
     {
       "loc": "27:18:14",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "يَحْطِمَنَّكُمْ",
       "variants": [
         {
           "text": "يَحْطِمَنَّكُمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -336,7 +334,6 @@
           "text": "إِلَيْهِمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "meem_jam_silah"
           ]
         }
@@ -401,7 +398,6 @@
           "text": "إِلَيْهِمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "meem_jam_silah",
             "ha_damir_iskan"
           ]
@@ -706,14 +702,13 @@
           "condition": "always",
           "usul_tags": [
             "tashil",
-            "idkhal",
-            "meem_jam_silah"
+            "idkhal"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 23,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1023,20 +1018,20 @@
     {
       "loc": "27:67:8",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَئِنَّا",
       "variants": [
         {
           "text": "أَئِنَّا",
           "condition": "always",
           "usul_tags": [
-            "tashil"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1264,16 +1259,15 @@
     },
     {
       "loc": "27:89:9",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "فَزَعٍۢ",
       "variants": [
         {
-          "text": "فَزَعِ",
+          "text": "فَزَعٍۢ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],

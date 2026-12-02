@@ -89,14 +89,14 @@
     {
       "loc": "16:9:3",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "قَصْدُ",
       "variants": [
         {
           "text": "قَصْدُ",
           "condition": "always",
           "usul_tags": [
-            "ishmam_sad_zay"
+            "farsh"
           ]
         }
       ],
@@ -479,14 +479,14 @@
     {
       "loc": "16:48:8",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "شَىْءٍۢ",
       "variants": [
         {
           "text": "شَىْءٍۢ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
@@ -604,16 +604,14 @@
     },
     {
       "loc": "16:79:2",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "يَرَوْا۟",
       "variants": [
         {
-          "text": "يَرَوْا۟",
+          "text": "تَرَوْا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -654,7 +652,6 @@
           "text": "إِلَيْهُمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }

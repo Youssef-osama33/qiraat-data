@@ -14,7 +14,6 @@
           "text": "حمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -226,21 +225,18 @@
     {
       "loc": "44:49:2",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "إِنَّكَ",
       "variants": [
         {
           "text": "أَنَّكَ",
           "condition": "always",
-          "usul_tags": [
-            "sakt",
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

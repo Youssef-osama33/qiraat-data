@@ -649,20 +649,20 @@
     {
       "loc": "8:65:17",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مِّا۟ئَةٌ",
       "variants": [
         {
           "text": "مِّا۟ئَةٌ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 38,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -792,21 +792,19 @@
     },
     {
       "loc": "8:67:7",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "أَسْرَىٰ",
       "variants": [
         {
-          "text": "أَسْرَىٰ",
+          "text": "أُسَارَى",
           "condition": "always",
-          "usul_tags": [
-            "imalah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 43,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -837,16 +835,14 @@
     },
     {
       "loc": "8:70:8",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "ٱلْأَسْرَىٰٓ",
       "variants": [
         {
-          "text": "ٱلْأَسْرَىٰٓ",
+          "text": "الأُسَارَى",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {

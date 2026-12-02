@@ -29,21 +29,19 @@
     },
     {
       "loc": "19:2:5",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "زَكَرِيَّآ",
       "variants": [
         {
-          "text": "زَكَرِيَّآ",
+          "text": "زَكَرِيَّآءَ",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -229,14 +227,13 @@
           "text": "مِن",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 22,
         "bayt_text": ""
       },
       "status": "draft",
@@ -272,7 +269,6 @@
           "text": "جِيتِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ibdal"
           ]
         }
@@ -336,7 +332,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "madd_munfasil_qasr",
             "ya_idafah_fath"
           ]
@@ -531,20 +526,18 @@
     {
       "loc": "19:58:24",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "عَلَيْهِمْ",
       "variants": [
         {
           "text": "عَلَيْهِمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -840,14 +833,13 @@
           "text": "جِيتُمُ",
           "condition": "always",
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 28,
         "bayt_text": ""
       },
       "status": "draft",

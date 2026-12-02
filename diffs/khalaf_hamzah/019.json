@@ -15,7 +15,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "imalah"
           ]
         }
@@ -166,8 +165,8 @@
           "text": "إِلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -228,20 +227,20 @@
     {
       "loc": "19:24:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مِن",
       "variants": [
         {
           "text": "مِن",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -726,8 +725,8 @@
           "text": "عَلَيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -857,8 +856,8 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -947,8 +946,8 @@
           "text": "عَلَيْهِمْ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -1047,15 +1046,34 @@
     {
       "loc": "19:92:6",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَلَدًا",
       "variants": [
         {
           "text": "وُلْداً",
           "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وُلْداً إِن) بضم الواو وإسكان اللام دون سكت على نون التنوين ودون نقل"
+    },
+    {
+      "loc": "19:92:6",
+      "op": "feature_only",
+      "category": "usul",
+      "base_text": "وَلَدًا",
+      "variants": [
+        {
+          "text": "وَلَدًا",
+          "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -1065,7 +1083,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(وُلْداً إِن) بضم الواو وإسكان اللام دون سكت على نون التنوين ودون نقل | (وُلْداً إِن) بضم الواو وإسكان اللام مع السكت على نون التنوين قبل الهمزة"
+      "reviewer_notes": "(وُلْداً إِن) بضم الواو وإسكان اللام مع السكت على نون التنوين قبل الهمزة"
     },
     {
       "loc": "19:97:4",

@@ -363,18 +363,13 @@
           "text": "لأَمَانَاتِهِمُ",
           "imlaei_base": "لأماناتهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "لأَمَانَاتِهِمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -1297,18 +1292,13 @@
           "text": "تَسْقِيكُمُ",
           "imlaei_base": "نسقيكم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "تَسْقِيكُمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -3403,7 +3393,7 @@
       "kufi_ayahs": [
         44
       ],
-      "text_uthmani": "ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرَا ۖ كُلَّ مَا جَآءَ أُمَّةً رَّسُولُهَا كَذَّبُوهُ ۚ فَأَتْبَعْنَا بَعْضَهُم بَعْضًا وَجَعَلْنَـٰهُمْ أَحَادِيثَ ۚ فَبُعْدًا لِّقَوْمٍۢ لَّا يُؤْمِنُونَ",
+      "text_uthmani": "ثُمَّ أَرْسَلْنَا رُسُلَنَا تَتْرًا كُلَّ مَا جَآءَ أُمَّةً رَّسُولُهَا كَذَّبُوهُ ۚ فَأَتْبَعْنَا بَعْضَهُم بَعْضًا وَجَعَلْنَـٰهُمْ أَحَادِيثَ ۚ فَبُعْدًا لِّقَوْمٍۢ لَّا يُؤْمِنُونَ",
       "words": [
         {
           "w": 1,
@@ -3429,21 +3419,16 @@
         {
           "w": 4,
           "loc": "23:44:4",
-          "text": "تَتْرَا ۖ",
+          "text": "تَتْرًا",
           "imlaei_base": "تترى",
           "diff_applied": true,
-          "usul_tags": [
-            "imalah"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "تَتْرَا ۖ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَتْرًا",
               "condition": "always",
-              "usul_tags": [
-                "imalah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -6187,7 +6172,7 @@
       "kufi_ayahs": [
         82
       ],
-      "text_uthmani": "قَالُوٓا۟ إِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "text_uthmani": "قَالُوٓا۟ إِذَا مُتْنَا وَكُنَّا تُرَابًا وَعِظَـٰمًا أَآءِنَّا لَمَبْعُوثُونَ",
       "words": [
         {
           "w": 1,
@@ -6254,21 +6239,16 @@
         {
           "w": 7,
           "loc": "23:82:7",
-          "text": "أَءِنَّا",
+          "text": "أَآءِنَّا",
           "imlaei_base": "أإنا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَءِنَّا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَآءِنَّا",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -8375,7 +8355,7 @@
       "kufi_ayahs": [
         112
       ],
-      "text_uthmani": "قَـٰلَ كَمْ لَبِتُّمُ فِى ٱلْأَرْضِ عَدَدَ سِنِينَ",
+      "text_uthmani": "قَـٰلَ كَمْ لَبِثْتُمْ فِى ٱلْأَرْضِ عَدَدَ سِنِينَ",
       "words": [
         {
           "w": 1,
@@ -8394,22 +8374,20 @@
         {
           "w": 3,
           "loc": "23:112:3",
-          "text": "لَبِتُّمُ",
+          "text": "لَبِثْتُمْ",
           "imlaei_base": "لبثتم",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "meem_jam_silah"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "لَبِتُّمُ",
+              "op": "feature_only",
+              "text": "لَبِثْتُمْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "meem_jam_silah"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -8515,7 +8493,7 @@
       "kufi_ayahs": [
         114
       ],
-      "text_uthmani": "قَـٰلَ إِن لَبِتُّمُ إِلَّا قَلِيلًا ۖ لَّوْ أَنَّكُمْ كُنتُمْ تَعْلَمُونَ",
+      "text_uthmani": "قَـٰلَ إِن لَّبِثْتُمْ إِلَّا قَلِيلًا ۖ لَّوْ أَنَّكُمْ كُنتُمْ تَعْلَمُونَ",
       "words": [
         {
           "w": 1,
@@ -8534,22 +8512,20 @@
         {
           "w": 3,
           "loc": "23:114:3",
-          "text": "لَبِتُّمُ",
+          "text": "لَّبِثْتُمْ",
           "imlaei_base": "لبثتم",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "meem_jam_silah"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "لَبِتُّمُ",
+              "op": "feature_only",
+              "text": "لَّبِثْتُمْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "meem_jam_silah"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }

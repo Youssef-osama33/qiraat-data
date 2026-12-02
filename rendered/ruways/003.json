@@ -1770,9 +1770,7 @@
           "imlaei_base": "قل",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
@@ -1781,9 +1779,7 @@
               "text": "قُلْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -2560,8 +2556,7 @@
           "imlaei_base": "أأسلمتم",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
@@ -2570,8 +2565,7 @@
               "text": "ءَأَسْلَمْتُمْ ۚ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -5950,7 +5944,6 @@
           "imlaei_base": "لديهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -5960,7 +5953,6 @@
               "text": "لديهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -7737,7 +7729,6 @@
           "imlaei_base": "فيوفيهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -7747,7 +7738,6 @@
               "text": "فيوفِيهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -8739,7 +8729,6 @@
           "imlaei_base": "ها أنتم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "ha_damir_iskan"
           ],
           "variants": [
@@ -8749,7 +8738,6 @@
               "text": "هأنتمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "ha_damir_iskan"
               ],
               "status": "draft"
@@ -10940,9 +10928,9 @@
           "imlaei_base": "لما",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr",
-            "ya_idafah_fath"
+            "ya_idafah_fath",
+            "farsh"
           ],
           "variants": [
             {
@@ -10951,9 +10939,18 @@
               "text": "لَما",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "madd_munfasil_qasr",
                 "ya_idafah_fath"
+              ],
+              "status": "draft"
+            },
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "لَمَآ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
               ],
               "status": "draft"
             }
@@ -10966,7 +10963,6 @@
           "imlaei_base": "آتيتكم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr",
             "ya_idafah_fath"
           ],
@@ -10977,7 +10973,6 @@
               "text": "ءاتيتُكمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "madd_munfasil_qasr",
                 "ya_idafah_fath"
               ],
@@ -11020,16 +11015,16 @@
           "imlaei_base": "جاءكم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "جَآءَكُمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -15048,18 +15043,16 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -15967,7 +15960,6 @@
           "imlaei_base": "ها أنتم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_iskan"
           ],
           "variants": [
@@ -15977,7 +15969,6 @@
               "text": "هآأنتمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_iskan"
               ],
               "status": "draft"
@@ -17074,7 +17065,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -17084,7 +17074,6 @@
               "text": "عليهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -17482,16 +17471,16 @@
           "imlaei_base": "وسارعوا",
           "diff_applied": true,
           "usul_tags": [
-            "imalah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "وَسَارِعُوٓا۟",
               "condition": "always",
               "usul_tags": [
-                "imalah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -21749,8 +21738,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
-            "naql",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -21761,8 +21748,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
-                "naql",
                 "ya_idafah_fath"
               ],
               "status": "draft"
@@ -22161,7 +22146,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -22171,7 +22155,6 @@
               "text": "عَلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -24734,7 +24717,6 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -24744,7 +24726,6 @@
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -24986,16 +24967,16 @@
           "imlaei_base": "قد",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "قَدْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }

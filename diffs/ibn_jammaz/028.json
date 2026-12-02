@@ -954,15 +954,13 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "meem_jam_silah"
+            "tashil"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 23,
         "bayt_text": ""
       },
       "status": "draft",
@@ -978,7 +976,6 @@
           "text": "بِضِيَآءٍ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -992,24 +989,22 @@
       "reviewer_notes": "(بِضِيَآءٍ أَفَلاَ) بياء مفتوحة بعد الضاد ومد المتصل 3 حركات وتحقيق همزة (أفلا) دون سكت أو نقل"
     },
     {
-      "loc": "28:72:2",
-      "op": "replace",
+      "loc": "28:72:1",
+      "op": "feature_only",
       "category": "usul",
-      "base_text": "أَرَءَيْتُمْ",
+      "base_text": "قُلْ",
       "variants": [
         {
-          "text": "أَرَءَيْتُمُ",
+          "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "meem_jam_silah"
+            "tashil"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 23,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1083,21 +1078,19 @@
     },
     {
       "loc": "28:81:9",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "فِئَةٍۢ",
       "variants": [
         {
-          "text": "فِئَةٍۢ",
+          "text": "فِيَةٍ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 38,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

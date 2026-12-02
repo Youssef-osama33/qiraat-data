@@ -89,20 +89,20 @@
     {
       "loc": "16:9:3",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "قَصْدُ",
       "variants": [
         {
           "text": "قَصْدُ",
           "condition": "always",
           "usul_tags": [
-            "ishmam_sad_zay"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 108,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -455,21 +455,19 @@
     },
     {
       "loc": "16:48:2",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "يَرَوْا۟",
       "variants": [
         {
-          "text": "يَرَوْا۟",
+          "text": "تَرَوْا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -633,7 +631,6 @@
           "text": "إِلَيْهُمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }

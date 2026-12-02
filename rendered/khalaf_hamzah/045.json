@@ -21,7 +21,6 @@
           "imlaei_base": "حم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "حمٓ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -645,7 +643,7 @@
       "kufi_ayahs": [
         9
       ],
-      "text_uthmani": "وَإِذَا عَلِمَ مِنْ ءَايَـٰتِنَا شَيْـًٔا ٱتَّخَذَهَا هُزُوًا ۚ أُو۟لَـٰٓئِكَ لَهُمْ عَذَابٌ مُّهِينٌ",
+      "text_uthmani": "وَإِذَا عَلِمَ مِنْ ءَايَـٰتِنَا شَيْـًٔا ٱتَّخَذَهَا هُزْؤًا أُولئِكَ لَهُمْ عَذَابٌ مُّهِينٌ",
       "words": [
         {
           "w": 1,
@@ -692,13 +690,21 @@
         {
           "w": 7,
           "loc": "45:9:7",
-          "text": "هُزُوًا ۚ",
+          "text": "هُزْؤًا",
           "imlaei_base": "هزوا",
           "diff_applied": true,
           "usul_tags": [
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "هُزْؤًا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
@@ -714,9 +720,19 @@
         {
           "w": 8,
           "loc": "45:9:8",
-          "text": "أُو۟لَـٰٓئِكَ",
+          "text": "أُولئِكَ",
           "imlaei_base": "أولئك",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أُولئِكَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 9,
@@ -982,7 +998,6 @@
           "imlaei_base": "أليم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -992,7 +1007,6 @@
               "text": "أَلِيمٍ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -2657,8 +2671,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -2667,8 +2681,8 @@
               "text": "عَلَيْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }

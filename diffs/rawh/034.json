@@ -132,16 +132,14 @@
     },
     {
       "loc": "34:15:5",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "مَسْكَنِهِمْ",
       "variants": [
         {
-          "text": "مَسْكَنِهِمْ",
+          "text": "مَسَاكِنِهِمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -268,7 +266,6 @@
           "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -421,14 +418,13 @@
           "text": "أَهَـٰٓؤُلَآءِ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 22,
         "bayt_text": ""
       },
       "status": "draft",
@@ -444,7 +440,6 @@
           "text": "عَلَيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -460,14 +455,14 @@
     {
       "loc": "34:43:29",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَهُمْ",
       "variants": [
         {
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],

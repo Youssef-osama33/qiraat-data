@@ -6,21 +6,19 @@
   "entries": [
     {
       "loc": "5:6:15",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَأَرْجُلَكُمْ",
       "variants": [
         {
-          "text": "وَأَرْجُلَكُمْ",
+          "text": "وأرجلِكمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -300,7 +298,6 @@
           "text": "عَلَيْهِمْ ۛ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -804,14 +801,13 @@
           "text": "جَآءُوكُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1025,14 +1021,13 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1328,8 +1323,8 @@
           "text": "الأَوَّلِينَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ya_idafah_fath"
+            "ya_idafah_fath",
+            "sakt"
           ]
         }
       ],

@@ -14,7 +14,6 @@
           "text": "حمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -37,8 +36,8 @@
           "text": "عَلَيْهِمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -227,6 +226,26 @@
     },
     {
       "loc": "46:19:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَلِيُوَفِّيَهُمْ",
+      "variants": [
+        {
+          "text": "وَلِنُوَفِّيَهُمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(وَلِنُوَفِّيَهُمْ) بالنون وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "46:19:5",
       "op": "feature_only",
       "category": "usul",
       "base_text": "وَلِيُوَفِّيَهُمْ",
@@ -245,7 +264,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(وَلِنُوَفِّيَهُمْ) بالنون وإسكان الميم دون سكت عليها | (وَلِنُوَفِّيَهُمْ) بالنون وإسكان الميم مع السكت عليها"
+      "reviewer_notes": "(وَلِنُوَفِّيَهُمْ) بالنون وإسكان الميم مع السكت عليها"
     },
     {
       "loc": "46:21:20",

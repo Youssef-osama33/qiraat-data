@@ -178,21 +178,19 @@
     },
     {
       "loc": "26:49:2",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "ءَامَنتُمْ",
       "variants": [
         {
-          "text": "ءَامَنتُمْ",
+          "text": "ءَءَامَنتُمْ",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 182,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -403,7 +401,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "naql"
           ]
         }
@@ -584,21 +581,39 @@
     },
     {
       "loc": "26:193:3",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "ٱلرُّوحُ",
       "variants": [
         {
-          "text": "ٱلرُّوحُ",
+          "text": "الرُّوحَ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(الرُّوحَ الأَمِينَ) بنصب الحاء والنون وإسكان اللام دون سكت عليها وبتحقيق الهمزة"
+    },
+    {
+      "loc": "26:193:4",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "ٱلْأَمِينُ",
+      "variants": [
+        {
+          "text": "الأَمِينَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -634,14 +649,13 @@
           "text": "ءَايَةٌ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",

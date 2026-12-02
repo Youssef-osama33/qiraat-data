@@ -3127,7 +3127,6 @@
           "imlaei_base": "هزوا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -3137,7 +3136,6 @@
               "text": "هُزُؤًا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -5304,7 +5302,7 @@
       "kufi_ayahs": [
         62
       ],
-      "text_uthmani": "قَالُوٓا۟ ءَاْنتَ فَعَلْتَ هَـٰذَا بِـَٔالِهَتِنَا يَـٰٓإِبْرَٰهِيمُ",
+      "text_uthmani": "قَالُوٓا۟ ءَأَنتَ فَعَلْتَ هَـٰذَا بِـَٔالِهَتِنَا يَـٰٓإِبْرَٰهِيمُ",
       "words": [
         {
           "w": 1,
@@ -5316,22 +5314,20 @@
         {
           "w": 2,
           "loc": "21:62:2",
-          "text": "ءَاْنتَ",
+          "text": "ءَأَنتَ",
           "imlaei_base": "أأنت",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "ءَاْنتَ",
+              "op": "feature_only",
+              "text": "ءَأَنتَ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -6032,7 +6028,7 @@
       "kufi_ayahs": [
         73
       ],
-      "text_uthmani": "وَجَعَلْنَـٰهُمْ أَئِمَّةً يَهْدُون بِأَمْرِنَا وَأَوْحَيْنَآ إِلَيْهُمْ فِعْلَ ٱلْخَيْرَٰتِ وَإِقَامَ ٱلصَّلَوٰةِ وَإِيتَآءَ ٱلزَّكَوٰةِ ۖ وَكَانُوا۟ لَنَا عَـٰبِدِينَ",
+      "text_uthmani": "وَجَعَلْنَـٰهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا وَأَوْحَيْنَآ إِلَيْهُمْ فِعْلَ ٱلْخَيْرَٰتِ وَإِقَامَ ٱلصَّلَوٰةِ وَإِيتَآءَ ٱلزَّكَوٰةِ ۖ وَكَانُوا۟ لَنَا عَـٰبِدِينَ",
       "words": [
         {
           "w": 1,
@@ -6046,33 +6042,31 @@
           "loc": "21:73:2",
           "text": "أَئِمَّةً",
           "imlaei_base": "أئمة",
-          "diff_applied": false
-        },
-        {
-          "w": 3,
-          "loc": "21:73:3",
-          "text": "يَهْدُون",
-          "imlaei_base": "يهدون",
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "يَهْدُون",
+              "op": "feature_only",
+              "text": "أَئِمَّةً",
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
           ]
+        },
+        {
+          "w": 3,
+          "loc": "21:73:3",
+          "text": "يَهْدُونَ",
+          "imlaei_base": "يهدون",
+          "diff_applied": false
         },
         {
           "w": 4,
@@ -7600,26 +7594,21 @@
       "kufi_ayahs": [
         89
       ],
-      "text_uthmani": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+      "text_uthmani": "وَزَكَرِيَّآءَ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
       "words": [
         {
           "w": 1,
           "loc": "21:89:1",
-          "text": "وَزَكَرِيَّآ",
+          "text": "وَزَكَرِيَّآءَ",
           "imlaei_base": "وزكريا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَزَكَرِيَّآ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَزَكَرِيَّآءَ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

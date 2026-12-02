@@ -5,22 +5,20 @@
   "source_poem": "durrah",
   "entries": [
     {
-      "loc": "22:2:14",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "ٱلنَّاسَ",
+      "loc": "22:2:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سُكَـٰرَىٰ",
       "variants": [
         {
-          "text": "ٱلنَّاسَ",
+          "text": "سَكْرَى",
           "condition": "always",
-          "usul_tags": [
-            "imalah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 43,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -28,21 +26,19 @@
     },
     {
       "loc": "22:2:18",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "بِسُكَـٰرَىٰ",
       "variants": [
         {
-          "text": "بِسُكَـٰرَىٰ",
+          "text": "بِسَكْرَى",
           "condition": "always",
-          "usul_tags": [
-            "imalah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 43,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

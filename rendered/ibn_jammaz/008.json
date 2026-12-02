@@ -8149,16 +8149,16 @@
           "imlaei_base": "مائة",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "مِّا۟ئَةٌ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -8465,7 +8465,7 @@
       "kufi_ayahs": [
         67
       ],
-      "text_uthmani": "مَا كَانَ لِنَبِىٍّ أَن تكُونَ لَهُۥٓ أَسْرَىٰ حَتَّىٰ يُثْخِنَ فِى ٱلْأَرْضِ ۚ تُرِيدُونَ عَرَضَ ٱلدُّنْيَا وَٱللَّهُ يُرِيدُ ٱلْـَٔاخِرَةَ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+      "text_uthmani": "مَا كَانَ لِنَبِىٍّ أَن تكُونَ لَهُۥٓ أُسَارَى حَتَّىٰ يُثْخِنَ فِى ٱلْأَرْضِ ۚ تُرِيدُونَ عَرَضَ ٱلدُّنْيَا وَٱللَّهُ يُرِيدُ ٱلْـَٔاخِرَةَ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
       "words": [
         {
           "w": 1,
@@ -8522,21 +8522,16 @@
         {
           "w": 7,
           "loc": "8:67:7",
-          "text": "أَسْرَىٰ",
+          "text": "أُسَارَى",
           "imlaei_base": "أسرى",
           "diff_applied": true,
-          "usul_tags": [
-            "imalah"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَسْرَىٰ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أُسَارَى",
               "condition": "always",
-              "usul_tags": [
-                "imalah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -8821,7 +8816,7 @@
       "kufi_ayahs": [
         70
       ],
-      "text_uthmani": "يَـٰٓأَيُّهَا ٱلنَّبِىُّ قُل لِّمَن فِىٓ أَيْدِيكُم مِّنَ ٱلْأَسْرَىٰٓ إِن يَعْلَمِ ٱللَّهُ فِى قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّآ أُخِذَ مِنكُمْ وَيَغْفِرْ لَكُمْ ۗ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+      "text_uthmani": "يَـٰٓأَيُّهَا ٱلنَّبِىُّ قُل لِّمَن فِىٓ أَيْدِيكُم مِّنَ الأُسَارَى إِن يَعْلَمِ ٱللَّهُ فِى قُلُوبِكُمْ خَيْرًا يُؤْتِكُمْ خَيْرًا مِّمَّآ أُخِذَ مِنكُمْ وَيَغْفِرْ لَكُمْ ۗ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
       "words": [
         {
           "w": 1,
@@ -8875,21 +8870,16 @@
         {
           "w": 8,
           "loc": "8:70:8",
-          "text": "ٱلْأَسْرَىٰٓ",
+          "text": "الأُسَارَى",
           "imlaei_base": "الأسرى",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ٱلْأَسْرَىٰٓ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "الأُسَارَى",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

@@ -314,8 +314,8 @@
           "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -369,7 +369,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(لِمَنْ أُذِنَ لَهُ) بإسكان النون دون سكت وبضم الهمزة وإظهار النون الثانية مفتوحة | (لِمَنْ أُذِنَ لَهُ) بإسكان النون مع السكت عليها وبضم الهمزة وإظهار النون الثانية مفتوحة"
+      "reviewer_notes": "(لِمَنْ أُذِنَ لَهُ) بإسكان النون مع السكت عليها وبضم الهمزة وإظهار النون الثانية مفتوحة"
+    },
+    {
+      "loc": "34:23:7",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَذِنَ",
+      "variants": [
+        {
+          "text": "أُذِنَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لِمَنْ أُذِنَ لَهُ) بإسكان النون دون سكت وبضم الهمزة وإظهار النون الثانية مفتوحة"
     },
     {
       "loc": "34:24:2",
@@ -522,20 +542,20 @@
     {
       "loc": "34:40:7",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَهَـٰٓؤُلَآءِ",
       "variants": [
         {
           "text": "أَهَـٰٓؤُلَآءِ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -551,8 +571,8 @@
           "text": "عَلَيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -597,8 +617,8 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah"
+            "imalah",
+            "sakt"
           ]
         }
       ],

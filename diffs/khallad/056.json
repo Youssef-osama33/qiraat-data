@@ -68,21 +68,19 @@
     },
     {
       "loc": "56:37:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "عُرُبًا",
       "variants": [
         {
-          "text": "عُرُبًا",
+          "text": "عُرْبًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

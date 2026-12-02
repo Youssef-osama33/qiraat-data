@@ -2077,7 +2077,7 @@
       "kufi_ayahs": [
         15
       ],
-      "text_uthmani": "لَقَدْ كَانَ لِسَبَإٍۢ فِى مَسْكَنِهِمْ ءَايَةٌ ۖ جَنَّتَانِ عَن يَمِينٍۢ وَشِمَالٍۢ ۖ كُلُوا۟ مِن رِّزْقِ رَبِّكُمْ وَٱشْكُرُوا۟ لَهُۥ ۚ بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ",
+      "text_uthmani": "لَقَدْ كَانَ لِسَبَإٍۢ فِى مَسَاكِنِهِمْ ءَايَةٌ ۖ جَنَّتَانِ عَن يَمِينٍۢ وَشِمَالٍۢ ۖ كُلُوا۟ مِن رِّزْقِ رَبِّكُمْ وَٱشْكُرُوا۟ لَهُۥ ۚ بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ",
       "words": [
         {
           "w": 1,
@@ -2110,21 +2110,16 @@
         {
           "w": 5,
           "loc": "34:15:5",
-          "text": "مَسْكَنِهِمْ",
+          "text": "مَسَاكِنِهِمْ",
           "imlaei_base": "مسكنهم",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "مَسْكَنِهِمْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَسَاكِنِهِمْ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -2785,7 +2780,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -2795,7 +2789,6 @@
               "text": "عَلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -5376,7 +5369,6 @@
           "diff_applied": true,
           "usul_tags": [
             "tashil",
-            "meem_jam_silah",
             "madd_munfasil_qasr"
           ],
           "variants": [
@@ -5387,7 +5379,6 @@
               "condition": "always",
               "usul_tags": [
                 "tashil",
-                "meem_jam_silah",
                 "madd_munfasil_qasr"
               ],
               "status": "draft"
@@ -5680,7 +5671,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -5690,7 +5680,6 @@
               "text": "عَلَيهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -5879,16 +5868,16 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "جَآءَهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }

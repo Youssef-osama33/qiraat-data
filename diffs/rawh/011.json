@@ -102,7 +102,6 @@
           "text": "إِلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -738,20 +737,20 @@
     {
       "loc": "11:70:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "رَءَآ",
       "variants": [
         {
           "text": "رَءَآ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

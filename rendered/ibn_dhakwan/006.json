@@ -442,8 +442,7 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ],
           "variants": [
             {
@@ -452,8 +451,7 @@
               "text": "جَآءَهُمْ ۖ",
               "condition": "always",
               "usul_tags": [
-                "imalah",
-                "meem_jam_silah"
+                "imalah"
               ],
               "status": "draft"
             }
@@ -3818,7 +3816,6 @@
           "imlaei_base": "وللدار",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -3828,7 +3825,6 @@
               "text": "ولدارُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -3842,7 +3838,6 @@
           "imlaei_base": "الآخرة",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -3852,7 +3847,6 @@
               "text": "الآخرةِ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -14625,9 +14619,7 @@
           "imlaei_base": "جاءتهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ],
           "variants": [
             {
@@ -14636,9 +14628,7 @@
               "text": "جَآءَتْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "imalah",
-                "meem_jam_silah"
+                "imalah"
               ],
               "status": "draft"
             }
@@ -16716,9 +16706,7 @@
           "imlaei_base": "جاءتهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ],
           "variants": [
             {
@@ -16727,9 +16715,7 @@
               "text": "جَآءَتْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "imalah",
-                "meem_jam_silah"
+                "imalah"
               ],
               "status": "draft"
             }
@@ -18651,18 +18637,13 @@
           "text": "شركآئهمْ",
           "imlaei_base": "شركاؤهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "شركآئهمْ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -20167,7 +20148,7 @@
       "kufi_ayahs": [
         145
       ],
-      "text_uthmani": "قُل لَّآ أَجِدُ فِى مَآ أُوحِىَ إِلَىَّ مُحَرَّمًا عَلَىٰ طَاعِمٍۢ يَطْعَمُهُۥٓ إِلَّآ أَن تكون مَيْتَةً أَوْ دَمًا مَّسْفُوحًا أَوْ لَحْمَ خِنزِيرٍۢ فَإِنَّهُۥ رِجْسٌ أَوْ فِسْقًا أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ ۚ فمنُ ٱضْطُرَّ غَيْرَ بَاغٍۢ وَلَا عَادٍۢ فَإِنَّ رَبَّكَ غَفُورٌ رَّحِيمٌ",
+      "text_uthmani": "قُل لَّآ أَجِدُ فِى مَآ أُوحِىَ إِلَىَّ مُحَرَّمًا عَلَىٰ طَاعِمٍۢ يَطْعَمُهُۥٓ إِلَّآ أَن تكون مَيْتَةٌ أو دَمًا مَّسْفُوحًا أَوْ لَحْمَ خِنزِيرٍۢ فَإِنَّهُۥ رِجْسٌ أَوْ فِسْقًا أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ ۚ فمنُ ٱضْطُرَّ غَيْرَ بَاغٍۢ وَلَا عَادٍۢ فَإِنَّ رَبَّكَ غَفُورٌ رَّحِيمٌ",
       "words": [
         {
           "w": 1,
@@ -20280,21 +20261,16 @@
         {
           "w": 15,
           "loc": "6:145:15",
-          "text": "مَيْتَةً",
+          "text": "مَيْتَةٌ",
           "imlaei_base": "ميتة",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "مَيْتَةً",
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَيْتَةٌ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -20302,9 +20278,19 @@
         {
           "w": 16,
           "loc": "6:145:16",
-          "text": "أَوْ",
+          "text": "أو",
           "imlaei_base": "أو",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أو",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 17,

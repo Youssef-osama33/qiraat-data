@@ -1287,26 +1287,21 @@
       "kufi_ayahs": [
         13
       ],
-      "text_uthmani": "وَكَأَيِّن مِّن قَرْيَةٍ هِىَ أَشَدُّ قُوَّةً مِّن قَرْيَتِكَ ٱلَّتِىٓ أَخْرَجَتْكَ أَهْلَكْنَـٰهُمْ فَلَا نَاصِرَ لَهُمْ",
+      "text_uthmani": "وَكَآئِنْ مِّن قَرْيَةٍ هِىَ أَشَدُّ قُوَّةً مِّن قَرْيَتِكَ ٱلَّتِىٓ أَخْرَجَتْكَ أَهْلَكْنَـٰهُمْ فَلَا نَاصِرَ لَهُمْ",
       "words": [
         {
           "w": 1,
           "loc": "47:13:1",
-          "text": "وَكَأَيِّن",
+          "text": "وَكَآئِنْ",
           "imlaei_base": "وكأين",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَكَأَيِّن",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَكَآئِنْ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

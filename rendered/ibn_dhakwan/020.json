@@ -4799,7 +4799,7 @@
       "kufi_ayahs": [
         71
       ],
-      "text_uthmani": "قَالَ ءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ ۖ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَىٰ",
+      "text_uthmani": "قَالَ ءَءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ ۖ فَلَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ وَلَأُصَلِّبَنَّكُمْ فِى جُذُوعِ ٱلنَّخْلِ وَلَتَعْلَمُنَّ أَيُّنَآ أَشَدُّ عَذَابًا وَأَبْقَىٰ",
       "words": [
         {
           "w": 1,
@@ -4811,21 +4811,16 @@
         {
           "w": 2,
           "loc": "20:71:2",
-          "text": "ءَامَنتُمْ",
+          "text": "ءَءَامَنتُمْ",
           "imlaei_base": "آمنتم",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ءَامَنتُمْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "ءَءَامَنتُمْ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -6547,16 +6542,16 @@
           "imlaei_base": "حملنا",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "حُمِّلْنَآ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -8048,8 +8043,7 @@
           "imlaei_base": "لبثتم",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -8058,8 +8052,7 @@
               "text": "لَّبِثْتُمْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -8158,8 +8151,7 @@
           "imlaei_base": "لبثتم",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -8168,8 +8160,7 @@
               "text": "لَّبِثْتُمْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }

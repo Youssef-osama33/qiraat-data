@@ -58,7 +58,6 @@
           "text": "إِن",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -210,7 +209,6 @@
           "text": "جُزًّا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -269,21 +267,18 @@
     {
       "loc": "43:19:8",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَشَهِدُوا۟",
       "variants": [
         {
           "text": "أَآؤُشْهِدُوا",
           "condition": "always",
-          "usul_tags": [
-            "tashil",
-            "idkhal"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -365,7 +360,6 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -388,14 +382,13 @@
           "text": "جِينَاكُمُ",
           "condition": "always",
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 28,
         "bayt_text": ""
       },
       "status": "draft",

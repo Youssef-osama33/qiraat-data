@@ -8901,9 +8901,7 @@
           "imlaei_base": "قل",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "meem_jam_silah"
+            "tashil"
           ],
           "variants": [
             {
@@ -8912,9 +8910,7 @@
               "text": "قُلْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "tashil",
-                "meem_jam_silah"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -9032,7 +9028,6 @@
           "imlaei_base": "بضياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -9042,7 +9037,6 @@
               "text": "بِضِيَآءٍ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -9070,40 +9064,36 @@
       "kufi_ayahs": [
         72
       ],
-      "text_uthmani": "قُلْ أَرَءَيْتُمُ إِن جَعَلَ ٱللَّهُ عَلَيْكُمُ ٱلنَّهَارَ سَرْمَدًا إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَنْ إِلَـٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِلَيْلٍۢ تَسْكُنُونَ فِيهِ ۖ أَفَلَا تُبْصِرُونَ",
+      "text_uthmani": "قُلْ أَرَءَيْتُمْ إِن جَعَلَ ٱللَّهُ عَلَيْكُمُ ٱلنَّهَارَ سَرْمَدًا إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَنْ إِلَـٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِلَيْلٍۢ تَسْكُنُونَ فِيهِ ۖ أَفَلَا تُبْصِرُونَ",
       "words": [
         {
           "w": 1,
           "loc": "28:72:1",
           "text": "قُلْ",
           "imlaei_base": "قل",
-          "diff_applied": false
-        },
-        {
-          "w": 2,
-          "loc": "28:72:2",
-          "text": "أَرَءَيْتُمُ",
-          "imlaei_base": "أرأيتم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "meem_jam_silah"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "أَرَءَيْتُمُ",
+              "op": "feature_only",
+              "text": "قُلْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "tashil",
-                "meem_jam_silah"
+                "tashil"
               ],
               "status": "draft"
             }
           ]
+        },
+        {
+          "w": 2,
+          "loc": "28:72:2",
+          "text": "أَرَءَيْتُمْ",
+          "imlaei_base": "أرأيتم",
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -10461,7 +10451,7 @@
       "kufi_ayahs": [
         81
       ],
-      "text_uthmani": "فَخَسَفْنَا بِهِۦ وَبِدَارِهِ ٱلْأَرْضَ فَمَا كَانَ لَهُۥ مِن فِئَةٍۢ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مِنَ ٱلْمُنتَصِرِينَ",
+      "text_uthmani": "فَخَسَفْنَا بِهِۦ وَبِدَارِهِ ٱلْأَرْضَ فَمَا كَانَ لَهُۥ مِن فِيَةٍ يَنصُرُونَهُۥ مِن دُونِ ٱللَّهِ وَمَا كَانَ مِنَ ٱلْمُنتَصِرِينَ",
       "words": [
         {
           "w": 1,
@@ -10522,21 +10512,16 @@
         {
           "w": 9,
           "loc": "28:81:9",
-          "text": "فِئَةٍۢ",
+          "text": "فِيَةٍ",
           "imlaei_base": "فئة",
           "diff_applied": true,
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "فِئَةٍۢ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "فِيَةٍ",
               "condition": "always",
-              "usul_tags": [
-                "idgham_mutaqaribayn"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

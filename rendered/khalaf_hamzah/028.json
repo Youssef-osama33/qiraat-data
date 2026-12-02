@@ -21,18 +21,16 @@
           "imlaei_base": "طسم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "imalah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "طسٓمٓ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "imalah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -368,8 +366,7 @@
           "imlaei_base": "أئمة",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_bila_ghunnah",
-            "idkhal"
+            "idgham_bila_ghunnah"
           ],
           "variants": [
             {
@@ -378,8 +375,7 @@
               "text": "أَئِمَّةً",
               "condition": "always",
               "usul_tags": [
-                "idgham_bila_ghunnah",
-                "idkhal"
+                "idgham_bila_ghunnah"
               ],
               "status": "draft"
             }
@@ -4925,7 +4921,7 @@
       "kufi_ayahs": [
         37
       ],
-      "text_uthmani": "وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن تَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
+      "text_uthmani": "وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن يَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
       "words": [
         {
           "w": 1,
@@ -5025,29 +5021,24 @@
           "loc": "28:37:10",
           "text": "وَمَن",
           "imlaei_base": "ومن",
-          "diff_applied": true,
-          "usul_tags": [
-            "idgham_bila_ghunnah"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَمَن",
-              "condition": "always",
-              "usul_tags": [
-                "idgham_bila_ghunnah"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 11,
           "loc": "28:37:11",
-          "text": "تَكُونُ",
+          "text": "يَكُونُ",
           "imlaei_base": "تكون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَكُونُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 12,
@@ -5521,18 +5512,16 @@
           "imlaei_base": "أئمة",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_bila_ghunnah",
-            "idkhal"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَئِمَّةً",
               "condition": "always",
               "usul_tags": [
-                "idgham_bila_ghunnah",
-                "idkhal"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -6024,8 +6013,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -6034,8 +6023,8 @@
               "text": "عَلَيْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -7481,7 +7470,6 @@
           "imlaei_base": "آمنا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_bila_ghunnah",
             "imalah",
             "madd_munfasil_qasr"
           ],
@@ -7492,7 +7480,6 @@
               "text": "ءَامِنًا",
               "condition": "always",
               "usul_tags": [
-                "idgham_bila_ghunnah",
                 "imalah",
                 "madd_munfasil_qasr"
               ],
@@ -7825,8 +7812,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -7835,8 +7822,8 @@
               "text": "عَلَيْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -9072,8 +9059,8 @@
           "imlaei_base": "بضياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "naql",
+            "sakt"
           ],
           "variants": [
             {
@@ -9082,8 +9069,8 @@
               "text": "بِضِيَآءٍ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "naql",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -10562,16 +10549,16 @@
           "imlaei_base": "فئة",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_bila_ghunnah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "فِئَةٍۢ",
               "condition": "always",
               "usul_tags": [
-                "idgham_bila_ghunnah"
+                "farsh"
               ],
               "status": "draft"
             }

@@ -673,6 +673,26 @@
     },
     {
       "loc": "23:114:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "قَـٰلَ",
+      "variants": [
+        {
+          "text": "قُلْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(قُلْ إِن) بضم القاف وحذف الألف وإسكان اللام دون سكت عليها"
+    },
+    {
+      "loc": "23:114:1",
       "op": "feature_only",
       "category": "usul",
       "base_text": "قَـٰلَ",
@@ -691,7 +711,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(قُلْ إِن) بضم القاف وحذف الألف وإسكان اللام دون سكت عليها | (قُلْ إِن) بضم القاف وحذف الألف وإسكان اللام مع السكت عليها"
+      "reviewer_notes": "(قُلْ إِن) بضم القاف وحذف الألف وإسكان اللام مع السكت عليها"
     },
     {
       "loc": "23:114:3",

@@ -49,20 +49,20 @@
     {
       "loc": "24:6:7",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "شُهَدَآءُ",
       "variants": [
         {
           "text": "شُهَدَآءُ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -360,7 +360,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -480,17 +479,15 @@
       "reviewer_notes": "(فِيهُمْ) بضم الهاء وإسكان الميم"
     },
     {
-      "loc": "24:33:32",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "ٱلْبِغَآءِ",
+      "loc": "24:33:34",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَرَدْنَ",
       "variants": [
         {
-          "text": "ٱلْبِغَآءِ",
+          "text": "أَرَدْن",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {

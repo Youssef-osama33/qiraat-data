@@ -4730,7 +4730,7 @@
       "kufi_ayahs": [
         63
       ],
-      "text_uthmani": "اتَّخَذْنَاهُمْ سُخْرِيًّا أَمْ زَاغَتْ عَنْهُمُ ٱلْأَبْصَـٰرُ",
+      "text_uthmani": "اتَّخَذْنَاهُمْ سِخْرِيًّا أَمْ زَاغَتْ عَنْهُمُ ٱلْأَبْصَـٰرُ",
       "words": [
         {
           "w": 1,
@@ -4738,18 +4738,13 @@
           "text": "اتَّخَذْنَاهُمْ",
           "imlaei_base": "أتخذناهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "اتَّخَذْنَاهُمْ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -4757,22 +4752,20 @@
         {
           "w": 2,
           "loc": "38:63:2",
-          "text": "سُخْرِيًّا",
+          "text": "سِخْرِيًّا",
           "imlaei_base": "سخريا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "سُخْرِيًّا",
+              "op": "feature_only",
+              "text": "سِخْرِيًّا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "sakt"
               ],
               "status": "draft"
             }

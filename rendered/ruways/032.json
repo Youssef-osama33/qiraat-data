@@ -876,18 +876,16 @@
           "imlaei_base": "أإذا",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَءِذَا",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -2372,7 +2370,7 @@
       "kufi_ayahs": [
         24
       ],
-      "text_uthmani": "وَجَعَلْنَا مِنْهُمْ أَئِمَّةً يَهْدُون بِأَمْرِنَا لَمَّا صَبَرُوا۟ ۖ وَكَانُوا۟ بِـَٔايَـٰتِنَا يُوقِنُونَ",
+      "text_uthmani": "وَجَعَلْنَا مِنْهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا لَمَّا صَبَرُوا۟ ۖ وَكَانُوا۟ بِـَٔايَـٰتِنَا يُوقِنُونَ",
       "words": [
         {
           "w": 1,
@@ -2393,33 +2391,29 @@
           "loc": "32:24:3",
           "text": "أَئِمَّةً",
           "imlaei_base": "أئمة",
-          "diff_applied": false
-        },
-        {
-          "w": 4,
-          "loc": "32:24:4",
-          "text": "يَهْدُون",
-          "imlaei_base": "يهدون",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "يَهْدُون",
+              "op": "feature_only",
+              "text": "أَئِمَّةً",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
           ]
+        },
+        {
+          "w": 4,
+          "loc": "32:24:4",
+          "text": "يَهْدُونَ",
+          "imlaei_base": "يهدون",
+          "diff_applied": false
         },
         {
           "w": 5,

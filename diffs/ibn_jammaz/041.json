@@ -36,7 +36,6 @@
           "text": "أَآئِنَّكُمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "idkhal",
             "meem_jam_silah"
@@ -337,16 +336,14 @@
     },
     {
       "loc": "41:39:12",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَرَبَتْ ۚ",
       "variants": [
         {
-          "text": "وَرَبَتْ ۚ",
+          "text": "وَرَبَأَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -521,7 +518,6 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]

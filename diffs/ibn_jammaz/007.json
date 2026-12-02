@@ -1416,7 +1416,6 @@
           "text": "ءَءامَنْتُمُ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
             "meem_jam_silah"
           ]
         }
@@ -1909,20 +1908,18 @@
     {
       "loc": "7:157:26",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "إِصْرَهُمْ",
       "variants": [
         {
           "text": "إِصْرَهُمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2161,7 +2158,6 @@
           "text": "مَعْذِرَةٌ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -2375,14 +2371,14 @@
     {
       "loc": "7:179:23",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أُو۟لَـٰٓئِكَ",
       "variants": [
         {
           "text": "أُو۟لَـٰٓئِكَ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],

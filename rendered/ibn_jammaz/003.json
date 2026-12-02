@@ -1830,7 +1830,6 @@
           "imlaei_base": "قل",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "tashil",
             "idkhal",
             "meem_jam_silah"
@@ -1842,7 +1841,6 @@
               "text": "قُلْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "tashil",
                 "idkhal",
                 "meem_jam_silah"
@@ -11094,7 +11092,6 @@
           "imlaei_base": "آتيتكم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr",
             "ya_idafah_fath"
           ],
@@ -11105,7 +11102,6 @@
               "text": "ءاتيناكمُ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "madd_munfasil_qasr",
                 "ya_idafah_fath"
               ],
@@ -15142,8 +15138,7 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
@@ -15152,8 +15147,7 @@
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "sakt"
               ],
               "status": "draft"
             }
@@ -17607,26 +17601,21 @@
       "kufi_ayahs": [
         133
       ],
-      "text_uthmani": "وَسَارِعُوٓا۟ إِلَىٰ مَغْفِرَةٍۢ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَـٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+      "text_uthmani": "سارعوا إِلَىٰ مَغْفِرَةٍۢ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَـٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
       "words": [
         {
           "w": 1,
           "loc": "3:133:1",
-          "text": "وَسَارِعُوٓا۟",
+          "text": "سارعوا",
           "imlaei_base": "وسارعوا",
           "diff_applied": true,
-          "usul_tags": [
-            "imalah"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَسَارِعُوٓا۟",
+              "category": "farsh",
+              "op": "replace",
+              "text": "سارعوا",
               "condition": "always",
-              "usul_tags": [
-                "imalah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -21893,7 +21882,6 @@
           "usul_tags": [
             "idgham_mutaqaribayn",
             "sakt",
-            "naql",
             "ya_idafah_fath"
           ],
           "variants": [
@@ -21905,7 +21893,6 @@
               "usul_tags": [
                 "idgham_mutaqaribayn",
                 "sakt",
-                "naql",
                 "ya_idafah_fath"
               ],
               "status": "draft"
@@ -24830,7 +24817,6 @@
           "imlaei_base": "الأنبياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -24840,7 +24826,6 @@
               "text": "ٱلْأَنۢبِيَآءَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"

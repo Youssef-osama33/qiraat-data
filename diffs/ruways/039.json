@@ -526,16 +526,14 @@
     },
     {
       "loc": "39:71:10",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "فُتِحَتْ",
       "variants": [
         {
-          "text": "فُتِحَتْ",
+          "text": "فُتِّحَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -614,16 +612,14 @@
     },
     {
       "loc": "39:73:11",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَفُتِحَتْ",
       "variants": [
         {
-          "text": "وَفُتِحَتْ",
+          "text": "وَفُتِّحَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {

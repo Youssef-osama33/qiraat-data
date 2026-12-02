@@ -8152,16 +8152,16 @@
           "imlaei_base": "جاءكم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "جَآءَكُمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -8747,16 +8747,16 @@
           "imlaei_base": "جاءكم",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "جَآءَكُمْ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -10402,26 +10402,21 @@
       "kufi_ayahs": [
         81
       ],
-      "text_uthmani": "إِنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
+      "text_uthmani": "أإنَّكُمْ لَتَأْتُونَ ٱلرِّجَالَ شَهْوَةً مِّن دُونِ ٱلنِّسَآءِ ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
       "words": [
         {
           "w": 1,
           "loc": "7:81:1",
-          "text": "إِنَّكُمْ",
+          "text": "أإنَّكُمْ",
           "imlaei_base": "إنكم",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "إِنَّكُمْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أإنَّكُمْ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -14073,8 +14068,7 @@
           "imlaei_base": "إن",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
@@ -14083,8 +14077,7 @@
               "text": "إِنَّ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -21376,7 +21369,6 @@
           "imlaei_base": "معذرة",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -21386,7 +21378,6 @@
               "text": "مَعْذِرَةٌ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -21686,7 +21677,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -21696,7 +21686,6 @@
               "text": "عَلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -23484,16 +23473,16 @@
           "imlaei_base": "أولئك",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أُو۟لَـٰٓئِكَ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }

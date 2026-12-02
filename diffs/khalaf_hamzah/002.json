@@ -14,8 +14,8 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],
@@ -337,20 +337,20 @@
     {
       "loc": "2:49:11",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَيَسْتَحْيُونَ",
       "variants": [
         {
           "text": "وَيَسْتَحْيُونَ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -499,8 +499,7 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -752,24 +751,23 @@
       "reviewer_notes": "(أنبيآء) بالياء ومد المتصل 6 حركات"
     },
     {
-      "loc": "2:92:2",
-      "op": "replace",
+      "loc": "2:92:1",
+      "op": "feature_only",
       "category": "usul",
-      "base_text": "جَآءَكُم",
+      "base_text": "وَلَقَدْ",
       "variants": [
         {
-          "text": "جَّآءكمْ",
+          "text": "وَلَقَدْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 261,
         "bayt_text": ""
       },
       "status": "draft",
@@ -893,14 +891,13 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2032,20 +2029,20 @@
     {
       "loc": "2:222:27",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلْمُتَطَهِّرِينَ",
       "variants": [
         {
           "text": "ٱلْمُتَطَهِّرِينَ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2637,20 +2634,18 @@
     {
       "loc": "2:259:60",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "قَالَ",
       "variants": [
         {
           "text": "قالَ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2659,20 +2654,18 @@
     {
       "loc": "2:259:61",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَعْلَمُ",
       "variants": [
         {
           "text": "اعْلَمْ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

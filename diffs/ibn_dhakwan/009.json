@@ -368,44 +368,80 @@
       "reviewer_notes": "(حَكِيمٌ الَّذِينَ) بحذف الواو"
     },
     {
-      "loc": "9:109:1",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "أَفَمَنْ",
+      "loc": "9:109:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَسَّسَ",
       "variants": [
         {
-          "text": "أَفَمَنْ",
+          "text": "أُسِّسَ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
       "reviewer_notes": "(أَفَمَنْ أُسِّسَ بُنْيَانُهُ) بإسكان النون الأولى دون سكت وضم الهمزة وكسر السين الأولى وضم نون (بُنْيَانُهُ)"
     },
     {
-      "loc": "9:109:11",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "مَّنْ",
+      "loc": "9:109:3",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بُنْيَـٰنَهُۥ",
       "variants": [
         {
-          "text": "مَّنْ",
+          "text": "بُنْيَانُهُ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(أَفَمَنْ أُسِّسَ بُنْيَانُهُ) بإسكان النون الأولى دون سكت وضم الهمزة وكسر السين الأولى وضم نون (بُنْيَانُهُ)"
+    },
+    {
+      "loc": "9:109:12",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَسَّسَ",
+      "variants": [
+        {
+          "text": "أُسِّسَ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(مَنْ أُسِّسَ بُنْيَانُهُ) بإسكان النون الأولى دون سكت وبضم الهمزة وكسر السين الأولى ورفع نون (بنيَانُهُ)"
+    },
+    {
+      "loc": "9:109:13",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بُنْيَـٰنَهُۥ",
+      "variants": [
+        {
+          "text": "بُنْيَانُهُ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

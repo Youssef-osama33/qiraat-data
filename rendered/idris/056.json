@@ -1155,26 +1155,21 @@
       "kufi_ayahs": [
         37
       ],
-      "text_uthmani": "عُرُبًا أَتْرَابًا",
+      "text_uthmani": "عُرْبًا أَتْرَابًا",
       "words": [
         {
           "w": 1,
           "loc": "56:37:1",
-          "text": "عُرُبًا",
+          "text": "عُرْبًا",
           "imlaei_base": "عربا",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "عُرُبًا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "عُرْبًا",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

@@ -22,7 +22,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -33,7 +32,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -945,8 +943,8 @@
           "imlaei_base": "إليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -955,8 +953,8 @@
               "text": "إِلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -1925,16 +1923,16 @@
           "imlaei_base": "من",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "مِن",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -5149,8 +5147,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -5159,8 +5157,8 @@
               "text": "عَلَيهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -6442,8 +6440,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -6452,8 +6450,8 @@
               "text": "عَلَيْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -7410,8 +7408,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -7420,8 +7418,8 @@
               "text": "عَلَيْهِمْ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -7906,18 +7904,24 @@
           "imlaei_base": "ولدا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "وُلْداً",
               "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            },
+            {
+              "category": "usul",
+              "op": "feature_only",
+              "text": "وَلَدًا",
+              "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "sakt"
               ],
               "status": "draft"
             }

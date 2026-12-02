@@ -4776,7 +4776,7 @@
       "kufi_ayahs": [
         39
       ],
-      "text_uthmani": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَاْرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
+      "text_uthmani": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ ٱلْقَهَّارُ",
       "words": [
         {
           "w": 1,
@@ -4795,22 +4795,20 @@
         {
           "w": 3,
           "loc": "12:39:3",
-          "text": "ءَاْرْبَابٌ",
+          "text": "ءَأَرْبَابٌ",
           "imlaei_base": "أأرباب",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "ءَاْرْبَابٌ",
+              "op": "feature_only",
+              "text": "ءَأَرْبَابٌ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "tashil"
               ],
               "status": "draft"
             }
@@ -7991,7 +7989,6 @@
           "imlaei_base": "حافظا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "ha_damir_damm"
           ],
           "variants": [
@@ -8001,7 +7998,6 @@
               "text": "حِفْظاً",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -11490,18 +11486,16 @@
           "imlaei_base": "أإنك",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَءِنَّكَ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
-                "idkhal"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -13140,7 +13134,6 @@
           "imlaei_base": "لديهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -13150,7 +13143,6 @@
               "text": "لَدَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"
@@ -14240,16 +14232,16 @@
           "imlaei_base": "تصديق",
           "diff_applied": true,
           "usul_tags": [
-            "ishmam_sad_zay"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "تَصْدِيقَ",
               "condition": "always",
               "usul_tags": [
-                "ishmam_sad_zay"
+                "farsh"
               ],
               "status": "draft"
             }

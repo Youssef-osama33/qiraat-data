@@ -3107,7 +3107,6 @@
           "imlaei_base": "هزوا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -3117,7 +3116,6 @@
               "text": "هُزُؤًا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -7592,26 +7590,21 @@
       "kufi_ayahs": [
         89
       ],
-      "text_uthmani": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+      "text_uthmani": "وَزَكَرِيَّآءَ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
       "words": [
         {
           "w": 1,
           "loc": "21:89:1",
-          "text": "وَزَكَرِيَّآ",
+          "text": "وَزَكَرِيَّآءَ",
           "imlaei_base": "وزكريا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَزَكَرِيَّآ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَزَكَرِيَّآءَ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

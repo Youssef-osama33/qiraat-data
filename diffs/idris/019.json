@@ -15,7 +15,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "imalah"
           ]
         }
@@ -168,7 +167,6 @@
           "text": "قَالَتْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah",
             "naql"
           ]
@@ -205,20 +203,20 @@
     {
       "loc": "19:24:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مِن",
       "variants": [
         {
           "text": "مِن",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -276,8 +274,7 @@
           "text": "لَقَدْ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -320,7 +317,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "madd_munfasil_qasr"
           ]
         }

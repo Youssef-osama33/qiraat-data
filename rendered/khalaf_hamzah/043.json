@@ -21,7 +21,6 @@
           "imlaei_base": "حم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "حمٓ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -239,7 +237,6 @@
           "imlaei_base": "أن",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -249,7 +246,6 @@
               "text": "إِن",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -2811,9 +2807,20 @@
           "imlaei_base": "ولبيوتهم",
           "diff_applied": true,
           "usul_tags": [
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "وَلِبُيُوتِهِمْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",

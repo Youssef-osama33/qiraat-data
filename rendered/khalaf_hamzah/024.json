@@ -704,16 +704,16 @@
           "imlaei_base": "شهداء",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "شُهَدَآءُ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -4683,9 +4683,20 @@
           "imlaei_base": "البغاء",
           "diff_applied": true,
           "usul_tags": [
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "ٱلْبِغَآءِ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
@@ -9293,9 +9304,20 @@
           "imlaei_base": "بيوتكم",
           "diff_applied": true,
           "usul_tags": [
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "بُيُوتِكُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
@@ -9360,9 +9382,20 @@
           "imlaei_base": "أمهاتكم",
           "diff_applied": true,
           "usul_tags": [
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "أُمَّهَـٰتِكُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",

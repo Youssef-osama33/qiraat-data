@@ -2864,7 +2864,7 @@
       "kufi_ayahs": [
         49
       ],
-      "text_uthmani": "قَالَ ءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ فَلَسَوْفَ تَعْلَمُونَ ۚ لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ وَلَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
+      "text_uthmani": "قَالَ ءَءَامَنتُمْ لَهُۥ قَبْلَ أَنْ ءَاذَنَ لَكُمْ ۖ إِنَّهُۥ لَكَبِيرُكُمُ ٱلَّذِى عَلَّمَكُمُ ٱلسِّحْرَ فَلَسَوْفَ تَعْلَمُونَ ۚ لَأُقَطِّعَنَّ أَيْدِيَكُمْ وَأَرْجُلَكُم مِّنْ خِلَـٰفٍۢ وَلَأُصَلِّبَنَّكُمْ أَجْمَعِينَ",
       "words": [
         {
           "w": 1,
@@ -2876,21 +2876,16 @@
         {
           "w": 2,
           "loc": "26:49:2",
-          "text": "ءَامَنتُمْ",
+          "text": "ءَءَامَنتُمْ",
           "imlaei_base": "آمنتم",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ءَامَنتُمْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "ءَءَامَنتُمْ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -5080,7 +5075,6 @@
           "imlaei_base": "وقيل",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ishmam_kasrah_damm"
           ],
           "variants": [
@@ -5090,7 +5084,6 @@
               "text": "وَقِيلَ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ishmam_kasrah_damm"
               ],
               "status": "draft"
@@ -7033,7 +7026,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -7044,7 +7036,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -10058,7 +10049,7 @@
       "kufi_ayahs": [
         193
       ],
-      "text_uthmani": "نَزَّلَ بِهِ ٱلرُّوحُ ٱلْأَمِينُ",
+      "text_uthmani": "نَزَّلَ بِهِ الرُّوحَ الأَمِينَ",
       "words": [
         {
           "w": 1,
@@ -10087,21 +10078,16 @@
         {
           "w": 3,
           "loc": "26:193:3",
-          "text": "ٱلرُّوحُ",
+          "text": "الرُّوحَ",
           "imlaei_base": "الروح",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ٱلرُّوحُ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "الرُّوحَ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -10109,9 +10095,19 @@
         {
           "w": 4,
           "loc": "26:193:4",
-          "text": "ٱلْأَمِينُ",
+          "text": "الأَمِينَ",
           "imlaei_base": "الأمين",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "الأَمِينَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -10271,7 +10267,6 @@
           "imlaei_base": "آية",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -10281,7 +10276,6 @@
               "text": "ءَايَةٌ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"

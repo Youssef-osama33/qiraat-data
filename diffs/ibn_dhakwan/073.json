@@ -28,21 +28,19 @@
     },
     {
       "loc": "73:6:6",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَطْـًٔا",
       "variants": [
         {
-          "text": "وَطْـًٔا",
+          "text": "وِطَآءً",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

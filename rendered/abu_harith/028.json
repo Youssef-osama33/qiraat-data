@@ -21,9 +21,7 @@
           "imlaei_base": "طسم",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt",
-            "imalah"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -32,9 +30,7 @@
               "text": "طسٓمٓ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt",
-                "imalah"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -736,8 +732,7 @@
           "imlaei_base": "عدوا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -746,8 +741,7 @@
               "text": "عَدُوًّا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -4850,7 +4844,7 @@
       "kufi_ayahs": [
         37
       ],
-      "text_uthmani": "وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن تَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
+      "text_uthmani": "وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن يَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ",
       "words": [
         {
           "w": 1,
@@ -4950,29 +4944,24 @@
           "loc": "28:37:10",
           "text": "وَمَن",
           "imlaei_base": "ومن",
-          "diff_applied": true,
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَمَن",
-              "condition": "always",
-              "usul_tags": [
-                "idgham_mutaqaribayn"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 11,
           "loc": "28:37:11",
-          "text": "تَكُونُ",
+          "text": "يَكُونُ",
           "imlaei_base": "تكون",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَكُونُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 12,
@@ -7357,7 +7346,6 @@
           "imlaei_base": "آمنا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "imalah",
             "madd_munfasil_qasr"
           ],
@@ -7368,7 +7356,6 @@
               "text": "ءَامِنًا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
                 "imalah",
                 "madd_munfasil_qasr"
               ],
@@ -8830,36 +8817,31 @@
       "kufi_ayahs": [
         71
       ],
-      "text_uthmani": "قُلْ أَرَءَيْتُمْ إِن جَعَلَ ٱللَّهُ عَلَيْكُمُ ٱلَّيْلَ سَرْمَدًا إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَنْ إِلَـٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِضِيَآءٍ ۖ أَفَلَا تَسْمَعُونَ",
+      "text_uthmani": "قُلْ أَرَيْتُمْ إِن جَعَلَ ٱللَّهُ عَلَيْكُمُ ٱلَّيْلَ سَرْمَدًا إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَنْ إِلَـٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِضِيَآءٍ ۖ أَفَلَا تَسْمَعُونَ",
       "words": [
         {
           "w": 1,
           "loc": "28:71:1",
           "text": "قُلْ",
           "imlaei_base": "قل",
-          "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "قُلْ",
-              "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 2,
           "loc": "28:71:2",
-          "text": "أَرَءَيْتُمْ",
+          "text": "أَرَيْتُمْ",
           "imlaei_base": "أرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَرَيْتُمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,
@@ -8966,7 +8948,6 @@
           "imlaei_base": "بضياء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -8976,7 +8957,6 @@
               "text": "بِضِيَآءٍ ۖ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -9004,36 +8984,31 @@
       "kufi_ayahs": [
         72
       ],
-      "text_uthmani": "قُلْ أَرَءَيْتُمْ إِن جَعَلَ ٱللَّهُ عَلَيْكُمُ ٱلنَّهَارَ سَرْمَدًا إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَنْ إِلَـٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِلَيْلٍۢ تَسْكُنُونَ فِيهِ ۖ أَفَلَا تُبْصِرُونَ",
+      "text_uthmani": "قُلْ أَرَيْتُمْ إِن جَعَلَ ٱللَّهُ عَلَيْكُمُ ٱلنَّهَارَ سَرْمَدًا إِلَىٰ يَوْمِ ٱلْقِيَـٰمَةِ مَنْ إِلَـٰهٌ غَيْرُ ٱللَّهِ يَأْتِيكُم بِلَيْلٍۢ تَسْكُنُونَ فِيهِ ۖ أَفَلَا تُبْصِرُونَ",
       "words": [
         {
           "w": 1,
           "loc": "28:72:1",
           "text": "قُلْ",
           "imlaei_base": "قل",
-          "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "قُلْ",
-              "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 2,
           "loc": "28:72:2",
-          "text": "أَرَءَيْتُمْ",
+          "text": "أَرَيْتُمْ",
           "imlaei_base": "أرأيتم",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَرَيْتُمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 3,

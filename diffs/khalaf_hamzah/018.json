@@ -7,20 +7,20 @@
     {
       "loc": "18:1:11",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "عِوَجَاۜ",
       "variants": [
         {
           "text": "عِوَجَاۜ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1059,21 +1059,19 @@
     },
     {
       "loc": "18:86:10",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "حَمِئَةٍۢ",
       "variants": [
         {
-          "text": "حَمِئَةٍۢ",
+          "text": "حَامِيَةٍ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_bila_ghunnah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 286,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1373,7 +1371,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(هُزْؤًا إِنَّ) بإسكان الزاي وبعدها همزة منونة بالفتح مع السكت على الساكن قبل الهمزة الثانية | (هُزْؤًا إِنَّ) بإسكان الزاي وبعدها همزة منونة بالفتح مع تحقيق الهمزة الثانية دون سكت قبلها"
+      "reviewer_notes": "(هُزْؤًا إِنَّ) بإسكان الزاي وبعدها همزة منونة بالفتح مع السكت على الساكن قبل الهمزة الثانية"
+    },
+    {
+      "loc": "18:106:9",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "هُزُوًا",
+      "variants": [
+        {
+          "text": "هُزْؤًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(هُزْؤًا إِنَّ) بإسكان الزاي وبعدها همزة منونة بالفتح مع تحقيق الهمزة الثانية دون سكت قبلها"
     },
     {
       "loc": "18:109:11",

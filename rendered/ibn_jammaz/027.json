@@ -1671,18 +1671,13 @@
           "text": "يَحْطِمَنَّكُمُ",
           "imlaei_base": "يحطمنكم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "يَحْطِمَنَّكُمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -3310,7 +3305,6 @@
           "imlaei_base": "إليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "meem_jam_silah"
           ],
           "variants": [
@@ -3320,7 +3314,6 @@
               "text": "إِلَيْهِمُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "meem_jam_silah"
               ],
               "status": "draft"
@@ -3531,7 +3524,6 @@
           "imlaei_base": "إليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "meem_jam_silah",
             "ha_damir_iskan"
           ],
@@ -3542,7 +3534,6 @@
               "text": "إِلَيْهِمُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "meem_jam_silah",
                 "ha_damir_iskan"
               ],
@@ -5600,8 +5591,7 @@
           "diff_applied": true,
           "usul_tags": [
             "tashil",
-            "idkhal",
-            "meem_jam_silah"
+            "idkhal"
           ],
           "variants": [
             {
@@ -5611,8 +5601,7 @@
               "condition": "always",
               "usul_tags": [
                 "tashil",
-                "idkhal",
-                "meem_jam_silah"
+                "idkhal"
               ],
               "status": "draft"
             }
@@ -7239,16 +7228,16 @@
           "imlaei_base": "أئنا",
           "diff_applied": true,
           "usul_tags": [
-            "tashil"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَئِنَّا",
               "condition": "always",
               "usul_tags": [
-                "tashil"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -9195,7 +9184,7 @@
       "kufi_ayahs": [
         89
       ],
-      "text_uthmani": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ خَيْرٌ مِّنْهَا وَهُم مِّن فَزَعِ يَوْمَئِذٍ ءَامِنُونَ",
+      "text_uthmani": "مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ خَيْرٌ مِّنْهَا وَهُم مِّن فَزَعٍۢ يَوْمَئِذٍ ءَامِنُونَ",
       "words": [
         {
           "w": 1,
@@ -9271,22 +9260,20 @@
         {
           "w": 9,
           "loc": "27:89:9",
-          "text": "فَزَعِ",
+          "text": "فَزَعٍۢ",
           "imlaei_base": "فزع",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ],
           "variants": [
             {
               "category": "usul",
-              "op": "replace",
-              "text": "فَزَعِ",
+              "op": "feature_only",
+              "text": "فَزَعٍۢ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "naql"
+                "sakt"
               ],
               "status": "draft"
             }

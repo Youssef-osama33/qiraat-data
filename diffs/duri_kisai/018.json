@@ -7,20 +7,20 @@
     {
       "loc": "18:1:11",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "عِوَجَاۜ",
       "variants": [
         {
           "text": "عِوَجَاۜ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -58,7 +58,6 @@
           "text": "ءَاثَـٰرِهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -96,20 +95,20 @@
     {
       "loc": "18:18:1",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَتَحْسَبُهُمْ",
       "variants": [
         {
           "text": "وَتَحْسَبُهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -529,8 +528,7 @@
           "text": "بَلْ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -1019,21 +1017,19 @@
     },
     {
       "loc": "18:86:10",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "حَمِئَةٍۢ",
       "variants": [
         {
-          "text": "حَمِئَةٍۢ",
+          "text": "حَامِيَةٍ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1393,14 +1389,13 @@
           "text": "هُزُؤًا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",

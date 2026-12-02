@@ -21,7 +21,6 @@
           "imlaei_base": "الر",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "الٓر ۚ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -3697,9 +3695,20 @@
           "imlaei_base": "لمنجوهم",
           "diff_applied": true,
           "usul_tags": [
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "لَمُنَجُّوهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
@@ -4860,7 +4869,7 @@
       "kufi_ayahs": [
         82
       ],
-      "text_uthmani": "وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بُيُوتًا ءَامِنِينَ",
+      "text_uthmani": "وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بِيُوتًا ءَامِنِينَ",
       "words": [
         {
           "w": 1,
@@ -4893,7 +4902,7 @@
         {
           "w": 5,
           "loc": "15:82:5",
-          "text": "بُيُوتًا",
+          "text": "بِيُوتًا",
           "imlaei_base": "بيوتا",
           "diff_applied": true,
           "usul_tags": [
@@ -4908,6 +4917,14 @@
               "usul_tags": [
                 "sakt"
               ],
+              "status": "draft"
+            },
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِيُوتًا",
+              "condition": "always",
+              "usul_tags": [],
               "status": "draft"
             }
           ]

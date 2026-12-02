@@ -21,7 +21,6 @@
           "imlaei_base": "الر",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "الٓر ۚ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -841,16 +839,16 @@
           "imlaei_base": "ويستحيون",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "وَيَسْتَحْيُونَ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -2577,7 +2575,7 @@
       "kufi_ayahs": [
         19
       ],
-      "text_uthmani": "أَلَمْ تَرَ أَنَّ ٱللَّهَ خَالِقُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۚ إِن يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍۢ جَدِيدٍۢ",
+      "text_uthmani": "أَلَمْ تَرَ أَنَّ ٱللَّهَ خَالِقُ ٱلسَّمَـٰوَٰتِ وَالأَرْضِ بِٱلْحَقِّ ۚ إِن يَشَأْ يُذْهِبْكُمْ وَيَأْتِ بِخَلْقٍۢ جَدِيدٍۢ",
       "words": [
         {
           "w": 1,
@@ -2634,21 +2632,16 @@
         {
           "w": 7,
           "loc": "14:19:7",
-          "text": "وَٱلْأَرْضَ",
+          "text": "وَالأَرْضِ",
           "imlaei_base": "والأرض",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَٱلْأَرْضَ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَالأَرْضِ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

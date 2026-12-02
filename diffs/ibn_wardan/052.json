@@ -47,20 +47,18 @@
     {
       "loc": "52:21:3",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَٱتَّبَعَتْهُمْ",
       "variants": [
         {
           "text": "وَاتَّبَعَتْهُمُ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -231,14 +229,13 @@
           "text": "تَامُرهُمُ",
           "condition": "always",
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 28,
         "bayt_text": ""
       },
       "status": "draft",

@@ -442,8 +442,7 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ],
           "variants": [
             {
@@ -452,8 +451,7 @@
               "text": "جَآءَهُمْ ۖ",
               "condition": "always",
               "usul_tags": [
-                "imalah",
-                "meem_jam_silah"
+                "imalah"
               ],
               "status": "draft"
             }
@@ -2676,9 +2674,20 @@
           "imlaei_base": "فتنتهم",
           "diff_applied": true,
           "usul_tags": [
+            "farsh",
             "sakt"
           ],
           "variants": [
+            {
+              "category": "farsh",
+              "op": "feature_only",
+              "text": "فِتْنَتُهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "farsh"
+              ],
+              "status": "draft"
+            },
             {
               "category": "usul",
               "op": "feature_only",
@@ -5516,8 +5525,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -5526,8 +5535,8 @@
               "text": "عَلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -8245,7 +8254,7 @@
       "kufi_ayahs": [
         63
       ],
-      "text_uthmani": "قُلْ مَن يُنَجِّيكُم مِّن ظُلُمَـٰتِ ٱلْبَرِّ وَٱلْبَحْرِ تَدْعُونَهُۥ تَضَرُّعًا وَخُفْيَةً لَّئِنْ أَنجَىٰنَا مِنْ هَـٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّـٰكِرِينَ",
+      "text_uthmani": "قُلْ مَن يُنَجِّيكُم مِّن ظُلُمَـٰتِ ٱلْبَرِّ وَٱلْبَحْرِ تَدْعُونَهُۥ تَضَرُّعًا وَخُفْيَةً لَّئِنْ أَنْجَانا مِنْ هَـٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّـٰكِرِينَ",
       "words": [
         {
           "w": 1,
@@ -8374,9 +8383,19 @@
         {
           "w": 12,
           "loc": "6:63:12",
-          "text": "أَنجَىٰنَا",
+          "text": "أَنْجَانا",
           "imlaei_base": "أنجانا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَنْجَانا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 13,
@@ -14953,9 +14972,8 @@
           "imlaei_base": "جاءتهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah",
-            "meem_jam_silah"
+            "sakt"
           ],
           "variants": [
             {
@@ -14964,9 +14982,8 @@
               "text": "جَآءَتْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah",
-                "meem_jam_silah"
+                "sakt"
               ],
               "status": "draft"
             }
@@ -17039,9 +17056,8 @@
           "imlaei_base": "جاءتهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah",
-            "meem_jam_silah"
+            "sakt"
           ],
           "variants": [
             {
@@ -17050,9 +17066,8 @@
               "text": "جَآءَتْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah",
-                "meem_jam_silah"
+                "sakt"
               ],
               "status": "draft"
             }
@@ -18974,18 +18989,13 @@
           "text": "شركآؤُهمْ",
           "imlaei_base": "شركاؤهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "شركآؤُهمْ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

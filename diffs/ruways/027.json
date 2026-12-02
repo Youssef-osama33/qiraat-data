@@ -51,14 +51,14 @@
     {
       "loc": "27:13:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَتْهُمْ",
       "variants": [
         {
           "text": "جَآءَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
@@ -309,7 +309,6 @@
           "text": "مُرْسِلَةٌ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -374,7 +373,6 @@
           "text": "إِلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -441,8 +439,7 @@
           "text": "ءَأَشْكُرُ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -572,8 +569,7 @@
           "text": "أَئِنَّكُمْ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -617,8 +613,7 @@
           "text": "أَءِلَـٰهٌ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -640,8 +635,7 @@
           "text": "أَءِلَـٰهٌ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -663,8 +657,7 @@
           "text": "أَءِلَـٰهٌ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -726,8 +719,7 @@
           "text": "أَءِلَـٰهٌ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -749,8 +741,7 @@
           "text": "أَءِلَـٰهٌ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -805,21 +796,18 @@
     {
       "loc": "27:67:4",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَءِذَا",
       "variants": [
         {
           "text": "أَءِذا",
           "condition": "always",
-          "usul_tags": [
-            "tashil",
-            "idkhal"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -828,21 +816,20 @@
     {
       "loc": "27:67:8",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَئِنَّا",
       "variants": [
         {
           "text": "أَئِنَّا",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -924,7 +911,6 @@
           "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1097,7 +1083,6 @@
           "text": "فَزَعِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }

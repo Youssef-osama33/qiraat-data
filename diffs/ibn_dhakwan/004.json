@@ -277,21 +277,39 @@
     },
     {
       "loc": "4:33:9",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "عَقَدَتْ",
       "variants": [
         {
-          "text": "عَقَدَتْ",
+          "text": "عاقَدَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عاقَدَتْ أيمانُكمْ) بألف بعد العين وإسكان التاء دون سكت وتحقيق الهمزة وإسكان الميم"
+    },
+    {
+      "loc": "4:33:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَيْمَـٰنُكُمْ",
+      "variants": [
+        {
+          "text": "أيمانُكمْ",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -479,7 +497,6 @@
           "text": "أنُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -562,15 +579,13 @@
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -586,14 +601,13 @@
           "text": "جَآءُوكُمْ",
           "condition": "always",
           "usul_tags": [
-            "imalah",
-            "meem_jam_silah"
+            "imalah"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": 290,
         "bayt_text": ""
       },
       "status": "draft",
@@ -609,8 +623,7 @@
           "text": "حَصِرَتْ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -950,14 +963,13 @@
           "text": "نؤتيهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_iskan"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -995,14 +1007,13 @@
           "text": "ٱلْأَنۢبِيَآءَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",

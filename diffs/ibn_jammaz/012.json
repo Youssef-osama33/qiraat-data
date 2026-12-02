@@ -81,7 +81,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "imalah",
             "ibdal"
           ]
         }
@@ -1179,7 +1178,6 @@
           "text": "مُوَذِّنٌ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -1672,21 +1670,19 @@
     },
     {
       "loc": "12:105:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَكَأَيِّن",
       "variants": [
         {
-          "text": "وَكَأَيِّن",
+          "text": "وَكَآئِنْ",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

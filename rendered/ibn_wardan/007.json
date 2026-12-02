@@ -14776,7 +14776,6 @@
           "imlaei_base": "آمنتم",
           "diff_applied": true,
           "usul_tags": [
-            "tashil",
             "meem_jam_silah"
           ],
           "variants": [
@@ -14786,7 +14785,6 @@
               "text": "ءَءامَنْتُمُ",
               "condition": "always",
               "usul_tags": [
-                "tashil",
                 "meem_jam_silah"
               ],
               "status": "draft"
@@ -20114,18 +20112,13 @@
           "text": "إِصْرَهُمُ",
           "imlaei_base": "إصرهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "إِصْرَهُمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -21595,7 +21588,6 @@
           "imlaei_base": "معذرة",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -21605,7 +21597,6 @@
               "text": "مَعْذِرَةٌ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"
@@ -23743,16 +23734,16 @@
           "imlaei_base": "أولئك",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أُو۟لَـٰٓئِكَ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }

@@ -458,20 +458,20 @@
     {
       "loc": "17:49:6",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَءِنَّا",
       "variants": [
         {
           "text": "أَءِنَّا",
           "condition": "always",
           "usul_tags": [
-            "tashil"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -592,20 +592,18 @@
     {
       "loc": "17:60:10",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلرُّءْيَا",
       "variants": [
         {
           "text": "الرُّيَّا",
           "condition": "always",
-          "usul_tags": [
-            "ibdal"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 28,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1091,21 +1089,19 @@
     },
     {
       "loc": "17:98:11",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "أَءِنَّا",
       "variants": [
         {
-          "text": "أَءِنَّا",
+          "text": "أَاءِنَّا",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1298,7 +1294,6 @@
           "text": "ٱلْـَٔاخِرَةِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ibdal"
           ]
         }

@@ -2790,8 +2790,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -2800,8 +2800,8 @@
               "text": "عَلَيْهِمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -3225,7 +3225,7 @@
       "kufi_ayahs": [
         23
       ],
-      "text_uthmani": "وَلَا تَنفَعُ ٱلشَّفَـٰعَةُ عِندَهُۥٓ إِلَّا لِمَنْ أَذِنَ لَهُۥ ۚ حَتَّىٰٓ إِذَا فُزِّعَ عَن قُلُوبِهِمْ قَالُوا۟ مَاذَا قَالَ رَبُّكُمْ ۖ قَالُوا۟ ٱلْحَقَّ ۖ وَهُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
+      "text_uthmani": "وَلَا تَنفَعُ ٱلشَّفَـٰعَةُ عِندَهُۥٓ إِلَّا لِمَنْ أُذِنَ لَهُۥ ۚ حَتَّىٰٓ إِذَا فُزِّعَ عَن قُلُوبِهِمْ قَالُوا۟ مَاذَا قَالَ رَبُّكُمْ ۖ قَالُوا۟ ٱلْحَقَّ ۖ وَهُوَ ٱلْعَلِىُّ ٱلْكَبِيرُ",
       "words": [
         {
           "w": 1,
@@ -3287,9 +3287,19 @@
         {
           "w": 7,
           "loc": "34:23:7",
-          "text": "أَذِنَ",
+          "text": "أُذِنَ",
           "imlaei_base": "أذن",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أُذِنَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 8,
@@ -5410,16 +5420,16 @@
           "imlaei_base": "أهؤلاء",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "أَهَـٰٓؤُلَآءِ",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -5711,8 +5721,8 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ],
           "variants": [
             {
@@ -5721,8 +5731,8 @@
               "text": "عَلَيهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "ha_damir_damm"
+                "ha_damir_damm",
+                "sakt"
               ],
               "status": "draft"
             }
@@ -5927,8 +5937,8 @@
           "imlaei_base": "جاءهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
-            "imalah"
+            "imalah",
+            "sakt"
           ],
           "variants": [
             {
@@ -5937,8 +5947,8 @@
               "text": "جَآءَهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
-                "imalah"
+                "imalah",
+                "sakt"
               ],
               "status": "draft"
             }

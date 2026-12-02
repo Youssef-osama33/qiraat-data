@@ -127,29 +127,14 @@
       "kufi_ayahs": [
         6
       ],
-      "text_uthmani": "عُذْرًا أَوْ نُذْرًا",
+      "text_uthmani": "عُذْرًا أَوْ نُذُرًا",
       "words": [
         {
           "w": 1,
           "loc": "77:6:1",
           "text": "عُذْرًا",
           "imlaei_base": "عذرا",
-          "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "عُذْرًا",
-              "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 2,
@@ -161,9 +146,19 @@
         {
           "w": 3,
           "loc": "77:6:3",
-          "text": "نُذْرًا",
+          "text": "نُذُرًا",
           "imlaei_base": "نذرا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نُذُرًا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },
@@ -1241,8 +1236,7 @@
           "imlaei_base": "يؤذن",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -1251,8 +1245,7 @@
               "text": "يُوذَنُ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }
@@ -1265,8 +1258,7 @@
           "imlaei_base": "لهم",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -1275,8 +1267,7 @@
               "text": "لَهُمُ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }

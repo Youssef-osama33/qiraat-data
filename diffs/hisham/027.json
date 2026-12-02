@@ -71,20 +71,20 @@
     {
       "loc": "27:13:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَتْهُمْ",
       "variants": [
         {
           "text": "جَآءَتْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -390,22 +390,20 @@
       "reviewer_notes": "(مُهْلَكَ) بضم الميم وفتح اللام"
     },
     {
-      "loc": "27:51:5",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "مَكْرِهِمْ",
+      "loc": "27:51:6",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَنَّا",
       "variants": [
         {
-          "text": "مَكْرِهِمْ",
+          "text": "إِنَّا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -695,14 +693,13 @@
           "text": "فَزَعِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",

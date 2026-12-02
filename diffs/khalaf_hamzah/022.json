@@ -27,22 +27,20 @@
       "reviewer_notes": "إظهار التاء مكسورة وقصر اللين المهموز مع السكت على الياء الساكنة قبل الهمز"
     },
     {
-      "loc": "22:2:14",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "ٱلنَّاسَ",
+      "loc": "22:2:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "سُكَـٰرَىٰ",
       "variants": [
         {
-          "text": "ٱلنَّاسَ",
+          "text": "سَكْرَى",
           "condition": "always",
-          "usul_tags": [
-            "imalah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -50,21 +48,19 @@
     },
     {
       "loc": "22:2:18",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "بِسُكَـٰرَىٰ",
       "variants": [
         {
-          "text": "بِسُكَـٰرَىٰ",
+          "text": "بِسَكْرَى",
           "condition": "always",
-          "usul_tags": [
-            "imalah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -641,8 +637,8 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "ha_damir_damm"
+            "ha_damir_damm",
+            "sakt"
           ]
         }
       ],

@@ -144,7 +144,6 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "idkhal",
             "meem_jam_silah"
@@ -959,7 +958,6 @@
           "text": "ءاتيناكمُ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr",
             "ya_idafah_fath"
           ]
@@ -967,7 +965,7 @@
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 22,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1200,8 +1198,7 @@
           "text": "ٱلْأَنۢبِيَآءَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "naql"
+            "sakt"
           ]
         }
       ],
@@ -1453,21 +1450,19 @@
     },
     {
       "loc": "3:133:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "وَسَارِعُوٓا۟",
       "variants": [
         {
-          "text": "وَسَارِعُوٓا۟",
+          "text": "سارعوا",
           "condition": "always",
-          "usul_tags": [
-            "imalah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 43,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1700,7 +1695,6 @@
           "usul_tags": [
             "idgham_mutaqaribayn",
             "sakt",
-            "naql",
             "ya_idafah_fath"
           ]
         }
@@ -1899,7 +1893,6 @@
           "text": "ٱلْأَنۢبِيَآءَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }

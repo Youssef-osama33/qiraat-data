@@ -235,7 +235,7 @@
       "kufi_ayahs": [
         4
       ],
-      "text_uthmani": "إِنَّآ أَعْتَدْنَا لِلْكَـٰفِرِينَ سَلَـٰسِلَا۟ وَأَغْلَـٰلًا وَسَعِيرًا",
+      "text_uthmani": "إِنَّآ أَعْتَدْنَا لِلْكَـٰفِرِينَ سَلاَسِلاً وَأَغْلاَلاً وَسَعِيرًا",
       "words": [
         {
           "w": 1,
@@ -276,21 +276,16 @@
         {
           "w": 4,
           "loc": "76:4:4",
-          "text": "سَلَـٰسِلَا۟",
+          "text": "سَلاَسِلاً",
           "imlaei_base": "سلاسل",
           "diff_applied": true,
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "سَلَـٰسِلَا۟",
+              "category": "farsh",
+              "op": "replace",
+              "text": "سَلاَسِلاً",
               "condition": "always",
-              "usul_tags": [
-                "idgham_mutaqaribayn"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -298,9 +293,19 @@
         {
           "w": 5,
           "loc": "76:4:5",
-          "text": "وَأَغْلَـٰلًا",
+          "text": "وَأَغْلاَلاً",
           "imlaei_base": "وأغلالا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَأَغْلاَلاً",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 6,

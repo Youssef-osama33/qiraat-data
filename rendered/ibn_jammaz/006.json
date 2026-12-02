@@ -8475,18 +8475,13 @@
           "text": "يُنَجِّيكمُ",
           "imlaei_base": "ينجيكم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "يُنَجِّيكمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -20222,7 +20217,7 @@
       "kufi_ayahs": [
         143
       ],
-      "text_uthmani": "ثَمَـٰنِيَةَ أَزْوَٰجٍۢ ۖ مِّنَ ٱلضَّأْنِ ٱثْنَيْنِ وَمِنَ ٱلْمَعْزِ ٱثْنَيْنِ ۗ قُلْ ءَآلذَّكَرَيْنِ حَرَّمَ أَمِ ٱلْأُنثَيَيْنِ أَمَّا ٱشْتَمَلَتْ عَلَيْهِ أَرْحَامُ ٱلْأُنثَيَيْنِ ۖ نَبِّـُٔونِى بِعِلْمٍ إِن كُنتُمْ صَـٰدِقِينَ",
+      "text_uthmani": "ثَمَـٰنِيَةَ أَزْوَٰجٍۢ ۖ مِّنَ ٱلضَّأْنِ ٱثْنَيْنِ وَمِنَ ٱلْمَعْزِ ٱثْنَيْنِ ۗ قُلْ ءَآلذَّكَرَيْنِ حَرَّمَ أَمِ ٱلْأُنثَيَيْنِ أَمَّا ٱشْتَمَلَتْ عَلَيْهِ أَرْحَامُ ٱلْأُنثَيَيْنِ ۖ نَبُّونى بِعِلْمٍ إِن كُنتُمْ صَـٰدِقِينَ",
       "words": [
         {
           "w": 1,
@@ -20348,29 +20343,24 @@
           "loc": "6:143:18",
           "text": "ٱلْأُنثَيَيْنِ ۖ",
           "imlaei_base": "الأنثيين",
-          "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ٱلْأُنثَيَيْنِ ۖ",
-              "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 19,
           "loc": "6:143:19",
-          "text": "نَبِّـُٔونِى",
+          "text": "نَبُّونى",
           "imlaei_base": "نبئوني",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَبُّونى",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 20,
@@ -20830,16 +20820,16 @@
           "imlaei_base": "ميتة",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "مَيْتَةً",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }

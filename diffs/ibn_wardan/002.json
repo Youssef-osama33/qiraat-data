@@ -7,14 +7,14 @@
     {
       "loc": "2:1:1",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "الٓمٓ",
       "variants": [
         {
           "text": "الٓمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
@@ -59,14 +59,13 @@
           "condition": "always",
           "usul_tags": [
             "tashil",
-            "idkhal",
-            "meem_jam_silah"
+            "idkhal"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 23,
         "bayt_text": ""
       },
       "status": "draft",
@@ -141,20 +140,20 @@
     {
       "loc": "2:13:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "قِيلَ",
       "variants": [
         {
           "text": "قِيلَ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1071,8 +1070,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
-            "naql",
             "meem_jam_silah"
           ]
         }
@@ -1282,20 +1279,20 @@
     {
       "loc": "2:91:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "قِيلَ",
       "variants": [
         {
           "text": "قِيلَ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1724,7 +1721,6 @@
           "text": "ءآاْنتمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "meem_jam_silah"
           ]
@@ -2883,7 +2879,6 @@
           "text": "أَوْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ibdal",
             "meem_jam_silah"
           ]
@@ -3524,7 +3519,6 @@
           "text": "برُبوةٍ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }

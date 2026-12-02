@@ -300,7 +300,6 @@
           "text": "وَٱلْأَبْصَـٰرِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah",
             "naql"
           ]
@@ -346,9 +345,7 @@
           "text": "ٱلْأَخْيَارِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah",
-            "naql"
+            "imalah"
           ]
         }
       ],
@@ -392,7 +389,6 @@
           "text": "ٱلْأَخْيَارِ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah",
             "naql"
           ]
@@ -475,20 +471,18 @@
     {
       "loc": "38:63:1",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَتَّخَذْنَـٰهُمْ",
       "variants": [
         {
           "text": "اتَّخَذْنَاهُمْ",
           "condition": "always",
-          "usul_tags": [
-            "meem_jam_silah"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -497,21 +491,18 @@
     {
       "loc": "38:63:2",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "سِخْرِيًّا",
       "variants": [
         {
           "text": "سُخْرِيًّا",
           "condition": "always",
-          "usul_tags": [
-            "sakt",
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

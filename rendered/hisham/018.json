@@ -91,16 +91,16 @@
           "imlaei_base": "عوجا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "عِوَجَاۜ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -6008,8 +6008,7 @@
           "imlaei_base": "بل",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -6018,8 +6017,7 @@
               "text": "بَلْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -10270,7 +10268,7 @@
       "kufi_ayahs": [
         86
       ],
-      "text_uthmani": "حَتَّىٰٓ إِذَا بَلَغَ مَغْرِبَ ٱلشَّمْسِ وَجَدَهَا تَغْرُبُ فِى عَيْنٍ حَمِئَةٍۢ وَوَجَدَ عِندَهَا قَوْمًا ۗ قُلْنَا يَـٰذَا ٱلْقَرْنَيْنِ إِمَّآ أَن تُعَذِّبَ وَإِمَّآ أَن تَتَّخِذَ فِيهِمْ حُسْنًا",
+      "text_uthmani": "حَتَّىٰٓ إِذَا بَلَغَ مَغْرِبَ ٱلشَّمْسِ وَجَدَهَا تَغْرُبُ فِى عَيْنٍ حَامِيَةٍ وَوَجَدَ عِندَهَا قَوْمًا ۗ قُلْنَا يَـٰذَا ٱلْقَرْنَيْنِ إِمَّآ أَن تُعَذِّبَ وَإِمَّآ أَن تَتَّخِذَ فِيهِمْ حُسْنًا",
       "words": [
         {
           "w": 1,
@@ -10338,21 +10336,16 @@
         {
           "w": 10,
           "loc": "18:86:10",
-          "text": "حَمِئَةٍۢ",
+          "text": "حَامِيَةٍ",
           "imlaei_base": "حمئة",
           "diff_applied": true,
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "حَمِئَةٍۢ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "حَامِيَةٍ",
               "condition": "always",
-              "usul_tags": [
-                "idgham_mutaqaribayn"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -12308,7 +12301,6 @@
           "imlaei_base": "هزوا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql"
           ],
           "variants": [
@@ -12318,7 +12310,6 @@
               "text": "هُزُؤًا",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql"
               ],
               "status": "draft"

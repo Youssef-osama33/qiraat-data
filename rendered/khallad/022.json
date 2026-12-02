@@ -84,7 +84,7 @@
       "kufi_ayahs": [
         2
       ],
-      "text_uthmani": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سُكَـٰرَىٰ وَمَا هُم بِسُكَـٰرَىٰ وَلَـٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
+      "text_uthmani": "يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ عَمَّآ أَرْضَعَتْ وَتَضَعُ كُلُّ ذَاتِ حَمْلٍ حَمْلَهَا وَتَرَى ٱلنَّاسَ سَكْرَى وَمَا هُم بِسَكْرَى وَلَـٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٌ",
       "words": [
         {
           "w": 1,
@@ -182,29 +182,24 @@
           "loc": "22:2:14",
           "text": "ٱلنَّاسَ",
           "imlaei_base": "الناس",
-          "diff_applied": true,
-          "usul_tags": [
-            "imalah"
-          ],
-          "variants": [
-            {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "ٱلنَّاسَ",
-              "condition": "always",
-              "usul_tags": [
-                "imalah"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 15,
           "loc": "22:2:15",
-          "text": "سُكَـٰرَىٰ",
+          "text": "سَكْرَى",
           "imlaei_base": "سكارى",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سَكْرَى",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 16,
@@ -223,21 +218,16 @@
         {
           "w": 18,
           "loc": "22:2:18",
-          "text": "بِسُكَـٰرَىٰ",
+          "text": "بِسَكْرَى",
           "imlaei_base": "بسكارى",
           "diff_applied": true,
-          "usul_tags": [
-            "imalah"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "بِسُكَـٰرَىٰ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِسَكْرَى",
               "condition": "always",
-              "usul_tags": [
-                "imalah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -8853,7 +8843,6 @@
           "imlaei_base": "عليهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ],
           "variants": [
@@ -8863,7 +8852,6 @@
               "text": "عَلَيْهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ha_damir_damm"
               ],
               "status": "draft"

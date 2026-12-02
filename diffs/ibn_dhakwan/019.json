@@ -15,7 +15,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "imalah"
           ]
         }
@@ -199,20 +198,20 @@
     {
       "loc": "19:24:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مِن",
       "variants": [
         {
           "text": "مِن",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -269,7 +268,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "madd_munfasil_qasr",
             "ya_idafah_fath"
           ]

@@ -45,7 +45,7 @@
       "kufi_ayahs": [
         2
       ],
-      "text_uthmani": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ",
+      "text_uthmani": "ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآءَ",
       "words": [
         {
           "w": 1,
@@ -78,21 +78,16 @@
         {
           "w": 5,
           "loc": "19:2:5",
-          "text": "زَكَرِيَّآ",
+          "text": "زَكَرِيَّآءَ",
           "imlaei_base": "زكريا",
           "diff_applied": true,
-          "usul_tags": [
-            "tashil"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "زَكَرِيَّآ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "زَكَرِيَّآءَ",
               "condition": "always",
-              "usul_tags": [
-                "tashil"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -1912,7 +1907,6 @@
           "imlaei_base": "من",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah",
             "madd_munfasil_qasr"
           ],
           "variants": [
@@ -1922,7 +1916,6 @@
               "text": "مِن",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah",
                 "madd_munfasil_qasr"
               ],
               "status": "draft"
@@ -2260,7 +2253,6 @@
           "imlaei_base": "جئت",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "ibdal"
           ],
           "variants": [
@@ -2270,7 +2262,6 @@
               "text": "جِيتِ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "ibdal"
               ],
               "status": "draft"
@@ -3518,7 +3509,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "madd_munfasil_qasr",
             "ya_idafah_fath"
           ],
@@ -3530,7 +3520,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "madd_munfasil_qasr",
                 "ya_idafah_fath"
               ],
@@ -5002,18 +4991,13 @@
           "text": "عَلَيْهِمُ",
           "imlaei_base": "عليهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "عَلَيْهِمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -7562,8 +7546,7 @@
           "imlaei_base": "جئتم",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -7572,8 +7555,7 @@
               "text": "جِيتُمُ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }

@@ -91,23 +91,22 @@
       "reviewer_notes": "اظهار الثاء مضمومة وصلة الميم"
     },
     {
-      "loc": "65:6:6",
-      "op": "replace",
+      "loc": "65:6:5",
+      "op": "feature_only",
       "category": "usul",
-      "base_text": "وُجْدِكُمْ",
+      "base_text": "مِّن",
       "variants": [
         {
-          "text": "وُجْدِكُمُ",
+          "text": "مِّن",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "meem_jam_silah"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": 38,
         "bayt_text": ""
       },
       "status": "draft",
@@ -115,22 +114,59 @@
     },
     {
       "loc": "65:7:24",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "عُسْرٍۢ",
       "variants": [
         {
-          "text": "عُسْرٍۢ",
+          "text": "عُسُرٍ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn",
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُسُرٍ يُسُرًا وَكَآئِن) بضم السين في الكلمتين وبإدغام التنوين في الواو والياء بغنة وبألف تمد حركتين أو ثلاث بعد الكاف وبعدها همزة مكسورة مسهلة ثم نون ساكنة (وَكَآئِن)"
+    },
+    {
+      "loc": "65:7:25",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُسْرًا",
+      "variants": [
+        {
+          "text": "يُسُرًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عُسُرٍ يُسُرًا وَكَآئِن) بضم السين في الكلمتين وبإدغام التنوين في الواو والياء بغنة وبألف تمد حركتين أو ثلاث بعد الكاف وبعدها همزة مكسورة مسهلة ثم نون ساكنة (وَكَآئِن)"
+    },
+    {
+      "loc": "65:8:1",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "وَكَأَيِّن",
+      "variants": [
+        {
+          "text": "وَكَآئِن",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -179,22 +215,20 @@
       "reviewer_notes": "(مُبَيَّنَاتٍ) بفتح الياء"
     },
     {
-      "loc": "65:11:20",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "صَـٰلِحًا",
+      "loc": "65:11:21",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "يُدْخِلْهُ",
       "variants": [
         {
-          "text": "صَـٰلِحًا",
+          "text": "نُدْخِلْهُ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 38,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

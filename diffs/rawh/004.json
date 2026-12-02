@@ -56,7 +56,6 @@
           "text": "إليهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -285,16 +284,34 @@
     },
     {
       "loc": "4:33:9",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "عَقَدَتْ",
       "variants": [
         {
-          "text": "عَقَدَتْ",
+          "text": "عاقَدَتْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "durrah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(عاقَدَتْ أيمانُكمْ) بألف بعد العين وإسكان التاء دون سكت وتحقيق الهمزة وإسكان الميم"
+    },
+    {
+      "loc": "4:33:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَيْمَـٰنُكُمْ",
+      "variants": [
+        {
+          "text": "أيمانُكمْ",
+          "condition": "always",
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -438,22 +455,22 @@
       "reviewer_notes": "(بهِمِ) بكسر الهاء والميم"
     },
     {
-      "loc": "4:43:27",
+      "loc": "4:43:28",
       "op": "feature_only",
-      "category": "usul",
-      "base_text": "جَآءَ",
+      "category": "farsh",
+      "base_text": "أَحَدٌ",
       "variants": [
         {
-          "text": "جَآءَ",
+          "text": "أَحَدٌ",
           "condition": "always",
           "usul_tags": [
-            "imalah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 43,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -513,7 +530,6 @@
           "text": "أيديهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql",
             "ha_damir_damm"
           ]
@@ -581,7 +597,6 @@
           "text": "عليهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -725,21 +740,20 @@
     {
       "loc": "4:83:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَهُمْ",
       "variants": [
         {
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -748,20 +762,20 @@
     {
       "loc": "4:90:10",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءُوكُمْ",
       "variants": [
         {
           "text": "جَآءُوكُمْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -770,14 +784,14 @@
     {
       "loc": "4:90:11",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "حَصِرَتْ",
       "variants": [
         {
           "text": "حَصِرَتْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
@@ -1171,7 +1185,6 @@
           "text": "نؤتيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1298,7 +1311,6 @@
           "text": "ٱلْأَنۢبِيَآءَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
@@ -1385,7 +1397,6 @@
           "text": "سَنُؤْتِيهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1430,7 +1441,6 @@
           "text": "فيوفيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1476,7 +1486,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "ha_damir_damm"
           ]
         }

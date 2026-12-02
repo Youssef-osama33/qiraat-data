@@ -14,7 +14,6 @@
           "text": "الٓر ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -246,14 +245,14 @@
     {
       "loc": "15:59:5",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "لَمُنَجُّوهُمْ",
       "variants": [
         {
           "text": "لَمُنَجُّوهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
@@ -355,16 +354,14 @@
     },
     {
       "loc": "15:82:5",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "بُيُوتًا",
       "variants": [
         {
-          "text": "بُيُوتًا",
+          "text": "بِيُوتًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
@@ -400,14 +397,14 @@
     {
       "loc": "15:94:1",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "فَٱصْدَعْ",
       "variants": [
         {
           "text": "فَٱصْدَعْ",
           "condition": "always",
           "usul_tags": [
-            "ishmam_sad_zay"
+            "farsh"
           ]
         }
       ],

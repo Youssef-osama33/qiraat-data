@@ -14,7 +14,6 @@
           "text": "الٓر ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -288,20 +287,20 @@
     {
       "loc": "15:59:5",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "لَمُنَجُّوهُمْ",
       "variants": [
         {
           "text": "لَمُنَجُّوهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -419,21 +418,19 @@
     },
     {
       "loc": "15:82:5",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "بُيُوتًا",
       "variants": [
         {
-          "text": "بُيُوتًا",
+          "text": "بِيُوتًا",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

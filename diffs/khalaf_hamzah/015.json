@@ -14,7 +14,6 @@
           "text": "الٓر ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -333,6 +332,28 @@
     {
       "loc": "15:59:5",
       "op": "feature_only",
+      "category": "farsh",
+      "base_text": "لَمُنَجُّوهُمْ",
+      "variants": [
+        {
+          "text": "لَمُنَجُّوهُمْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(لَمُنْجُوهُمْ) بإسكان النون وإخفائها وتخفيف الجيم وإسكان الميم دون سكت عليها"
+    },
+    {
+      "loc": "15:59:5",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "لَمُنَجُّوهُمْ",
       "variants": [
@@ -350,7 +371,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(لَمُنْجُوهُمْ) بإسكان النون وإخفائها وتخفيف الجيم وإسكان الميم دون سكت عليها | (لَمُنْجُوهُمْ) بإسكان النون وإخفائها وتخفيف الجيم وإسكان الميم مع السكت عليها"
+      "reviewer_notes": "(لَمُنْجُوهُمْ) بإسكان النون وإخفائها وتخفيف الجيم وإسكان الميم مع السكت عليها"
     },
     {
       "loc": "15:60:3",
@@ -482,7 +503,27 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(بِيُوتًا ءَامِنِينَ) بكسر الباء والسكت على الساكن قبل الهمزة وقصر البدل | (بِيُوتًا ءَامِنِينَ) بكسر الباء وتحقيق الهمز دون سكت قبلها وقصر البدل"
+      "reviewer_notes": "(بِيُوتًا ءَامِنِينَ) بكسر الباء والسكت على الساكن قبل الهمزة وقصر البدل"
+    },
+    {
+      "loc": "15:82:5",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "بُيُوتًا",
+      "variants": [
+        {
+          "text": "بِيُوتًا",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "(بِيُوتًا ءَامِنِينَ) بكسر الباء وتحقيق الهمز دون سكت قبلها وقصر البدل"
     },
     {
       "loc": "15:88:12",

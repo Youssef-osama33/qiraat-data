@@ -22,7 +22,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -33,7 +32,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -1548,7 +1546,6 @@
           "imlaei_base": "قالت",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah",
             "naql"
           ],
@@ -1559,7 +1556,6 @@
               "text": "قَالَتْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah",
                 "naql"
               ],
@@ -1928,16 +1924,16 @@
           "imlaei_base": "من",
           "diff_applied": true,
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "مِن",
               "condition": "always",
               "usul_tags": [
-                "meem_jam_silah"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -2282,8 +2278,7 @@
           "imlaei_base": "لقد",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -2292,8 +2287,7 @@
               "text": "لَقَدْ",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -3552,7 +3546,6 @@
           "diff_applied": true,
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "madd_munfasil_qasr"
           ],
           "variants": [
@@ -3563,7 +3556,6 @@
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn",
-                "sakt",
                 "madd_munfasil_qasr"
               ],
               "status": "draft"
@@ -6772,8 +6764,7 @@
           "imlaei_base": "مالا",
           "diff_applied": true,
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ],
           "variants": [
             {
@@ -6782,8 +6773,7 @@
               "text": "مَالًا",
               "condition": "always",
               "usul_tags": [
-                "idgham_mutaqaribayn",
-                "sakt"
+                "idgham_mutaqaribayn"
               ],
               "status": "draft"
             }
@@ -7666,20 +7656,13 @@
           "text": "وُلْداً",
           "imlaei_base": "ولدا",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt",
-            "naql"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "وُلْداً",
               "condition": "always",
-              "usul_tags": [
-                "sakt",
-                "naql"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

@@ -21,7 +21,6 @@
           "imlaei_base": "الر",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "imalah"
           ],
           "variants": [
@@ -31,7 +30,6 @@
               "text": "الٓر ۚ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "imalah"
               ],
               "status": "draft"
@@ -3645,16 +3643,16 @@
           "imlaei_base": "لمنجوهم",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "لَمُنَجُّوهُمْ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -4793,7 +4791,7 @@
       "kufi_ayahs": [
         82
       ],
-      "text_uthmani": "وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بُيُوتًا ءَامِنِينَ",
+      "text_uthmani": "وَكَانُوا۟ يَنْحِتُونَ مِنَ ٱلْجِبَالِ بِيُوتًا ءَامِنِينَ",
       "words": [
         {
           "w": 1,
@@ -4826,21 +4824,16 @@
         {
           "w": 5,
           "loc": "15:82:5",
-          "text": "بُيُوتًا",
+          "text": "بِيُوتًا",
           "imlaei_base": "بيوتا",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "بُيُوتًا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "بِيُوتًا",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -5465,16 +5458,16 @@
           "imlaei_base": "فاصدع",
           "diff_applied": true,
           "usul_tags": [
-            "ishmam_sad_zay"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "فَٱصْدَعْ",
               "condition": "always",
               "usul_tags": [
-                "ishmam_sad_zay"
+                "farsh"
               ],
               "status": "draft"
             }

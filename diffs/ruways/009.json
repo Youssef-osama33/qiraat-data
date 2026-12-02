@@ -50,16 +50,15 @@
     },
     {
       "loc": "9:12:11",
-      "op": "replace",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "أَئِمَّةَ",
       "variants": [
         {
-          "text": "أَئمَّةَ",
+          "text": "أَئِمَّةَ",
           "condition": "always",
           "usul_tags": [
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -922,7 +921,6 @@
           "text": "عَلَيْهِمْ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1047,7 +1045,6 @@
           "text": "عَلَيْهِمْ ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1112,7 +1109,6 @@
           "text": "عَلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }

@@ -15,7 +15,6 @@
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn",
-            "sakt",
             "imalah"
           ]
         }
@@ -166,7 +165,6 @@
           "text": "إِلَيْهِمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -211,7 +209,6 @@
           "text": "قَالَتْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah",
             "naql"
           ]
@@ -228,20 +225,20 @@
     {
       "loc": "19:24:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "مِن",
       "variants": [
         {
           "text": "مِن",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -521,7 +518,6 @@
           "text": "عَلَيهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -608,7 +604,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -631,8 +626,7 @@
           "text": "مَالًا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -676,7 +670,6 @@
           "text": "عَلَيْهِمْ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -776,21 +769,18 @@
     {
       "loc": "19:92:6",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَلَدًا",
       "variants": [
         {
           "text": "وُلْداً",
           "condition": "always",
-          "usul_tags": [
-            "sakt",
-            "naql"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

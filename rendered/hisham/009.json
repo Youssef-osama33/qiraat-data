@@ -15648,43 +15648,48 @@
       "kufi_ayahs": [
         109
       ],
-      "text_uthmani": "أَفَمَنْ أَسَّسَ بُنْيَـٰنَهُۥ عَلَىٰ تَقْوَىٰ مِنَ ٱللَّهِ وَرِضْوَٰنٍ خَيْرٌ أَم مَّنْ أَسَّسَ بُنْيَـٰنَهُۥ عَلَىٰ شَفَا جُرْفٍ هَارٍۢ فَٱنْهَارَ بِهِۦ فِى نَارِ جَهَنَّمَ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّـٰلِمِينَ",
+      "text_uthmani": "أَفَمَنْ أُسِّسَ بُنْيَانُهُ عَلَىٰ تَقْوَىٰ مِنَ ٱللَّهِ وَرِضْوَٰنٍ خَيْرٌ أَم مَّنْ أُسِّسَ بُنْيَانُهُ عَلَىٰ شَفَا جُرْفٍ هَارٍۢ فَٱنْهَارَ بِهِۦ فِى نَارِ جَهَنَّمَ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلظَّـٰلِمِينَ",
       "words": [
         {
           "w": 1,
           "loc": "9:109:1",
           "text": "أَفَمَنْ",
           "imlaei_base": "أفمن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "9:109:2",
+          "text": "أُسِّسَ",
+          "imlaei_base": "أسس",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "أَفَمَنْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أُسِّسَ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
         },
         {
-          "w": 2,
-          "loc": "9:109:2",
-          "text": "أَسَّسَ",
-          "imlaei_base": "أسس",
-          "diff_applied": false
-        },
-        {
           "w": 3,
           "loc": "9:109:3",
-          "text": "بُنْيَـٰنَهُۥ",
+          "text": "بُنْيَانُهُ",
           "imlaei_base": "بنيانه",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بُنْيَانُهُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 4,
@@ -15740,36 +15745,41 @@
           "loc": "9:109:11",
           "text": "مَّنْ",
           "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "9:109:12",
+          "text": "أُسِّسَ",
+          "imlaei_base": "أسس",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "مَّنْ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "أُسِّسَ",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
         },
         {
-          "w": 12,
-          "loc": "9:109:12",
-          "text": "أَسَّسَ",
-          "imlaei_base": "أسس",
-          "diff_applied": false
-        },
-        {
           "w": 13,
           "loc": "9:109:13",
-          "text": "بُنْيَـٰنَهُۥ",
+          "text": "بُنْيَانُهُ",
           "imlaei_base": "بنيانه",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "بُنْيَانُهُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         },
         {
           "w": 14,

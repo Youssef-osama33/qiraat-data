@@ -127,26 +127,21 @@
       "kufi_ayahs": [
         6
       ],
-      "text_uthmani": "عُذْرًا أَوْ نُذْرًا",
+      "text_uthmani": "عُذُرًا أَوْ نُذُرًا",
       "words": [
         {
           "w": 1,
           "loc": "77:6:1",
-          "text": "عُذْرًا",
+          "text": "عُذُرًا",
           "imlaei_base": "عذرا",
           "diff_applied": true,
-          "usul_tags": [
-            "sakt"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "عُذْرًا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "عُذُرًا",
               "condition": "always",
-              "usul_tags": [
-                "sakt"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -161,9 +156,19 @@
         {
           "w": 3,
           "loc": "77:6:3",
-          "text": "نُذْرًا",
+          "text": "نُذُرًا",
           "imlaei_base": "نذرا",
-          "diff_applied": false
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نُذُرًا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
         }
       ]
     },

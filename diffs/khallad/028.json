@@ -7,21 +7,20 @@
     {
       "loc": "28:1:1",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "طسٓمٓ",
       "variants": [
         {
           "text": "طسٓمٓ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "imalah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -119,8 +118,7 @@
           "text": "عَدُوًّا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -613,22 +611,20 @@
       "reviewer_notes": "بإمالة الألف ومدها 6 حركات"
     },
     {
-      "loc": "28:37:10",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "وَمَن",
+      "loc": "28:37:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَكُونُ",
       "variants": [
         {
-          "text": "وَمَن",
+          "text": "يَكُونُ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -732,7 +728,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -799,7 +794,6 @@
           "text": "ءَامِنًا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "imalah",
             "madd_munfasil_qasr"
           ]
@@ -863,7 +857,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -930,14 +923,13 @@
           "text": "بِضِيَآءٍ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",

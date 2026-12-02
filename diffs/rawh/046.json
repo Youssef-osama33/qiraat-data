@@ -14,7 +14,6 @@
           "text": "عَلَيْهِمُ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -322,20 +321,18 @@
     {
       "loc": "46:20:7",
       "op": "replace",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "أَذْهَبْتُمْ",
       "variants": [
         {
           "text": "ءَأَذْهَبْتُمُ",
           "condition": "always",
-          "usul_tags": [
-            "idkhal"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

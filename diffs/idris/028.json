@@ -14,9 +14,7 @@
           "text": "طسٓمٓ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt",
-            "imalah"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -120,8 +118,7 @@
           "text": "عَدُوًّا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -592,22 +589,20 @@
       "reviewer_notes": "بإمالة الألف ومدها 4 حركات"
     },
     {
-      "loc": "28:37:10",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "وَمَن",
+      "loc": "28:37:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَكُونُ",
       "variants": [
         {
-          "text": "وَمَن",
+          "text": "يَكُونُ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 38,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -733,7 +728,6 @@
           "text": "ءَامِنًا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "imalah",
             "madd_munfasil_qasr"
           ]
@@ -823,7 +817,6 @@
           "text": "بِضِيَآءٍ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }

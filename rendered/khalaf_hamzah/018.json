@@ -91,16 +91,16 @@
           "imlaei_base": "عوجا",
           "diff_applied": true,
           "usul_tags": [
-            "sakt"
+            "farsh"
           ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "feature_only",
               "text": "عِوَجَاۜ",
               "condition": "always",
               "usul_tags": [
-                "sakt"
+                "farsh"
               ],
               "status": "draft"
             }
@@ -10395,7 +10395,7 @@
       "kufi_ayahs": [
         86
       ],
-      "text_uthmani": "حَتَّىٰٓ إِذَا بَلَغَ مَغْرِبَ ٱلشَّمْسِ وَجَدَهَا تَغْرُبُ فِى عَيْنٍ حَمِئَةٍۢ وَوَجَدَ عِندَهَا قَوْمًا ۗ قُلْنَا يَـٰذَا ٱلْقَرْنَيْنِ إِمَّآ أَن تُعَذِّبَ وَإِمَّآ أَن تَتَّخِذَ فِيهِمْ حُسْنًا",
+      "text_uthmani": "حَتَّىٰٓ إِذَا بَلَغَ مَغْرِبَ ٱلشَّمْسِ وَجَدَهَا تَغْرُبُ فِى عَيْنٍ حَامِيَةٍ وَوَجَدَ عِندَهَا قَوْمًا ۗ قُلْنَا يَـٰذَا ٱلْقَرْنَيْنِ إِمَّآ أَن تُعَذِّبَ وَإِمَّآ أَن تَتَّخِذَ فِيهِمْ حُسْنًا",
       "words": [
         {
           "w": 1,
@@ -10463,21 +10463,16 @@
         {
           "w": 10,
           "loc": "18:86:10",
-          "text": "حَمِئَةٍۢ",
+          "text": "حَامِيَةٍ",
           "imlaei_base": "حمئة",
           "diff_applied": true,
-          "usul_tags": [
-            "idgham_bila_ghunnah"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "حَمِئَةٍۢ",
+              "category": "farsh",
+              "op": "replace",
+              "text": "حَامِيَةٍ",
               "condition": "always",
-              "usul_tags": [
-                "idgham_bila_ghunnah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -12393,7 +12388,7 @@
       "kufi_ayahs": [
         106
       ],
-      "text_uthmani": "ذَٰلِكَ جَزَآؤُهُمْ جَهَنَّمُ بِمَا كَفَرُوا۟ وَٱتَّخَذُوٓا۟ ءَايَـٰتِى وَرُسُلِى هُزُوًا",
+      "text_uthmani": "ذَٰلِكَ جَزَآؤُهُمْ جَهَنَّمُ بِمَا كَفَرُوا۟ وَٱتَّخَذُوٓا۟ ءَايَـٰتِى وَرُسُلِى هُزْؤًا",
       "words": [
         {
           "w": 1,
@@ -12454,7 +12449,7 @@
         {
           "w": 9,
           "loc": "18:106:9",
-          "text": "هُزُوًا",
+          "text": "هُزْؤًا",
           "imlaei_base": "هزوا",
           "diff_applied": true,
           "usul_tags": [
@@ -12469,6 +12464,14 @@
               "usul_tags": [
                 "sakt"
               ],
+              "status": "draft"
+            },
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "هُزْؤًا",
+              "condition": "always",
+              "usul_tags": [],
               "status": "draft"
             }
           ]

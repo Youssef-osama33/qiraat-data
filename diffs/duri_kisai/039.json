@@ -333,22 +333,20 @@
       "reviewer_notes": "(عِبَادَهُ) بكسر العين وفتح الباء وبعدها ألف"
     },
     {
-      "loc": "39:38:9",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "قُلْ",
+      "loc": "39:38:10",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَفَرَءَيْتُم",
       "variants": [
         {
-          "text": "قُلْ",
+          "text": "أَرَيْتُمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

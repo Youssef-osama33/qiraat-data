@@ -206,6 +206,28 @@
     {
       "loc": "67:28:3",
       "op": "feature_only",
+      "category": "farsh",
+      "base_text": "إِنْ",
+      "variants": [
+        {
+          "text": "إِنْ",
+          "condition": "always",
+          "usul_tags": [
+            "farsh"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "بالتحقيق دون سكت واسكان الياء ثم حذفها"
+    },
+    {
+      "loc": "67:28:3",
+      "op": "feature_only",
       "category": "usul",
       "base_text": "إِنْ",
       "variants": [
@@ -223,7 +245,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "بالتحقيق دون سكت واسكان الياء ثم حذفها | بالسكت واسكان الياء ثم حذفها"
+      "reviewer_notes": "بالسكت واسكان الياء ثم حذفها"
     },
     {
       "loc": "67:28:7",

@@ -416,21 +416,19 @@
     },
     {
       "loc": "20:71:2",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "ءَامَنتُمْ",
       "variants": [
         {
-          "text": "ءَامَنتُمْ",
+          "text": "ءَءَامَنتُمْ",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 182,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -503,20 +501,20 @@
     {
       "loc": "20:87:7",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "حُمِّلْنَآ",
       "variants": [
         {
           "text": "حُمِّلْنَآ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 110,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -596,8 +594,7 @@
           "text": "لَّبِثْتُمْ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -619,8 +616,7 @@
           "text": "لَّبِثْتُمْ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],

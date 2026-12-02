@@ -226,7 +226,7 @@
       "kufi_ayahs": [
         6
       ],
-      "text_uthmani": "إِنَّ نَاشِئَةَ ٱلَّيْلِ هِىَ أَشَدُّ وَطْـًٔا وَأَقْوَمُ قِيلًا",
+      "text_uthmani": "إِنَّ نَاشِئَةَ ٱلَّيْلِ هِىَ أَشَدُّ وِطَآءً وَأَقْوَمُ قِيلًا",
       "words": [
         {
           "w": 1,
@@ -266,21 +266,16 @@
         {
           "w": 6,
           "loc": "73:6:6",
-          "text": "وَطْـًٔا",
+          "text": "وِطَآءً",
           "imlaei_base": "وطئا",
           "diff_applied": true,
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ],
           "variants": [
             {
-              "category": "usul",
-              "op": "feature_only",
-              "text": "وَطْـًٔا",
+              "category": "farsh",
+              "op": "replace",
+              "text": "وِطَآءً",
               "condition": "always",
-              "usul_tags": [
-                "idgham_mutaqaribayn"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]

@@ -745,8 +745,7 @@
           "diff_applied": true,
           "usul_tags": [
             "tashil",
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -756,8 +755,7 @@
               "condition": "always",
               "usul_tags": [
                 "tashil",
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }
@@ -2914,18 +2912,13 @@
           "text": "عَلَيهِمُ",
           "imlaei_base": "عليهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "عَلَيهِمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -2936,18 +2929,13 @@
           "text": "أَلْسِنَتُهُمُ",
           "imlaei_base": "ألسنتهم",
           "diff_applied": true,
-          "usul_tags": [
-            "meem_jam_silah"
-          ],
           "variants": [
             {
-              "category": "usul",
+              "category": "farsh",
               "op": "replace",
               "text": "أَلْسِنَتُهُمُ",
               "condition": "always",
-              "usul_tags": [
-                "meem_jam_silah"
-              ],
+              "usul_tags": [],
               "status": "draft"
             }
           ]
@@ -3443,8 +3431,7 @@
           "imlaei_base": "يؤذن",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -3453,8 +3440,7 @@
               "text": "يُوذَنَ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }
@@ -3467,8 +3453,7 @@
           "imlaei_base": "لكم",
           "diff_applied": true,
           "usul_tags": [
-            "ibdal",
-            "meem_jam_silah"
+            "ibdal"
           ],
           "variants": [
             {
@@ -3477,8 +3462,7 @@
               "text": "لَكُمُ",
               "condition": "always",
               "usul_tags": [
-                "ibdal",
-                "meem_jam_silah"
+                "ibdal"
               ],
               "status": "draft"
             }
@@ -3748,7 +3732,6 @@
           "imlaei_base": "من",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql",
             "meem_jam_silah"
           ],
@@ -3759,7 +3742,6 @@
               "text": "مِنْ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql",
                 "meem_jam_silah"
               ],
@@ -4790,7 +4772,6 @@
           "imlaei_base": "البغاء",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "tashil"
           ],
           "variants": [
@@ -4800,7 +4781,6 @@
               "text": "ٱلْبِغَآءِ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "tashil"
               ],
               "status": "draft"
@@ -6677,7 +6657,6 @@
           "imlaei_base": "يذهب",
           "diff_applied": true,
           "usul_tags": [
-            "sakt",
             "naql",
             "ha_damir_damm",
             "ya_idafah_fath"
@@ -6689,7 +6668,6 @@
               "text": "يُذْهِبُ",
               "condition": "always",
               "usul_tags": [
-                "sakt",
                 "naql",
                 "ha_damir_damm",
                 "ya_idafah_fath"

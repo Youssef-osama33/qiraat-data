@@ -14,7 +14,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -28,18 +27,16 @@
       "reviewer_notes": "(عَلَيْهُمْ) بضم الهاء وإسكان الميم دون سكت عليها"
     },
     {
-      "loc": "2:6:7",
-      "op": "replace",
+      "loc": "2:6:6",
+      "op": "feature_only",
       "category": "usul",
-      "base_text": "أَمْ",
+      "base_text": "ءَأَنذَرْتَهُمْ",
       "variants": [
         {
-          "text": "أم",
+          "text": "ءَأَنذَرْتَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -105,7 +102,6 @@
           "text": "قِيلَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ishmam_kasrah_damm"
           ]
         }
@@ -577,20 +573,20 @@
     {
       "loc": "2:49:11",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَيَسْتَحْيُونَ",
       "variants": [
         {
           "text": "وَيَسْتَحْيُونَ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1042,9 +1038,7 @@
           "text": "بَغْيًا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt",
-            "naql"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -1088,7 +1082,6 @@
           "text": "قِيلَ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ishmam_kasrah_damm"
           ]
         }
@@ -1126,20 +1119,20 @@
     {
       "loc": "2:92:1",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "وَلَقَدْ",
       "variants": [
         {
           "text": "وَلَقَدْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1232,20 +1225,20 @@
     {
       "loc": "2:101:2",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "جَآءَهُمْ",
       "variants": [
         {
           "text": "جَآءَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -1477,7 +1470,6 @@
           "text": "عَلَيْهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1500,7 +1492,6 @@
           "text": "وَيُزَكِّيهِمْ ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -1545,33 +1536,7 @@
           "text": "قُلْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
-            "tashil",
-            "idkhal"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "durrah",
-        "bayt_number": 23,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(قُلْ ءَاْنتمُ أعلم) دون سكت على اللام وتحقيق الهمزة الأولى وتسهيل الثانية دون ادخال مع اسكان الميم دون السكت عليها"
-    },
-    {
-      "loc": "2:140:14",
-      "op": "replace",
-      "category": "usul",
-      "base_text": "ءَأَنتُمْ",
-      "variants": [
-        {
-          "text": "ءَاْنتمُ",
-          "condition": "always",
-          "usul_tags": [
-            "sakt",
-            "tashil",
-            "idkhal"
+            "tashil"
           ]
         }
       ],
@@ -2468,20 +2433,20 @@
     {
       "loc": "2:222:27",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "ٱلْمُتَطَهِّرِينَ",
       "variants": [
         {
           "text": "ٱلْمُتَطَهِّرِينَ",
           "condition": "always",
           "usul_tags": [
-            "meem_jam_silah"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 13,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -2652,7 +2617,6 @@
           "text": "أَوْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ibdal"
           ]
         }
@@ -3179,7 +3143,6 @@
           "text": "برُبوةٍ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }

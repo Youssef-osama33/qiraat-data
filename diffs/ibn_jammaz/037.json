@@ -68,21 +68,19 @@
     },
     {
       "loc": "37:16:1",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "أَءِذَا",
       "variants": [
         {
-          "text": "أَءِذَا",
+          "text": "أَآءِذَا",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -282,34 +280,12 @@
     },
     {
       "loc": "37:53:1",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "أَءِذَا",
-      "variants": [
-        {
-          "text": "أَءِذَا",
-          "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "durrah",
-        "bayt_number": 23,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(أَآءِذَا) بهمزتين الأولى مفتوحة محققة والثانية مكسورة مسهلة وبينهما ألف"
-    },
-    {
-      "loc": "37:53:1",
       "op": "replace",
       "category": "farsh",
       "base_text": "أَءِذَا",
       "variants": [
         {
-          "text": "إِذَا",
+          "text": "أَآءِذَا",
           "condition": "always",
           "usul_tags": []
         }
@@ -320,7 +296,7 @@
         "bayt_text": ""
       },
       "status": "draft",
-      "reviewer_notes": "(إِذَا) بهمزة واحدة محققة مكسورة"
+      "reviewer_notes": "(أَآءِذَا) بهمزتين الأولى مفتوحة محققة والثانية مكسورة مسهلة وبينهما ألف | (إِذَا) بهمزة واحدة محققة مكسورة"
     },
     {
       "loc": "37:53:2",
@@ -344,21 +320,19 @@
     },
     {
       "loc": "37:53:6",
-      "op": "feature_only",
-      "category": "usul",
+      "op": "replace",
+      "category": "farsh",
       "base_text": "أَءِنَّا",
       "variants": [
         {
-          "text": "أَءِنَّا",
+          "text": "أَآءِنَّا",
           "condition": "always",
-          "usul_tags": [
-            "tashil"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 23,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -460,7 +434,6 @@
           "text": "أَآئِفْكًا",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "tashil",
             "naql",
             "idkhal"
@@ -617,14 +590,13 @@
           "text": "ٱلرُّءْيَآ ۚ",
           "condition": "always",
           "usul_tags": [
-            "madd_munfasil_qasr",
             "ya_idafah_fath"
           ]
         }
       ],
       "evidence": {
         "poem": "durrah",
-        "bayt_number": 22,
+        "bayt_number": 52,
         "bayt_text": ""
       },
       "status": "draft",

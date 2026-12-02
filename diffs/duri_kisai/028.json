@@ -14,9 +14,7 @@
           "text": "طسٓمٓ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt",
-            "imalah"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -120,8 +118,7 @@
           "text": "عَدُوًّا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "sakt"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
@@ -592,22 +589,20 @@
       "reviewer_notes": "بفتح الألف ومدها 4 حركات"
     },
     {
-      "loc": "28:37:10",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "وَمَن",
+      "loc": "28:37:11",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "تَكُونُ",
       "variants": [
         {
-          "text": "وَمَن",
+          "text": "يَكُونُ",
           "condition": "always",
-          "usul_tags": [
-            "idgham_mutaqaribayn"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -777,7 +772,6 @@
           "text": "ءَامِنًا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
             "imalah",
             "madd_munfasil_qasr"
           ]
@@ -900,22 +894,20 @@
       "reviewer_notes": "(عَلَيْهُمُ) بضم الهاء والميم"
     },
     {
-      "loc": "28:71:1",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "قُلْ",
+      "loc": "28:71:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَرَءَيْتُمْ",
       "variants": [
         {
-          "text": "قُلْ",
+          "text": "أَرَيْتُمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
@@ -931,36 +923,33 @@
           "text": "بِضِيَآءٍ ۖ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "naql"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": 225,
         "bayt_text": ""
       },
       "status": "draft",
       "reviewer_notes": "(بِضِيَآءٍ أَفَلاَ) بياء مفتوحة بعد الضاد ومد المتصل 4 حركات وتحقيق همزة (أفلا) دون سكت أو نقل"
     },
     {
-      "loc": "28:72:1",
-      "op": "feature_only",
-      "category": "usul",
-      "base_text": "قُلْ",
+      "loc": "28:72:2",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "أَرَءَيْتُمْ",
       "variants": [
         {
-          "text": "قُلْ",
+          "text": "أَرَيْتُمْ",
           "condition": "always",
-          "usul_tags": [
-            "sakt"
-          ]
+          "usul_tags": []
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 226,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",

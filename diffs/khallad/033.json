@@ -292,7 +292,6 @@
           "text": "زَادَهُمْ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "imalah"
           ]
         }
@@ -337,7 +336,6 @@
           "text": "عَلَيْهِمْ ۚ",
           "condition": "always",
           "usul_tags": [
-            "sakt",
             "ha_damir_damm"
           ]
         }
@@ -395,20 +393,20 @@
     {
       "loc": "33:31:7",
       "op": "feature_only",
-      "category": "usul",
+      "category": "farsh",
       "base_text": "صَـٰلِحًا",
       "variants": [
         {
           "text": "صَـٰلِحًا",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn"
+            "farsh"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
+        "bayt_number": null,
         "bayt_text": ""
       },
       "status": "draft",
