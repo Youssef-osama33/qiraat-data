@@ -1,0 +1,50 @@
+name: Import Full Quran Verse Counts & Cleanup Durrah
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-verse-counts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Import 6-school verse counts, cleanup Durrah, link, compile & validate
+        run: |
+          python scripts/import_verse_counts.py --summary-md vc_report.md
+          python scripts/cleanup_durrah_and_evidence.py --summary-md durrah_cleanup.md
+          python scripts/link_evidence.py --summary-md evidence_report.md
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+          {
+            cat vc_report.md
+            echo ""
+            cat durrah_cleanup.md
+            echo ""
+            cat evidence_report.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit updated verse counts, diffs, and rendered corpus
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add meta/verse_counts.json meta/usul_evidence_map.json diffs/ rendered/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Import 6-school verse counts for surahs 002-077 and fix Durrah evidence rules"
+            git push
+          fi
