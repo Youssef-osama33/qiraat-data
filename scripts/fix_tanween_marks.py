@@ -10,6 +10,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 HAFS_DIR = ROOT / "text" / "hafs_base"
 DIFFS_DIR = ROOT / "diffs"
+VERSE_COUNTS_FILE = ROOT / "meta" / "verse_counts.json"
 
 # إزالة U+06ED (ۭ) فقط عندما يلي تنويناً (ً ٌ ٍ) — حيلة التنوين المتتابع في KFGQPC
 # مع الإبقاء التام على ميم الإقلاب الحقيقية (ِۭ بعد الكسرة، و ۢ بعد الفتحة/الضمة/النون)
@@ -121,6 +122,14 @@ def main() -> int:
 
     hashes_updated = update_hafs_index(modified_hafs)
 
+    vc_replacements = 0
+    if VERSE_COUNTS_FILE.exists():
+        vc_doc = json.loads(VERSE_COUNTS_FILE.read_text(encoding="utf-8"))
+        vc_cleaned, vc_replacements = clean_recursive(vc_doc)
+        if vc_replacements > 0:
+            with VERSE_COUNTS_FILE.open("w", encoding="utf-8", newline="\n") as f:
+                f.write(json.dumps(vc_cleaned, ensure_ascii=False, indent=2) + "\n")
+
     diff_files_changed = 0
     diff_replacements = 0
     noop_removed = 0
@@ -169,9 +178,10 @@ def main() -> int:
                     f.write(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
                 diff_files_changed += 1
 
-    print(f"hafs_base:  cleaned {hafs_replacements} marks across {hafs_files_changed} files")
-    print(f"index.json: updated {hashes_updated}/{hafs_files_changed} SHA-256 checksums")
-    print(f"diffs:      cleaned {diff_replacements} marks across {diff_files_changed} files (removed {noop_removed} false farsh no-ops)")
+    print(f"hafs_base:    cleaned {hafs_replacements} marks across {hafs_files_changed} files")
+    print(f"index.json:   updated {hashes_updated}/{hafs_files_changed} SHA-256 checksums")
+    print(f"verse_counts: cleaned {vc_replacements} marks in meta/verse_counts.json")
+    print(f"diffs:        cleaned {diff_replacements} marks across {diff_files_changed} files (removed {noop_removed} false farsh no-ops)")
     return 0
 
 
