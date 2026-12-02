@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "riwaya_id": "shubah",
+  "surah_id": 14,
+  "source_poem": "shatibiyyah",
+  "entries": [
+    {
+      "loc": "14:1:1",
+      "op": "replace",
+      "category": "usul",
+      "base_text": "الٓر ۚ",
+      "variants": [
+        {
+          "text": "الٓرٜ",
+          "condition": "always",
+          "usul_tags": [
+            "imalah"
+          ]
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": 290,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+    },
+    {
+      "loc": "14:22:15",
+      "op": "replace",
+      "category": "farsh",
+      "base_text": "لِىَ",
+      "variants": [
+        {
+          "text": "لِي",
+          "condition": "always",
+          "usul_tags": []
+        }
+      ],
+      "evidence": {
+        "poem": "shatibiyyah",
+        "bayt_number": null,
+        "bayt_text": ""
+      },
+      "status": "draft",
+      "reviewer_notes": "Auto-extracted draft from Quranpedia (https://quranpedia.net, dump 2026-12-01, mushafs-9); pending Shatibiyyah verification."
+    }
+  ]
+}

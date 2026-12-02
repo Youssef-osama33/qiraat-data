@@ -2,12 +2,11 @@
   "schema_version": "1.1.0",
   "source": "KFGQPC Uthmanic Hafs (via Quran.com API v4)",
   "scope": [
-    "1",
-    "78-114"
+    "1-114"
   ],
-  "surah_count": 38,
-  "total_ayahs": 571,
-  "total_words": 2337,
+  "surah_count": 114,
+  "total_ayahs": 6236,
+  "total_words": 77429,
   "surahs": [
     {
       "surah_id": 1,
@@ -16,6 +15,614 @@
       "ayah_count": 7,
       "word_count": 29,
       "sha256": "1e4c6bf6710ad91100b59ccee44d50b52072067997fac4bd99246609010f2761"
+    },
+    {
+      "surah_id": 2,
+      "name_ar": "البقرة",
+      "file": "002.json",
+      "ayah_count": 286,
+      "word_count": 6116,
+      "sha256": "3e7686f312545a8dc5a085f0074cae4e720799eb674c2ca815b4bc5876fa5d2a"
+    },
+    {
+      "surah_id": 3,
+      "name_ar": "آل عمران",
+      "file": "003.json",
+      "ayah_count": 200,
+      "word_count": 3481,
+      "sha256": "721e3e0a3a5e934da26adb95e3d5177f50e50162cda67910d5bdecf8dfc99bde"
+    },
+    {
+      "surah_id": 4,
+      "name_ar": "النساء",
+      "file": "004.json",
+      "ayah_count": 176,
+      "word_count": 3747,
+      "sha256": "a1946ef149708543647ef17a1226980ba5dd98b56c3a13f8b79656263e3edd5b"
+    },
+    {
+      "surah_id": 5,
+      "name_ar": "المائدة",
+      "file": "005.json",
+      "ayah_count": 120,
+      "word_count": 2804,
+      "sha256": "183860fa04d3fa265cbd150bc3719d3f35f7ea6175d90888ada4ea39a092189f"
+    },
+    {
+      "surah_id": 6,
+      "name_ar": "الأنعام",
+      "file": "006.json",
+      "ayah_count": 165,
+      "word_count": 3050,
+      "sha256": "b217ca9471b286540f90d02f4fe2d6325e114c1c7ec8996ac9b9df49ef0d257f"
+    },
+    {
+      "surah_id": 7,
+      "name_ar": "الأعراف",
+      "file": "007.json",
+      "ayah_count": 206,
+      "word_count": 3320,
+      "sha256": "4054db88c1f5584b7f18455e5a78a9b5feb90a648df064313c8452c30feb2abe"
+    },
+    {
+      "surah_id": 8,
+      "name_ar": "الأنفال",
+      "file": "008.json",
+      "ayah_count": 75,
+      "word_count": 1233,
+      "sha256": "ef82fdc3c05518f5f5b135badc22c42735e42920e07cf67d6779d229cd447da3"
+    },
+    {
+      "surah_id": 9,
+      "name_ar": "التوبة",
+      "file": "009.json",
+      "ayah_count": 129,
+      "word_count": 2498,
+      "sha256": "75c73f91a84c0ec5c279ea66e7119e33d1b03c04c936afe01a4d2cde5d9e9e21"
+    },
+    {
+      "surah_id": 10,
+      "name_ar": "يونس",
+      "file": "010.json",
+      "ayah_count": 109,
+      "word_count": 1833,
+      "sha256": "7c0e42210d45f852714f4fbdf19b1eac4aceffa04bb3322f349aff6407fb237d"
+    },
+    {
+      "surah_id": 11,
+      "name_ar": "هود",
+      "file": "011.json",
+      "ayah_count": 123,
+      "word_count": 1917,
+      "sha256": "caff2d613bec8b869feed2e079d4b0ecee25e553cdea29923435a5015bc9555d"
+    },
+    {
+      "surah_id": 12,
+      "name_ar": "يوسف",
+      "file": "012.json",
+      "ayah_count": 111,
+      "word_count": 1777,
+      "sha256": "692589461f48065de8e93ed67eca569408e4c8d5a06a6b26982a455724674906"
+    },
+    {
+      "surah_id": 13,
+      "name_ar": "الرعد",
+      "file": "013.json",
+      "ayah_count": 43,
+      "word_count": 853,
+      "sha256": "bb100377eb297fa7514876eb48d741a1a03665a01ed1e7a98e9fe07c9cb44dea"
+    },
+    {
+      "surah_id": 14,
+      "name_ar": "ابراهيم",
+      "file": "014.json",
+      "ayah_count": 52,
+      "word_count": 830,
+      "sha256": "318aaa5fd13aaf344d2d32e8ad2c19fed4febbc4fac7e93dc59b9057c1b581eb"
+    },
+    {
+      "surah_id": 15,
+      "name_ar": "الحجر",
+      "file": "015.json",
+      "ayah_count": 99,
+      "word_count": 655,
+      "sha256": "87423629d61cb84940130d2b3225b569fb0f563c9fffd3270c8217e966a33c56"
+    },
+    {
+      "surah_id": 16,
+      "name_ar": "النحل",
+      "file": "016.json",
+      "ayah_count": 128,
+      "word_count": 1844,
+      "sha256": "60250363aa77095e02d14a8e95ce4a80e93328d7ba62ce837b1aa57ab2874a7e"
+    },
+    {
+      "surah_id": 17,
+      "name_ar": "الإسراء",
+      "file": "017.json",
+      "ayah_count": 111,
+      "word_count": 1556,
+      "sha256": "1dbf9060b52623598da4d30bae6832569b519055a1bcf12d1a5b4fd34b177963"
+    },
+    {
+      "surah_id": 18,
+      "name_ar": "الكهف",
+      "file": "018.json",
+      "ayah_count": 110,
+      "word_count": 1579,
+      "sha256": "6547b608ba94ed82c2eaff8b834f41738eaf6b1896b2c38bdba177962f7a16cf"
+    },
+    {
+      "surah_id": 19,
+      "name_ar": "مريم",
+      "file": "019.json",
+      "ayah_count": 98,
+      "word_count": 961,
+      "sha256": "c7743a3ddf664541bf4d81a3ed97fee17cba237b9b312825936d96f719610e3e"
+    },
+    {
+      "surah_id": 20,
+      "name_ar": "طه",
+      "file": "020.json",
+      "ayah_count": 135,
+      "word_count": 1335,
+      "sha256": "d8b9082b9d44741ec6b4aa5104e006669df21102c1729d304a4d2ee7fb4c9e01"
+    },
+    {
+      "surah_id": 21,
+      "name_ar": "الأنبياء",
+      "file": "021.json",
+      "ayah_count": 112,
+      "word_count": 1169,
+      "sha256": "5a9734cc1decc348bb6778c74aad0933071f30897d02d959236133b7250c1c96"
+    },
+    {
+      "surah_id": 22,
+      "name_ar": "الحج",
+      "file": "022.json",
+      "ayah_count": 78,
+      "word_count": 1274,
+      "sha256": "2db806ac2d15bfa21b4dc488e294e0d13f49e4ba93dc850ed1da7023619126a7"
+    },
+    {
+      "surah_id": 23,
+      "name_ar": "المؤمنون",
+      "file": "023.json",
+      "ayah_count": 118,
+      "word_count": 1050,
+      "sha256": "a03bc6240cdcd28195d4774a64308ccf5e0eb7f0a91a3332583f40a1766c84ef"
+    },
+    {
+      "surah_id": 24,
+      "name_ar": "النور",
+      "file": "024.json",
+      "ayah_count": 64,
+      "word_count": 1316,
+      "sha256": "d5d237d0e29f7b7156dc3333efbc807f5ed4187b8595d95f7177fb8a28eaa739"
+    },
+    {
+      "surah_id": 25,
+      "name_ar": "الفرقان",
+      "file": "025.json",
+      "ayah_count": 77,
+      "word_count": 893,
+      "sha256": "404af8bc147852e0bae98dc8ba41a2aabeb90320b164372b1066c808fc65e04e"
+    },
+    {
+      "surah_id": 26,
+      "name_ar": "الشعراء",
+      "file": "026.json",
+      "ayah_count": 227,
+      "word_count": 1318,
+      "sha256": "133bc4518a5f6dfa3b371f248ced34c43154502016c80c7b913dc52501629e6f"
+    },
+    {
+      "surah_id": 27,
+      "name_ar": "النمل",
+      "file": "027.json",
+      "ayah_count": 93,
+      "word_count": 1151,
+      "sha256": "837df5a15f7281876704a7c758c2990ed2475dff5b242ba9c71b0a06362f8eef"
+    },
+    {
+      "surah_id": 28,
+      "name_ar": "القصص",
+      "file": "028.json",
+      "ayah_count": 88,
+      "word_count": 1430,
+      "sha256": "4c7cfc38fd31fd1e8b13f6f9657d04a4dd30b03c60fec1950d18c18b4f300911"
+    },
+    {
+      "surah_id": 29,
+      "name_ar": "العنكبوت",
+      "file": "029.json",
+      "ayah_count": 69,
+      "word_count": 976,
+      "sha256": "26aa78be7b6f8408cfd7797cc86738e972731b6c1a2970ccb97ba57f98c32d6a"
+    },
+    {
+      "surah_id": 30,
+      "name_ar": "الروم",
+      "file": "030.json",
+      "ayah_count": 60,
+      "word_count": 817,
+      "sha256": "3c93d0bf3cc52b6ff0940435abcf61de797448d2a16ded72e03e52a61843f08b"
+    },
+    {
+      "surah_id": 31,
+      "name_ar": "لقمان",
+      "file": "031.json",
+      "ayah_count": 34,
+      "word_count": 546,
+      "sha256": "5d406d8ecde2cf6271138a9102890ee388931756fa3d490fc1d03abf1a09a0da"
+    },
+    {
+      "surah_id": 32,
+      "name_ar": "السجدة",
+      "file": "032.json",
+      "ayah_count": 30,
+      "word_count": 372,
+      "sha256": "e5a9fc3a810ffc21b6de0825a4160e664ced8838d436594ac1067864d8968f1c"
+    },
+    {
+      "surah_id": 33,
+      "name_ar": "الأحزاب",
+      "file": "033.json",
+      "ayah_count": 73,
+      "word_count": 1287,
+      "sha256": "dc7cda97149acba1282b24941f7324a42a5e5192ccdab6588a8a8d7b3e93c6ea"
+    },
+    {
+      "surah_id": 34,
+      "name_ar": "سبإ",
+      "file": "034.json",
+      "ayah_count": 54,
+      "word_count": 883,
+      "sha256": "3eba1f74cc6fda3b659319f7423cb0028849ff150a54c04276a55de0d3f5b883"
+    },
+    {
+      "surah_id": 35,
+      "name_ar": "فاطر",
+      "file": "035.json",
+      "ayah_count": 45,
+      "word_count": 775,
+      "sha256": "50a4fe4b098a6cd778183aba4c493f7664cce27f591218cd97df48af3086328f"
+    },
+    {
+      "surah_id": 36,
+      "name_ar": "يس",
+      "file": "036.json",
+      "ayah_count": 83,
+      "word_count": 725,
+      "sha256": "5eded98b55423d2d0c03a4e7cc37a29ccc45a22bfd387055db39c79cd3fda711"
+    },
+    {
+      "surah_id": 37,
+      "name_ar": "الصافات",
+      "file": "037.json",
+      "ayah_count": 182,
+      "word_count": 860,
+      "sha256": "e1a2e03b164e9a2f2c3f9d585d640ac2a1ff6722951d67871c8c0b01d3ed7a20"
+    },
+    {
+      "surah_id": 38,
+      "name_ar": "ص",
+      "file": "038.json",
+      "ayah_count": 88,
+      "word_count": 733,
+      "sha256": "05b15ed4d154afa124656fac714606a98a593f25a3858fd021c137620d1d720d"
+    },
+    {
+      "surah_id": 39,
+      "name_ar": "الزمر",
+      "file": "039.json",
+      "ayah_count": 75,
+      "word_count": 1172,
+      "sha256": "1c652a0c28daa5bba60ab96b5c28163b6836d37649cbae9e8c62fb18540c6215"
+    },
+    {
+      "surah_id": 40,
+      "name_ar": "غافر",
+      "file": "040.json",
+      "ayah_count": 85,
+      "word_count": 1219,
+      "sha256": "f7bffab969e1cb700e62ade4622af0474841958c48e71b5724d9d114c8f581c0"
+    },
+    {
+      "surah_id": 41,
+      "name_ar": "فصلت",
+      "file": "041.json",
+      "ayah_count": 54,
+      "word_count": 794,
+      "sha256": "dd1a305cd90460d8a3fbe0c1632f55a6ac7cb9a86f52f2dd3111992951bf51a9"
+    },
+    {
+      "surah_id": 42,
+      "name_ar": "الشورى",
+      "file": "042.json",
+      "ayah_count": 53,
+      "word_count": 860,
+      "sha256": "1704567cf5777bfc94093dcb1fd39c8115b8be56be2ec45aefa5c13fdae01729"
+    },
+    {
+      "surah_id": 43,
+      "name_ar": "الزخرف",
+      "file": "043.json",
+      "ayah_count": 89,
+      "word_count": 830,
+      "sha256": "a4ccb498c9dfa3733e0a5747ab6032ffb9e7cbcab1aecf7449ef8f73d05c8c9e"
+    },
+    {
+      "surah_id": 44,
+      "name_ar": "الدخان",
+      "file": "044.json",
+      "ayah_count": 59,
+      "word_count": 346,
+      "sha256": "aa429ce27486156cf15fa1ade511c3614582de60844278d10a9b7f2760afe015"
+    },
+    {
+      "surah_id": 45,
+      "name_ar": "الجاثية",
+      "file": "045.json",
+      "ayah_count": 37,
+      "word_count": 488,
+      "sha256": "1b6169f6c2441b414530aaca175b30591b88b3c8fbbf0720ad251ebb948b3c8c"
+    },
+    {
+      "surah_id": 46,
+      "name_ar": "الأحقاف",
+      "file": "046.json",
+      "ayah_count": 35,
+      "word_count": 643,
+      "sha256": "eac5c74bd9a44010b02666cdca56440ded8c62f5bcb5caab8bbf9d1d47be65c7"
+    },
+    {
+      "surah_id": 47,
+      "name_ar": "محمد",
+      "file": "047.json",
+      "ayah_count": 38,
+      "word_count": 539,
+      "sha256": "39d424a410c5285a170ed0be2f492a633943ca2b74137e66b2e23c9479cab6eb"
+    },
+    {
+      "surah_id": 48,
+      "name_ar": "الفتح",
+      "file": "048.json",
+      "ayah_count": 29,
+      "word_count": 560,
+      "sha256": "00c8ac68e480d54f1db9d2af714630e7be1cb897563a49979139f691f846e5ac"
+    },
+    {
+      "surah_id": 49,
+      "name_ar": "الحجرات",
+      "file": "049.json",
+      "ayah_count": 18,
+      "word_count": 347,
+      "sha256": "91ad9f185c177353f30def99bcf23beee7a395c2f33affc74ffc734791c6b380"
+    },
+    {
+      "surah_id": 50,
+      "name_ar": "ق",
+      "file": "050.json",
+      "ayah_count": 45,
+      "word_count": 373,
+      "sha256": "37c583d15b4061d1210d2f3457e59e93f497f6c3feab156d4d943b0da82c6ec3"
+    },
+    {
+      "surah_id": 51,
+      "name_ar": "الذاريات",
+      "file": "051.json",
+      "ayah_count": 60,
+      "word_count": 360,
+      "sha256": "6c01debf202cb46b1d8bf495e9327103fdea5429a48101b24d86b4777f8e55de"
+    },
+    {
+      "surah_id": 52,
+      "name_ar": "الطور",
+      "file": "052.json",
+      "ayah_count": 49,
+      "word_count": 312,
+      "sha256": "40cbbefe8b59a0afac39cf5478baf78f1dc6e591f37977c65e9f37924e46a3a3"
+    },
+    {
+      "surah_id": 53,
+      "name_ar": "النجم",
+      "file": "053.json",
+      "ayah_count": 62,
+      "word_count": 360,
+      "sha256": "7f2aeb163efec1d2a10583705e51e6cabc461736365c3c536713617e4624ee92"
+    },
+    {
+      "surah_id": 54,
+      "name_ar": "القمر",
+      "file": "054.json",
+      "ayah_count": 55,
+      "word_count": 342,
+      "sha256": "5516f286227d3652c413ed7b3b7d0d27e4e4c419c5001b74a025a9dfc74e04d9"
+    },
+    {
+      "surah_id": 55,
+      "name_ar": "الرحمن",
+      "file": "055.json",
+      "ayah_count": 78,
+      "word_count": 351,
+      "sha256": "291917cd01b4d45703e4baad3167d4859f7de77092aba800d44b70b251cc4bfe"
+    },
+    {
+      "surah_id": 56,
+      "name_ar": "الواقعة",
+      "file": "056.json",
+      "ayah_count": 96,
+      "word_count": 379,
+      "sha256": "5263ba5229e8ce71e968ad820225db72f195addc7fbe32defd63d1c6f8aaf984"
+    },
+    {
+      "surah_id": 57,
+      "name_ar": "الحديد",
+      "file": "057.json",
+      "ayah_count": 29,
+      "word_count": 574,
+      "sha256": "ad0a5331cdb3a6425017ef4c4ebbaa19febdaae079a8b66a2df19e2f70ef343c"
+    },
+    {
+      "surah_id": 58,
+      "name_ar": "المجادلة",
+      "file": "058.json",
+      "ayah_count": 22,
+      "word_count": 472,
+      "sha256": "112b002512065cfff06e7e0c49b3369bdd89951b52b975ab094a1618654ad0a1"
+    },
+    {
+      "surah_id": 59,
+      "name_ar": "الحشر",
+      "file": "059.json",
+      "ayah_count": 24,
+      "word_count": 445,
+      "sha256": "a342cde616e006fbfdb31d861e9797081457975c4fb030219bdb46391593a33f"
+    },
+    {
+      "surah_id": 60,
+      "name_ar": "الممتحنة",
+      "file": "060.json",
+      "ayah_count": 13,
+      "word_count": 348,
+      "sha256": "e0e099823cae216337db076f6a344955c6de8c379f6495d8885d764d80da9239"
+    },
+    {
+      "surah_id": 61,
+      "name_ar": "الصف",
+      "file": "061.json",
+      "ayah_count": 14,
+      "word_count": 221,
+      "sha256": "04ed186d830c4ef8a45b7f1fde4430c89d538de838375e7da92edde1e0d01845"
+    },
+    {
+      "surah_id": 62,
+      "name_ar": "الجمعة",
+      "file": "062.json",
+      "ayah_count": 11,
+      "word_count": 175,
+      "sha256": "230c89d22fc0e3566c1a0ccef276a49ba267419649fdef60e7ea57b8b16ab7cc"
+    },
+    {
+      "surah_id": 63,
+      "name_ar": "المنافقون",
+      "file": "063.json",
+      "ayah_count": 11,
+      "word_count": 180,
+      "sha256": "8b51ed3057494f2c558d64f1d79955ee2681d403ee8665c53781efabb520a780"
+    },
+    {
+      "surah_id": 64,
+      "name_ar": "التغابن",
+      "file": "064.json",
+      "ayah_count": 18,
+      "word_count": 241,
+      "sha256": "52ded013dafc0d94a0e1f59a9fc656e385dbbaac65373970dd6c9377307b736b"
+    },
+    {
+      "surah_id": 65,
+      "name_ar": "الطلاق",
+      "file": "065.json",
+      "ayah_count": 12,
+      "word_count": 287,
+      "sha256": "c82ebde954c2442863aec10db534f7f091bc5eab942f7a563fc2f3b5b9ca1f80"
+    },
+    {
+      "surah_id": 66,
+      "name_ar": "التحريم",
+      "file": "066.json",
+      "ayah_count": 12,
+      "word_count": 249,
+      "sha256": "b772b6c94f9731b3f95c25dd9dc51c0040e8103f63022475a1021bf684d87837"
+    },
+    {
+      "surah_id": 67,
+      "name_ar": "الملك",
+      "file": "067.json",
+      "ayah_count": 30,
+      "word_count": 333,
+      "sha256": "17acd9dec7bb1508fbae1d68f0a63e2ab1f198792a75d178d018c9f89e2d025c"
+    },
+    {
+      "surah_id": 68,
+      "name_ar": "القلم",
+      "file": "068.json",
+      "ayah_count": 52,
+      "word_count": 300,
+      "sha256": "f1ab77bfe042617f67725479b6ea0595f63328ff1d85abaa973f92ec3ddf83c4"
+    },
+    {
+      "surah_id": 69,
+      "name_ar": "الحاقة",
+      "file": "069.json",
+      "ayah_count": 52,
+      "word_count": 258,
+      "sha256": "410b4a9ba5777737ed632b2149ae4630d47e28258f2520d466c891128725eac5"
+    },
+    {
+      "surah_id": 70,
+      "name_ar": "المعارج",
+      "file": "070.json",
+      "ayah_count": 44,
+      "word_count": 217,
+      "sha256": "546bc0db5bb7d99c8e0e8622778456f4d2581f6f52f703bbc0ec4d26d1a7d0ef"
+    },
+    {
+      "surah_id": 71,
+      "name_ar": "نوح",
+      "file": "071.json",
+      "ayah_count": 28,
+      "word_count": 226,
+      "sha256": "b714b88f4c2b195b0e9bedb6369bfabaf8c8dc0aff96ff1c4538ac7d8a23d87d"
+    },
+    {
+      "surah_id": 72,
+      "name_ar": "الجن",
+      "file": "072.json",
+      "ayah_count": 28,
+      "word_count": 285,
+      "sha256": "600e3d45bfa0de9015a2c5f05e61df17fc35bf67b0f440107dcd4a58e4de4a00"
+    },
+    {
+      "surah_id": 73,
+      "name_ar": "المزمل",
+      "file": "073.json",
+      "ayah_count": 20,
+      "word_count": 199,
+      "sha256": "2e40130d13b45a0542039f286a4596f11de3ec25e33a3204489f89f7e0f9bddc"
+    },
+    {
+      "surah_id": 74,
+      "name_ar": "المدثر",
+      "file": "074.json",
+      "ayah_count": 56,
+      "word_count": 255,
+      "sha256": "2a4417669c65575f2c030f0c1a3f231850e6bc6a38ef1b6cf5074ea8a11c2bcc"
+    },
+    {
+      "surah_id": 75,
+      "name_ar": "القيامة",
+      "file": "075.json",
+      "ayah_count": 40,
+      "word_count": 164,
+      "sha256": "61adf170ed3779c4d0ccff69351da8f2acabeb22a869ccbaa86a3d46591d84df"
+    },
+    {
+      "surah_id": 76,
+      "name_ar": "الانسان",
+      "file": "076.json",
+      "ayah_count": 31,
+      "word_count": 243,
+      "sha256": "c63339ff7193c2ee1296faacd6563c56756ecccdb6ea927e784c302d174889a7"
+    },
+    {
+      "surah_id": 77,
+      "name_ar": "المرسلات",
+      "file": "077.json",
+      "ayah_count": 50,
+      "word_count": 181,
+      "sha256": "2045537c83de34f82d98944c69e5ff1099f71af433dd711c9ec22d618e8269b9"
     },
     {
       "surah_id": 78,

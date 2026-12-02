@@ -1,0 +1,6883 @@
+{
+  "schema_version": "1.2.0",
+  "riwaya_id": "susi",
+  "source_poem": "shatibiyyah",
+  "verse_count_school": "basri",
+  "surah_id": 36,
+  "name_ar": "يس",
+  "ayah_count": 83,
+  "ayahs": [
+    {
+      "ayah_number": 1,
+      "kufi_ayahs": [
+        1
+      ],
+      "text_uthmani": "يسٓ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:1:1",
+          "text": "يسٓ",
+          "imlaei_base": "يس",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 2,
+      "kufi_ayahs": [
+        2
+      ],
+      "text_uthmani": "وَٱلْقُرْءَانِ ٱلْحَكِيمِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:2:1",
+          "text": "وَٱلْقُرْءَانِ",
+          "imlaei_base": "والقرآن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:2:2",
+          "text": "ٱلْحَكِيمِ",
+          "imlaei_base": "الحكيم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 3,
+      "kufi_ayahs": [
+        3
+      ],
+      "text_uthmani": "إِنَّكَ لَمِنَ ٱلْمُرْسَلِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:3:1",
+          "text": "إِنَّكَ",
+          "imlaei_base": "إنك",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:3:2",
+          "text": "لَمِنَ",
+          "imlaei_base": "لمن",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:3:3",
+          "text": "ٱلْمُرْسَلِينَ",
+          "imlaei_base": "المرسلين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 4,
+      "kufi_ayahs": [
+        4
+      ],
+      "text_uthmani": "عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:4:1",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:4:2",
+          "text": "صِرَٰطٍۢ",
+          "imlaei_base": "صراط",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:4:3",
+          "text": "مُّسْتَقِيمٍۢ",
+          "imlaei_base": "مستقيم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 5,
+      "kufi_ayahs": [
+        5
+      ],
+      "text_uthmani": "تَنزِيلُ ٱلْعَزِيزِ ٱلرَّحِيمِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:5:1",
+          "text": "تَنزِيلُ",
+          "imlaei_base": "تنزيل",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "تَنزِيلُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:5:2",
+          "text": "ٱلْعَزِيزِ",
+          "imlaei_base": "العزيز",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:5:3",
+          "text": "ٱلرَّحِيمِ",
+          "imlaei_base": "الرحيم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 6,
+      "kufi_ayahs": [
+        6
+      ],
+      "text_uthmani": "لِتُنذِرَ قَوْمًا مَّا أُنذِرَ ءَابَآؤُهُمْ فَهُمْ غَـٰفِلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:6:1",
+          "text": "لِتُنذِرَ",
+          "imlaei_base": "لتنذر",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:6:2",
+          "text": "قَوْمًا",
+          "imlaei_base": "قوما",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:6:3",
+          "text": "مَّا",
+          "imlaei_base": "ما",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "مَّا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:6:4",
+          "text": "أُنذِرَ",
+          "imlaei_base": "أنذر",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:6:5",
+          "text": "ءَابَآؤُهُمْ",
+          "imlaei_base": "آباؤهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:6:6",
+          "text": "فَهُمْ",
+          "imlaei_base": "فهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:6:7",
+          "text": "غَـٰفِلُونَ",
+          "imlaei_base": "غافلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 7,
+      "kufi_ayahs": [
+        7
+      ],
+      "text_uthmani": "لَقَدْ حَقَّ ٱلْقَوْلُ عَلَىٰ أَكْثَرِهِمْ فَهُمْ لَا يُومِنُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:7:1",
+          "text": "لَقَدْ",
+          "imlaei_base": "لقد",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:7:2",
+          "text": "حَقَّ",
+          "imlaei_base": "حق",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:7:3",
+          "text": "ٱلْقَوْلُ",
+          "imlaei_base": "القول",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:7:4",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَىٰ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:7:5",
+          "text": "أَكْثَرِهِمْ",
+          "imlaei_base": "أكثرهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:7:6",
+          "text": "فَهُمْ",
+          "imlaei_base": "فهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:7:7",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:7:8",
+          "text": "يُومِنُونَ",
+          "imlaei_base": "يؤمنون",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يُومِنُونَ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 8,
+      "kufi_ayahs": [
+        8
+      ],
+      "text_uthmani": "إِنَّا جَعَلْنَا فِي أَعْنَـٰقِهِمْ أَغْلَـٰلًا فَهْيَ إِلَى ٱلْأَذْقَانِ فَهُم مُّقْمَحُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:8:1",
+          "text": "إِنَّا",
+          "imlaei_base": "إنا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:8:2",
+          "text": "جَعَلْنَا",
+          "imlaei_base": "جعلنا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:8:3",
+          "text": "فِي",
+          "imlaei_base": "في",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فِي",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:8:4",
+          "text": "أَعْنَـٰقِهِمْ",
+          "imlaei_base": "أعناقهم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:8:5",
+          "text": "أَغْلَـٰلًا",
+          "imlaei_base": "أغلالا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:8:6",
+          "text": "فَهْيَ",
+          "imlaei_base": "فهي",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فَهْيَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:8:7",
+          "text": "إِلَى",
+          "imlaei_base": "إلى",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:8:8",
+          "text": "ٱلْأَذْقَانِ",
+          "imlaei_base": "الأذقان",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:8:9",
+          "text": "فَهُم",
+          "imlaei_base": "فهم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:8:10",
+          "text": "مُّقْمَحُونَ",
+          "imlaei_base": "مقمحون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 9,
+      "kufi_ayahs": [
+        9
+      ],
+      "text_uthmani": "وَجَعَلْنَا مِنۢ بَيْنِ أَيْدِيهِمْ سُدًّا وَمِنْ خَلْفِهِمْ سُدًّا فَأَغْشَيْنَـٰهُمْ فَهُمْ لَا يُبْصِرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:9:1",
+          "text": "وَجَعَلْنَا",
+          "imlaei_base": "وجعلنا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:9:2",
+          "text": "مِنۢ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:9:3",
+          "text": "بَيْنِ",
+          "imlaei_base": "بين",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:9:4",
+          "text": "أَيْدِيهِمْ",
+          "imlaei_base": "أيديهم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:9:5",
+          "text": "سُدًّا",
+          "imlaei_base": "سدا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سُدًّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 6,
+          "loc": "36:9:6",
+          "text": "وَمِنْ",
+          "imlaei_base": "ومن",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:9:7",
+          "text": "خَلْفِهِمْ",
+          "imlaei_base": "خلفهم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:9:8",
+          "text": "سُدًّا",
+          "imlaei_base": "سدا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "سُدًّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 9,
+          "loc": "36:9:9",
+          "text": "فَأَغْشَيْنَـٰهُمْ",
+          "imlaei_base": "فأغشيناهم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:9:10",
+          "text": "فَهُمْ",
+          "imlaei_base": "فهم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:9:11",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:9:12",
+          "text": "يُبْصِرُونَ",
+          "imlaei_base": "يبصرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 10,
+      "kufi_ayahs": [
+        10
+      ],
+      "text_uthmani": "وَسَوَآءٌ عَلَيْهِمْ ءَٰٱنذَرْتَهُمْ أَمْ لَمْ تُنذِرْهُمْ لَا يُومِنُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:10:1",
+          "text": "وَسَوَآءٌ",
+          "imlaei_base": "وسواء",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:10:2",
+          "text": "عَلَيْهِمْ",
+          "imlaei_base": "عليهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:10:3",
+          "text": "ءَٰٱنذَرْتَهُمْ",
+          "imlaei_base": "أأنذرتهم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "ءَٰٱنذَرْتَهُمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:10:4",
+          "text": "أَمْ",
+          "imlaei_base": "أم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:10:5",
+          "text": "لَمْ",
+          "imlaei_base": "لم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:10:6",
+          "text": "تُنذِرْهُمْ",
+          "imlaei_base": "تنذرهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:10:7",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:10:8",
+          "text": "يُومِنُونَ",
+          "imlaei_base": "يؤمنون",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يُومِنُونَ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 11,
+      "kufi_ayahs": [
+        11
+      ],
+      "text_uthmani": "إِنَّمَا تُنذِرُ مَنِ ٱتَّبَعَ ٱلذِّكْرَ وَخَشِىَ ٱلرَّحْمَـٰنَ بِٱلْغَيْبِ ۖ فَبَشِّرْهُ بِمَغْفِرَةٍۢ وَأَجْرٍۢ كَرِيمٍ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:11:1",
+          "text": "إِنَّمَا",
+          "imlaei_base": "إنما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:11:2",
+          "text": "تُنذِرُ",
+          "imlaei_base": "تنذر",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:11:3",
+          "text": "مَنِ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:11:4",
+          "text": "ٱتَّبَعَ",
+          "imlaei_base": "اتبع",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:11:5",
+          "text": "ٱلذِّكْرَ",
+          "imlaei_base": "الذكر",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:11:6",
+          "text": "وَخَشِىَ",
+          "imlaei_base": "وخشي",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:11:7",
+          "text": "ٱلرَّحْمَـٰنَ",
+          "imlaei_base": "الرحمن",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:11:8",
+          "text": "بِٱلْغَيْبِ ۖ",
+          "imlaei_base": "بالغيب",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:11:9",
+          "text": "فَبَشِّرْهُ",
+          "imlaei_base": "فبشره",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:11:10",
+          "text": "بِمَغْفِرَةٍۢ",
+          "imlaei_base": "بمغفرة",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:11:11",
+          "text": "وَأَجْرٍۢ",
+          "imlaei_base": "وأجر",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:11:12",
+          "text": "كَرِيمٍ",
+          "imlaei_base": "كريم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 12,
+      "kufi_ayahs": [
+        12
+      ],
+      "text_uthmani": "إِنَّا نَحْن نُّحْيِ ٱلْمَوْت۪ىٰ وَنَكْتُبُ مَا قَدَّمُوا۟ وَءَاثَـٰرَهُمْ ۚ وَكُلَّ شَىْءٍ أَحْصَيْنَـٰهُ فِي إِمَامٍۢ مُّبِينٍۢ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:12:1",
+          "text": "إِنَّا",
+          "imlaei_base": "إنا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:12:2",
+          "text": "نَحْن",
+          "imlaei_base": "نحن",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَحْن",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:12:3",
+          "text": "نُّحْيِ",
+          "imlaei_base": "نحيي",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نُّحْيِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:12:4",
+          "text": "ٱلْمَوْت۪ىٰ",
+          "imlaei_base": "الموتى",
+          "diff_applied": true,
+          "usul_tags": [
+            "taqlil"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْمَوْت۪ىٰ",
+              "condition": "always",
+              "usul_tags": [
+                "taqlil"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:12:5",
+          "text": "وَنَكْتُبُ",
+          "imlaei_base": "ونكتب",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:12:6",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:12:7",
+          "text": "قَدَّمُوا۟",
+          "imlaei_base": "قدموا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:12:8",
+          "text": "وَءَاثَـٰرَهُمْ ۚ",
+          "imlaei_base": "وآثارهم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:12:9",
+          "text": "وَكُلَّ",
+          "imlaei_base": "وكل",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:12:10",
+          "text": "شَىْءٍ",
+          "imlaei_base": "شيء",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:12:11",
+          "text": "أَحْصَيْنَـٰهُ",
+          "imlaei_base": "أحصيناه",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:12:12",
+          "text": "فِي",
+          "imlaei_base": "في",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فِي",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 13,
+          "loc": "36:12:13",
+          "text": "إِمَامٍۢ",
+          "imlaei_base": "إمام",
+          "diff_applied": false
+        },
+        {
+          "w": 14,
+          "loc": "36:12:14",
+          "text": "مُّبِينٍۢ",
+          "imlaei_base": "مبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 13,
+      "kufi_ayahs": [
+        13
+      ],
+      "text_uthmani": "وَٱضْرِبْ لَهُم مَّثَلًا أَصْحَـٰبَ ٱلْقَرْيَةِ إِذْ جَّآءَهَا ٱلْمُرْسَلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:13:1",
+          "text": "وَٱضْرِبْ",
+          "imlaei_base": "واضرب",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:13:2",
+          "text": "لَهُم",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:13:3",
+          "text": "مَّثَلًا",
+          "imlaei_base": "مثلا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:13:4",
+          "text": "أَصْحَـٰبَ",
+          "imlaei_base": "أصحاب",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:13:5",
+          "text": "ٱلْقَرْيَةِ",
+          "imlaei_base": "القرية",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:13:6",
+          "text": "إِذْ",
+          "imlaei_base": "إذ",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:13:7",
+          "text": "جَّآءَهَا",
+          "imlaei_base": "جاءها",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "جَّآءَهَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 8,
+          "loc": "36:13:8",
+          "text": "ٱلْمُرْسَلُونَ",
+          "imlaei_base": "المرسلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 14,
+      "kufi_ayahs": [
+        14
+      ],
+      "text_uthmani": "إِذْ أَرْسَلْنَا إِلَيْهِمِ ٱثْنَيْنِ فَكَذَّبُوهُمَا فَعَزَّزْنَا بِثَالِثٍۢ فَقَالُواْ إِنَّا إِلَيْكُم مُّرْسَلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:14:1",
+          "text": "إِذْ",
+          "imlaei_base": "إذ",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:14:2",
+          "text": "أَرْسَلْنَا",
+          "imlaei_base": "أرسلنا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَرْسَلْنَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:14:3",
+          "text": "إِلَيْهِمِ",
+          "imlaei_base": "إليهم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِلَيْهِمِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:14:4",
+          "text": "ٱثْنَيْنِ",
+          "imlaei_base": "اثنين",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:14:5",
+          "text": "فَكَذَّبُوهُمَا",
+          "imlaei_base": "فكذبوهما",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:14:6",
+          "text": "فَعَزَّزْنَا",
+          "imlaei_base": "فعززنا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:14:7",
+          "text": "بِثَالِثٍۢ",
+          "imlaei_base": "بثالث",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:14:8",
+          "text": "فَقَالُواْ",
+          "imlaei_base": "فقالوا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فَقَالُواْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 9,
+          "loc": "36:14:9",
+          "text": "إِنَّا",
+          "imlaei_base": "إنا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِنَّا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 10,
+          "loc": "36:14:10",
+          "text": "إِلَيْكُم",
+          "imlaei_base": "إليكم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:14:11",
+          "text": "مُّرْسَلُونَ",
+          "imlaei_base": "مرسلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 15,
+      "kufi_ayahs": [
+        15
+      ],
+      "text_uthmani": "قَالُوا۟ مَا أَنتُمْ إِلَّا بَشَرٌ مِّثْلُنَا وَمَا أَنزَلَ ٱلرَّحْمَـٰنُ مِن شَىْءٍ إِنْ أَنتُمْ إِلَّا تَكْذِبُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:15:1",
+          "text": "قَالُوا۟",
+          "imlaei_base": "قالوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:15:2",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "مَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:15:3",
+          "text": "أَنتُمْ",
+          "imlaei_base": "أنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:15:4",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:15:5",
+          "text": "بَشَرٌ",
+          "imlaei_base": "بشر",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:15:6",
+          "text": "مِّثْلُنَا",
+          "imlaei_base": "مثلنا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:15:7",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَمَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 8,
+          "loc": "36:15:8",
+          "text": "أَنزَلَ",
+          "imlaei_base": "أنزل",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:15:9",
+          "text": "ٱلرَّحْمَـٰنُ",
+          "imlaei_base": "الرحمن",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:15:10",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:15:11",
+          "text": "شَىْءٍ",
+          "imlaei_base": "شيء",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:15:12",
+          "text": "إِنْ",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 13,
+          "loc": "36:15:13",
+          "text": "أَنتُمْ",
+          "imlaei_base": "أنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 14,
+          "loc": "36:15:14",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 15,
+          "loc": "36:15:15",
+          "text": "تَكْذِبُونَ",
+          "imlaei_base": "تكذبون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 16,
+      "kufi_ayahs": [
+        16
+      ],
+      "text_uthmani": "قَالُوا۟ رَبُّنَا يَعْلَمُ إِنَّا إِلَيْكُمْ لَمُرْسَلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:16:1",
+          "text": "قَالُوا۟",
+          "imlaei_base": "قالوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:16:2",
+          "text": "رَبُّنَا",
+          "imlaei_base": "ربنا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:16:3",
+          "text": "يَعْلَمُ",
+          "imlaei_base": "يعلم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:16:4",
+          "text": "إِنَّا",
+          "imlaei_base": "إنا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِنَّا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:16:5",
+          "text": "إِلَيْكُمْ",
+          "imlaei_base": "إليكم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:16:6",
+          "text": "لَمُرْسَلُونَ",
+          "imlaei_base": "لمرسلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 17,
+      "kufi_ayahs": [
+        17
+      ],
+      "text_uthmani": "وَمَا عَلَيْنَا إِلَّا ٱلْبَلَـٰغُ ٱلْمُبِينُ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:17:1",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:17:2",
+          "text": "عَلَيْنَا",
+          "imlaei_base": "علينا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَيْنَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:17:3",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:17:4",
+          "text": "ٱلْبَلَـٰغُ",
+          "imlaei_base": "البلاغ",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:17:5",
+          "text": "ٱلْمُبِينُ",
+          "imlaei_base": "المبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 18,
+      "kufi_ayahs": [
+        18
+      ],
+      "text_uthmani": "قَالُواْ إِنَّا تَطَيَّرْنَا بِكُمْ ۖ لَئِن لَّمْ تَنتَهُوا۟ لَنَرْجُمَنَّكُمْ وَلَيَمَسَّنَّكُم مِّنَّا عَذَابٌ أَلِيمٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:18:1",
+          "text": "قَالُواْ",
+          "imlaei_base": "قالوا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "قَالُواْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:18:2",
+          "text": "إِنَّا",
+          "imlaei_base": "إنا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:18:3",
+          "text": "تَطَيَّرْنَا",
+          "imlaei_base": "تطيرنا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:18:4",
+          "text": "بِكُمْ ۖ",
+          "imlaei_base": "بكم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:18:5",
+          "text": "لَئِن",
+          "imlaei_base": "لئن",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:18:6",
+          "text": "لَّمْ",
+          "imlaei_base": "لم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:18:7",
+          "text": "تَنتَهُوا۟",
+          "imlaei_base": "تنتهوا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:18:8",
+          "text": "لَنَرْجُمَنَّكُمْ",
+          "imlaei_base": "لنرجمنكم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:18:9",
+          "text": "وَلَيَمَسَّنَّكُم",
+          "imlaei_base": "وليمسنكم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:18:10",
+          "text": "مِّنَّا",
+          "imlaei_base": "منا",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:18:11",
+          "text": "عَذَابٌ",
+          "imlaei_base": "عذاب",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:18:12",
+          "text": "أَلِيمٌ",
+          "imlaei_base": "أليم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 19,
+      "kufi_ayahs": [
+        19
+      ],
+      "text_uthmani": "قَالُوا۟ طَـٰٓئِرُكُم مَّعَكُمْ ۚ أَٰىٜن ذُكِّرْتُم ۚ بَلْ أَنتُمْ قَوْمٌ مُّسْرِفُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:19:1",
+          "text": "قَالُوا۟",
+          "imlaei_base": "قالوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:19:2",
+          "text": "طَـٰٓئِرُكُم",
+          "imlaei_base": "طائركم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:19:3",
+          "text": "مَّعَكُمْ ۚ",
+          "imlaei_base": "معكم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:19:4",
+          "text": "أَٰىٜن",
+          "imlaei_base": "أئن",
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَٰىٜن",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:19:5",
+          "text": "ذُكِّرْتُم ۚ",
+          "imlaei_base": "ذكرتم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:19:6",
+          "text": "بَلْ",
+          "imlaei_base": "بل",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:19:7",
+          "text": "أَنتُمْ",
+          "imlaei_base": "أنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:19:8",
+          "text": "قَوْمٌ",
+          "imlaei_base": "قوم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:19:9",
+          "text": "مُّسْرِفُونَ",
+          "imlaei_base": "مسرفون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 20,
+      "kufi_ayahs": [
+        20
+      ],
+      "text_uthmani": "وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:20:1",
+          "text": "وَجَآءَ",
+          "imlaei_base": "وجاء",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:20:2",
+          "text": "مِنْ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:20:3",
+          "text": "أَقْصَا",
+          "imlaei_base": "أقصى",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:20:4",
+          "text": "ٱلْمَدِينَةِ",
+          "imlaei_base": "المدينة",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:20:5",
+          "text": "رَجُلٌ",
+          "imlaei_base": "رجل",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:20:6",
+          "text": "يَسْعَىٰ",
+          "imlaei_base": "يسعى",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:20:7",
+          "text": "قَالَ",
+          "imlaei_base": "قال",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:20:8",
+          "text": "يَـٰقَوْمِ",
+          "imlaei_base": "يا قوم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:20:9",
+          "text": "ٱتَّبِعُوا۟",
+          "imlaei_base": "اتبعوا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:20:10",
+          "text": "ٱلْمُرْسَلِينَ",
+          "imlaei_base": "المرسلين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 21,
+      "kufi_ayahs": [
+        21
+      ],
+      "text_uthmani": "ٱتَّبِعُوا۟ مَن لَّا يَسْـَٔلُكُمْ أَجْرًا وَهُم مُّهْتَدُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:21:1",
+          "text": "ٱتَّبِعُوا۟",
+          "imlaei_base": "اتبعوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:21:2",
+          "text": "مَن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:21:3",
+          "text": "لَّا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:21:4",
+          "text": "يَسْـَٔلُكُمْ",
+          "imlaei_base": "يسألكم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:21:5",
+          "text": "أَجْرًا",
+          "imlaei_base": "أجرا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:21:6",
+          "text": "وَهُم",
+          "imlaei_base": "وهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:21:7",
+          "text": "مُّهْتَدُونَ",
+          "imlaei_base": "مهتدون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 22,
+      "kufi_ayahs": [
+        22
+      ],
+      "text_uthmani": "وَمَا لِىَ لَا أَعْبُدُ ٱلَّذِى فَطَرَنِى وَإِلَيْهِ تُرْجَعُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:22:1",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:22:2",
+          "text": "لِىَ",
+          "imlaei_base": "لي",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:22:3",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "لَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:22:4",
+          "text": "أَعْبُدُ",
+          "imlaei_base": "أعبد",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:22:5",
+          "text": "ٱلَّذِى",
+          "imlaei_base": "الذي",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:22:6",
+          "text": "فَطَرَنِى",
+          "imlaei_base": "فطرني",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:22:7",
+          "text": "وَإِلَيْهِ",
+          "imlaei_base": "وإليه",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:22:8",
+          "text": "تُرْجَعُونَ",
+          "imlaei_base": "ترجعون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 23,
+      "kufi_ayahs": [
+        23
+      ],
+      "text_uthmani": "ءَٰٱتَّخِذُ مِن دُونِهِۦ ءَالِهَةً إِن يُرِدْنِ ٱلرَّحْمَـٰنُ بِضُرٍّۢ لَّا تُغْنِ عَنِّى شَفَـٰعَتُهُمْ شَيْـًٔا وَلَا يُنقِذُونِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:23:1",
+          "text": "ءَٰٱتَّخِذُ",
+          "imlaei_base": "أأتخذ",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "ءَٰٱتَّخِذُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:23:2",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:23:3",
+          "text": "دُونِهِۦ",
+          "imlaei_base": "دونه",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "دُونِهِۦ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:23:4",
+          "text": "ءَالِهَةً",
+          "imlaei_base": "آلهة",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:23:5",
+          "text": "إِن",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:23:6",
+          "text": "يُرِدْنِ",
+          "imlaei_base": "يردن",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:23:7",
+          "text": "ٱلرَّحْمَـٰنُ",
+          "imlaei_base": "الرحمن",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:23:8",
+          "text": "بِضُرٍّۢ",
+          "imlaei_base": "بضر",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:23:9",
+          "text": "لَّا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:23:10",
+          "text": "تُغْنِ",
+          "imlaei_base": "تغن",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:23:11",
+          "text": "عَنِّى",
+          "imlaei_base": "عني",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:23:12",
+          "text": "شَفَـٰعَتُهُمْ",
+          "imlaei_base": "شفاعتهم",
+          "diff_applied": false
+        },
+        {
+          "w": 13,
+          "loc": "36:23:13",
+          "text": "شَيْـًٔا",
+          "imlaei_base": "شيئا",
+          "diff_applied": false
+        },
+        {
+          "w": 14,
+          "loc": "36:23:14",
+          "text": "وَلَا",
+          "imlaei_base": "ولا",
+          "diff_applied": false
+        },
+        {
+          "w": 15,
+          "loc": "36:23:15",
+          "text": "يُنقِذُونِ",
+          "imlaei_base": "ينقذون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 24,
+      "kufi_ayahs": [
+        24
+      ],
+      "text_uthmani": "إِنِّيَ إِذًا لَّفِى ضَلَـٰلٍۢ مُّبِينٍ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:24:1",
+          "text": "إِنِّيَ",
+          "imlaei_base": "إني",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِنِّيَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:24:2",
+          "text": "إِذًا",
+          "imlaei_base": "إذا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:24:3",
+          "text": "لَّفِى",
+          "imlaei_base": "لفي",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:24:4",
+          "text": "ضَلَـٰلٍۢ",
+          "imlaei_base": "ضلال",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:24:5",
+          "text": "مُّبِينٍ",
+          "imlaei_base": "مبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 25,
+      "kufi_ayahs": [
+        25
+      ],
+      "text_uthmani": "إِنِّيَ ءَامَنتُ بِرَبِّكُمْ فَاَسْمَعُونِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:25:1",
+          "text": "إِنِّيَ",
+          "imlaei_base": "إني",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "إِنِّيَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:25:2",
+          "text": "ءَامَنتُ",
+          "imlaei_base": "آمنت",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:25:3",
+          "text": "بِرَبِّكُمْ",
+          "imlaei_base": "بربكم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:25:4",
+          "text": "فَاَسْمَعُونِ",
+          "imlaei_base": "فاسمعون",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فَاَسْمَعُونِ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 26,
+      "kufi_ayahs": [
+        26
+      ],
+      "text_uthmani": "قِيلَ ٱدْخُلِ ٱلْجَنَّةَ ۖ قَالَ يَـٰلَيْتَ قَوْمِى يَعْلَمُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:26:1",
+          "text": "قِيلَ",
+          "imlaei_base": "قيل",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:26:2",
+          "text": "ٱدْخُلِ",
+          "imlaei_base": "ادخل",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:26:3",
+          "text": "ٱلْجَنَّةَ ۖ",
+          "imlaei_base": "الجنة",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:26:4",
+          "text": "قَالَ",
+          "imlaei_base": "قال",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:26:5",
+          "text": "يَـٰلَيْتَ",
+          "imlaei_base": "يا ليت",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:26:6",
+          "text": "قَوْمِى",
+          "imlaei_base": "قومي",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:26:7",
+          "text": "يَعْلَمُونَ",
+          "imlaei_base": "يعلمون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 27,
+      "kufi_ayahs": [
+        27
+      ],
+      "text_uthmani": "بِمَا غَفَر لِّي رَبِّى وَجَعَلَنِى مِنَ ٱلْمُكْرَمِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:27:1",
+          "text": "بِمَا",
+          "imlaei_base": "بما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:27:2",
+          "text": "غَفَر",
+          "imlaei_base": "غفر",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "غَفَر",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:27:3",
+          "text": "لِّي",
+          "imlaei_base": "لي",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لِّي",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:27:4",
+          "text": "رَبِّى",
+          "imlaei_base": "ربي",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:27:5",
+          "text": "وَجَعَلَنِى",
+          "imlaei_base": "وجعلني",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:27:6",
+          "text": "مِنَ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:27:7",
+          "text": "ٱلْمُكْرَمِينَ",
+          "imlaei_base": "المكرمين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 28,
+      "kufi_ayahs": [
+        28
+      ],
+      "text_uthmani": "وَمَا أَنزَلْنَا عَلَىٰ قَوْمِهِۦ مِنۢ بَعْدِهِۦ مِن جُندٍۢ مِّنَ ٱلسَّمَآءِ وَمَا كُنَّا مُنزِلِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:28:1",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَمَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:28:2",
+          "text": "أَنزَلْنَا",
+          "imlaei_base": "أنزلنا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:28:3",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:28:4",
+          "text": "قَوْمِهِۦ",
+          "imlaei_base": "قومه",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:28:5",
+          "text": "مِنۢ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:28:6",
+          "text": "بَعْدِهِۦ",
+          "imlaei_base": "بعده",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:28:7",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:28:8",
+          "text": "جُندٍۢ",
+          "imlaei_base": "جند",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:28:9",
+          "text": "مِّنَ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:28:10",
+          "text": "ٱلسَّمَآءِ",
+          "imlaei_base": "السماء",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:28:11",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:28:12",
+          "text": "كُنَّا",
+          "imlaei_base": "كنا",
+          "diff_applied": false
+        },
+        {
+          "w": 13,
+          "loc": "36:28:13",
+          "text": "مُنزِلِينَ",
+          "imlaei_base": "منزلين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 29,
+      "kufi_ayahs": [
+        29
+      ],
+      "text_uthmani": "إِن كَانَتْ إِلَّا صَيْحَةً وَٰحِدَةً فَإِذَا هُمْ خَـٰمِدُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:29:1",
+          "text": "إِن",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:29:2",
+          "text": "كَانَتْ",
+          "imlaei_base": "كانت",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:29:3",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:29:4",
+          "text": "صَيْحَةً",
+          "imlaei_base": "صيحة",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:29:5",
+          "text": "وَٰحِدَةً",
+          "imlaei_base": "واحدة",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:29:6",
+          "text": "فَإِذَا",
+          "imlaei_base": "فإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:29:7",
+          "text": "هُمْ",
+          "imlaei_base": "هم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:29:8",
+          "text": "خَـٰمِدُونَ",
+          "imlaei_base": "خامدون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 30,
+      "kufi_ayahs": [
+        30
+      ],
+      "text_uthmani": "يَـٰحَسْرَةً عَلَى ٱلْعِبَادِ ۚ مَا يَاتِيهِم مِّن رَّسُولٍ إِلَّا كَانُوا۟ بِهِۦ يَسْتَهْزِءُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:30:1",
+          "text": "يَـٰحَسْرَةً",
+          "imlaei_base": "يا حسرة",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:30:2",
+          "text": "عَلَى",
+          "imlaei_base": "على",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:30:3",
+          "text": "ٱلْعِبَادِ ۚ",
+          "imlaei_base": "العباد",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:30:4",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:30:5",
+          "text": "يَاتِيهِم",
+          "imlaei_base": "يأتيهم",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يَاتِيهِم",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 6,
+          "loc": "36:30:6",
+          "text": "مِّن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:30:7",
+          "text": "رَّسُولٍ",
+          "imlaei_base": "رسول",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:30:8",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:30:9",
+          "text": "كَانُوا۟",
+          "imlaei_base": "كانوا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:30:10",
+          "text": "بِهِۦ",
+          "imlaei_base": "به",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:30:11",
+          "text": "يَسْتَهْزِءُونَ",
+          "imlaei_base": "يستهزئون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 31,
+      "kufi_ayahs": [
+        31
+      ],
+      "text_uthmani": "أَلَمْ يَرَوْا۟ كَمْ أَهْلَكْنَا قَبْلَهُم مِّنَ ٱلْقُرُونِ أَنَّهُمْ إِلَيْهِمْ لَا يَرْجِعُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:31:1",
+          "text": "أَلَمْ",
+          "imlaei_base": "ألم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:31:2",
+          "text": "يَرَوْا۟",
+          "imlaei_base": "يروا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:31:3",
+          "text": "كَمْ",
+          "imlaei_base": "كم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:31:4",
+          "text": "أَهْلَكْنَا",
+          "imlaei_base": "أهلكنا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:31:5",
+          "text": "قَبْلَهُم",
+          "imlaei_base": "قبلهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:31:6",
+          "text": "مِّنَ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:31:7",
+          "text": "ٱلْقُرُونِ",
+          "imlaei_base": "القرون",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:31:8",
+          "text": "أَنَّهُمْ",
+          "imlaei_base": "أنهم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:31:9",
+          "text": "إِلَيْهِمْ",
+          "imlaei_base": "إليهم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:31:10",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:31:11",
+          "text": "يَرْجِعُونَ",
+          "imlaei_base": "يرجعون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 32,
+      "kufi_ayahs": [
+        32
+      ],
+      "text_uthmani": "وَإِن كُلٌّ لَّمَا جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:32:1",
+          "text": "وَإِن",
+          "imlaei_base": "وإن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:32:2",
+          "text": "كُلٌّ",
+          "imlaei_base": "كل",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:32:3",
+          "text": "لَّمَا",
+          "imlaei_base": "لما",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لَّمَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:32:4",
+          "text": "جَمِيعٌ",
+          "imlaei_base": "جميع",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:32:5",
+          "text": "لَّدَيْنَا",
+          "imlaei_base": "لدينا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:32:6",
+          "text": "مُحْضَرُونَ",
+          "imlaei_base": "محضرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 33,
+      "kufi_ayahs": [
+        33
+      ],
+      "text_uthmani": "وَءَايَةٌ لَّهُمُ ٱلْأَرْضُ ٱلْمَيْتَةُ أَحْيَيْنَـٰهَا وَأَخْرَجْنَا مِنْهَا حَبًّا فَمِنْهُ يَاكُلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:33:1",
+          "text": "وَءَايَةٌ",
+          "imlaei_base": "وآية",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:33:2",
+          "text": "لَّهُمُ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:33:3",
+          "text": "ٱلْأَرْضُ",
+          "imlaei_base": "الأرض",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:33:4",
+          "text": "ٱلْمَيْتَةُ",
+          "imlaei_base": "الميتة",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:33:5",
+          "text": "أَحْيَيْنَـٰهَا",
+          "imlaei_base": "أحييناها",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:33:6",
+          "text": "وَأَخْرَجْنَا",
+          "imlaei_base": "وأخرجنا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:33:7",
+          "text": "مِنْهَا",
+          "imlaei_base": "منها",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:33:8",
+          "text": "حَبًّا",
+          "imlaei_base": "حبا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:33:9",
+          "text": "فَمِنْهُ",
+          "imlaei_base": "فمنه",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:33:10",
+          "text": "يَاكُلُونَ",
+          "imlaei_base": "يأكلون",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يَاكُلُونَ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 34,
+      "kufi_ayahs": [
+        34
+      ],
+      "text_uthmani": "وَجَعَلْنَا فِيهَا جَنَّـٰتٍۢ مِّن نَّخِيلٍۢ وَأَعْنَـٰبٍۢ وَفَجَّرْنَا فِيهَا مِنَ ٱلْعُيُونِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:34:1",
+          "text": "وَجَعَلْنَا",
+          "imlaei_base": "وجعلنا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:34:2",
+          "text": "فِيهَا",
+          "imlaei_base": "فيها",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:34:3",
+          "text": "جَنَّـٰتٍۢ",
+          "imlaei_base": "جنات",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:34:4",
+          "text": "مِّن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:34:5",
+          "text": "نَّخِيلٍۢ",
+          "imlaei_base": "نخيل",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:34:6",
+          "text": "وَأَعْنَـٰبٍۢ",
+          "imlaei_base": "وأعناب",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:34:7",
+          "text": "وَفَجَّرْنَا",
+          "imlaei_base": "وفجرنا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:34:8",
+          "text": "فِيهَا",
+          "imlaei_base": "فيها",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:34:9",
+          "text": "مِنَ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:34:10",
+          "text": "ٱلْعُيُونِ",
+          "imlaei_base": "العيون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 35,
+      "kufi_ayahs": [
+        35
+      ],
+      "text_uthmani": "لِيَاكُلُواْ مِن ثَمَرِهِۦ وَمَا عَمِلَتْهُ أَيْدِيهِمْ ۖ أَفَلَا يَشْكُرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:35:1",
+          "text": "لِيَاكُلُواْ",
+          "imlaei_base": "ليأكلوا",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "لِيَاكُلُواْ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:35:2",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:35:3",
+          "text": "ثَمَرِهِۦ",
+          "imlaei_base": "ثمره",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:35:4",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:35:5",
+          "text": "عَمِلَتْهُ",
+          "imlaei_base": "عملته",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:35:6",
+          "text": "أَيْدِيهِمْ ۖ",
+          "imlaei_base": "أيديهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:35:7",
+          "text": "أَفَلَا",
+          "imlaei_base": "أفلا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:35:8",
+          "text": "يَشْكُرُونَ",
+          "imlaei_base": "يشكرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 36,
+      "kufi_ayahs": [
+        36
+      ],
+      "text_uthmani": "سُبْحَـٰنَ ٱلَّذِى خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا مِمَّا تُنۢبِتُ ٱلْأَرْضُ وَمِنْ أَنفُسِهِمْ وَمِمَّا لَا يَعْلَمُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:36:1",
+          "text": "سُبْحَـٰنَ",
+          "imlaei_base": "سبحان",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:36:2",
+          "text": "ٱلَّذِى",
+          "imlaei_base": "الذي",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:36:3",
+          "text": "خَلَقَ",
+          "imlaei_base": "خلق",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:36:4",
+          "text": "ٱلْأَزْوَٰجَ",
+          "imlaei_base": "الأزواج",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:36:5",
+          "text": "كُلَّهَا",
+          "imlaei_base": "كلها",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:36:6",
+          "text": "مِمَّا",
+          "imlaei_base": "مما",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:36:7",
+          "text": "تُنۢبِتُ",
+          "imlaei_base": "تنبت",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:36:8",
+          "text": "ٱلْأَرْضُ",
+          "imlaei_base": "الأرض",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:36:9",
+          "text": "وَمِنْ",
+          "imlaei_base": "ومن",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:36:10",
+          "text": "أَنفُسِهِمْ",
+          "imlaei_base": "أنفسهم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:36:11",
+          "text": "وَمِمَّا",
+          "imlaei_base": "ومما",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:36:12",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 13,
+          "loc": "36:36:13",
+          "text": "يَعْلَمُونَ",
+          "imlaei_base": "يعلمون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 37,
+      "kufi_ayahs": [
+        37
+      ],
+      "text_uthmani": "وَءَايَةٌ لَّهُمُ ٱلَّيْلُ نَسْلَخُ مِنْهُ ٱلنَّهَارَ فَإِذَا هُم مُّظْلِمُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:37:1",
+          "text": "وَءَايَةٌ",
+          "imlaei_base": "وآية",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:37:2",
+          "text": "لَّهُمُ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:37:3",
+          "text": "ٱلَّيْلُ",
+          "imlaei_base": "الليل",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:37:4",
+          "text": "نَسْلَخُ",
+          "imlaei_base": "نسلخ",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:37:5",
+          "text": "مِنْهُ",
+          "imlaei_base": "منه",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:37:6",
+          "text": "ٱلنَّهَارَ",
+          "imlaei_base": "النهار",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:37:7",
+          "text": "فَإِذَا",
+          "imlaei_base": "فإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:37:8",
+          "text": "هُم",
+          "imlaei_base": "هم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:37:9",
+          "text": "مُّظْلِمُونَ",
+          "imlaei_base": "مظلمون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 38,
+      "kufi_ayahs": [
+        38
+      ],
+      "text_uthmani": "وَٱلشَّمْسُ تَجْرِى لِمُسْتَقَرٍّۢ لَّهَا ۚ ذَٰلِكَ تَقْدِيرُ ٱلْعَزِيزِ ٱلْعَلِيمِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:38:1",
+          "text": "وَٱلشَّمْسُ",
+          "imlaei_base": "والشمس",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:38:2",
+          "text": "تَجْرِى",
+          "imlaei_base": "تجري",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:38:3",
+          "text": "لِمُسْتَقَرٍّۢ",
+          "imlaei_base": "لمستقر",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:38:4",
+          "text": "لَّهَا ۚ",
+          "imlaei_base": "لها",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:38:5",
+          "text": "ذَٰلِكَ",
+          "imlaei_base": "ذلك",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:38:6",
+          "text": "تَقْدِيرُ",
+          "imlaei_base": "تقدير",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:38:7",
+          "text": "ٱلْعَزِيزِ",
+          "imlaei_base": "العزيز",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:38:8",
+          "text": "ٱلْعَلِيمِ",
+          "imlaei_base": "العليم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 39,
+      "kufi_ayahs": [
+        39
+      ],
+      "text_uthmani": "وَٱلْقَمَرُ قَدَّرْنَـٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:39:1",
+          "text": "وَٱلْقَمَرُ",
+          "imlaei_base": "والقمر",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَٱلْقَمَرُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:39:2",
+          "text": "قَدَّرْنَـٰهُ",
+          "imlaei_base": "قدرناه",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:39:3",
+          "text": "مَنَازِلَ",
+          "imlaei_base": "منازل",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:39:4",
+          "text": "حَتَّىٰ",
+          "imlaei_base": "حتى",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:39:5",
+          "text": "عَادَ",
+          "imlaei_base": "عاد",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:39:6",
+          "text": "كَٱلْعُرْجُونِ",
+          "imlaei_base": "كالعرجون",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:39:7",
+          "text": "ٱلْقَدِيمِ",
+          "imlaei_base": "القديم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 40,
+      "kufi_ayahs": [
+        40
+      ],
+      "text_uthmani": "لَا ٱلشَّمْسُ يَنۢبَغِى لَهَا أَن تُدْرِكَ ٱلْقَمَرَ وَلَا ٱلَّيْلُ سَابِقُ ٱلنَّهٜارِ وَكُلٌّ فِى فَلَكٍۢ يَسْبَحُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:40:1",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:40:2",
+          "text": "ٱلشَّمْسُ",
+          "imlaei_base": "الشمس",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:40:3",
+          "text": "يَنۢبَغِى",
+          "imlaei_base": "ينبغي",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:40:4",
+          "text": "لَهَا",
+          "imlaei_base": "لها",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "لَهَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:40:5",
+          "text": "أَن",
+          "imlaei_base": "أن",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:40:6",
+          "text": "تُدْرِكَ",
+          "imlaei_base": "تدرك",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:40:7",
+          "text": "ٱلْقَمَرَ",
+          "imlaei_base": "القمر",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:40:8",
+          "text": "وَلَا",
+          "imlaei_base": "ولا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:40:9",
+          "text": "ٱلَّيْلُ",
+          "imlaei_base": "الليل",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:40:10",
+          "text": "سَابِقُ",
+          "imlaei_base": "سابق",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:40:11",
+          "text": "ٱلنَّهٜارِ",
+          "imlaei_base": "النهار",
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلنَّهٜارِ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 12,
+          "loc": "36:40:12",
+          "text": "وَكُلٌّ",
+          "imlaei_base": "وكل",
+          "diff_applied": false
+        },
+        {
+          "w": 13,
+          "loc": "36:40:13",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 14,
+          "loc": "36:40:14",
+          "text": "فَلَكٍۢ",
+          "imlaei_base": "فلك",
+          "diff_applied": false
+        },
+        {
+          "w": 15,
+          "loc": "36:40:15",
+          "text": "يَسْبَحُونَ",
+          "imlaei_base": "يسبحون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 41,
+      "kufi_ayahs": [
+        41
+      ],
+      "text_uthmani": "وَءَايَةٌ لَّهُمْ أَنَّا حَمَلْنَا ذُرِّيَّتَهُمْ فِى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:41:1",
+          "text": "وَءَايَةٌ",
+          "imlaei_base": "وآية",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:41:2",
+          "text": "لَّهُمْ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:41:3",
+          "text": "أَنَّا",
+          "imlaei_base": "أنا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:41:4",
+          "text": "حَمَلْنَا",
+          "imlaei_base": "حملنا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:41:5",
+          "text": "ذُرِّيَّتَهُمْ",
+          "imlaei_base": "ذريتهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:41:6",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:41:7",
+          "text": "ٱلْفُلْكِ",
+          "imlaei_base": "الفلك",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:41:8",
+          "text": "ٱلْمَشْحُونِ",
+          "imlaei_base": "المشحون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 42,
+      "kufi_ayahs": [
+        42
+      ],
+      "text_uthmani": "وَخَلَقْنَا لَهُم مِّن مِّثْلِهِۦ مَا يَرْكَبُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:42:1",
+          "text": "وَخَلَقْنَا",
+          "imlaei_base": "وخلقنا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:42:2",
+          "text": "لَهُم",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:42:3",
+          "text": "مِّن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:42:4",
+          "text": "مِّثْلِهِۦ",
+          "imlaei_base": "مثله",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:42:5",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:42:6",
+          "text": "يَرْكَبُونَ",
+          "imlaei_base": "يركبون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 43,
+      "kufi_ayahs": [
+        43
+      ],
+      "text_uthmani": "وَإِن نَّشَأْ نُغْرِقْهُمْ فَلَا صَرِيخَ لَهُمْ وَلَا هُمْ يُنقَذُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:43:1",
+          "text": "وَإِن",
+          "imlaei_base": "وإن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:43:2",
+          "text": "نَّشَأْ",
+          "imlaei_base": "نشأ",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:43:3",
+          "text": "نُغْرِقْهُمْ",
+          "imlaei_base": "نغرقهم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:43:4",
+          "text": "فَلَا",
+          "imlaei_base": "فلا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:43:5",
+          "text": "صَرِيخَ",
+          "imlaei_base": "صريخ",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:43:6",
+          "text": "لَهُمْ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:43:7",
+          "text": "وَلَا",
+          "imlaei_base": "ولا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:43:8",
+          "text": "هُمْ",
+          "imlaei_base": "هم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:43:9",
+          "text": "يُنقَذُونَ",
+          "imlaei_base": "ينقذون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 44,
+      "kufi_ayahs": [
+        44
+      ],
+      "text_uthmani": "إِلَّا رَحْمَةً مِّنَّا وَمَتَـٰعًا إِلَىٰ حِينٍۢ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:44:1",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:44:2",
+          "text": "رَحْمَةً",
+          "imlaei_base": "رحمة",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:44:3",
+          "text": "مِّنَّا",
+          "imlaei_base": "منا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:44:4",
+          "text": "وَمَتَـٰعًا",
+          "imlaei_base": "ومتاعا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:44:5",
+          "text": "إِلَىٰ",
+          "imlaei_base": "إلى",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:44:6",
+          "text": "حِينٍۢ",
+          "imlaei_base": "حين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 45,
+      "kufi_ayahs": [
+        45
+      ],
+      "text_uthmani": "وَإِذَا قِيل لَّهُمُ ٱتَّقُوا۟ مَا بَيْنَ أَيْدِيكُمْ وَمَا خَلْفَكُمْ لَعَلَّكُمْ تُرْحَمُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:45:1",
+          "text": "وَإِذَا",
+          "imlaei_base": "وإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:45:2",
+          "text": "قِيل",
+          "imlaei_base": "قيل",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "قِيل",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:45:3",
+          "text": "لَّهُمُ",
+          "imlaei_base": "لهم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لَّهُمُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:45:4",
+          "text": "ٱتَّقُوا۟",
+          "imlaei_base": "اتقوا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:45:5",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:45:6",
+          "text": "بَيْنَ",
+          "imlaei_base": "بين",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:45:7",
+          "text": "أَيْدِيكُمْ",
+          "imlaei_base": "أيديكم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:45:8",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:45:9",
+          "text": "خَلْفَكُمْ",
+          "imlaei_base": "خلفكم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:45:10",
+          "text": "لَعَلَّكُمْ",
+          "imlaei_base": "لعلكم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:45:11",
+          "text": "تُرْحَمُونَ",
+          "imlaei_base": "ترحمون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 46,
+      "kufi_ayahs": [
+        46
+      ],
+      "text_uthmani": "وَمَا تَاتِيهِم مِّنْ ءَايَةٍۢ مِّنْ ءَايَـٰتِ رَبِّهِمْ إِلَّا كَانُوا۟ عَنْهَا مُعْرِضِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:46:1",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:46:2",
+          "text": "تَاتِيهِم",
+          "imlaei_base": "تأتيهم",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "تَاتِيهِم",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:46:3",
+          "text": "مِّنْ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:46:4",
+          "text": "ءَايَةٍۢ",
+          "imlaei_base": "آية",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:46:5",
+          "text": "مِّنْ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:46:6",
+          "text": "ءَايَـٰتِ",
+          "imlaei_base": "آيات",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:46:7",
+          "text": "رَبِّهِمْ",
+          "imlaei_base": "ربهم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:46:8",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:46:9",
+          "text": "كَانُوا۟",
+          "imlaei_base": "كانوا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:46:10",
+          "text": "عَنْهَا",
+          "imlaei_base": "عنها",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:46:11",
+          "text": "مُعْرِضِينَ",
+          "imlaei_base": "معرضين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 47,
+      "kufi_ayahs": [
+        47
+      ],
+      "text_uthmani": "وَإِذَا قِيل لَّهُمْ أَنفِقُوا۟ مِمَّا رَزَقكُّمُ ٱللَّهُ قَالَ ٱلَّذِينَ كَفَرُوا۟ لِلَّذِينَ ءَامَنُواْ أَنُطْعِم مَّن لَّوْ يَشَآءُ ٱللَّهُ أَطْعَمَهُۥ إِنْ أَنتُمْ إِلَّا فِى ضَلَـٰلٍۢ مُّبِينٍۢ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:47:1",
+          "text": "وَإِذَا",
+          "imlaei_base": "وإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:47:2",
+          "text": "قِيل",
+          "imlaei_base": "قيل",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "قِيل",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:47:3",
+          "text": "لَّهُمْ",
+          "imlaei_base": "لهم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لَّهُمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:47:4",
+          "text": "أَنفِقُوا۟",
+          "imlaei_base": "أنفقوا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:47:5",
+          "text": "مِمَّا",
+          "imlaei_base": "مما",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:47:6",
+          "text": "رَزَقكُّمُ",
+          "imlaei_base": "رزقكم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "رَزَقكُّمُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:47:7",
+          "text": "ٱللَّهُ",
+          "imlaei_base": "الله",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:47:8",
+          "text": "قَالَ",
+          "imlaei_base": "قال",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:47:9",
+          "text": "ٱلَّذِينَ",
+          "imlaei_base": "الذين",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:47:10",
+          "text": "كَفَرُوا۟",
+          "imlaei_base": "كفروا",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:47:11",
+          "text": "لِلَّذِينَ",
+          "imlaei_base": "للذين",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:47:12",
+          "text": "ءَامَنُواْ",
+          "imlaei_base": "آمنوا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "ءَامَنُواْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 13,
+          "loc": "36:47:13",
+          "text": "أَنُطْعِم",
+          "imlaei_base": "أنطعم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "أَنُطْعِم",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 14,
+          "loc": "36:47:14",
+          "text": "مَّن",
+          "imlaei_base": "من",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَّن",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 15,
+          "loc": "36:47:15",
+          "text": "لَّوْ",
+          "imlaei_base": "لو",
+          "diff_applied": false
+        },
+        {
+          "w": 16,
+          "loc": "36:47:16",
+          "text": "يَشَآءُ",
+          "imlaei_base": "يشاء",
+          "diff_applied": false
+        },
+        {
+          "w": 17,
+          "loc": "36:47:17",
+          "text": "ٱللَّهُ",
+          "imlaei_base": "الله",
+          "diff_applied": false
+        },
+        {
+          "w": 18,
+          "loc": "36:47:18",
+          "text": "أَطْعَمَهُۥ",
+          "imlaei_base": "أطعمه",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَطْعَمَهُۥ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 19,
+          "loc": "36:47:19",
+          "text": "إِنْ",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 20,
+          "loc": "36:47:20",
+          "text": "أَنتُمْ",
+          "imlaei_base": "أنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 21,
+          "loc": "36:47:21",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 22,
+          "loc": "36:47:22",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 23,
+          "loc": "36:47:23",
+          "text": "ضَلَـٰلٍۢ",
+          "imlaei_base": "ضلال",
+          "diff_applied": false
+        },
+        {
+          "w": 24,
+          "loc": "36:47:24",
+          "text": "مُّبِينٍۢ",
+          "imlaei_base": "مبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 48,
+      "kufi_ayahs": [
+        48
+      ],
+      "text_uthmani": "وَيَقُولُونَ مَتَىٰ هَـٰذَا ٱلْوَعْدُ إِن كُنتُمْ صَـٰدِقِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:48:1",
+          "text": "وَيَقُولُونَ",
+          "imlaei_base": "ويقولون",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:48:2",
+          "text": "مَتَىٰ",
+          "imlaei_base": "متى",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:48:3",
+          "text": "هَـٰذَا",
+          "imlaei_base": "هذا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:48:4",
+          "text": "ٱلْوَعْدُ",
+          "imlaei_base": "الوعد",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:48:5",
+          "text": "إِن",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:48:6",
+          "text": "كُنتُمْ",
+          "imlaei_base": "كنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:48:7",
+          "text": "صَـٰدِقِينَ",
+          "imlaei_base": "صادقين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 49,
+      "kufi_ayahs": [
+        49
+      ],
+      "text_uthmani": "مَا يَنظُرُونَ إِلَّا صَيْحَةً وَٰحِدَةً تَاخُذُهُمْ وَهُمْ يَخ۬صِّمُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:49:1",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:49:2",
+          "text": "يَنظُرُونَ",
+          "imlaei_base": "ينظرون",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:49:3",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:49:4",
+          "text": "صَيْحَةً",
+          "imlaei_base": "صيحة",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:49:5",
+          "text": "وَٰحِدَةً",
+          "imlaei_base": "واحدة",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:49:6",
+          "text": "تَاخُذُهُمْ",
+          "imlaei_base": "تأخذهم",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "تَاخُذُهُمْ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:49:7",
+          "text": "وَهُمْ",
+          "imlaei_base": "وهم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:49:8",
+          "text": "يَخ۬صِّمُونَ",
+          "imlaei_base": "يخصمون",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَخ۬صِّمُونَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 50,
+      "kufi_ayahs": [
+        50
+      ],
+      "text_uthmani": "فَلَا يَسْتَطِيعُونَ تَوْصِيَةً وَلَا إِلَىٰ أَهْلِهِمْ يَرْجِعُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:50:1",
+          "text": "فَلَا",
+          "imlaei_base": "فلا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:50:2",
+          "text": "يَسْتَطِيعُونَ",
+          "imlaei_base": "يستطيعون",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:50:3",
+          "text": "تَوْصِيَةً",
+          "imlaei_base": "توصية",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:50:4",
+          "text": "وَلَا",
+          "imlaei_base": "ولا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَلَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:50:5",
+          "text": "إِلَىٰ",
+          "imlaei_base": "إلى",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِلَىٰ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 6,
+          "loc": "36:50:6",
+          "text": "أَهْلِهِمْ",
+          "imlaei_base": "أهلهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:50:7",
+          "text": "يَرْجِعُونَ",
+          "imlaei_base": "يرجعون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 51,
+      "kufi_ayahs": [
+        51
+      ],
+      "text_uthmani": "وَنُفِخَ فِى ٱلصُّورِ فَإِذَا هُم مِّنَ ٱلْأَجْدَاثِ إِلَىٰ رَبِّهِمْ يَنسِلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:51:1",
+          "text": "وَنُفِخَ",
+          "imlaei_base": "ونفخ",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:51:2",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:51:3",
+          "text": "ٱلصُّورِ",
+          "imlaei_base": "الصور",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:51:4",
+          "text": "فَإِذَا",
+          "imlaei_base": "فإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:51:5",
+          "text": "هُم",
+          "imlaei_base": "هم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:51:6",
+          "text": "مِّنَ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:51:7",
+          "text": "ٱلْأَجْدَاثِ",
+          "imlaei_base": "الأجداث",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:51:8",
+          "text": "إِلَىٰ",
+          "imlaei_base": "إلى",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:51:9",
+          "text": "رَبِّهِمْ",
+          "imlaei_base": "ربهم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:51:10",
+          "text": "يَنسِلُونَ",
+          "imlaei_base": "ينسلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 52,
+      "kufi_ayahs": [
+        52
+      ],
+      "text_uthmani": "قَالُوا۟ يَـٰوَيْلَنَا مَنۢ بَعَثَنَا مِن مَّرْقَدِنَا هَـٰذَا مَا وَعَدَ ٱلرَّحْمَـٰنُ وَصَدَقَ ٱلْمُرْسَلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:52:1",
+          "text": "قَالُوا۟",
+          "imlaei_base": "قالوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:52:2",
+          "text": "يَـٰوَيْلَنَا",
+          "imlaei_base": "يا ويلنا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:52:3",
+          "text": "مَنۢ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:52:4",
+          "text": "بَعَثَنَا",
+          "imlaei_base": "بعثنا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:52:5",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:52:6",
+          "text": "مَّرْقَدِنَا",
+          "imlaei_base": "مرقدنا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَّرْقَدِنَا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:52:7",
+          "text": "هَـٰذَا",
+          "imlaei_base": "هذا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:52:8",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:52:9",
+          "text": "وَعَدَ",
+          "imlaei_base": "وعد",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:52:10",
+          "text": "ٱلرَّحْمَـٰنُ",
+          "imlaei_base": "الرحمن",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:52:11",
+          "text": "وَصَدَقَ",
+          "imlaei_base": "وصدق",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:52:12",
+          "text": "ٱلْمُرْسَلُونَ",
+          "imlaei_base": "المرسلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 53,
+      "kufi_ayahs": [
+        53
+      ],
+      "text_uthmani": "إِن كَانَتْ إِلَّا صَيْحَةً وَٰحِدَةً فَإِذَا هُمْ جَمِيعٌ لَّدَيْنَا مُحْضَرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:53:1",
+          "text": "إِن",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:53:2",
+          "text": "كَانَتْ",
+          "imlaei_base": "كانت",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:53:3",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:53:4",
+          "text": "صَيْحَةً",
+          "imlaei_base": "صيحة",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:53:5",
+          "text": "وَٰحِدَةً",
+          "imlaei_base": "واحدة",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:53:6",
+          "text": "فَإِذَا",
+          "imlaei_base": "فإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:53:7",
+          "text": "هُمْ",
+          "imlaei_base": "هم",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:53:8",
+          "text": "جَمِيعٌ",
+          "imlaei_base": "جميع",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:53:9",
+          "text": "لَّدَيْنَا",
+          "imlaei_base": "لدينا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:53:10",
+          "text": "مُحْضَرُونَ",
+          "imlaei_base": "محضرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 54,
+      "kufi_ayahs": [
+        54
+      ],
+      "text_uthmani": "فَٱلْيَوْمَ لَا تُظْلَمُ نَفْسٌ شَيْـًٔا وَلَا تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:54:1",
+          "text": "فَٱلْيَوْمَ",
+          "imlaei_base": "فاليوم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:54:2",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:54:3",
+          "text": "تُظْلَمُ",
+          "imlaei_base": "تظلم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:54:4",
+          "text": "نَفْسٌ",
+          "imlaei_base": "نفس",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:54:5",
+          "text": "شَيْـًٔا",
+          "imlaei_base": "شيئا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:54:6",
+          "text": "وَلَا",
+          "imlaei_base": "ولا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:54:7",
+          "text": "تُجْزَوْنَ",
+          "imlaei_base": "تجزون",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:54:8",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:54:9",
+          "text": "مَا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:54:10",
+          "text": "كُنتُمْ",
+          "imlaei_base": "كنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:54:11",
+          "text": "تَعْمَلُونَ",
+          "imlaei_base": "تعملون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 55,
+      "kufi_ayahs": [
+        55
+      ],
+      "text_uthmani": "إِنَّ أَصْحَـٰبَ ٱلْجَنَّةِ ٱلْيَوْمَ فِى شُغْلٍ فَـٰكِهُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:55:1",
+          "text": "إِنَّ",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:55:2",
+          "text": "أَصْحَـٰبَ",
+          "imlaei_base": "أصحاب",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:55:3",
+          "text": "ٱلْجَنَّةِ",
+          "imlaei_base": "الجنة",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:55:4",
+          "text": "ٱلْيَوْمَ",
+          "imlaei_base": "اليوم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:55:5",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:55:6",
+          "text": "شُغْلٍ",
+          "imlaei_base": "شغل",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "شُغْلٍ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:55:7",
+          "text": "فَـٰكِهُونَ",
+          "imlaei_base": "فاكهون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 56,
+      "kufi_ayahs": [
+        56
+      ],
+      "text_uthmani": "هُمْ وَأَزْوَٰجُهُمْ فِى ظِلَـٰلٍ عَلَى ٱلْأَرَآئِكِ مُتَّكِـُٔونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:56:1",
+          "text": "هُمْ",
+          "imlaei_base": "هم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:56:2",
+          "text": "وَأَزْوَٰجُهُمْ",
+          "imlaei_base": "وأزواجهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:56:3",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:56:4",
+          "text": "ظِلَـٰلٍ",
+          "imlaei_base": "ظلال",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:56:5",
+          "text": "عَلَى",
+          "imlaei_base": "على",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:56:6",
+          "text": "ٱلْأَرَآئِكِ",
+          "imlaei_base": "الأرائك",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:56:7",
+          "text": "مُتَّكِـُٔونَ",
+          "imlaei_base": "متكئون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 57,
+      "kufi_ayahs": [
+        57
+      ],
+      "text_uthmani": "لَهُمْ فِيهَا فَـٰكِهَةٌ وَلَهُم مَّا يَدَّعُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:57:1",
+          "text": "لَهُمْ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:57:2",
+          "text": "فِيهَا",
+          "imlaei_base": "فيها",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:57:3",
+          "text": "فَـٰكِهَةٌ",
+          "imlaei_base": "فاكهة",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:57:4",
+          "text": "وَلَهُم",
+          "imlaei_base": "ولهم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:57:5",
+          "text": "مَّا",
+          "imlaei_base": "ما",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:57:6",
+          "text": "يَدَّعُونَ",
+          "imlaei_base": "يدعون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 58,
+      "kufi_ayahs": [
+        58
+      ],
+      "text_uthmani": "سَلَـٰمٌ قَوْلًا مِّن رَّبٍّۢ رَّحِيمٍۢ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:58:1",
+          "text": "سَلَـٰمٌ",
+          "imlaei_base": "سلام",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:58:2",
+          "text": "قَوْلًا",
+          "imlaei_base": "قولا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:58:3",
+          "text": "مِّن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:58:4",
+          "text": "رَّبٍّۢ",
+          "imlaei_base": "رب",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:58:5",
+          "text": "رَّحِيمٍۢ",
+          "imlaei_base": "رحيم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 59,
+      "kufi_ayahs": [
+        59
+      ],
+      "text_uthmani": "وَٱمْتَـٰزُوا۟ ٱلْيَوْمَ أَيُّهَا ٱلْمُجْرِمُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:59:1",
+          "text": "وَٱمْتَـٰزُوا۟",
+          "imlaei_base": "وامتازوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:59:2",
+          "text": "ٱلْيَوْمَ",
+          "imlaei_base": "اليوم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:59:3",
+          "text": "أَيُّهَا",
+          "imlaei_base": "أيها",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:59:4",
+          "text": "ٱلْمُجْرِمُونَ",
+          "imlaei_base": "المجرمون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 60,
+      "kufi_ayahs": [
+        60
+      ],
+      "text_uthmani": "أَلَمْ أَعْهَدْ إِلَيْكُمْ يَٰبَنِي ءَادَمَ أَن لَّا تَعْبُدُوا۟ ٱلشَّيْطَـٰنَ ۖ إِنَّهُۥ لَكُمْ عَدُوٌّ مُّبِينٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:60:1",
+          "text": "أَلَمْ",
+          "imlaei_base": "ألم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:60:2",
+          "text": "أَعْهَدْ",
+          "imlaei_base": "أعهد",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:60:3",
+          "text": "إِلَيْكُمْ",
+          "imlaei_base": "إليكم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:60:4",
+          "text": "يَٰبَنِي",
+          "imlaei_base": "يا بني",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَٰبَنِي",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:60:5",
+          "text": "ءَادَمَ",
+          "imlaei_base": "آدم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:60:6",
+          "text": "أَن",
+          "imlaei_base": "أن",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:60:7",
+          "text": "لَّا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:60:8",
+          "text": "تَعْبُدُوا۟",
+          "imlaei_base": "تعبدوا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:60:9",
+          "text": "ٱلشَّيْطَـٰنَ ۖ",
+          "imlaei_base": "الشيطان",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:60:10",
+          "text": "إِنَّهُۥ",
+          "imlaei_base": "إنه",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:60:11",
+          "text": "لَكُمْ",
+          "imlaei_base": "لكم",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:60:12",
+          "text": "عَدُوٌّ",
+          "imlaei_base": "عدو",
+          "diff_applied": false
+        },
+        {
+          "w": 13,
+          "loc": "36:60:13",
+          "text": "مُّبِينٌ",
+          "imlaei_base": "مبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 61,
+      "kufi_ayahs": [
+        61
+      ],
+      "text_uthmani": "وَأَنِ ٱعْبُدُونِى ۚ هَـٰذَا صِرَٰطٌ مُّسْتَقِيمٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:61:1",
+          "text": "وَأَنِ",
+          "imlaei_base": "وأن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:61:2",
+          "text": "ٱعْبُدُونِى ۚ",
+          "imlaei_base": "اعبدوني",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:61:3",
+          "text": "هَـٰذَا",
+          "imlaei_base": "هذا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:61:4",
+          "text": "صِرَٰطٌ",
+          "imlaei_base": "صراط",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:61:5",
+          "text": "مُّسْتَقِيمٌ",
+          "imlaei_base": "مستقيم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 62,
+      "kufi_ayahs": [
+        62
+      ],
+      "text_uthmani": "وَلَقَدْ أَضَلَّ مِنكُمْ جُبْلًا كَثِيرًا ۖ أَفَلَمْ تَكُونُوا۟ تَعْقِلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:62:1",
+          "text": "وَلَقَدْ",
+          "imlaei_base": "ولقد",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:62:2",
+          "text": "أَضَلَّ",
+          "imlaei_base": "أضل",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:62:3",
+          "text": "مِنكُمْ",
+          "imlaei_base": "منكم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:62:4",
+          "text": "جُبْلًا",
+          "imlaei_base": "جبلا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "جُبْلًا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:62:5",
+          "text": "كَثِيرًا ۖ",
+          "imlaei_base": "كثيرا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:62:6",
+          "text": "أَفَلَمْ",
+          "imlaei_base": "أفلم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:62:7",
+          "text": "تَكُونُوا۟",
+          "imlaei_base": "تكونوا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:62:8",
+          "text": "تَعْقِلُونَ",
+          "imlaei_base": "تعقلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 63,
+      "kufi_ayahs": [
+        63
+      ],
+      "text_uthmani": "هَـٰذِهِۦ جَهَنَّمُ ٱلَّتِى كُنتُمْ تُوعَدُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:63:1",
+          "text": "هَـٰذِهِۦ",
+          "imlaei_base": "هذه",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:63:2",
+          "text": "جَهَنَّمُ",
+          "imlaei_base": "جهنم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:63:3",
+          "text": "ٱلَّتِى",
+          "imlaei_base": "التي",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:63:4",
+          "text": "كُنتُمْ",
+          "imlaei_base": "كنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:63:5",
+          "text": "تُوعَدُونَ",
+          "imlaei_base": "توعدون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 64,
+      "kufi_ayahs": [
+        64
+      ],
+      "text_uthmani": "ٱصْلَوْهَا ٱلْيَوْمَ بِمَا كُنتُمْ تَكْفُرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:64:1",
+          "text": "ٱصْلَوْهَا",
+          "imlaei_base": "اصلوها",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:64:2",
+          "text": "ٱلْيَوْمَ",
+          "imlaei_base": "اليوم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:64:3",
+          "text": "بِمَا",
+          "imlaei_base": "بما",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:64:4",
+          "text": "كُنتُمْ",
+          "imlaei_base": "كنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:64:5",
+          "text": "تَكْفُرُونَ",
+          "imlaei_base": "تكفرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 65,
+      "kufi_ayahs": [
+        65
+      ],
+      "text_uthmani": "ٱلْيَوْمَ نَخْتِمُ عَلَىٰ أَفْوَٰهِهِمْ وَتُكَلِّمُنَا أَيْدِيهِمْ وَتَشْهَدُ أَرْجُلُهُم بِمَا كَانُوا۟ يَكْسِبُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:65:1",
+          "text": "ٱلْيَوْمَ",
+          "imlaei_base": "اليوم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:65:2",
+          "text": "نَخْتِمُ",
+          "imlaei_base": "نختم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:65:3",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَىٰ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:65:4",
+          "text": "أَفْوَٰهِهِمْ",
+          "imlaei_base": "أفواههم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:65:5",
+          "text": "وَتُكَلِّمُنَا",
+          "imlaei_base": "وتكلمنا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "وَتُكَلِّمُنَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 6,
+          "loc": "36:65:6",
+          "text": "أَيْدِيهِمْ",
+          "imlaei_base": "أيديهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:65:7",
+          "text": "وَتَشْهَدُ",
+          "imlaei_base": "وتشهد",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:65:8",
+          "text": "أَرْجُلُهُم",
+          "imlaei_base": "أرجلهم",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:65:9",
+          "text": "بِمَا",
+          "imlaei_base": "بما",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:65:10",
+          "text": "كَانُوا۟",
+          "imlaei_base": "كانوا",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:65:11",
+          "text": "يَكْسِبُونَ",
+          "imlaei_base": "يكسبون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 66,
+      "kufi_ayahs": [
+        66
+      ],
+      "text_uthmani": "وَلَوْ نَشَآءُ لَطَمَسْنَا عَلَىٰ أَعْيُنِهِمْ فَاَسْتَبَقُواْ ٱلصِّرَٰطَ فَأَنَّىٰ يُبْصِرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:66:1",
+          "text": "وَلَوْ",
+          "imlaei_base": "ولو",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:66:2",
+          "text": "نَشَآءُ",
+          "imlaei_base": "نشاء",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:66:3",
+          "text": "لَطَمَسْنَا",
+          "imlaei_base": "لطمسنا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:66:4",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَىٰ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:66:5",
+          "text": "أَعْيُنِهِمْ",
+          "imlaei_base": "أعينهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:66:6",
+          "text": "فَاَسْتَبَقُواْ",
+          "imlaei_base": "فاستبقوا",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "فَاَسْتَبَقُواْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:66:7",
+          "text": "ٱلصِّرَٰطَ",
+          "imlaei_base": "الصراط",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:66:8",
+          "text": "فَأَنَّىٰ",
+          "imlaei_base": "فأنى",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:66:9",
+          "text": "يُبْصِرُونَ",
+          "imlaei_base": "يبصرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 67,
+      "kufi_ayahs": [
+        67
+      ],
+      "text_uthmani": "وَلَوْ نَشَآءُ لَمَسَخْنَـٰهُمْ عَلَىٰ مَكَانَتِهِمْ فَمَا ٱسْتَطَـٰعُوا۟ مُضِيًّا وَلَا يَرْجِعُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:67:1",
+          "text": "وَلَوْ",
+          "imlaei_base": "ولو",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:67:2",
+          "text": "نَشَآءُ",
+          "imlaei_base": "نشاء",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:67:3",
+          "text": "لَمَسَخْنَـٰهُمْ",
+          "imlaei_base": "لمسخناهم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:67:4",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:67:5",
+          "text": "مَكَانَتِهِمْ",
+          "imlaei_base": "مكانتهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:67:6",
+          "text": "فَمَا",
+          "imlaei_base": "فما",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:67:7",
+          "text": "ٱسْتَطَـٰعُوا۟",
+          "imlaei_base": "استطاعوا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:67:8",
+          "text": "مُضِيًّا",
+          "imlaei_base": "مضيا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:67:9",
+          "text": "وَلَا",
+          "imlaei_base": "ولا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:67:10",
+          "text": "يَرْجِعُونَ",
+          "imlaei_base": "يرجعون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 68,
+      "kufi_ayahs": [
+        68
+      ],
+      "text_uthmani": "وَمَن نُّعَمِّرْهُ نَنكُسْهُ فِى ٱلْخَلْقِ ۖ أَفَلَا يَعْقِلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:68:1",
+          "text": "وَمَن",
+          "imlaei_base": "ومن",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:68:2",
+          "text": "نُّعَمِّرْهُ",
+          "imlaei_base": "نعمره",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:68:3",
+          "text": "نَنكُسْهُ",
+          "imlaei_base": "ننكسه",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَنكُسْهُ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:68:4",
+          "text": "فِى",
+          "imlaei_base": "في",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:68:5",
+          "text": "ٱلْخَلْقِ ۖ",
+          "imlaei_base": "الخلق",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:68:6",
+          "text": "أَفَلَا",
+          "imlaei_base": "أفلا",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:68:7",
+          "text": "يَعْقِلُونَ",
+          "imlaei_base": "يعقلون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 69,
+      "kufi_ayahs": [
+        69
+      ],
+      "text_uthmani": "وَمَا عَلَّمْنَـٰهُ ٱلشِّعْرَ وَمَا يَنۢبَغِى لَهُۥ إِنْ هُوَ إِلَّا ذِكْرٌ وَقُرْءَانٌ مُّبِينٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:69:1",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:69:2",
+          "text": "عَلَّمْنَـٰهُ",
+          "imlaei_base": "علمناه",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:69:3",
+          "text": "ٱلشِّعْرَ",
+          "imlaei_base": "الشعر",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:69:4",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:69:5",
+          "text": "يَنۢبَغِى",
+          "imlaei_base": "ينبغي",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:69:6",
+          "text": "لَهُۥ",
+          "imlaei_base": "له",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "لَهُۥ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:69:7",
+          "text": "إِنْ",
+          "imlaei_base": "إن",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:69:8",
+          "text": "هُوَ",
+          "imlaei_base": "هو",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:69:9",
+          "text": "إِلَّا",
+          "imlaei_base": "إلا",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:69:10",
+          "text": "ذِكْرٌ",
+          "imlaei_base": "ذكر",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:69:11",
+          "text": "وَقُرْءَانٌ",
+          "imlaei_base": "وقرآن",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:69:12",
+          "text": "مُّبِينٌ",
+          "imlaei_base": "مبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 70,
+      "kufi_ayahs": [
+        70
+      ],
+      "text_uthmani": "لِّيُنذِرَ مَن كَانَ حَيًّا وَيَحِقَّ ٱلْقَوْلُ عَلَى ٱلْكٜـٰفِرِينَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:70:1",
+          "text": "لِّيُنذِرَ",
+          "imlaei_base": "لينذر",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:70:2",
+          "text": "مَن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:70:3",
+          "text": "كَانَ",
+          "imlaei_base": "كان",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:70:4",
+          "text": "حَيًّا",
+          "imlaei_base": "حيا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:70:5",
+          "text": "وَيَحِقَّ",
+          "imlaei_base": "ويحق",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:70:6",
+          "text": "ٱلْقَوْلُ",
+          "imlaei_base": "القول",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:70:7",
+          "text": "عَلَى",
+          "imlaei_base": "على",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:70:8",
+          "text": "ٱلْكٜـٰفِرِينَ",
+          "imlaei_base": "الكافرين",
+          "diff_applied": true,
+          "usul_tags": [
+            "imalah"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "ٱلْكٜـٰفِرِينَ",
+              "condition": "always",
+              "usul_tags": [
+                "imalah"
+              ],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 71,
+      "kufi_ayahs": [
+        71
+      ],
+      "text_uthmani": "أَوَلَمْ يَرَوْا۟ أَنَّا خَلَقْنَا لَهُم مِّمَّا عَمِلَتْ أَيْدِينَا أَنْعَـٰمًا فَهُمْ لَهَا مَـٰلِكُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:71:1",
+          "text": "أَوَلَمْ",
+          "imlaei_base": "أولم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:71:2",
+          "text": "يَرَوْا۟",
+          "imlaei_base": "يروا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:71:3",
+          "text": "أَنَّا",
+          "imlaei_base": "أنا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:71:4",
+          "text": "خَلَقْنَا",
+          "imlaei_base": "خلقنا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:71:5",
+          "text": "لَهُم",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:71:6",
+          "text": "مِّمَّا",
+          "imlaei_base": "مما",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:71:7",
+          "text": "عَمِلَتْ",
+          "imlaei_base": "عملت",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:71:8",
+          "text": "أَيْدِينَا",
+          "imlaei_base": "أيدينا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَيْدِينَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 9,
+          "loc": "36:71:9",
+          "text": "أَنْعَـٰمًا",
+          "imlaei_base": "أنعاما",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:71:10",
+          "text": "فَهُمْ",
+          "imlaei_base": "فهم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:71:11",
+          "text": "لَهَا",
+          "imlaei_base": "لها",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:71:12",
+          "text": "مَـٰلِكُونَ",
+          "imlaei_base": "مالكون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 72,
+      "kufi_ayahs": [
+        72
+      ],
+      "text_uthmani": "وَذَلَّلْنَـٰهَا لَهُمْ فَمِنْهَا رَكُوبُهُمْ وَمِنْهَا يَاكُلُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:72:1",
+          "text": "وَذَلَّلْنَـٰهَا",
+          "imlaei_base": "وذللناها",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:72:2",
+          "text": "لَهُمْ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:72:3",
+          "text": "فَمِنْهَا",
+          "imlaei_base": "فمنها",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:72:4",
+          "text": "رَكُوبُهُمْ",
+          "imlaei_base": "ركوبهم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:72:5",
+          "text": "وَمِنْهَا",
+          "imlaei_base": "ومنها",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:72:6",
+          "text": "يَاكُلُونَ",
+          "imlaei_base": "يأكلون",
+          "diff_applied": true,
+          "usul_tags": [
+            "ibdal"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "يَاكُلُونَ",
+              "condition": "always",
+              "usul_tags": [
+                "ibdal"
+              ],
+              "status": "draft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ayah_number": 73,
+      "kufi_ayahs": [
+        73
+      ],
+      "text_uthmani": "وَلَهُمْ فِيهَا مَنَـٰفِعُ وَمَشَارِبُ ۖ أَفَلَا يَشْكُرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:73:1",
+          "text": "وَلَهُمْ",
+          "imlaei_base": "ولهم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:73:2",
+          "text": "فِيهَا",
+          "imlaei_base": "فيها",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:73:3",
+          "text": "مَنَـٰفِعُ",
+          "imlaei_base": "منافع",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:73:4",
+          "text": "وَمَشَارِبُ ۖ",
+          "imlaei_base": "ومشارب",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:73:5",
+          "text": "أَفَلَا",
+          "imlaei_base": "أفلا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:73:6",
+          "text": "يَشْكُرُونَ",
+          "imlaei_base": "يشكرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 74,
+      "kufi_ayahs": [
+        74
+      ],
+      "text_uthmani": "وَٱتَّخَذُوا۟ مِن دُونِ ٱللَّهِ ءَالِهَةً لَّعَلَّهُمْ يُنصَرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:74:1",
+          "text": "وَٱتَّخَذُوا۟",
+          "imlaei_base": "واتخذوا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:74:2",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:74:3",
+          "text": "دُونِ",
+          "imlaei_base": "دون",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:74:4",
+          "text": "ٱللَّهِ",
+          "imlaei_base": "الله",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:74:5",
+          "text": "ءَالِهَةً",
+          "imlaei_base": "آلهة",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:74:6",
+          "text": "لَّعَلَّهُمْ",
+          "imlaei_base": "لعلهم",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:74:7",
+          "text": "يُنصَرُونَ",
+          "imlaei_base": "ينصرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 75,
+      "kufi_ayahs": [
+        75
+      ],
+      "text_uthmani": "لَا يَسْتَطِيعُون نَّصْرَهُمْ وَهُمْ لَهُمْ جُندٌ مُّحْضَرُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:75:1",
+          "text": "لَا",
+          "imlaei_base": "لا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:75:2",
+          "text": "يَسْتَطِيعُون",
+          "imlaei_base": "يستطيعون",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَسْتَطِيعُون",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:75:3",
+          "text": "نَّصْرَهُمْ",
+          "imlaei_base": "نصرهم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَّصْرَهُمْ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:75:4",
+          "text": "وَهُمْ",
+          "imlaei_base": "وهم",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:75:5",
+          "text": "لَهُمْ",
+          "imlaei_base": "لهم",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:75:6",
+          "text": "جُندٌ",
+          "imlaei_base": "جند",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:75:7",
+          "text": "مُّحْضَرُونَ",
+          "imlaei_base": "محضرون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 76,
+      "kufi_ayahs": [
+        76
+      ],
+      "text_uthmani": "فَلَا يَحْزُنكَ قَوْلُهُمْ ۘ إِنَّا نَعْلَم مَّا يُسِرُّونَ وَمَا يُعْلِنُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:76:1",
+          "text": "فَلَا",
+          "imlaei_base": "فلا",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:76:2",
+          "text": "يَحْزُنكَ",
+          "imlaei_base": "يحزنك",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:76:3",
+          "text": "قَوْلُهُمْ ۘ",
+          "imlaei_base": "قولهم",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:76:4",
+          "text": "إِنَّا",
+          "imlaei_base": "إنا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:76:5",
+          "text": "نَعْلَم",
+          "imlaei_base": "نعلم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "نَعْلَم",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 6,
+          "loc": "36:76:6",
+          "text": "مَّا",
+          "imlaei_base": "ما",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "مَّا",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 7,
+          "loc": "36:76:7",
+          "text": "يُسِرُّونَ",
+          "imlaei_base": "يسرون",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:76:8",
+          "text": "وَمَا",
+          "imlaei_base": "وما",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:76:9",
+          "text": "يُعْلِنُونَ",
+          "imlaei_base": "يعلنون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 77,
+      "kufi_ayahs": [
+        77
+      ],
+      "text_uthmani": "أَوَلَمْ يَرَ ٱلْإِنسَـٰنُ أَنَّا خَلَقْنَـٰهُ مِن نُّطْفَةٍۢ فَإِذَا هُوَ خَصِيمٌ مُّبِينٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:77:1",
+          "text": "أَوَلَمْ",
+          "imlaei_base": "أولم",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:77:2",
+          "text": "يَرَ",
+          "imlaei_base": "ير",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:77:3",
+          "text": "ٱلْإِنسَـٰنُ",
+          "imlaei_base": "الإنسان",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:77:4",
+          "text": "أَنَّا",
+          "imlaei_base": "أنا",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:77:5",
+          "text": "خَلَقْنَـٰهُ",
+          "imlaei_base": "خلقناه",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:77:6",
+          "text": "مِن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:77:7",
+          "text": "نُّطْفَةٍۢ",
+          "imlaei_base": "نطفة",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:77:8",
+          "text": "فَإِذَا",
+          "imlaei_base": "فإذا",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:77:9",
+          "text": "هُوَ",
+          "imlaei_base": "هو",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:77:10",
+          "text": "خَصِيمٌ",
+          "imlaei_base": "خصيم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:77:11",
+          "text": "مُّبِينٌ",
+          "imlaei_base": "مبين",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 78,
+      "kufi_ayahs": [
+        78
+      ],
+      "text_uthmani": "وَضَرَبَ لَنَا مَثَلًا وَنَسِىَ خَلْقَهُۥ ۖ قَالَ مَن يُحْىِ ٱلْعِظَـٰمَ وَهْيَ رَمِيمٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:78:1",
+          "text": "وَضَرَبَ",
+          "imlaei_base": "وضرب",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:78:2",
+          "text": "لَنَا",
+          "imlaei_base": "لنا",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:78:3",
+          "text": "مَثَلًا",
+          "imlaei_base": "مثلا",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:78:4",
+          "text": "وَنَسِىَ",
+          "imlaei_base": "ونسي",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:78:5",
+          "text": "خَلْقَهُۥ ۖ",
+          "imlaei_base": "خلقه",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:78:6",
+          "text": "قَالَ",
+          "imlaei_base": "قال",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:78:7",
+          "text": "مَن",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:78:8",
+          "text": "يُحْىِ",
+          "imlaei_base": "يحيي",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:78:9",
+          "text": "ٱلْعِظَـٰمَ",
+          "imlaei_base": "العظام",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:78:10",
+          "text": "وَهْيَ",
+          "imlaei_base": "وهي",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَهْيَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 11,
+          "loc": "36:78:11",
+          "text": "رَمِيمٌ",
+          "imlaei_base": "رميم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 79,
+      "kufi_ayahs": [
+        79
+      ],
+      "text_uthmani": "قُلْ يُحْيِيهَا ٱلَّذِي أَنشَأَهَا أَوَّلَ مَرَّةٍۢ ۖ وَهْوَ بِكُلِّ خَلْقٍ عَلِيمٌ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:79:1",
+          "text": "قُلْ",
+          "imlaei_base": "قل",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:79:2",
+          "text": "يُحْيِيهَا",
+          "imlaei_base": "يحييها",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:79:3",
+          "text": "ٱلَّذِي",
+          "imlaei_base": "الذي",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "ٱلَّذِي",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:79:4",
+          "text": "أَنشَأَهَا",
+          "imlaei_base": "أنشأها",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَنشَأَهَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 5,
+          "loc": "36:79:5",
+          "text": "أَوَّلَ",
+          "imlaei_base": "أول",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:79:6",
+          "text": "مَرَّةٍۢ ۖ",
+          "imlaei_base": "مرة",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:79:7",
+          "text": "وَهْوَ",
+          "imlaei_base": "وهو",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَهْوَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 8,
+          "loc": "36:79:8",
+          "text": "بِكُلِّ",
+          "imlaei_base": "بكل",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:79:9",
+          "text": "خَلْقٍ",
+          "imlaei_base": "خلق",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:79:10",
+          "text": "عَلِيمٌ",
+          "imlaei_base": "عليم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 80,
+      "kufi_ayahs": [
+        80
+      ],
+      "text_uthmani": "ٱلَّذِى جَعَل لَّكُم مِّنَ ٱلشَّجَرِ ٱلْأَخْضَرِ نَارًا فَإِذَا أَنتُم مِّنْهُ تُوقِدُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:80:1",
+          "text": "ٱلَّذِى",
+          "imlaei_base": "الذي",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:80:2",
+          "text": "جَعَل",
+          "imlaei_base": "جعل",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "جَعَل",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:80:3",
+          "text": "لَّكُم",
+          "imlaei_base": "لكم",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لَّكُم",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:80:4",
+          "text": "مِّنَ",
+          "imlaei_base": "من",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:80:5",
+          "text": "ٱلشَّجَرِ",
+          "imlaei_base": "الشجر",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:80:6",
+          "text": "ٱلْأَخْضَرِ",
+          "imlaei_base": "الأخضر",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:80:7",
+          "text": "نَارًا",
+          "imlaei_base": "نارا",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:80:8",
+          "text": "فَإِذَا",
+          "imlaei_base": "فإذا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "فَإِذَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 9,
+          "loc": "36:80:9",
+          "text": "أَنتُم",
+          "imlaei_base": "أنتم",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:80:10",
+          "text": "مِّنْهُ",
+          "imlaei_base": "منه",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:80:11",
+          "text": "تُوقِدُونَ",
+          "imlaei_base": "توقدون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 81,
+      "kufi_ayahs": [
+        81
+      ],
+      "text_uthmani": "أَوَلَيْسَ ٱلَّذِى خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِقَـٰدِرٍ عَلَىٰ أَن يَخْلُقَ مِثْلَهُم ۚ بَلَىٰ وَهْوَ ٱلْخَلَّـٰقُ ٱلْعَلِيمُ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:81:1",
+          "text": "أَوَلَيْسَ",
+          "imlaei_base": "أوليس",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:81:2",
+          "text": "ٱلَّذِى",
+          "imlaei_base": "الذي",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:81:3",
+          "text": "خَلَقَ",
+          "imlaei_base": "خلق",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:81:4",
+          "text": "ٱلسَّمَـٰوَٰتِ",
+          "imlaei_base": "السماوات",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:81:5",
+          "text": "وَٱلْأَرْضَ",
+          "imlaei_base": "والأرض",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:81:6",
+          "text": "بِقَـٰدِرٍ",
+          "imlaei_base": "بقادر",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:81:7",
+          "text": "عَلَىٰ",
+          "imlaei_base": "على",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "عَلَىٰ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 8,
+          "loc": "36:81:8",
+          "text": "أَن",
+          "imlaei_base": "أن",
+          "diff_applied": false
+        },
+        {
+          "w": 9,
+          "loc": "36:81:9",
+          "text": "يَخْلُقَ",
+          "imlaei_base": "يخلق",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:81:10",
+          "text": "مِثْلَهُم ۚ",
+          "imlaei_base": "مثلهم",
+          "diff_applied": false
+        },
+        {
+          "w": 11,
+          "loc": "36:81:11",
+          "text": "بَلَىٰ",
+          "imlaei_base": "بلى",
+          "diff_applied": false
+        },
+        {
+          "w": 12,
+          "loc": "36:81:12",
+          "text": "وَهْوَ",
+          "imlaei_base": "وهو",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "وَهْوَ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 13,
+          "loc": "36:81:13",
+          "text": "ٱلْخَلَّـٰقُ",
+          "imlaei_base": "الخلاق",
+          "diff_applied": false
+        },
+        {
+          "w": 14,
+          "loc": "36:81:14",
+          "text": "ٱلْعَلِيمُ",
+          "imlaei_base": "العليم",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 82,
+      "kufi_ayahs": [
+        82
+      ],
+      "text_uthmani": "إِنَّمَا أَمْرُهُۥ إِذَا أَرَادَ شَيْـًٔا أَن يَقُول لَّهُۥ كُن فَيَكُونُ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:82:1",
+          "text": "إِنَّمَا",
+          "imlaei_base": "إنما",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِنَّمَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 2,
+          "loc": "36:82:2",
+          "text": "أَمْرُهُۥ",
+          "imlaei_base": "أمره",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "أَمْرُهُۥ",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 3,
+          "loc": "36:82:3",
+          "text": "إِذَا",
+          "imlaei_base": "إذا",
+          "diff_applied": true,
+          "usul_tags": [
+            "madd_munfasil_qasr"
+          ],
+          "variants": [
+            {
+              "category": "usul",
+              "op": "replace",
+              "text": "إِذَا",
+              "condition": "always",
+              "usul_tags": [
+                "madd_munfasil_qasr"
+              ],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 4,
+          "loc": "36:82:4",
+          "text": "أَرَادَ",
+          "imlaei_base": "أراد",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:82:5",
+          "text": "شَيْـًٔا",
+          "imlaei_base": "شيئا",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:82:6",
+          "text": "أَن",
+          "imlaei_base": "أن",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:82:7",
+          "text": "يَقُول",
+          "imlaei_base": "يقول",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "يَقُول",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 8,
+          "loc": "36:82:8",
+          "text": "لَّهُۥ",
+          "imlaei_base": "له",
+          "diff_applied": true,
+          "variants": [
+            {
+              "category": "farsh",
+              "op": "replace",
+              "text": "لَّهُۥ",
+              "condition": "always",
+              "usul_tags": [],
+              "status": "draft"
+            }
+          ]
+        },
+        {
+          "w": 9,
+          "loc": "36:82:9",
+          "text": "كُن",
+          "imlaei_base": "كن",
+          "diff_applied": false
+        },
+        {
+          "w": 10,
+          "loc": "36:82:10",
+          "text": "فَيَكُونُ",
+          "imlaei_base": "فيكون",
+          "diff_applied": false
+        }
+      ]
+    },
+    {
+      "ayah_number": 83,
+      "kufi_ayahs": [
+        83
+      ],
+      "text_uthmani": "فَسُبْحَـٰنَ ٱلَّذِى بِيَدِهِۦ مَلَكُوتُ كُلِّ شَىْءٍۢ وَإِلَيْهِ تُرْجَعُونَ",
+      "words": [
+        {
+          "w": 1,
+          "loc": "36:83:1",
+          "text": "فَسُبْحَـٰنَ",
+          "imlaei_base": "فسبحان",
+          "diff_applied": false
+        },
+        {
+          "w": 2,
+          "loc": "36:83:2",
+          "text": "ٱلَّذِى",
+          "imlaei_base": "الذي",
+          "diff_applied": false
+        },
+        {
+          "w": 3,
+          "loc": "36:83:3",
+          "text": "بِيَدِهِۦ",
+          "imlaei_base": "بيده",
+          "diff_applied": false
+        },
+        {
+          "w": 4,
+          "loc": "36:83:4",
+          "text": "مَلَكُوتُ",
+          "imlaei_base": "ملكوت",
+          "diff_applied": false
+        },
+        {
+          "w": 5,
+          "loc": "36:83:5",
+          "text": "كُلِّ",
+          "imlaei_base": "كل",
+          "diff_applied": false
+        },
+        {
+          "w": 6,
+          "loc": "36:83:6",
+          "text": "شَىْءٍۢ",
+          "imlaei_base": "شيء",
+          "diff_applied": false
+        },
+        {
+          "w": 7,
+          "loc": "36:83:7",
+          "text": "وَإِلَيْهِ",
+          "imlaei_base": "وإليه",
+          "diff_applied": false
+        },
+        {
+          "w": 8,
+          "loc": "36:83:8",
+          "text": "تُرْجَعُونَ",
+          "imlaei_base": "ترجعون",
+          "diff_applied": false
+        }
+      ]
+    }
+  ]
+}
