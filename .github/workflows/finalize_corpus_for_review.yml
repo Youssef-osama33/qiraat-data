@@ -21,40 +21,38 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Clean temp scripts, refine 6 mushafs, embed Uthmani marks, link, compile & validate
+      - name: Fix Duri taqlil glyphs, resolve Durrah evidence, export gaps, compile & validate
         run: |
-          git rm -f --ignore-unmatch \
-            scripts/probe_verse_counts_and_durrah.py \
-            .github/workflows/probe_sources.yml \
-            scripts/fix_tanween_marks.py \
-            .github/workflows/fix_tanween_marks.yml
           python scripts/extract_quranpedia_diffs.py \
             --riwayat warsh_azraq,bazzi,duri_abu_amr,qaloon,qunbul,susi \
-            --write --overwrite-drafts | tee extract_refined.txt
-          python scripts/finalize_mushaf_marks.py --summary-md marks_report.md
+            --write --overwrite-drafts \
+            --gaps-json /tmp/mushaf_gaps.json | tee extract_refined.txt
+          python scripts/finalize_pre_review.py \
+            --mushaf-gaps /tmp/mushaf_gaps.json \
+            --summary-md pre_review_report.md
           python scripts/link_evidence.py --summary-md evidence_report.md
           python scripts/compile_riwayat.py
           python scripts/validate.py
           pytest -v
           {
-            echo "## Refined 6 Digital Mushafs Extraction"
+            echo "## Digital Mushafs Glyph Fix Summary"
             echo '```text'
             cat extract_refined.txt
             echo '```'
             echo ""
-            cat marks_report.md
+            cat pre_review_report.md
             echo ""
             cat evidence_report.md
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Commit finalized review-ready corpus
+      - name: Commit final pre-review assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add meta/usul_evidence_map.json meta/review_progress.json docs/extraction_gaps.md diffs/ rendered/
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Refine 6 mushafs noise filter, embed Uthmani marks in 12 riwayat, separate Idris sakt, and clean temp files"
+            git commit -m "Normalize Duri taqlil glyphs, resolve remaining Durrah evidence, export extraction gaps and review progress"
             git push
           fi
