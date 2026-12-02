@@ -14,11 +14,12 @@ ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = ROOT / "text" / "hafs_base"
 
 API_BASE = "https://api.quran.com/api/v4"
-SURAH_IDS = [1, *range(78, 115)]  # الفاتحة + جزء عمّ (38 سورة)
+SURAH_IDS = list(range(1, 115))  # المصحف كاملاً (114 سورة)
 SOURCE_LABEL = "KFGQPC Uthmanic Hafs (via Quran.com API v4)"
 
 TASHKEEL_RE = re.compile(r"[\u0640\u064b-\u065f\u0670\u06d6-\u06ed]")
 INVISIBLE_MARKS_RE = re.compile(r"[\u200b\u200e\u200f\ufeff\u00a0]")
+STAGGERED_TANWEEN_RE = re.compile(r"([\u064b\u064c\u064d])\u06ed")
 
 
 def fetch_json(url: str, retries: int = 3) -> dict[str, Any]:
@@ -41,6 +42,8 @@ def fetch_json(url: str, retries: int = 3) -> dict[str, Any]:
 def clean_uthmani(text: str) -> str:
     cleaned = text.replace("\u06de", "")
     cleaned = INVISIBLE_MARKS_RE.sub("", cleaned)
+    cleaned = STAGGERED_TANWEEN_RE.sub(r"\1", cleaned)
+    cleaned = re.sub(r" {2,}", " ", cleaned)
     return cleaned.strip()
 
 
@@ -144,7 +147,7 @@ def main() -> int:
     index_payload = {
         "schema_version": "1.1.0",
         "source": SOURCE_LABEL,
-        "scope": ["1", "78-114"],
+        "scope": ["1-114"],
         "surah_count": len(index_entries),
         "total_ayahs": total_ayahs,
         "total_words": total_words,
