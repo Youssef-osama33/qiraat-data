@@ -1,0 +1,63 @@
+name: Link Poem Evidence (Shatibiyyah & Durrah)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "معاينة فقط بدون تعديل الملفات (يُنصح بتجربته أول مرة)"
+        type: boolean
+        default: true
+      overwrite:
+        description: "إعادة كتابة أرقام الأبيات المسجّلة مسبقاً"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  link-evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run link_evidence.py
+        run: |
+          FLAGS="--summary-md evidence_report.md"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            FLAGS="$FLAGS --dry-run"
+          fi
+          if [ "${{ inputs.overwrite }}" = "true" ]; then
+            FLAGS="$FLAGS --overwrite"
+          fi
+          python scripts/link_evidence.py $FLAGS
+          cat evidence_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Re-compile and validate data (when applying changes)
+        if: ${{ !inputs.dry_run }}
+        run: |
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+
+      - name: Commit updated diffs and rendered files
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add diffs/ rendered/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Link Shatibiyyah and Durrah bayt citations across diffs (001, 078-114)"
+            git push
+          fi
