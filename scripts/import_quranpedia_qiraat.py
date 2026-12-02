@@ -17,7 +17,7 @@ META_DIR = ROOT / "meta"
 DIFFS_DIR = ROOT / "diffs"
 
 QIRAAT_URL = "https://quranpedia.net/dumps/qiraat.json.gz"
-USER_AGENT = "qiraat-data-importer/0.2 (+https://github.com/Youssef-osama33/qiraat-data)"
+USER_AGENT = "qiraat-data-importer/0.3 (+https://github.com/Youssef-osama33/qiraat-data)"
 
 TARGET_RIWAYAT = {
     "hisham",
@@ -43,12 +43,17 @@ HARAKAT_RE = re.compile(
 )
 PUNCT_RE = re.compile(r"[^\u0621-\u065f\u0670\u0671\u06d6-\u06ed\s]")
 
-# إزالة العبارات المنفية (بلا سكت، دون نقل، عدم الإشمام، ترك الإدغام، لا إمالة...) قبل استنتاج الوسوم
-NEGATED_TERM_RE = re.compile(
+# إزالة جمل النفي المفردة والمركّبة (مثل: دون سكت أو نقل، دون نقل أو سكت، دون أي إمالة، بلا سكت ولا نقل)
+_NEG_INTRO = (
     r"(?:^|\s)(?:و|ف|ب)?"
     r"(?:لا|بلا|بدون|من\s+دون|دون|بغير|من\s+غير|غير|عدم|بعدم|مع\s+عدم|ترك|بترك|ليس\s+فيه|ليس\s+فيها)"
-    r"\s+(?:ال)?"
-    r"(?:سكت\w*|نقل\w*|اشمام\w*|امال\w*|تقليل\w*|ادغام\w*|تسهيل\w*|ابدال\w*|ادخال\w*|صل[هت]\w*|اخفاء\w*|قصر\w*|مد\w*|تشديد\w*|فتح\w*)"
+)
+_NEG_TERM = (
+    r"(?:اي\s+)?(?:ال)?"
+    r"(?:سكت\w*|نقل\w*|اشمام\w*|امال\w*|تقليل\w*|ادغام\w*|تسهيل\w*|ابدال\w*|ادخال\w*|صل[هت]\w*|اخفاء\w*|قصر\w*|مد\w*|تشديد\w*|فتح\w*|تنفس\w*)"
+)
+NEGATED_CLAUSE_RE = re.compile(
+    rf"{_NEG_INTRO}\s+{_NEG_TERM}(?:\s+(?:او|و|ولا)\s+{_NEG_TERM})*"
 )
 
 
@@ -89,7 +94,7 @@ def strip_negated_terms(norm_desc: str) -> str:
     cur = norm_desc
     while cur != prev:
         prev = cur
-        cur = NEGATED_TERM_RE.sub(" ", cur)
+        cur = NEGATED_CLAUSE_RE.sub(" ", cur)
     return re.sub(r"\s+", " ", cur).strip()
 
 
@@ -231,7 +236,6 @@ def split_qiraa_text(qiraa_text: str) -> tuple[str, str]:
 
 def infer_usul_tags(desc: str, riwaya_id: str) -> list[str]:
     d_raw = norm_name(desc)
-    # نلتقط "بلا غنة" قبل إزالة عبارات النفي لأنها وصف إيجابي للإدغام بغير غنة
     has_bila_ghunnah = bool(re.search(r"(?:بلا|بدون|دون|بغير|غير)\s+غنه", d_raw))
     d = strip_negated_terms(d_raw)
 
@@ -241,7 +245,6 @@ def infer_usul_tags(desc: str, riwaya_id: str) -> list[str]:
         if t not in tags:
             tags.append(t)
 
-    # 1. الإدغام
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?(?:ادغام|ادغم\w*)", d):
         if "كبير" in d:
             add("idgham_kabir")
@@ -250,7 +253,6 @@ def infer_usul_tags(desc: str, riwaya_id: str) -> list[str]:
         else:
             add("idgham_mutaqaribayn")
 
-    # 2. السكت (بعد إزالة "بلا سكت" و"ترك السكت" و"دون سكت")
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?سكت(?:ه|ا)?(?:\s|$)", d):
         if riwaya_id in ("khalaf_hamzah", "khallad", "idris", "ibn_wardan", "ibn_jammaz"):
             if "ال" in d.split() or "التعريف" in d:
@@ -260,20 +262,17 @@ def infer_usul_tags(desc: str, riwaya_id: str) -> list[str]:
             else:
                 add("sakt")
 
-    # 3. الإشمام (حصر إشمام الصاد زاياً في حمزة فقط؛ وعدم إسناده للدرة مطلقاً)
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?(?:اشمام|اشم\w*)", d):
         if ("صاد" in d or "زاي" in d) and riwaya_id in ("khalaf_hamzah", "khallad"):
             add("ishmam_sad_zay")
         elif "صاد" not in d and "زاي" not in d:
             add("ishmam_kasrah_damm")
 
-    # 4. الإمالة والتقليل
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?امال\w*", d):
         add("imalah")
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?تقليل(?:\s|$)", d) or "بين بين" in d:
         add("taqlil")
 
-    # 5. الهمز
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?(?:تسهيل|سهل\w*)", d):
         add("tashil")
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?(?:ابدال|ابدل\w*)", d):
@@ -283,15 +282,12 @@ def infer_usul_tags(desc: str, riwaya_id: str) -> list[str]:
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?(?:ادخال|ادخل\w*)", d):
         add("idkhal")
 
-    # 6. صلة ميم الجمع (مطابقة كلمة "صلة" بدقة دون "وصل/وصلاً")
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?صله(?:\s|$)", d) and "ميم" in d:
         add("meem_jam_silah")
 
-    # 7. قصر المنفصل
     if re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?قصر(?:\s|$)", d) and ("منفصل" in d or "المد" in d):
         add("madd_munfasil_qasr")
 
-    # 8. إخفاء النون عند الغين والخاء (خاص بأبي جعفر فقط)
     if (
         riwaya_id in ("ibn_wardan", "ibn_jammaz")
         and re.search(r"(?:^|\s)(?:و|ف|ب)?(?:ال)?اخفاء(?:\s|$)", d)
@@ -299,20 +295,17 @@ def infer_usul_tags(desc: str, riwaya_id: str) -> list[str]:
     ):
         add("ikhfa_ghayn_kha")
 
-    # 9. هاء الضمير
     if "هاء" in d or "الهاء" in d:
         if "ضم" in d:
             add("ha_damir_damm")
         elif "اسكان" in d or "سكن" in d:
             add("ha_damir_iskan")
 
-    # 10. الياءات
     if "ياء" in d and ("اضاف" in d or "فتح" in d):
         add("ya_idafah_fath")
     if "ياء" in d and ("اثبات" in d or "اثبت" in d or "زائد" in d):
         add("ya_zawaid_ithbat")
 
-    # 11. وقف حمزة
     if riwaya_id in ("khalaf_hamzah", "khallad") and "وقف" in d and "همز" in d:
         add("waqf_hamzah")
 
@@ -345,42 +338,25 @@ def norm_compare_token(tok: str) -> str:
     return unicodedata.normalize("NFC", s)
 
 
-def probe_external_verse_counts() -> list[str]:
-    out: list[str] = ["### External Verse Counts Sources Probe"]
-    probes = [
-        ("quranpedia manifest", "https://quranpedia.net/dumps/manifest.json"),
-        ("github quranpedia/qiraat-ayah-map", "https://api.github.com/repos/quranpedia/qiraat-ayah-map/contents"),
-        ("github quran-ws/qiraat-ayah-map", "https://api.github.com/repos/quran-ws/qiraat-ayah-map/contents"),
-    ]
-    for label, url in probes:
-        try:
-            data = fetch_json_url(url, timeout=20)
-            if isinstance(data, list):
-                names = [f"{item.get('name')} ({item.get('type')})" for item in data[:25]]
-                out.append(f"- **{label}:** {', '.join(names)}")
-            elif isinstance(data, dict):
-                out.append(f"- **{label}:** keys={list(data.keys())} | snippet=`{json.dumps(data, ensure_ascii=False)[:350]}`")
-        except Exception as exc:
-            out.append(f"- **{label}:** unavailable ({exc})")
+def probe_qiraat_ayah_map_schema() -> list[str]:
+    out = ["### `qiraat-ayah-map` Exact Schema Sample (for 114-surah verse_counts import)"]
+    base = "https://raw.githubusercontent.com/quran-ws/qiraat-ayah-map/main/data"
+    try:
+        cs = fetch_json_url(f"{base}/counting-systems.json", timeout=20)
+        out.append(f"- **counting-systems.json:** `{json.dumps(cs, ensure_ascii=False)[:900]}`")
+    except Exception as exc:
+        out.append(f"- counting-systems.json error: {exc}")
+
+    try:
+        prim = fetch_json_url(f"{base}/book-boundary-primitives.json", timeout=25)
+        out.append(f"- **_counting_system_order:** `{prim.get('_counting_system_order')}`")
+        surahs = prim.get("surahs", {})
+        sample_keys = [k for k in ("1", "2", "78", "001", "002", "078") if k in surahs][:3]
+        for k in sample_keys:
+            out.append(f"- **primitives.surahs['{k}']:** `{json.dumps(surahs[k], ensure_ascii=False)[:1200]}`")
+    except Exception as exc:
+        out.append(f"- book-boundary-primitives.json error: {exc}")
     return out
-
-
-def audit_legacy_durrah_ishmam() -> list[str]:
-    durrah_rids = {"ibn_wardan", "ibn_jammaz", "ruways", "rawh", "ishaq", "idris"}
-    hits: list[str] = []
-    for rid in sorted(durrah_rids):
-        r_dir = DIFFS_DIR / rid
-        if not r_dir.exists():
-            continue
-        for f in sorted(r_dir.glob("[0-9][0-9][0-9].json")):
-            doc = json.loads(f.read_text(encoding="utf-8"))
-            for e in doc.get("entries", []):
-                tags = [t for v in (e.get("variants") or []) for t in (v.get("usul_tags") or [])]
-                if "ishmam_sad_zay" in tags:
-                    hits.append(
-                        f"- `{rid}` `{e['loc']}`: `{e['base_text']}` -> `{e['variants'][0]['text']}` | note: {e.get('reviewer_notes', '')}"
-                    )
-    return hits
 
 
 def main() -> int:
@@ -411,7 +387,6 @@ def main() -> int:
     items = dump.get("data", [])
 
     collected: dict[tuple[str, int], dict[tuple[str, str], dict[str, Any]]] = defaultdict(dict)
-    unmatched_rawis: Counter[str] = Counter()
     stats = Counter()
     per_riwaya = defaultdict(Counter)
 
@@ -502,9 +477,7 @@ def main() -> int:
                 for rw in sq.get("rewayat", []) or []:
                     rawi_obj = rw.get("rawi") or {}
                     rid = map_rawi_to_id(rawi_obj)
-                    if rid is None:
-                        unmatched_rawis[rawi_obj.get("name", "?")] += 1
-                    else:
+                    if rid is not None:
                         rids.add(rid)
                 if "hafs_asim" in rids:
                     hafs_idx = idx
@@ -547,15 +520,25 @@ def main() -> int:
                         and var_paren_toks
                         and len(var_paren_toks) == len(matched_words)
                     ):
-                        changed_any = False
+                        diff_candidates: list[tuple[dict[str, Any], str]] = []
                         for k, bw in enumerate(matched_words):
                             vt = var_paren_toks[k]
                             ht = hafs_paren_toks[k] if len(hafs_paren_toks) == len(matched_words) else bw["uthmani"]
                             if norm_compare_token(vt) != norm_compare_token(ht):
-                                upsert_entry(rid, sid, bw, "replace", category, vt, tags, note)
-                                changed_any = True
+                                diff_candidates.append((bw, vt))
 
-                        if not changed_any:
+                        # استبعاد كلمات السياق التي لم تتغير فعلياً عن نص حفص الأصلي إذا تغيرت كلمة أخرى في نفس العبارة
+                        real_diffs = [
+                            (bw, vt)
+                            for bw, vt in diff_candidates
+                            if norm_compare_token(vt) != norm_compare_token(bw["uthmani"])
+                        ]
+                        chosen = real_diffs if real_diffs else diff_candidates
+
+                        if chosen:
+                            for bw, vt in chosen:
+                                upsert_entry(rid, sid, bw, "replace", category, vt, tags, note)
+                        else:
                             upsert_entry(rid, sid, matched_words[0], "feature_only", category, matched_words[0]["uthmani"], tags, note)
                     else:
                         upsert_entry(rid, sid, matched_words[0], "feature_only", category, matched_words[0]["uthmani"], tags, note)
@@ -591,7 +574,7 @@ def main() -> int:
                 files_written += 1
 
     lines = [
-        f"## Import 12 Remaining Riwayat v0.2 — Negation-Cleaned ({'DRY RUN' if args.dry_run else 'APPLIED'})",
+        f"## Import 12 Remaining Riwayat v0.3 — Compound Negation & Context Cleaned ({'DRY RUN' if args.dry_run else 'APPLIED'})",
         "",
         f"- **Surahs targeted:** 002–077 (76 surahs, preserving 001 & 078–114)",
         f"- **Phrase groups scanned:** {stats['phrase_groups']}",
@@ -610,14 +593,8 @@ def main() -> int:
             f"| `{rid}` | {tot} | {c['replace']} | {c['feature_only']} | {c['usul']} | {c['farsh']} |"
         )
 
-    legacy_ishmam = audit_legacy_durrah_ishmam()
-    if legacy_ishmam:
-        lines.append("")
-        lines.append("### Remaining Durrah `ishmam_sad_zay` Audit (to review)")
-        lines.extend(legacy_ishmam)
-
     lines.append("")
-    lines.extend(probe_external_verse_counts())
+    lines.extend(probe_qiraat_ayah_map_schema())
 
     report = "\n".join(lines) + "\n"
     print(report)
