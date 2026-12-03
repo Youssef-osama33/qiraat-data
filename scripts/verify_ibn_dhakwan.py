@@ -14,24 +14,55 @@ RIWAYA_DIR = ROOT / "diffs" / "ibn_dhakwan"
 POEM_FILE = ROOT / "meta" / "poems" / "shatibiyyah.json"
 
 HARAKAT_RE = re.compile("[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
-# علامات الوقف فقط (مع الإبقاء التام على السكت U+06DC والصلة U+06E5/E6 والإمالة/الإشمام/التسهيل)
 WAQF_ONLY_RE = re.compile("[\u06d6-\u06db\u06dd\u06de\\s]+")
+TRAILING_WAQF_RE = re.compile("[\\s\u06d6-\u06db\u06dd\u06de]+$")
 
 FAWATIH_RA_LOCS = {"10:1:1", "11:1:1", "12:1:1", "13:1:1", "14:1:1", "15:1:1"}
 FAWATIH_HM_LOCS = {"40:1:1", "41:1:1", "42:1:1", "43:1:1", "44:1:1", "45:1:1", "46:1:1"}
 
+# موضع الزخرف 43:38:3 فيه خلاف فرش (جَاءَانَا بالتثنية) بجانب الإمالة، نتركه للتدقيق الخاص
+SKIP_AUTO_IMALAH_LOCS = {"43:38:3"}
+
+# كلمات دالة على خلاف حقيقي تمنع الحذف التلقائي لمدخلات feature_only
+REAL_DIFF_GUARD_WORDS = (
+    "إمالة",
+    "امالة",
+    "إدغام",
+    "ادغام",
+    "تسهيل",
+    "إبدال",
+    "ابدال",
+    "إشمام",
+    "اشمام",
+    "بفتح الياء",
+    "فتح الياء",
+    "سكت",
+    "بتشديد",
+    "بتخفيف",
+    "بالتاء",
+    "بالنون",
+    "بالجمع",
+    "بالإفراد",
+    "بحذف",
+    "بزيادة",
+    "تقليل",
+    "نقل",
+    "بضم الميم",
+    "بصلة",
+)
+
 
 def bare(text: str) -> str:
-    """إزالة الحركات والوقف مع الحفاظ على التمييز بين الهمزات (ؤ، ئ، ء) والواو والياء."""
     s = unicodedata.normalize("NFC", text or "")
     s = HARAKAT_RE.sub("", s)
     return s.replace("ٱ", "ا").replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").strip()
 
 
+def strip_waqf(text: str) -> str:
+    return TRAILING_WAQF_RE.sub("", unicodedata.normalize("NFC", text or "")).strip()
+
+
 def canonical_ortho(text: str) -> str:
-    """
-    توحيد فروق الترميز البصرية الصرفة فقط بدون المساس بأي فرق قراءة أو تشكيل أو مد أو إمالة أو إدغام.
-    """
     s = unicodedata.normalize("NFC", text or "")
     s = WAQF_ONLY_RE.sub("", s)
     s = s.replace("\u0640", "")
@@ -45,10 +76,6 @@ def canonical_ortho(text: str) -> str:
     return unicodedata.normalize("NFC", s)
 
 
-def has_imalah_mark(text: str) -> bool:
-    return ("\u06ea" in text) or ("\u065c" in text)
-
-
 def load_shatibiyyah() -> dict[int, str]:
     doc = json.loads(POEM_FILE.read_text(encoding="utf-8"))
     return {
@@ -57,150 +84,112 @@ def load_shatibiyyah() -> dict[int, str]:
     }
 
 
-def match_recurring_rule(
-    loc: str, base_text: str, var_text: str
+def is_hafs_identical_madd_noise(e: dict[str, Any], var_text: str) -> bool:
+    """
+    حذف تعليقات (4 حركات) المطابقة لحفص فقط عندما يكون المدخل feature_only
+    مصنفاً كفرش ونصّه مطابق لحفص وملاحظته خالية من أي خلاف حقيقي.
+    """
+    if e.get("status") == "verified":
+        return False
+    if e.get("op") != "feature_only" or e.get("category") != "farsh":
+        return False
+    if canonical_ortho(e.get("base_text", "")) != canonical_ortho(var_text):
+        return False
+    note = e.get("reviewer_notes", "") or ""
+    if "4 حركات" not in note:
+        return False
+    return not any(kw in note for kw in REAL_DIFF_GUARD_WORDS)
+
+
+def upgrade_certain_usul(
+    loc: str, base_text: str, e: dict[str, Any]
 ) -> tuple[str, str, list[str], int, str] | None:
     """
-    إرجاع (rule_id, category, usul_tags, bayt_number, reviewer_note)
-    للمطّردات المقطوع بها لابن ذكوان فقط مع مراعاة ترتيب الحركات والشدة في NFC.
+    ترقية أصول ابن ذكوان المقطوع بها إلى نص عثماني مضبوط + شاهد الشاطبية الدقيق.
+    تُرجع (rule_id, new_uthmani_text, usul_tags, bayt_number, note).
     """
-    b_nfc = unicodedata.normalize("NFC", base_text or "")
-    v_nfc = unicodedata.normalize("NFC", var_text or "")
-    b_bare = bare(b_nfc)
-    v_bare = bare(v_nfc)
+    clean_base = strip_waqf(base_text)
+    b_bare = bare(clean_base)
+    note_old = e.get("reviewer_notes", "") or ""
+    tags_old = set(((e.get("variants") or [{}])[0]).get("usul_tags") or [])
 
     # 1. إدغام الذال في التاء في (اتخذتم / أخذتم / اتخذت / أخذت) — بيت 282
-    if "خذت" in b_bare and re.search("ذت(?:[\u064e-\u0650]?\u0651|\u0651)", v_nfc):
-        return (
-            "idgham_akhadhtum",
-            "usul",
-            ["idgham_mutaqaribayn"],
-            282,
-            "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير.",
-        )
+    if "خذت" in b_bare and "ذ\u0652ت" in clean_base:
+        new_txt = re.sub("ذ\u0652ت([\u064e-\u0650])", "ذت\u0651\\1", clean_base)
+        if new_txt != clean_base:
+            return (
+                "idgham_akhadhtum",
+                unicodedata.normalize("NFC", new_txt),
+                ["idgham_mutaqaribayn"],
+                282,
+                "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير.",
+            )
 
-    # 2. إمالة (جَاءَ) و(شَاءَ) الماضيين حيث وقعا — بيت 318
-    if has_imalah_mark(v_nfc) and re.match("^(?:[وفلبأ])?(?:جاء|شاء)", b_bare):
+    # 2. إدغام الثاء في التاء في (لبثت / لبثتم) — بيت 281
+    if "لبثت" in b_bare and "ث\u0652ت" in clean_base:
+        new_txt = re.sub("ث\u0652ت([\u064e-\u0650])", "ثت\u0651\\1", clean_base)
+        if new_txt != clean_base:
+            return (
+                "idgham_labitht",
+                unicodedata.normalize("NFC", new_txt),
+                ["idgham_mutaqaribayn"],
+                281,
+                "إدغام الثاء في التاء مطّرداً لابن ذكوان في (لَبِثْتَ / لَبِثْتُ / لَبِثْتُمْ)، بخلاف إظهار حفص ونافع وابن كثير.",
+            )
+
+    # 3. إمالة (جَاءَ) و(شَاءَ) الماضيين حيث وقعا — بيت 318
+    if (
+        loc not in SKIP_AUTO_IMALAH_LOCS
+        and ("imalah" in tags_old or "إمالة" in note_old or "امالة" in note_old)
+        and re.match("^(?:[وفل])?(?:جاء|شاء)", b_bare)
+    ):
+        new_txt = re.sub("([جش])\u064e(ا\u0653)", "\\1\u065c\\2", clean_base, count=1)
+        if new_txt != clean_base:
+            return (
+                "imalah_jaa_shaa",
+                unicodedata.normalize("NFC", new_txt),
+                ["imalah"],
+                318,
+                "إمالة ألف الفعل الماضي (جَاءَ / شَاءَ) حيث وقع لابن ذكوان، بخلاف فتح حفص.",
+            )
+
+    # 4. إمالة (فَزَادَهُمُ) الموضع الأول بالبقرة (2:10:4) بلا خلف — بيت 319
+    if loc == "2:10:4" and "زَا" in clean_base:
+        new_txt = clean_base.replace("ز\u064eا", "ز\u065cا", 1)
         return (
-            "imalah_jaa_shaa",
-            "usul",
+            "imalah_zad_baqarah",
+            unicodedata.normalize("NFC", new_txt),
             ["imalah"],
-            318,
-            "إمالة ألف الفعل الماضي (جَاءَ / شَاءَ) حيث وقع لابن ذكوان، بخلاف فتح حفص.",
+            319,
+            "إمالة ألف (فَزَادَهُمُ) الموضع الأول بالبقرة لابن ذكوان بلا خلف، بخلاف فتح حفص.",
         )
 
-    # 3. إمالة (زَادَ) الماضي — بيت 319
-    if has_imalah_mark(v_nfc) and re.match("^(?:[وفل])?زاد", b_bare):
-        note = (
-            "إمالة ألف (فَزَادَهُمُ) الموضع الأول بالبقرة لابن ذكوان بلا خلف، بخلاف فتح حفص."
-            if loc == "2:10:6"
-            else "إمالة ألف الفعل الماضي (زَادَ) لابن ذكوان بخلف عنه (والإمالة هي الوجه المثبت هنا)، بخلاف فتح حفص."
-        )
-        return ("imalah_zad", "usul", ["imalah"], 319, note)
-
-    # 4. هُزُوًا / كُفُوًا -> هُزُؤًا / كُفُؤًا — بيت 459
-    if ("هزوا" in b_bare and "هزؤا" in v_bare) or ("كفوا" in b_bare and "كفؤا" in v_bare):
-        return (
-            "huzu_kufu",
-            "farsh",
-            [],
-            459,
-            "قراءة ابن ذكوان بضم ما قبل الهمز والهمز (هُزُؤًا / كُفُؤًا) مطّرداً حيث وردت، بخلاف واو حفص.",
-        )
-
-    # 5. بُيُوت -> بِيُوت — بيت 501
-    if "بُيُوت" in b_nfc and "بِيُوت" in v_nfc:
-        return (
-            "buyut",
-            "farsh",
-            [],
-            501,
-            "قراءة ابن ذكوان بكسر الباء في (بِيُوت) مطّرداً حيث وردت، بخلاف ضم حفص وأبي عمرو وورش.",
-        )
-
-    # 6. إمالة (التَّوْرَاة) حيث وقعت — بيت 544
-    if has_imalah_mark(v_nfc) and ("تورىة" in b_bare or "توراة" in b_bare):
+    # 5. إمالة (التَّوْرَاة) حيث وقعت — بيت 544
+    if ("تورىة" in b_bare or "توراة" in b_bare) and "ر\u064eى\u0670" in clean_base:
+        new_txt = clean_base.replace("ر\u064eى\u0670", "ر\u065cى\u0670", 1)
         return (
             "imalah_tawrah",
-            "usul",
+            unicodedata.normalize("NFC", new_txt),
             ["imalah"],
             544,
             "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص.",
         )
 
-    # 7. مَيِّت -> مَيْت — بيت 548
-    if re.search("م\u064e?ي(?:\u0651\u0650|\u0650\u0651)ت", b_nfc) and re.search(
-        "م\u064e?ي\u0652ت", v_nfc
-    ):
-        return (
-            "mayt",
-            "farsh",
-            [],
-            548,
-            "قراءة ابن ذكوان بإسكان الياء وتخفيفها (مَيْت) في المواضع المطّردة مع نفر وشعبة، بخلاف تشديد حفص.",
-        )
-
-    # 8. زَكَرِيَّا -> زَكَرِيَّاء — بيت 551
-    if "زكريا" in b_bare and "زكرياء" in v_bare:
-        return (
-            "zakariyya",
-            "farsh",
-            [],
-            551,
-            "قراءة ابن ذكوان بالمد والهمز في (زَكَرِيَّاء) مطّرداً حيث ورد، بخلاف حذف الهمز لحفص وحمزة والكسائي.",
-        )
-
-    # 9. مِتُّمْ / مِتْنَا / مِتُّ / مِتَّ -> مُتُّمْ / مُتْنَا / مُتُّ / مُتَّ — بيت 572
-    if re.search("م\u0650ت(?:[\u064e-\u0650]?\u0651|\u0652)", b_nfc) and re.search(
-        "م\u064fت(?:[\u064e-\u0650]?\u0651|\u0652)", v_nfc
-    ):
-        return (
-            "muttum",
-            "farsh",
-            [],
-            572,
-            "قراءة ابن ذكوان بضم الميم في (مُتُّمْ / مُتْنَا / مُتُّ / مُتَّ) مطّرداً مع نفر وشعبة، بخلاف كسر حفص.",
-        )
-
-    # 10. تَذَكَّرُونَ -> تَذَّكَّرُونَ — بيت 675
-    if re.search("ت\u064eذ\u064eك", b_nfc) and re.search(
-        "ت\u064eذ(?:\u064e\u0651|\u0651\u064e)ك", v_nfc
-    ):
-        return (
-            "tadhakkarun",
-            "farsh",
-            [],
-            675,
-            "قراءة ابن ذكوان بتشديد الذال (تَذَّكَّرُونَ) مع الجمهور، بخلاف تخفيف حفص وحمزة والكسائي.",
-        )
-
-    # 11. تَلْقَفُ / تَلْقَفْ -> تَلَقَّفُ / تَلَقَّفْ — بيت 692
-    if re.search("ت\u064eل\u0652ق\u064eف", b_nfc) and re.search(
-        "ت\u064eل\u064eق(?:\u064e\u0651|\u0651\u064e)ف", v_nfc
-    ):
-        return (
-            "talaqqafu",
-            "farsh",
-            [],
-            692,
-            "قراءة ابن ذكوان بفتح اللام وتشديد القاف (تَلَقَّفُ / تَلَقَّفْ) مع الجمهور، بخلاف تخفيف حفص.",
-        )
-
-    # 12. إمالة راء فواتح السور (الٓر / الٓمٓر) — بيت 736
-    if loc in FAWATIH_RA_LOCS and has_imalah_mark(v_nfc):
+    # 6. إمالة راء فواتح السور (الٓر / الٓمٓر) — بيت 736
+    if loc in FAWATIH_RA_LOCS and clean_base.endswith("ر"):
         return (
             "fawatih_ra",
-            "usul",
+            unicodedata.normalize("NFC", clean_base + "\u065c"),
             ["imalah"],
             736,
             "إمالة ألف (راء) في فواتح السور (الٓر / الٓمٓر) لابن ذكوان، بخلاف فتح حفص.",
         )
 
-    # 13. إمالة حاء (حمٓ) في السبع الحواميم — بيت 738
-    if loc in FAWATIH_HM_LOCS and has_imalah_mark(v_nfc):
+    # 7. إمالة حاء (حمٓ) في السبع الحواميم — بيت 738
+    if loc in FAWATIH_HM_LOCS and clean_base.startswith("ح"):
         return (
             "fawatih_hm",
-            "usul",
+            unicodedata.normalize("NFC", "ح\u065c" + clean_base[1:]),
             ["imalah"],
             738,
             "إمالة ألف (حاء) في (حمٓ) لابن ذكوان مع صحبة، بخلاف فتح حفص.",
@@ -214,7 +203,7 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
 
     parser = argparse.ArgumentParser(
-        description="Purge Unicode-only false positives, verify recurring Ibn Dhakwan rules, and export clean drafts."
+        description="Purge Hafs-identical feature_only madd noise, upgrade certain Ibn Dhakwan usul, and export remaining drafts with notes."
     )
     parser.add_argument("--summary-md", type=Path, default=None)
     args = parser.parse_args()
@@ -222,9 +211,9 @@ def main() -> int:
     bayts = load_shatibiyyah()
     stats: Counter[str] = Counter()
     rule_hits: Counter[str] = Counter()
-    deleted_samples: list[str] = []
-    remaining_usul: list[tuple[int, str, str, str, list[str], int | None]] = []
-    remaining_farsh: list[tuple[int, str, str, str, int | None]] = []
+    deleted_noise_by_word: Counter[str] = Counter()
+    remaining_feature_only: list[tuple[int, str, str, str, str]] = []
+    remaining_replace: list[tuple[int, str, str, str, str]] = []
 
     for sid in range(1, 115):
         p = RIWAYA_DIR / f"{sid:03d}.json"
@@ -232,7 +221,7 @@ def main() -> int:
             continue
         doc = json.loads(p.read_text(encoding="utf-8"))
         entries: list[dict[str, Any]] = doc.get("entries", [])
-        kept_entries: list[dict[str, Any]] = []
+        kept: list[dict[str, Any]] = []
         changed = False
         existing_keys = {(e["loc"], e["category"]) for e in entries}
 
@@ -242,47 +231,34 @@ def main() -> int:
             base_text = e.get("base_text", "")
             var_text = v0.get("text", "")
 
-            # حذف فروق الترميز البصرية الصرفة (فقط للمسودات replace بدون وسم أصول أدائي)
-            if (
-                e.get("status") != "verified"
-                and e.get("op") == "replace"
-                and not (v0.get("usul_tags") or [])
-                and canonical_ortho(base_text) == canonical_ortho(var_text)
-            ):
-                stats["deleted_unicode_noise"] += 1
-                existing_keys.discard((loc, e["category"]))
-                if len(deleted_samples) < 40:
-                    deleted_samples.append(f"{loc} | {base_text} == {var_text}")
-                changed = True
-                continue
-
-            # ضبط الصفر المستدير العثماني على الألف الفارقة (واْ -> وا۟)
-            if base_text.endswith("وا\u06df") and var_text.endswith("وا\u0652"):
-                var_text = re.sub("وا\u0652$", "وا\u06df", var_text)
-                v0["text"] = unicodedata.normalize("NFC", var_text)
-                changed = True
-                stats["alif_zero_fixed"] += 1
-
             if e.get("status") == "verified":
                 stats["status_verified"] += 1
-                kept_entries.append(e)
+                kept.append(e)
                 continue
 
-            matched = match_recurring_rule(loc, base_text, var_text)
-            if matched:
-                rule_id, new_cat, new_tags, bayt_num, note = matched
+            # 1. حذف تعليقات (4 حركات) المطابقة لحفص
+            if is_hafs_identical_madd_noise(e, var_text):
+                stats["deleted_madd_noise"] += 1
+                deleted_noise_by_word[strip_waqf(base_text)] += 1
+                existing_keys.discard((loc, e["category"]))
+                changed = True
+                continue
+
+            # 2. ترقية وتوثيق أصول ابن ذكوان اليقينية إلى replace بضبط عثماني
+            upgraded = upgrade_certain_usul(loc, base_text, e)
+            if upgraded:
+                rule_id, new_txt, new_tags, bayt_num, note = upgraded
                 if bayt_num not in bayts:
                     raise RuntimeError(f"Bayt {bayt_num} missing in shatibiyyah.json")
-
                 old_key = (loc, e["category"])
-                new_key = (loc, new_cat)
-                if new_cat != e["category"] and new_key not in existing_keys:
+                new_key = (loc, "usul")
+                if e["category"] != "usul" and new_key not in existing_keys:
                     existing_keys.discard(old_key)
-                    e["category"] = new_cat
+                    e["category"] = "usul"
                     existing_keys.add(new_key)
-
-                if new_tags and e["category"] == "usul":
-                    v0["usul_tags"] = new_tags
+                e["op"] = "replace"
+                v0["text"] = new_txt
+                v0["usul_tags"] = new_tags
                 e["evidence"] = {
                     "poem": "shatibiyyah",
                     "bayt_number": bayt_num,
@@ -294,70 +270,69 @@ def main() -> int:
                 stats["newly_verified"] += 1
                 stats["status_verified"] += 1
                 rule_hits[f"{rule_id} (bayt {bayt_num})"] += 1
-            else:
-                stats["status_draft"] += 1
-                bnum = (e.get("evidence") or {}).get("bayt_number")
-                tags = list(v0.get("usul_tags") or [])
-                if e.get("category") == "usul":
-                    remaining_usul.append((sid, loc, base_text, var_text, tags, bnum))
-                else:
-                    remaining_farsh.append((sid, loc, base_text, var_text, bnum))
+                kept.append(e)
+                continue
 
-            kept_entries.append(e)
+            # 3. البواقي للمراجعة الدقيقة
+            stats["status_draft"] += 1
+            short_note = " ".join((e.get("reviewer_notes") or "").split())[:95]
+            if e.get("op") == "feature_only":
+                remaining_feature_only.append((sid, loc, e["category"], base_text, short_note))
+            else:
+                remaining_replace.append((sid, loc, e["category"], base_text, var_text))
+            kept.append(e)
 
         if changed:
-            doc["entries"] = kept_entries
-            p.write_text(
-                json.dumps(doc, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
-            )
+            doc["entries"] = kept
+            p.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
             stats["files_updated"] += 1
 
     lines = [
-        "## Ibn Dhakwan Clean Audit & Recurring Verification (Pass 1 — Surahs 001–114)",
+        "## Ibn Dhakwan Deep Clean & Usul Upgrade Report (Pass 2 — Surahs 001–114)",
         "",
-        f"- **Unicode/orthographic false positives deleted:** **{stats['deleted_unicode_noise']}**",
-        f"- **Newly verified (deterministic recurring rules):** **{stats['newly_verified']}**",
+        f"- **Hafs-identical `feature_only` (4-harakah madd) noise deleted:** **{stats['deleted_madd_noise']}**",
+        f"- **Newly upgraded & verified (`usul` with Uthmani marks):** **{stats['newly_verified']}**",
         f"- **Total `verified` in Ibn Dhakwan now:** **{stats['status_verified']}**",
-        f"- **Remaining `draft` total:** **{stats['status_draft']}** (`usul`: {len(remaining_usul)}, `farsh`: {len(remaining_farsh)})",
-        f"- **Trailing `واْ -> وا۟` Uthmani fixes:** {stats['alif_zero_fixed']}",
+        f"- **Remaining `draft` total:** **{stats['status_draft']}** (`feature_only`: {len(remaining_feature_only)}, `replace`: {len(remaining_replace)})",
         f"- **Files updated:** {stats['files_updated']}",
         "",
-        "### Verified Rule Breakdown",
+        "### Newly Verified Usul Breakdown",
     ]
     for rk, cnt in rule_hits.most_common():
         lines.append(f"- `{rk}`: **{cnt}**")
 
-    if deleted_samples:
+    if deleted_noise_by_word:
         lines.append("")
-        lines.append(f"### Sample Deleted Unicode False Positives (first {len(deleted_samples)})")
-        lines.append("```text")
-        lines.extend(deleted_samples)
-        lines.append("```")
+        lines.append("### Top Deleted Hafs-Identical Noise Words (top 25)")
+        for w, cnt in deleted_noise_by_word.most_common(25):
+            lines.append(f"- `{w}`: {cnt}")
 
-    lines.append("")
-    lines.append(f"### Batch U: Remaining Usul Drafts ({len(remaining_usul)} entries)")
-    lines.append("```text")
-    for _, loc, b_txt, v_txt, tags, bnum in remaining_usul:
-        t_str = ",".join(tags) if tags else "-"
-        b_tag = f" [bayt:{bnum}]" if bnum else ""
-        lines.append(f"{loc} | {t_str} | {b_txt} -> {v_txt}{b_tag}")
-    lines.append("```")
-
-    farsh_batches = [
-        ("Batch F1: Farsh Surahs 001–007", 1, 7),
-        ("Batch F2: Farsh Surahs 008–018", 8, 18),
-        ("Batch F3: Farsh Surahs 019–036", 19, 36),
-        ("Batch F4: Farsh Surahs 037–114", 37, 114),
+    # تصدير بواقي feature_only مع ملاحظاتها لاكتشاف الإزاحات والفروق المحبوسة
+    fo_batches = [
+        ("Batch FO-1: Remaining feature_only Surahs 001–018", 1, 18),
+        ("Batch FO-2: Remaining feature_only Surahs 019–114", 19, 114),
     ]
-    for title, lo, hi in farsh_batches:
-        chunk = [r for r in remaining_farsh if lo <= r[0] <= hi]
+    for title, lo, hi in fo_batches:
+        chunk = [r for r in remaining_feature_only if lo <= r[0] <= hi]
         lines.append("")
         lines.append(f"### {title} ({len(chunk)} entries)")
         lines.append("```text")
-        for _, loc, b_txt, v_txt, bnum in chunk:
-            b_tag = f" [bayt:{bnum}]" if bnum else ""
-            lines.append(f"{loc} | {b_txt} -> {v_txt}{b_tag}")
+        for _, loc, cat, b_txt, note in chunk:
+            lines.append(f"{loc} | {cat} | {b_txt} | {note}")
+        lines.append("```")
+
+    # تصدير بواقي replace
+    rep_batches = [
+        ("Batch R-1: Remaining replace Surahs 001–018", 1, 18),
+        ("Batch R-2: Remaining replace Surahs 019–114", 19, 114),
+    ]
+    for title, lo, hi in rep_batches:
+        chunk = [r for r in remaining_replace if lo <= r[0] <= hi]
+        lines.append("")
+        lines.append(f"### {title} ({len(chunk)} entries)")
+        lines.append("```text")
+        for _, loc, cat, b_txt, v_txt in chunk:
+            lines.append(f"{loc} | {cat} | {b_txt} -> {v_txt}")
         lines.append("```")
 
     report = "\n".join(lines) + "\n"
