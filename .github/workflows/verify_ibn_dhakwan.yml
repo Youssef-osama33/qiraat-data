@@ -1,0 +1,42 @@
+name: Verify Ibn Dhakwan Recurring Rules & Export Remaining
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-ibn-dhakwan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify Ibn Dhakwan recurring rules, compile & validate
+        run: |
+          python scripts/verify_ibn_dhakwan.py --summary-md ibn_dhakwan_report.md
+          python scripts/compile_riwayat.py
+          python scripts/validate.py
+          pytest -v
+          cat ibn_dhakwan_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit verified Ibn Dhakwan entries
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add diffs/ibn_dhakwan/ rendered/ibn_dhakwan/ meta/review_progress.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Verify Ibn Dhakwan recurring rules across surahs 001-114"
+            git push
+          fi
