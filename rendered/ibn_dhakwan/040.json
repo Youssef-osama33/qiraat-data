@@ -13,12 +13,12 @@
         1,
         2
       ],
-      "text_uthmani": "حمٓ تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْعَلِيمِ",
+      "text_uthmani": "حٜمٓ تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْعَلِيمِ",
       "words": [
         {
           "w": 1,
           "loc": "40:1:1",
-          "text": "حمٓ",
+          "text": "حٜمٓ",
           "imlaei_base": "حم",
           "diff_applied": true,
           "usul_tags": [
@@ -27,13 +27,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "حمٓ",
+              "op": "replace",
+              "text": "حٜمٓ",
               "condition": "always",
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -293,7 +293,7 @@
       "kufi_ayahs": [
         5
       ],
-      "text_uthmani": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍۢ وَٱلْأَحْزَابُ مِنۢ بَعْدِهِمْ ۖ وَهَمَّتْ كُلُّ أُمَّةٍ بِرَسُولِهِمْ لِيَأْخُذُوهُ ۖ وَجَـٰدَلُوا۟ بِٱلْبَـٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ فَأَخَذْتُهُمْ ۖ فَكَيْفَ كَانَ عِقَابِ",
+      "text_uthmani": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍۢ وَٱلْأَحْزَابُ مِنۢ بَعْدِهِمْ ۖ وَهَمَّتْ كُلُّ أُمَّةٍ بِرَسُولِهِمْ لِيَأْخُذُوهُ ۖ وَجَـٰدَلُوا۟ بِٱلْبَـٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ فَأَخَذتُّهُمْ فَكَيْفَ كَانَ عِقَابِ",
       "words": [
         {
           "w": 1,
@@ -417,7 +417,7 @@
         {
           "w": 18,
           "loc": "40:5:18",
-          "text": "فَأَخَذْتُهُمْ ۖ",
+          "text": "فَأَخَذتُّهُمْ",
           "imlaei_base": "فأخذتهم",
           "diff_applied": true,
           "usul_tags": [
@@ -426,13 +426,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "فَأَخَذْتُهُمْ ۖ",
+              "op": "replace",
+              "text": "فَأَخَذتُّهُمْ",
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -2705,22 +2705,7 @@
           "loc": "40:26:3",
           "text": "ذَرُونِىٓ",
           "imlaei_base": "ذروني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "ذَرُونِىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,
@@ -2755,22 +2740,7 @@
           "loc": "40:26:8",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 9,
@@ -3529,22 +3499,7 @@
           "loc": "40:30:5",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 6,
@@ -3709,22 +3664,7 @@
           "loc": "40:32:2",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -5300,22 +5240,7 @@
           "loc": "40:44:6",
           "text": "أَمْرِىٓ",
           "imlaei_base": "أمري",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "أَمْرِىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 7,
@@ -6235,22 +6160,7 @@
           "loc": "40:53:7",
           "text": "إِسْرَٰٓءِيلَ",
           "imlaei_base": "إسرائيل",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِسْرَٰٓءِيلَ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 8,
@@ -6885,22 +6795,7 @@
           "loc": "40:60:3",
           "text": "ٱدْعُونِىٓ",
           "imlaei_base": "ادعوني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "ٱدْعُونِىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,

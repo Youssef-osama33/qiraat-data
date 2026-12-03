@@ -47,28 +47,6 @@
       "reviewer_notes": "(جآءَ أَحد) بتحقيق الهمزتين وإمالة الألف ومدها 4 حركات"
     },
     {
-      "loc": "5:12:6",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزتين ومد المتصل 4 حركات"
-    },
-    {
       "loc": "5:12:42",
       "op": "feature_only",
       "category": "usul",
@@ -89,28 +67,6 @@
       },
       "status": "draft",
       "reviewer_notes": "إدغام الدال في الضاد"
-    },
-    {
-      "loc": "5:14:16",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَٱلْبَغْضَآءَ",
-      "variants": [
-        {
-          "text": "وَٱلْبَغْضَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية ومد المتصل 4 حركات"
     },
     {
       "loc": "5:15:3",
@@ -179,28 +135,6 @@
       "reviewer_notes": "بالإمالة ومد الألف 4 حركات"
     },
     {
-      "loc": "5:20:13",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "أَنۢبِيَآءَ",
-      "variants": [
-        {
-          "text": "أَنۢبِيَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(أنبيآء) بياء بعد الباء ومد المتصل 4 حركات"
-    },
-    {
       "loc": "5:28:9",
       "op": "replace",
       "category": "usul",
@@ -243,72 +177,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(يدى إليك) إسكان ياء الإضافة ومدها 4 حركات"
-    },
-    {
-      "loc": "5:28:12",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إنى أخاف) إسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "5:29:1",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إنى أريد) إسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "5:32:7",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزتين ومد المتصل 4 حركات"
     },
     {
       "loc": "5:32:28",
@@ -356,12 +224,12 @@
     },
     {
       "loc": "5:43:4",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةُ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةُ",
+          "text": "ٱلتَّوْرٜىٰةُ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -370,20 +238,20 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "5:44:3",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةَ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةَ",
+          "text": "ٱلتَّوْرٜىٰةَ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -392,11 +260,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "5:45:15",
@@ -420,12 +288,12 @@
     },
     {
       "loc": "5:46:12",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةِ ۖ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةِ ۖ",
+          "text": "ٱلتَّوْرٜىٰةِ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -434,11 +302,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "5:48:22",
@@ -656,12 +524,12 @@
     },
     {
       "loc": "5:66:4",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةَ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةَ",
+          "text": "ٱلتَّوْرٜىٰةَ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -670,11 +538,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "5:67:14",
@@ -698,12 +566,12 @@
     },
     {
       "loc": "5:68:9",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةَ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةَ",
+          "text": "ٱلتَّوْرٜىٰةَ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -712,33 +580,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
-    },
-    {
-      "loc": "5:70:5",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية ومد المتصل 4 حركات"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "5:70:10",
@@ -763,28 +609,6 @@
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات وإسكان الميم"
     },
     {
-      "loc": "5:72:14",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية ومد المتصل 4 حركات"
-    },
-    {
       "loc": "5:77:14",
       "op": "feature_only",
       "category": "usul",
@@ -805,28 +629,6 @@
       },
       "status": "draft",
       "reviewer_notes": "إدغام الدال في الضاد"
-    },
-    {
-      "loc": "5:78:6",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية ومد المتصل 4 حركات"
     },
     {
       "loc": "5:84:7",
@@ -974,12 +776,12 @@
     },
     {
       "loc": "5:110:25",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "وَٱلتَّوْرَىٰةَ",
       "variants": [
         {
-          "text": "وَٱلتَّوْرَىٰةَ",
+          "text": "وَٱلتَّوْرٜىٰةَ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -988,77 +790,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
-    },
-    {
-      "loc": "5:110:50",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "5:115:10",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "فَإِنِّىٓ",
-      "variants": [
-        {
-          "text": "فَإِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(فإني أعذبه) بإسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "5:116:20",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "لِىٓ",
-      "variants": [
-        {
-          "text": "لِىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(لِي) إسكان الياء ومدها 4 حركات"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "5:117:8",

@@ -113,35 +113,13 @@
       "reviewer_notes": "إمالة الألف ومدها 4 حركات"
     },
     {
-      "loc": "48:29:8",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلْكُفَّارِ",
-      "variants": [
-        {
-          "text": "ٱلْكُفَّارِ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "فتح الألف الأولى واظهار الراء الأولى مكسورة ومد المتصل 4 حركات"
-    },
-    {
       "loc": "48:29:28",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةِ ۚ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةِ ۚ",
+          "text": "ٱلتَّوْرٜىٰةِ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -150,11 +128,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إمالة الراء"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "48:29:33",

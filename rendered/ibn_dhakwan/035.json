@@ -3080,7 +3080,7 @@
       "kufi_ayahs": [
         26
       ],
-      "text_uthmani": "ثُمَّ أَخَذْتُ ٱلَّذِينَ كَفَرُوا۟ ۖ فَكَيْفَ كَانَ نَكِيرِ",
+      "text_uthmani": "ثُمَّ أَخَذتُّ ٱلَّذِينَ كَفَرُوا۟ ۖ فَكَيْفَ كَانَ نَكِيرِ",
       "words": [
         {
           "w": 1,
@@ -3092,7 +3092,7 @@
         {
           "w": 2,
           "loc": "35:26:2",
-          "text": "أَخَذْتُ",
+          "text": "أَخَذتُّ",
           "imlaei_base": "أخذت",
           "diff_applied": true,
           "usul_tags": [
@@ -3101,13 +3101,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "أَخَذْتُ",
+              "op": "replace",
+              "text": "أَخَذتُّ",
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -4656,22 +4656,7 @@
           "loc": "35:39:4",
           "text": "خَلَـٰٓئِفَ",
           "imlaei_base": "خلائف",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "خَلَـٰٓئِفَ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 5,

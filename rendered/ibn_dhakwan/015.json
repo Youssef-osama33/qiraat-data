@@ -12,12 +12,12 @@
       "kufi_ayahs": [
         1
       ],
-      "text_uthmani": "الٓر ۚ تِلْكَ ءَايَـٰتُ ٱلْكِتَـٰبِ وَقُرْءَانٍۢ مُّبِينٍۢ",
+      "text_uthmani": "الٓرٜ تِلْكَ ءَايَـٰتُ ٱلْكِتَـٰبِ وَقُرْءَانٍۢ مُّبِينٍۢ",
       "words": [
         {
           "w": 1,
           "loc": "15:1:1",
-          "text": "الٓر ۚ",
+          "text": "الٓرٜ",
           "imlaei_base": "الر",
           "diff_applied": true,
           "usul_tags": [
@@ -26,13 +26,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "الٓر ۚ",
+              "op": "replace",
+              "text": "الٓرٜ",
               "condition": "always",
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -4238,22 +4238,7 @@
           "loc": "15:71:3",
           "text": "بَنَاتِىٓ",
           "imlaei_base": "بناتي",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "بَنَاتِىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 4,
@@ -5195,22 +5180,7 @@
           "loc": "15:89:2",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,

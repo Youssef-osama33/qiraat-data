@@ -68,12 +68,12 @@
     },
     {
       "loc": "35:26:2",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "أَخَذْتُ",
       "variants": [
         {
-          "text": "أَخَذْتُ",
+          "text": "أَخَذتُّ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -82,11 +82,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "ادغام الذال في التاء"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "35:33:9",
@@ -131,28 +131,6 @@
       },
       "status": "draft",
       "reviewer_notes": "إمالة الألف ومدها 4 حركات"
-    },
-    {
-      "loc": "35:39:4",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "خَلَـٰٓئِفَ",
-      "variants": [
-        {
-          "text": "خَلَـٰٓئِفَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "اظهار الفاء الأولى ومد المتصل 4 حركات"
     },
     {
       "loc": "35:40:24",

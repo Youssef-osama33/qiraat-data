@@ -6,12 +6,12 @@
   "entries": [
     {
       "loc": "2:10:4",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "فَزَادَهُمُ",
       "variants": [
         {
-          "text": "فَزَادَهُمُ",
+          "text": "فَزٜادَهُمُ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -20,11 +20,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 319,
+        "bayt_text": "فَزَادَهُمُ الأُولَى وَفِي الْغَيْرِ خُلْفُهُ ... وَقُلْ صُحْبَةٌ بَلْ رَانَ وَاصْحَبْ مُعَدَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (فَزَادَهُمُ) الموضع الأول بالبقرة لابن ذكوان بلا خلف، بخلاف فتح حفص."
     },
     {
       "loc": "2:10:12",
@@ -71,233 +71,13 @@
       "reviewer_notes": "إمالة الألف ومدها 4 حركات"
     },
     {
-      "loc": "2:29:10",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱسْتَوَىٰٓ",
-      "variants": [
-        {
-          "text": "ٱسْتَوَىٰٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بالفتح ومد المنفصل 4 حركات"
-    },
-    {
-      "loc": "2:30:24",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "باسكان الياء ومد المنفصل 4 حركات"
-    },
-    {
-      "loc": "2:31:12",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "هَـٰٓؤُلَآءِ",
-      "variants": [
-        {
-          "text": "هَـٰٓؤُلَآءِ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل والمنفصل 4 حركات وتحقيق الهمزتين المتلاصقتين"
-    },
-    {
-      "loc": "2:33:12",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "باسكان الياء ومد المنفصل 4 حركات"
-    },
-    {
-      "loc": "2:34:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "لِلْمَلَـٰٓئِكَةِ",
-      "variants": [
-        {
-          "text": "لِلْمَلَـٰٓئِكَةِ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(للملائكةِ اسجدوا) بمد المتصل 4 حركات وكسر التاء"
-    },
-    {
-      "loc": "2:37:1",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "فَتَلَقَّىٰٓ",
-      "variants": [
-        {
-          "text": "فَتَلَقَّىٰٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بفتح الألف الأولى ومدها 4 حركات وقصر البدل واظهار ميم (آدمُ) مرفوعة"
-    },
-    {
-      "loc": "2:40:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية مع مد المتصل 4 حركات"
-    },
-    {
-      "loc": "2:47:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بتحقيق الهمزة الثانية ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "2:49:11",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَيَسْتَحْيُونَ",
-      "variants": [
-        {
-          "text": "وَيَسْتَحْيُونَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "اظهار النون الأولى مفتوحة ومد المتصل 4 حركات واسكان الميم"
-    },
-    {
-      "loc": "2:51:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "مُوسَىٰٓ",
-      "variants": [
-        {
-          "text": "مُوسَىٰٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بالفتح ومد المنفصل 4 حركات"
-    },
-    {
       "loc": "2:51:7",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱتَّخَذْتُمُ",
       "variants": [
         {
-          "text": "ٱتَّخَذْتُمُ",
+          "text": "ٱتَّخَذتُّمُ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -306,11 +86,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "ادغام الذال في التاء"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "2:58:16",
@@ -399,50 +179,6 @@
       "reviewer_notes": "(قلْ أتَّخَذتُّمْ) بعدم السكت وعدم النقل مع ادغام الذال في التاء واسكان الميم"
     },
     {
-      "loc": "2:81:7",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "خَطِيٓـَٔتُهُۥ",
-      "variants": [
-        {
-          "text": "خَطِيٓـَٔتُهُۥ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(خطيئَتُهُ) بهمزة مفتوحة بعدها تاء مضمومة دون ألف، ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "2:83:5",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بتحقيق الهمزة الثانية مع مد المتصل 4 حركات واظهار اللام الأولى"
-    },
-    {
       "loc": "2:85:11",
       "op": "replace",
       "category": "farsh",
@@ -527,28 +263,6 @@
       "reviewer_notes": "إمالة الألف ومدها 4 حركات وإسكان الميم"
     },
     {
-      "loc": "2:91:24",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "أَنۢبِيَآءَ",
-      "variants": [
-        {
-          "text": "أَنۢبِيَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(أنبيآء) بالياء ومد المتصل 4 حركات"
-    },
-    {
       "loc": "2:92:1",
       "op": "feature_only",
       "category": "usul",
@@ -572,12 +286,12 @@
     },
     {
       "loc": "2:92:6",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱتَّخَذْتُمُ",
       "variants": [
         {
-          "text": "ٱتَّخَذْتُمُ",
+          "text": "ٱتَّخَذتُّمُ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -586,11 +300,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "اتَّخَذتُّمُ : بادغام الذال في التاء"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "2:98:8",
@@ -761,28 +475,6 @@
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
     },
     {
-      "loc": "2:122:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة الثانية ومد المتصل 4 حركات"
-    },
-    {
       "loc": "2:124:18",
       "op": "replace",
       "category": "usul",
@@ -889,50 +581,6 @@
       "reviewer_notes": "(وَأَوْصَى) بهمزة بين واومفتوحة وواو ساكنة وفتح الألف وتخفيف الصاد"
     },
     {
-      "loc": "2:133:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "شُهَدَآءَ",
-      "variants": [
-        {
-          "text": "شُهَدَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزتين"
-    },
-    {
-      "loc": "2:142:18",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "يَشَآءُ",
-      "variants": [
-        {
-          "text": "يَشَآءُ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بمد المتصل 4 حركات وتحقيق الهمزتين"
-    },
-    {
       "loc": "2:144:34",
       "op": "replace",
       "category": "farsh",
@@ -993,28 +641,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(مُوَلاَّها) بلام مفتوحة بعدها ألف"
-    },
-    {
-      "loc": "2:152:1",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "فَٱذْكُرُونِىٓ",
-      "variants": [
-        {
-          "text": "فَٱذْكُرُونِىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(فاذكرونى) بسكون الياء ومدها 4 حركات"
     },
     {
       "loc": "2:165:18",
@@ -1263,28 +889,6 @@
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
     },
     {
-      "loc": "2:210:11",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَٱلْمَلَـٰٓئِكَةُ",
-      "variants": [
-        {
-          "text": "وَٱلْمَلَـٰٓئِكَةُ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(والملائكةُ) بضم التاء ومد المتصل 4 حركات"
-    },
-    {
       "loc": "2:210:16",
       "op": "feature_only",
       "category": "farsh",
@@ -1305,28 +909,6 @@
       },
       "status": "draft",
       "reviewer_notes": "تَرجِع : فتح التاء وكسر الجيم"
-    },
-    {
-      "loc": "2:211:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزة ومد المتصل 4 حركات"
     },
     {
       "loc": "2:211:16",
@@ -1373,28 +955,6 @@
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
     },
     {
-      "loc": "2:213:46",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "يَشَآءُ",
-      "variants": [
-        {
-          "text": "يَشَآءُ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بمد المتصل 4 حركات وتحقيق همزة (إلى)"
-    },
-    {
       "loc": "2:219:7",
       "op": "replace",
       "category": "farsh",
@@ -1435,28 +995,6 @@
       },
       "status": "draft",
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "2:222:27",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلْمُتَطَهِّرِينَ",
-      "variants": [
-        {
-          "text": "ٱلْمُتَطَهِّرِينَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "اظهار النون الأولى ومد المتصل 4 حركات واسكان الميم"
     },
     {
       "loc": "2:229:8",
@@ -1504,28 +1042,6 @@
       "reviewer_notes": "(عَلَيْهُمَآ أَن) بضم الهاء ومد المنفصل حركتين"
     },
     {
-      "loc": "2:230:16",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "عَلَيْهِمَآ",
-      "variants": [
-        {
-          "text": "عَلَيْهِمَآ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(عَلَيْهِمَآ أَن) بكسر الهاء ومد المنفصل 4 حركات"
-    },
-    {
       "loc": "2:231:18",
       "op": "feature_only",
       "category": "usul",
@@ -1566,28 +1082,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(فيضَعِّفَهُ) بقصر الضاد وتشديد العين ونصب الفاء"
-    },
-    {
-      "loc": "2:246:7",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "تحقيق الهمزتين ومد المتصل 4 حركات"
     },
     {
       "loc": "2:253:23",
@@ -1657,12 +1151,12 @@
     },
     {
       "loc": "2:259:25",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "لَبِثْتَ ۖ",
       "variants": [
         {
-          "text": "لَبِثْتَ ۖ",
+          "text": "لَبِثتَّ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -1671,11 +1165,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 281,
+        "bayt_text": "وَحِرْمِيُّ نَصْرٍ صَادَ مَرْيَمَ مَنْ يُرِدْ ... ثَوَابَ لَبِثْتَ الْفَرْدَ وَالجَمْعُ وَصَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(لبتَّ) ادغام الثاء في التاء"
+      "status": "verified",
+      "reviewer_notes": "إدغام الثاء في التاء مطّرداً لابن ذكوان في (لَبِثْتَ / لَبِثْتُ / لَبِثْتُمْ)، بخلاف إظهار حفص ونافع وابن كثير."
     },
     {
       "loc": "2:259:26",
@@ -1718,28 +1212,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(يُضَعِّفُ) بضاد مفتوحة بعدها عين مشددة مكسورة"
-    },
-    {
-      "loc": "2:264:12",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "رِئَآءَ",
-      "variants": [
-        {
-          "text": "رِئَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(رِئَآءَ) : بهمزة مفتوحة ومد المتصل 4 حركات"
     },
     {
       "loc": "2:271:4",
@@ -1804,50 +1276,6 @@
       "reviewer_notes": "(تَصَّدَّقوا) بتشديد الصاد"
     },
     {
-      "loc": "2:282:65",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلشُّهَدَآءِ",
-      "variants": [
-        {
-          "text": "ٱلشُّهَدَآءِ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بمد المتصل 4 حركات وتحقيق همزة (أن) وفتحها"
-    },
-    {
-      "loc": "2:282:74",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلشُّهَدَآءُ",
-      "variants": [
-        {
-          "text": "ٱلشُّهَدَآءُ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بمد المتصل 4 حركات وتحقيق همزة إذا"
-    },
-    {
       "loc": "2:282:99",
       "op": "replace",
       "category": "farsh",
@@ -1886,28 +1314,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(تجارةٌ حاضرةٌ) برفع التاء فيهما وتفخيم راء حاضرة"
-    },
-    {
-      "loc": "2:286:15",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "تُؤَاخِذْنَآ",
-      "variants": [
-        {
-          "text": "تُؤَاخِذْنَآ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(تؤَاخذنآ إن) بهمزة مفتوحة بعد التاء ومد المنفصل 4 حركات"
     }
   ]
 }

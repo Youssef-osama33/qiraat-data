@@ -113,28 +113,6 @@
       "reviewer_notes": "(يُضَاهُونَ) بضم الهاء وحذف الهمزة"
     },
     {
-      "loc": "9:37:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلنَّسِىٓءُ",
-      "variants": [
-        {
-          "text": "ٱلنَّسِىٓءُ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(النَّسِىءُ) بياء ساكنة تمد 4 حركات بعد السين وبعدها همزة مضمومة"
-    },
-    {
       "loc": "9:37:6",
       "op": "replace",
       "category": "usul",
@@ -177,28 +155,6 @@
       },
       "status": "draft",
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "9:64:12",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱسْتَهْزِءُوٓا۟",
-      "variants": [
-        {
-          "text": "ٱسْتَهْزِءُوٓا۟",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(اسْتَهزِءُوا) بكسر الزاي وبعدها همزة مضمومة ومد المنفصل 4 حركات"
     },
     {
       "loc": "9:66:8",
@@ -491,12 +447,12 @@
     },
     {
       "loc": "9:111:21",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةِ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةِ",
+          "text": "ٱلتَّوْرٜىٰةِ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -505,11 +461,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "بالإمالة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "9:117:17",

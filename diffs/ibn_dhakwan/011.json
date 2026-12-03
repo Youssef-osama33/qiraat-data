@@ -6,12 +6,12 @@
   "entries": [
     {
       "loc": "11:1:1",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "الٓر ۚ",
       "variants": [
         {
-          "text": "الٓر ۚ",
+          "text": "الٓرٜ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -20,55 +20,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 736,
+        "bayt_text": "وَإِضْجَاعُ رَا كُلِّ الْفَوَاتِحِ ذِكْرُهُ ... حِمًى غَيْرَ حَفْصٍ طَا وَيَا صُحْبَةٌ وَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(الر) دون سكت مع إمالة الراء"
-    },
-    {
-      "loc": "11:3:20",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "فَإِنِّىٓ",
-      "variants": [
-        {
-          "text": "فَإِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(فَإِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "11:10:10",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "عَنِّىٓ ۚ",
-      "variants": [
-        {
-          "text": "عَنِّىٓ ۚ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(عَنِّى) بإسكان الياء ومدها 4 حركات"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (راء) في فواتح السور (الٓر / الٓمٓر) لابن ذكوان، بخلاف فتح حفص."
     },
     {
       "loc": "11:12:17",
@@ -133,28 +89,6 @@
       "reviewer_notes": "قراءة ابن ذكوان بتشديد الذال (تَذَّكَّرُونَ) مع الجمهور، بخلاف تخفيف حفص وحمزة والكسائي."
     },
     {
-      "loc": "11:26:6",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
       "loc": "11:28:14",
       "op": "replace",
       "category": "farsh",
@@ -173,28 +107,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(فَعَمِيَتْ) بفتح العين وكسر الميم وتخفيفها"
-    },
-    {
-      "loc": "11:29:19",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَلَـٰكِنِّىٓ",
-      "variants": [
-        {
-          "text": "وَلَـٰكِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(وَلَكِنذِى) بإسكان الياء ومدها 4 حركات"
     },
     {
       "loc": "11:30:9",
@@ -217,28 +129,6 @@
       "reviewer_notes": "قراءة ابن ذكوان بتشديد الذال (تَذَّكَّرُونَ) مع الجمهور، بخلاف تخفيف حفص وحمزة والكسائي."
     },
     {
-      "loc": "11:31:28",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
       "loc": "11:33:7",
       "op": "feature_only",
       "category": "usul",
@@ -259,28 +149,6 @@
       },
       "status": "draft",
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "11:34:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "نُصْحِىٓ",
-      "variants": [
-        {
-          "text": "نُصْحِىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(نُصْحِى) بإسكان الياء ومدها 4 حركات"
     },
     {
       "loc": "11:40:3",
@@ -389,50 +257,6 @@
       "reviewer_notes": "إظهار الباء مقلقلة"
     },
     {
-      "loc": "11:46:18",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "11:47:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
       "loc": "11:50:13",
       "op": "feature_only",
       "category": "usul",
@@ -453,50 +277,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(غَيْرُهُ) بضم الراء والهاء وبعدها واو مدية تمد 4 حركات وبتفخيم الراء"
-    },
-    {
-      "loc": "11:51:11",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "فَطَرَنِىٓ ۚ",
-      "variants": [
-        {
-          "text": "فَطَرَنِىٓ ۚ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(فَطَرَنِى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "11:54:9",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنّى) بإسكان الياء ومدها 4 حركات"
     },
     {
       "loc": "11:58:2",
@@ -631,50 +411,6 @@
       "reviewer_notes": "إمالة الراء والهمزة ومد المنفصل 4 حركات وبإسكان الميم"
     },
     {
-      "loc": "11:71:7",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَرَآءِ",
-      "variants": [
-        {
-          "text": "وَرَآءِ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزتين"
-    },
-    {
-      "loc": "11:72:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "يَـٰوَيْلَتَىٰٓ",
-      "variants": [
-        {
-          "text": "يَـٰوَيْلَتَىٰٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بالفتح ومد المنفصل 4 حركات"
-    },
-    {
       "loc": "11:74:6",
       "op": "feature_only",
       "category": "usul",
@@ -741,28 +477,6 @@
       "reviewer_notes": "بالإمالة ومد المتصل 4 حركات"
     },
     {
-      "loc": "11:77:5",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "سِىٓءَ",
-      "variants": [
-        {
-          "text": "سِىٓءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "بكسرة خالصة للقاف ومد المتصل 4 حركات"
-    },
-    {
       "loc": "11:78:1",
       "op": "feature_only",
       "category": "usul",
@@ -785,28 +499,6 @@
       "reviewer_notes": "بإمالة الألف ومدها 4 حركات"
     },
     {
-      "loc": "11:78:22",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ضَيْفِىٓ ۖ",
-      "variants": [
-        {
-          "text": "ضَيْفِىٓ ۖ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(ضَيْفِى) بإسكان الياء الثانية ومدها 4 حركات"
-    },
-    {
       "loc": "11:82:2",
       "op": "feature_only",
       "category": "usul",
@@ -827,50 +519,6 @@
       },
       "status": "draft",
       "reviewer_notes": "بإمالة الألف ومدها 4 حركات وتحقيق الهمزتين"
-    },
-    {
-      "loc": "11:84:18",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "11:84:21",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَإِنِّىٓ",
-      "variants": [
-        {
-          "text": "وَإِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
     },
     {
       "loc": "11:87:3",
@@ -915,28 +563,6 @@
       "reviewer_notes": "(تَوْفِيقِىَ) بفتح الياء"
     },
     {
-      "loc": "11:89:4",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "شِقَاقِىٓ",
-      "variants": [
-        {
-          "text": "شِقَاقِىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(شِقَاقِى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
       "loc": "11:92:3",
       "op": "feature_only",
       "category": "usul",
@@ -965,21 +591,20 @@
       "base_text": "وَٱتَّخَذْتُمُوهُ",
       "variants": [
         {
-          "text": "وَاتَّخَذْتُّمُوهُ",
+          "text": "وَٱتَّخَذتُّمُوهُ",
           "condition": "always",
           "usul_tags": [
-            "idgham_mutaqaribayn",
-            "ha_damir_damm"
+            "idgham_mutaqaribayn"
           ]
         }
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 109,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(وَاتَّخَذْتُّمُوهُ) بإدغام الذال في التاء وضم الهاء دون صلة"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "11:94:2",
@@ -1046,28 +671,6 @@
       },
       "status": "draft",
       "reviewer_notes": "بإمالة الألف ومدها 4 حركات وتحقيق الهمزتين وإظهار الراء الأولى مضمومة"
-    },
-    {
-      "loc": "11:104:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "نُؤَخِّرُهُۥٓ",
-      "variants": [
-        {
-          "text": "نُؤَخِّرُهُۥٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(نُؤَخِّرُهُ إِلاَّ) بتحقيق الهمزة المفتوحة وبتفخيم الراء ومد الصلة 4 حركات"
     },
     {
       "loc": "11:107:9",

@@ -151,72 +151,6 @@
       "reviewer_notes": "(تَرْجِعُ) بفتح التاء وكسر الجيم"
     },
     {
-      "loc": "8:47:8",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "وَرِئَآءَ",
-      "variants": [
-        {
-          "text": "وَرِئَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(وَرِئَآءَ) بتحقيق الهمزة الأولى مفتوحة ومد المتصل 4 حركات"
-    },
-    {
-      "loc": "8:48:26",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "8:48:31",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِنِّىٓ",
-      "variants": [
-        {
-          "text": "إِنِّىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(إِنِّى) بإسكان الياء ومدها 4 حركات"
-    },
-    {
       "loc": "8:50:4",
       "op": "replace",
       "category": "farsh",
@@ -320,12 +254,12 @@
     },
     {
       "loc": "8:68:8",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "أَخَذْتُمْ",
       "variants": [
         {
-          "text": "أَخَذْتُمْ",
+          "text": "أَخَذتُّمْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -334,11 +268,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(أَخَتُّمْ) إدغام الذال في التاء وإسكان الميم"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "8:70:8",

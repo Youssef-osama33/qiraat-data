@@ -13,12 +13,12 @@
         1,
         2
       ],
-      "text_uthmani": "حمٓ تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
+      "text_uthmani": "حٜمٓ تَنزِيلُ ٱلْكِتَـٰبِ مِنَ ٱللَّهِ ٱلْعَزِيزِ ٱلْحَكِيمِ",
       "words": [
         {
           "w": 1,
           "loc": "45:1:1",
-          "text": "حمٓ",
+          "text": "حٜمٓ",
           "imlaei_base": "حم",
           "diff_applied": true,
           "usul_tags": [
@@ -27,13 +27,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "حمٓ",
+              "op": "replace",
+              "text": "حٜمٓ",
               "condition": "always",
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -1398,22 +1398,7 @@
           "loc": "45:16:4",
           "text": "إِسْرَٰٓءِيلَ",
           "imlaei_base": "إسرائيل",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِسْرَٰٓءِيلَ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 5,
@@ -1905,22 +1890,7 @@
           "loc": "45:20:2",
           "text": "بَصَـٰٓئِرُ",
           "imlaei_base": "بصائر",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "بَصَـٰٓئِرُ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -2041,22 +2011,7 @@
           "loc": "45:21:11",
           "text": "ٱلصَّـٰلِحَـٰتِ",
           "imlaei_base": "الصالحات",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "ٱلصَّـٰلِحَـٰتِ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 12,
@@ -3627,7 +3582,7 @@
       "kufi_ayahs": [
         35
       ],
-      "text_uthmani": "ذَٰلِكُم بِأَنَّكُمُ ٱتَّخَذْتُمْ ءَايَـٰتِ ٱللَّهِ هُزُوًا وَغَرَّتْكُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ فَٱلْيَوْمَ لَا يُخْرَجُونَ مِنْهَا وَلَا هُمْ يُسْتَعْتَبُونَ",
+      "text_uthmani": "ذَٰلِكُم بِأَنَّكُمُ ٱتَّخَذتُّمْ ءَايَـٰتِ ٱللَّهِ هُزُوًا وَغَرَّتْكُمُ ٱلْحَيَوٰةُ ٱلدُّنْيَا ۚ فَٱلْيَوْمَ لَا يُخْرَجُونَ مِنْهَا وَلَا هُمْ يُسْتَعْتَبُونَ",
       "words": [
         {
           "w": 1,
@@ -3646,7 +3601,7 @@
         {
           "w": 3,
           "loc": "45:35:3",
-          "text": "ٱتَّخَذْتُمْ",
+          "text": "ٱتَّخَذتُّمْ",
           "imlaei_base": "اتخذتم",
           "diff_applied": true,
           "usul_tags": [
@@ -3655,13 +3610,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "ٱتَّخَذْتُمْ",
+              "op": "replace",
+              "text": "ٱتَّخَذتُّمْ",
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },

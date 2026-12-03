@@ -47,28 +47,6 @@
       "reviewer_notes": "(العَظْمَ) بفتح العين وإسكان الظاء وحذف الألف بعدها"
     },
     {
-      "loc": "23:20:5",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "سَيْنَآءَ",
-      "variants": [
-        {
-          "text": "سَيْنَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(سَيْنَآءَ) بفتح السين ومد المتصل 4 حركات"
-    },
-    {
       "loc": "23:21:6",
       "op": "replace",
       "category": "farsh",
@@ -452,12 +430,12 @@
     },
     {
       "loc": "23:110:1",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "فَٱتَّخَذْتُمُوهُمْ",
       "variants": [
         {
-          "text": "فَٱتَّخَذْتُمُوهُمْ",
+          "text": "فَٱتَّخَذتُّمُوهُمْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -466,20 +444,20 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إدغام الذال في التاء وإسكان الميم"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "23:112:3",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "لَبِثْتُمْ",
       "variants": [
         {
-          "text": "لَبِثْتُمْ",
+          "text": "لَبِثتُّمْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -488,20 +466,20 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 281,
+        "bayt_text": "وَحِرْمِيُّ نَصْرٍ صَادَ مَرْيَمَ مَنْ يُرِدْ ... ثَوَابَ لَبِثْتَ الْفَرْدَ وَالجَمْعُ وَصَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(لَبِتُّمْ) إدغام الثاء في التاء وإسكان الميم"
+      "status": "verified",
+      "reviewer_notes": "إدغام الثاء في التاء مطّرداً لابن ذكوان في (لَبِثْتَ / لَبِثْتُ / لَبِثْتُمْ)، بخلاف إظهار حفص ونافع وابن كثير."
     },
     {
       "loc": "23:114:3",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "لَّبِثْتُمْ",
       "variants": [
         {
-          "text": "لَّبِثْتُمْ",
+          "text": "لَّبِثتُّمْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -510,11 +488,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 281,
+        "bayt_text": "وَحِرْمِيُّ نَصْرٍ صَادَ مَرْيَمَ مَنْ يُرِدْ ... ثَوَابَ لَبِثْتَ الْفَرْدَ وَالجَمْعُ وَصَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(لَبِتُّمْ إِلاَّ) بإدغام الثاء في التاء وإسكان الميم دون سكت عليها"
+      "status": "verified",
+      "reviewer_notes": "إدغام الثاء في التاء مطّرداً لابن ذكوان في (لَبِثْتَ / لَبِثْتُ / لَبِثْتُمْ)، بخلاف إظهار حفص ونافع وابن كثير."
     }
   ]
 }

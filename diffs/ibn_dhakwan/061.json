@@ -5,57 +5,13 @@
   "source_poem": "shatibiyyah",
   "entries": [
     {
-      "loc": "61:5:15",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "زَاغُوٓا۟",
-      "variants": [
-        {
-          "text": "زَاغُوٓا۟",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(زَاغُوا) فتح الألف ومد المنفصل 4 حركات"
-    },
-    {
-      "loc": "61:6:7",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
-    },
-    {
       "loc": "61:6:17",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "ٱلتَّوْرَىٰةِ",
       "variants": [
         {
-          "text": "ٱلتَّوْرَىٰةِ",
+          "text": "ٱلتَّوْرٜىٰةِ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -64,11 +20,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 544,
+        "bayt_text": "وَإِضْجَاعُكَ التَّوْرَاةَ مَا رُدَّ حُسْنُهُ ... وَقُلِّلَ فِي جَوْدٍ وَبِالْخُلْفِ بَلَّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إمالة الألف والراء"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (التَّوْرَاة) مطّرداً لابن ذكوان مع الكسائي وأبي عمرو، بخلاف فتح حفص."
     },
     {
       "loc": "61:6:26",
@@ -177,28 +133,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(مَنْ أَنصَارِى) بتحقيق الهمزة دون سكت على النون وبفتح الألف واسكان الياء ومدها 4 حركات"
-    },
-    {
-      "loc": "61:14:26",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
     }
   ]
 }

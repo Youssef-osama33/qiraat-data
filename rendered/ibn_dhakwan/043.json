@@ -13,12 +13,12 @@
         1,
         2
       ],
-      "text_uthmani": "حمٓ وَٱلْكِتَـٰبِ ٱلْمُبِينِ",
+      "text_uthmani": "حٜمٓ وَٱلْكِتَـٰبِ ٱلْمُبِينِ",
       "words": [
         {
           "w": 1,
           "loc": "43:1:1",
-          "text": "حمٓ",
+          "text": "حٜمٓ",
           "imlaei_base": "حم",
           "diff_applied": true,
           "usul_tags": [
@@ -27,13 +27,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "حمٓ",
+              "op": "replace",
+              "text": "حٜمٓ",
               "condition": "always",
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -123,22 +123,7 @@
           "loc": "43:4:2",
           "text": "فِىٓ",
           "imlaei_base": "في",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "فِىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -3563,22 +3548,7 @@
           "loc": "43:45:7",
           "text": "رُّسُلِنَآ",
           "imlaei_base": "رسلنا",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "رُّسُلِنَآ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 8,
@@ -4144,22 +4114,7 @@
           "loc": "43:51:15",
           "text": "تَحْتِىٓ ۖ",
           "imlaei_base": "تحتي",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "تَحْتِىٓ ۖ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 16,
@@ -4799,22 +4754,7 @@
           "loc": "43:59:10",
           "text": "إِسْرَٰٓءِيلَ",
           "imlaei_base": "إسرائيل",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِسْرَٰٓءِيلَ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -6468,22 +6408,7 @@
           "loc": "43:84:4",
           "text": "ٱلسَّمَآءِ",
           "imlaei_base": "السماء",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "ٱلسَّمَآءِ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 5,

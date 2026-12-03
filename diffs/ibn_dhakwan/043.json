@@ -6,12 +6,12 @@
   "entries": [
     {
       "loc": "43:1:1",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "حمٓ",
       "variants": [
         {
-          "text": "حمٓ",
+          "text": "حٜمٓ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -20,33 +20,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 738,
+        "bayt_text": "شَفَا صادِقًا حَم مُخْتَارُ صُحْبَةٍ ... وَبَصْرٍ وَهُمْ أَدْرَى وَبِالْخُلْفِ مُثِّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إمالة (حا) دون سكت على الحرفين المقطعين"
-    },
-    {
-      "loc": "43:4:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "فِىٓ",
-      "variants": [
-        {
-          "text": "فِىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(فِى أُمِّ) بمد الياء 4 حركات وضم الهمزة"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (حاء) في (حمٓ) لابن ذكوان مع صحبة، بخلاف فتح حفص."
     },
     {
       "loc": "43:10:5",
@@ -261,28 +239,6 @@
       "reviewer_notes": "(جَآءَانَا) بإمالة الألف الأولى ومدها 4 حركات وبألف بعد الهمزة تمد حركتين"
     },
     {
-      "loc": "43:45:7",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "رُّسُلِنَآ",
-      "variants": [
-        {
-          "text": "رُّسُلِنَآ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(رُسُلِنَآ) بضم السين ومد الألف 4 حركات"
-    },
-    {
       "loc": "43:47:2",
       "op": "feature_only",
       "category": "usul",
@@ -303,28 +259,6 @@
       },
       "status": "draft",
       "reviewer_notes": "إمالة الألف ومدها 4 حركات وإسكان الميم"
-    },
-    {
-      "loc": "43:51:15",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "تَحْتِىٓ ۖ",
-      "variants": [
-        {
-          "text": "تَحْتِىٓ ۖ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(تَحْتِى) بإسكان الياء ومدها 4 حركات"
     },
     {
       "loc": "43:53:4",
@@ -411,28 +345,6 @@
       "reviewer_notes": "تسهيل الهمزة الثانية وقصر البدل"
     },
     {
-      "loc": "43:59:10",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "إِسْرَٰٓءِيلَ",
-      "variants": [
-        {
-          "text": "إِسْرَٰٓءِيلَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
-    },
-    {
       "loc": "43:63:2",
       "op": "feature_only",
       "category": "usul",
@@ -453,28 +365,6 @@
       },
       "status": "draft",
       "reviewer_notes": "إمالة الألف ومدها 4 حركات"
-    },
-    {
-      "loc": "43:84:4",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلسَّمَآءِ",
-      "variants": [
-        {
-          "text": "ٱلسَّمَآءِ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(السَّمَآءِ إِلَهٌ) بمد المتصل 4 حركات وتحقيق الهمزتين"
     },
     {
       "loc": "43:88:1",

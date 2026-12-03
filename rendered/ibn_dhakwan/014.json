@@ -12,12 +12,12 @@
       "kufi_ayahs": [
         1
       ],
-      "text_uthmani": "الٓر ۚ كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ",
+      "text_uthmani": "الٓرٜ كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ",
       "words": [
         {
           "w": 1,
           "loc": "14:1:1",
-          "text": "الٓر ۚ",
+          "text": "الٓرٜ",
           "imlaei_base": "الر",
           "diff_applied": true,
           "usul_tags": [
@@ -26,13 +26,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "الٓر ۚ",
+              "op": "replace",
+              "text": "الٓرٜ",
               "condition": "always",
               "usul_tags": [
                 "imalah"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },
@@ -835,22 +835,7 @@
           "loc": "14:6:19",
           "text": "وَيَسْتَحْيُونَ",
           "imlaei_base": "ويستحيون",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "وَيَسْتَحْيُونَ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 20,
@@ -3829,22 +3814,7 @@
           "loc": "14:27:18",
           "text": "يَشَآءُ",
           "imlaei_base": "يشاء",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "يَشَآءُ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },
@@ -4840,22 +4810,7 @@
           "loc": "14:37:2",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 3,
@@ -5330,22 +5285,7 @@
           "loc": "14:40:9",
           "text": "دُعَآءِ",
           "imlaei_base": "دعاء",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "دُعَآءِ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         }
       ]
     },

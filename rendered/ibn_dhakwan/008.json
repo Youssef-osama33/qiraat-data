@@ -5632,22 +5632,7 @@
           "loc": "8:47:8",
           "text": "وَرِئَآءَ",
           "imlaei_base": "ورئاء",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "وَرِئَآءَ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 9,
@@ -5901,22 +5886,7 @@
           "loc": "8:48:26",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 27,
@@ -5951,22 +5921,7 @@
           "loc": "8:48:31",
           "text": "إِنِّىٓ",
           "imlaei_base": "إني",
-          "diff_applied": true,
-          "usul_tags": [
-            "farsh"
-          ],
-          "variants": [
-            {
-              "category": "farsh",
-              "op": "feature_only",
-              "text": "إِنِّىٓ",
-              "condition": "always",
-              "usul_tags": [
-                "farsh"
-              ],
-              "status": "draft"
-            }
-          ]
+          "diff_applied": false
         },
         {
           "w": 32,
@@ -8357,7 +8312,7 @@
       "kufi_ayahs": [
         68
       ],
-      "text_uthmani": "لَّوْلَا كِتَـٰبٌ مِّنَ ٱللَّهِ سَبَقَ لَمَسَّكُمْ فِيمَآ أَخَذْتُمْ عَذَابٌ عَظِيمٌ",
+      "text_uthmani": "لَّوْلَا كِتَـٰبٌ مِّنَ ٱللَّهِ سَبَقَ لَمَسَّكُمْ فِيمَآ أَخَذتُّمْ عَذَابٌ عَظِيمٌ",
       "words": [
         {
           "w": 1,
@@ -8411,7 +8366,7 @@
         {
           "w": 8,
           "loc": "8:68:8",
-          "text": "أَخَذْتُمْ",
+          "text": "أَخَذتُّمْ",
           "imlaei_base": "أخذتم",
           "diff_applied": true,
           "usul_tags": [
@@ -8420,13 +8375,13 @@
           "variants": [
             {
               "category": "usul",
-              "op": "feature_only",
-              "text": "أَخَذْتُمْ",
+              "op": "replace",
+              "text": "أَخَذتُّمْ",
               "condition": "always",
               "usul_tags": [
                 "idgham_mutaqaribayn"
               ],
-              "status": "draft"
+              "status": "verified"
             }
           ]
         },

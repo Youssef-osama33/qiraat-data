@@ -6,12 +6,12 @@
   "entries": [
     {
       "loc": "13:1:1",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "الٓمٓر ۚ",
       "variants": [
         {
-          "text": "الٓمٓر ۚ",
+          "text": "الٓمٓرٜ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -20,11 +20,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 736,
+        "bayt_text": "وَإِضْجَاعُ رَا كُلِّ الْفَوَاتِحِ ذِكْرُهُ ... حِمًى غَيْرَ حَفْصٍ طَا وَيَا صُحْبَةٌ وَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(المر) دون سكت على الحروف المقطعة مع إمالة (را)"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (راء) في فواتح السور (الٓر / الٓمٓر) لابن ذكوان، بخلاف فتح حفص."
     },
     {
       "loc": "13:4:8",
@@ -132,12 +132,12 @@
     },
     {
       "loc": "13:32:10",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "أَخَذْتُهُمْ ۖ",
       "variants": [
         {
-          "text": "أَخَذْتُهُمْ ۖ",
+          "text": "أَخَذتُّهُمْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -146,11 +146,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "(أَخَذْتُّهُمْ) بإدغام الذال في التاء وإسكان الميم"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "13:33:30",

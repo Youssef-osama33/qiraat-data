@@ -6,12 +6,12 @@
   "entries": [
     {
       "loc": "42:1:1",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "حمٓ",
       "variants": [
         {
-          "text": "حمٓ",
+          "text": "حٜمٓ",
           "condition": "always",
           "usul_tags": [
             "imalah"
@@ -20,33 +20,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 290,
-        "bayt_text": ""
+        "bayt_number": 738,
+        "bayt_text": "شَفَا صادِقًا حَم مُخْتَارُ صُحْبَةٍ ... وَبَصْرٍ وَهُمْ أَدْرَى وَبِالْخُلْفِ مُثِّلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إمالة (حا) دون سكت على الحروف المقطعة"
-    },
-    {
-      "loc": "42:3:2",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "يُوحِىٓ",
-      "variants": [
-        {
-          "text": "يُوحِىٓ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(يُوحِى) بكسر الحاء وبعدها ياء ساكنة تمد 4 حركات"
+      "status": "verified",
+      "reviewer_notes": "إمالة ألف (حاء) في (حمٓ) لابن ذكوان مع صحبة، بخلاف فتح حفص."
     },
     {
       "loc": "42:8:2",
@@ -113,28 +91,6 @@
       "reviewer_notes": "(يَفْعَلُونَ) بالياء"
     },
     {
-      "loc": "42:27:13",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۚ",
-      "variants": [
-        {
-          "text": "يَشَآءُ ۚ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقيق الهمزة الثانية"
-    },
-    {
       "loc": "42:30:5",
       "op": "replace",
       "category": "farsh",
@@ -175,50 +131,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(كَثِيرٍ وَيَعْلَمُ) ادغام التنوين في الواو بغنة وبرفع الميم"
-    },
-    {
-      "loc": "42:37:3",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "كَبَـٰٓئِرَ",
-      "variants": [
-        {
-          "text": "كَبَـٰٓئِرَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(كَبَآئِرَ) بفتح الباء وبعدها ألف تمد 4 حركات ثم همزة مكسورة ثم راء مفخمة"
-    },
-    {
-      "loc": "42:51:19",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "يَشَآءُ ۚ",
-      "variants": [
-        {
-          "text": "يَشَآءُ ۚ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "مد المتصل 4 حركات وتحقق الهمزة الثانية"
     }
   ]
 }

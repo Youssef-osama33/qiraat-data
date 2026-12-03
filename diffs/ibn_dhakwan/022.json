@@ -194,12 +194,12 @@
     },
     {
       "loc": "22:44:8",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "أَخَذْتُهُمْ ۖ",
       "variants": [
         {
-          "text": "أَخَذْتُهُمْ ۖ",
+          "text": "أَخَذتُّهُمْ",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -208,20 +208,20 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إدغام الذال في التاء وإسكان الميم"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "22:48:9",
-      "op": "feature_only",
+      "op": "replace",
       "category": "usul",
       "base_text": "أَخَذْتُهَا",
       "variants": [
         {
-          "text": "أَخَذْتُهَا",
+          "text": "أَخَذتُّهَا",
           "condition": "always",
           "usul_tags": [
             "idgham_mutaqaribayn"
@@ -230,11 +230,11 @@
       ],
       "evidence": {
         "poem": "shatibiyyah",
-        "bayt_number": 276,
-        "bayt_text": ""
+        "bayt_number": 282,
+        "bayt_text": "وَطاسِيْنَ عِنْدَ الْمِيْمِ فَازَ اتَخَذْتُمْ ... أَخَذْتُمْ وَفِي الإِفْرَادِ عاشَرَ دَغْفَلَا"
       },
-      "status": "draft",
-      "reviewer_notes": "إدغام الذال في التاء"
+      "status": "verified",
+      "reviewer_notes": "إدغام الذال في التاء مطّرداً لابن ذكوان في (اتخذتم / أخذتم) وإفرادهما، بخلاف إظهار حفص وابن كثير."
     },
     {
       "loc": "22:58:7",
@@ -277,28 +277,6 @@
       },
       "status": "draft",
       "reviewer_notes": "(تَدْعُونَ) بالتاء"
-    },
-    {
-      "loc": "22:65:16",
-      "op": "feature_only",
-      "category": "farsh",
-      "base_text": "ٱلسَّمَآءَ",
-      "variants": [
-        {
-          "text": "ٱلسَّمَآءَ",
-          "condition": "always",
-          "usul_tags": [
-            "farsh"
-          ]
-        }
-      ],
-      "evidence": {
-        "poem": "shatibiyyah",
-        "bayt_number": null,
-        "bayt_text": ""
-      },
-      "status": "draft",
-      "reviewer_notes": "(السَّمَآءَ أَن) بتحقيق الهمزتين ومد المتصل 4 حركات"
     },
     {
       "loc": "22:76:9",
