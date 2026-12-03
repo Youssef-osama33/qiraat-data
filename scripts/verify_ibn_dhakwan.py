@@ -13,9 +13,9 @@ ROOT = Path(__file__).resolve().parent.parent
 RIWAYA_DIR = ROOT / "diffs" / "ibn_dhakwan"
 POEM_FILE = ROOT / "meta" / "poems" / "shatibiyyah.json"
 
-HARAKAT_RE = re.compile(r"[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
+HARAKAT_RE = re.compile("[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]")
 # علامات الوقف فقط (مع الإبقاء التام على السكت U+06DC والصلة U+06E5/E6 والإمالة/الإشمام/التسهيل)
-WAQF_ONLY_RE = re.compile(r"[\u06d6-\u06db\u06dd\u06de\s]+")
+WAQF_ONLY_RE = re.compile("[\u06d6-\u06db\u06dd\u06de\\s]+")
 
 FAWATIH_RA_LOCS = {"10:1:1", "11:1:1", "12:1:1", "13:1:1", "14:1:1", "15:1:1"}
 FAWATIH_HM_LOCS = {"40:1:1", "41:1:1", "42:1:1", "43:1:1", "44:1:1", "45:1:1", "46:1:1"}
@@ -33,21 +33,15 @@ def canonical_ortho(text: str) -> str:
     توحيد فروق الترميز البصرية الصرفة فقط بدون المساس بأي فرق قراءة أو تشكيل أو مد أو إمالة أو إدغام.
     """
     s = unicodedata.normalize("NFC", text or "")
-    # حذف علامات الوقف والمسافات والتطويل فقط
     s = WAQF_ONLY_RE.sub("", s)
     s = s.replace("\u0640", "")
-    # توحيد همزة الوصل والألف الممدودة وعلامة المد والسكون العثماني
     s = s.replace("\u0671", "ا")
     s = s.replace("\u0622", "ا\u0653")
     s = s.replace("\u06e4", "\u0653")
     s = s.replace("\u06e1", "\u0652")
-    # توحيد الصفر المستدير في الألف الفارقة آخر الكلمة (وا۟ == واْ)
-    s = re.sub(r"وا\u06df$", "وا\u0652", s)
-    # توحيد أشكال التنوين العثماني
+    s = re.sub("وا\u06df$", "وا\u0652", s)
     s = s.replace("\u08f0", "\u064b").replace("\u08f1", "\u064c").replace("\u08f2", "\u064d")
-    # توحيد الياء غير المنقوطة (ى) بالمنقوطة (ي) فقط إذا سبقتها كسرة (مع أو بدون شدة) ولم تتبعها ألف خنجرية
-    s = re.sub(r"(\u0650\u0651?)\u0649(?!\u0670)", r"\1\u064a", s)
-    # إعادة التطبيع لتوحيد ترتيب الحركات وعلامة المد والألف الخنجرية
+    s = re.sub("(\u0650\u0651?|\u0651\u0650)\u0649(?!\u0670)", "\\1\u064a", s)
     return unicodedata.normalize("NFC", s)
 
 
@@ -76,7 +70,7 @@ def match_recurring_rule(
     v_bare = bare(v_nfc)
 
     # 1. إدغام الذال في التاء في (اتخذتم / أخذتم / اتخذت / أخذت) — بيت 282
-    if "خذت" in b_bare and re.search(r"ذت(?:[\u064e-\u0650]?\u0651|\u0651)", v_nfc):
+    if "خذت" in b_bare and re.search("ذت(?:[\u064e-\u0650]?\u0651|\u0651)", v_nfc):
         return (
             "idgham_akhadhtum",
             "usul",
@@ -86,7 +80,7 @@ def match_recurring_rule(
         )
 
     # 2. إمالة (جَاءَ) و(شَاءَ) الماضيين حيث وقعا — بيت 318
-    if has_imalah_mark(v_nfc) and re.match(r"^(?:[وفلبأ])?(?:جاء|شاء)", b_bare):
+    if has_imalah_mark(v_nfc) and re.match("^(?:[وفلبأ])?(?:جاء|شاء)", b_bare):
         return (
             "imalah_jaa_shaa",
             "usul",
@@ -96,7 +90,7 @@ def match_recurring_rule(
         )
 
     # 3. إمالة (زَادَ) الماضي — بيت 319
-    if has_imalah_mark(v_nfc) and re.match(r"^(?:[وفل])?زاد", b_bare):
+    if has_imalah_mark(v_nfc) and re.match("^(?:[وفل])?زاد", b_bare):
         note = (
             "إمالة ألف (فَزَادَهُمُ) الموضع الأول بالبقرة لابن ذكوان بلا خلف، بخلاف فتح حفص."
             if loc == "2:10:6"
@@ -135,8 +129,8 @@ def match_recurring_rule(
         )
 
     # 7. مَيِّت -> مَيْت — بيت 548
-    if re.search(r"م\u064e?ي(?:\u0651\u0650|\u0650\u0651)ت", b_nfc) and re.search(
-        r"م\u064e?ي\u0652ت", v_nfc
+    if re.search("م\u064e?ي(?:\u0651\u0650|\u0650\u0651)ت", b_nfc) and re.search(
+        "م\u064e?ي\u0652ت", v_nfc
     ):
         return (
             "mayt",
@@ -157,8 +151,8 @@ def match_recurring_rule(
         )
 
     # 9. مِتُّمْ / مِتْنَا / مِتُّ / مِتَّ -> مُتُّمْ / مُتْنَا / مُتُّ / مُتَّ — بيت 572
-    if re.search(r"م\u0650ت(?:[\u064e-\u0650]?\u0651|\u0652)", b_nfc) and re.search(
-        r"م\u064fت(?:[\u064e-\u0650]?\u0651|\u0652)", v_nfc
+    if re.search("م\u0650ت(?:[\u064e-\u0650]?\u0651|\u0652)", b_nfc) and re.search(
+        "م\u064fت(?:[\u064e-\u0650]?\u0651|\u0652)", v_nfc
     ):
         return (
             "muttum",
@@ -169,8 +163,8 @@ def match_recurring_rule(
         )
 
     # 10. تَذَكَّرُونَ -> تَذَّكَّرُونَ — بيت 675
-    if re.search(r"ت\u064eذ\u064eك", b_nfc) and re.search(
-        r"ت\u064eذ(?:\u064e\u0651|\u0651\u064e)ك", v_nfc
+    if re.search("ت\u064eذ\u064eك", b_nfc) and re.search(
+        "ت\u064eذ(?:\u064e\u0651|\u0651\u064e)ك", v_nfc
     ):
         return (
             "tadhakkarun",
@@ -181,8 +175,8 @@ def match_recurring_rule(
         )
 
     # 11. تَلْقَفُ / تَلْقَفْ -> تَلَقَّفُ / تَلَقَّفْ — بيت 692
-    if re.search(r"ت\u064eل\u0652ق\u064eف", b_nfc) and re.search(
-        r"ت\u064eل\u064eق(?:\u064e\u0651|\u0651\u064e)ف", v_nfc
+    if re.search("ت\u064eل\u0652ق\u064eف", b_nfc) and re.search(
+        "ت\u064eل\u064eق(?:\u064e\u0651|\u0651\u064e)ف", v_nfc
     ):
         return (
             "talaqqafu",
@@ -256,6 +250,7 @@ def main() -> int:
                 and canonical_ortho(base_text) == canonical_ortho(var_text)
             ):
                 stats["deleted_unicode_noise"] += 1
+                existing_keys.discard((loc, e["category"]))
                 if len(deleted_samples) < 40:
                     deleted_samples.append(f"{loc} | {base_text} == {var_text}")
                 changed = True
@@ -263,7 +258,7 @@ def main() -> int:
 
             # ضبط الصفر المستدير العثماني على الألف الفارقة (واْ -> وا۟)
             if base_text.endswith("وا\u06df") and var_text.endswith("وا\u0652"):
-                var_text = re.sub(r"وا\u0652$", "وا\u06df", var_text)
+                var_text = re.sub("وا\u0652$", "وا\u06df", var_text)
                 v0["text"] = unicodedata.normalize("NFC", var_text)
                 changed = True
                 stats["alif_zero_fixed"] += 1
@@ -286,7 +281,7 @@ def main() -> int:
                     e["category"] = new_cat
                     existing_keys.add(new_key)
 
-                if new_tags:
+                if new_tags and e["category"] == "usul":
                     v0["usul_tags"] = new_tags
                 e["evidence"] = {
                     "poem": "shatibiyyah",
